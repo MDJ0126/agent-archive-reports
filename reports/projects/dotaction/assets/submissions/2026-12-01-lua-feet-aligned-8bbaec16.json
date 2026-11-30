@@ -1,0 +1,13 @@
+{
+  "report": {
+    "outcome": "두 캐릭터의 발바닥 최하단은 원본 좌표 y=117이며 왼발과 오른발의 가로 위치가 거의 겹칩니다.",
+    "schemaVersion": 2,
+    "state": "complete",
+    "project": "dotaction",
+    "kind": "result",
+    "summary": "오르카의 발 위치에 맞춰 루아 PNG를 오른쪽으로 16px 이동했습니다.",
+    "verification": "128×128 캔버스에서 가시 픽셀 4310개의 원본 색상과 알파가 이동 이후 보존된 것을 검증했습니다. ![발 위치 겹침](../assets/2026-12-01-lua-feet-aligned-8bbaec16.png)",
+    "changes": "PixelLab 루아 PNG 한 장을 커밋 8bbaec16에서 수정했습니다.",
+    "title": "루아 대기 도트 발 위치 정렬"
+  }
+}

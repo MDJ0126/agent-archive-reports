@@ -1,0 +1,1887 @@
+[
+  {
+    "path": "projects/codex-config/posts/2026-11-30-result-20261130154522648-v1.0.0.md",
+    "title": "중앙 아카이브 보고서 폴더 전환 검증",
+    "date": "2026-11-30T15:45:22.648Z"
+  },
+  {
+    "path": "projects/codex-config/posts/2026-11-30-result-20261130151839935-v1.0.0.md",
+    "title": "보고서 전용 저장소 발행 연결 검증",
+    "date": "2026-11-30T15:18:39.935Z"
+  },
+  {
+    "path": "projects/codex-config/posts/2026-11-30-result-20261130141212961-v1.0.0.md",
+    "title": "AGENTS.md Markdown 관리 지침 중복 문구 정리",
+    "date": "2026-11-30T14:12:12.961Z"
+  },
+  {
+    "path": "projects/codex-config/posts/2026-11-30-result-20261130140724185-v1.0.0.md",
+    "title": "공통 푸터의 날짜 및 버전 문구 제거",
+    "date": "2026-11-30T14:07:24.185Z"
+  },
+  {
+    "path": "projects/dotaction/posts/2026-11-30-result-20261130140655207-v1.0.0.md",
+    "title": "오르카 기준 브람 대기 도트 재생성",
+    "date": "2026-11-30T14:06:55.207Z"
+  },
+  {
+    "path": "projects/codex-config/posts/2026-11-30-result-20261130140543103-v1.0.0.md",
+    "title": "보고서 게시물 활동 잔디 복구",
+    "date": "2026-11-30T14:05:43.103Z"
+  },
+  {
+    "path": "projects/codex-config/posts/2026-11-30-result-20261130135926370-v1.0.0.md",
+    "title": "AGENTS.md 관계도 복구",
+    "date": "2026-11-30T13:59:26.370Z"
+  },
+  {
+    "path": "projects/dotaction/posts/2026-11-30-result-20261130135842621-v1.0.0.md",
+    "title": "오르카 대기 도트 브람 비율 참조 실험",
+    "date": "2026-11-30T13:58:42.621Z"
+  },
+  {
+    "path": "projects/codex-config/posts/2026-11-30-result-20261130135305448-v1.0.0.md",
+    "title": "중앙 아카이브 미반영 보고서와 로컬 변경 목록 정리",
+    "date": "2026-11-30T13:53:05.448Z"
+  },
+  {
+    "path": "projects/codex-config/posts/2026-11-30-result-20261130134805084-v1.0.0.md",
+    "title": "중앙 아카이브 Markdown 관리와 보고서 작성 지침 추가",
+    "date": "2026-11-30T13:48:05.084Z"
+  },
+  {
+    "path": "projects/dotaction/posts/2026-11-30-result-20261130134636697-v1.0.0.md",
+    "title": "도트 라이브러리 이름 편집 중 줄바꿈",
+    "date": "2026-11-30T13:46:36.697Z"
+  },
+  {
+    "path": "projects/dotaction/posts/2026-11-30-result-20261130134313218-v1.0.0.md",
+    "title": "PixelLab 오르카 128px 외곽선 정리",
+    "date": "2026-11-30T13:43:13.218Z"
+  },
+  {
+    "path": "projects/codex-config/posts/2026-11-30-result-20261130134312233-v1.0.0.md",
+    "title": "중앙 아카이브를 프로젝트 보고서 중심으로 정리",
+    "date": "2026-11-30T13:43:12.233Z"
+  },
+  {
+    "path": "projects/dotaction/posts/2026-11-30-result-20261130134049206-v1.0.0.md",
+    "title": "도트 라이브러리 이름 입력칸 너비 자동 조절",
+    "date": "2026-11-30T13:40:49.206Z"
+  },
+  {
+    "path": "projects/dotaction/posts/2026-11-30-result-20261130133737202-v1.0.0.md",
+    "title": "도트 라이브러리 이름 제자리 편집",
+    "date": "2026-11-30T13:37:37.202Z"
+  },
+  {
+    "path": "projects/dotaction/posts/2026-11-30-result-20261130133208231-v1.0.0.md",
+    "title": "도트 라이브러리 F2와 우클릭 이름 변경",
+    "date": "2026-11-30T13:32:08.231Z"
+  },
+  {
+    "path": "projects/dotaction/posts/2026-11-30-result-20261130132516727-v1.0.0.md",
+    "title": "도트 라이브러리 다중 선택과 파일 관리",
+    "date": "2026-11-30T13:25:16.727Z"
+  },
+  {
+    "path": "projects/dotaction/posts/2026-11-30-result-20261130132408441-v1.0.0.md",
+    "title": "PixelLab 오르카 5시 방향 도트 제작",
+    "date": "2026-11-30T13:24:08.441Z"
+  },
+  {
+    "path": "projects/dotaction/posts/2026-11-30-result-20261130131022442-v1.0.0.md",
+    "title": "오르카 스프라이트 도트 라이브러리 정리",
+    "date": "2026-11-30T13:10:22.442Z"
+  },
+  {
+    "path": "projects/dotaction/posts/2026-11-30-result-20261130130913721-v1.0.0.md",
+    "title": "프로젝트 임시 작업 파일 정리",
+    "date": "2026-11-30T13:09:13.721Z"
+  },
+  {
+    "path": "projects/dotaction/posts/2026-11-30-result-20261130130405956-v1.0.0.md",
+    "title": "대시보드 프로젝트 용량 증가 원인 조사",
+    "date": "2026-11-30T13:04:05.956Z"
+  },
+  {
+    "path": "projects/dotaction/posts/2026-11-30-result-20261130130056773-v1.0.0.md",
+    "title": "마을 비교 캡처에서 캐릭터 강제 축소 제거",
+    "date": "2026-11-30T13:00:56.773Z"
+  },
+  {
+    "path": "projects/dotaction/posts/2026-11-30-result-20261130125822257-v1.0.0.md",
+    "title": "128px 도트 대표 시안 10종의 마을 비교",
+    "date": "2026-11-30T12:58:22.257Z"
+  },
+  {
+    "path": "projects/dotaction/posts/2026-11-30-result-20261130123658239-v1.0.0.md",
+    "title": "제작대 미리보기 중복 문구 제거",
+    "date": "2026-11-30T12:36:58.239Z"
+  },
+  {
+    "path": "projects/dotaction/posts/2026-11-30-result-20261130123416492-v1.0.0.md",
+    "title": "도트 라이브러리 128px 사본과 제작대 크기 배지",
+    "date": "2026-11-30T12:34:16.492Z"
+  },
+  {
+    "path": "projects/dotaction/posts/2026-11-30-result-20261130122549810-v1.0.0.md",
+    "title": "파일 선택창 폴더 행 호버",
+    "date": "2026-11-30T12:25:49.810Z"
+  },
+  {
+    "path": "projects/dotaction/posts/2026-11-30-result-20261130122215996-v1.0.0.md",
+    "title": "복사 토스트의 알림음 재생 요청 복구",
+    "date": "2026-11-30T12:22:15.996Z"
+  },
+  {
+    "path": "projects/dotaction/posts/2026-11-30-result-20261130121812772-v1.0.0.md",
+    "title": "이미지 모달 배율을 페이지 메모리에서 유지",
+    "date": "2026-11-30T12:18:12.772Z"
+  },
+  {
+    "path": "projects/dotaction/posts/2026-11-30-result-20261130121812770-v1.0.0.md",
+    "title": "중첩 이미지 모달의 복사 토스트",
+    "date": "2026-11-30T12:18:12.770Z"
+  },
+  {
+    "path": "projects/codex-config/posts/2026-11-30-result-20261130084259033-v1.0.0.md",
+    "title": "SpriteGen Codex 스킬 설치 및 로컬 동작 검증",
+    "date": "2026-11-30T08:42:59.033Z"
+  },
+  {
+    "path": "projects/codex-config/posts/2026-11-29-result-20261129170050918-v1.0.0.md",
+    "title": "작업별 커밋·푸시 지침 간결화",
+    "date": "2026-11-29T17:00:50.918Z"
+  },
+  {
+    "path": "projects/codex-config/posts/2026-11-29-result-20261129165353065-v1.0.0.md",
+    "title": "작업 단위 커밋과 푸시를 전역 지침에 명시",
+    "date": "2026-11-29T16:53:53.065Z"
+  },
+  {
+    "path": "projects/codex-config/posts/2026-11-29-result-20261129104944096-v1.0.0.md",
+    "title": "세션 간 Git 승인 재사용과 권한 재시도",
+    "date": "2026-11-29T10:49:44.096Z"
+  },
+  {
+    "path": "projects/codex-config/posts/2026-11-29-result-20261129102314999-v1.0.0.md",
+    "title": "중앙 전역 지침 복사 절차 명시",
+    "date": "2026-11-29T10:23:14.999Z"
+  },
+  {
+    "path": "projects/codex-config/posts/2026-11-29-result-20261129101352787-v1.0.0.md",
+    "title": "Tracefolio 보고서 작성 가이드 간소화",
+    "date": "2026-11-29T10:13:52.787Z"
+  },
+  {
+    "path": "projects/codex-config/posts/2026-11-29-result-20261129101213664-v1.0.0.md",
+    "title": "실제 작업의 중앙 보고 의무 명확화",
+    "date": "2026-11-29T10:12:13.664Z"
+  },
+  {
+    "path": "projects/sampleprojectforunity/posts/2026-11-29-result-20261129070835734-v1.0.0.md",
+    "title": "Unity 문서 관계도 모달 배경 스크롤 잠금",
+    "date": "2026-11-29T07:08:35.734Z"
+  },
+  {
+    "path": "projects/codex-config/posts/2026-11-29-result-20261129070301901-v1.0.0.md",
+    "title": "중앙 아카이브 관계도 복원 및 연결선 정리",
+    "date": "2026-11-29T07:03:01.901Z"
+  },
+  {
+    "path": "projects/sampleprojectforunity/posts/2026-11-29-result-20261129065848223-v1.0.0.md",
+    "title": "Unity Pages AGENTS.md 미리보기의 중복 트리 제거",
+    "date": "2026-11-29T06:58:48.223Z"
+  },
+  {
+    "path": "projects/codex-config/posts/2026-11-29-result-20261129065515807-v1.0.0.md",
+    "title": "중앙 아카이브 AGENTS.md 관계도 화면 정리",
+    "date": "2026-11-29T06:55:15.807Z"
+  },
+  {
+    "path": "projects/codex-config/posts/2026-11-29-result-20261129063635327-v1.0.0.md",
+    "title": "GitHub Preview에 상·하위 문서 관계 표시",
+    "date": "2026-11-29T06:36:35.327Z"
+  },
+  {
+    "path": "projects/codex-config/posts/2026-11-29-result-20261129061845676-v1.0.0.md",
+    "title": "Unity와 중앙 아카이브 진입 지침 축소 및 Markdown 전수 검사",
+    "date": "2026-11-29T06:18:45.676Z"
+  },
+  {
+    "path": "projects/sampleprojectforunity/posts/2026-11-29-result-20261129060157965-v1.0.0.md",
+    "title": "Unity 샘플 문서 관계도와 검색 태그 정리",
+    "date": "2026-11-29T06:01:57.965Z"
+  },
+  {
+    "path": "projects/snsmanager/posts/2026-11-28-result-20261128045943126-v1.0.0.md",
+    "title": "한국어 인게임 쇼츠 하단 단어 강조와 반응 밈 수정",
+    "date": "2026-11-28T04:59:43.126Z"
+  },
+  {
+    "path": "projects/snsmanager/posts/2026-11-28-result-20261128043910767-v1.0.0.md",
+    "title": "인게임 중심 영어 내레이션 쇼츠와 키네틱 자막 편집본",
+    "date": "2026-11-28T04:39:10.767Z"
+  },
+  {
+    "path": "projects/snsmanager/posts/2026-11-22-result-20261122144339732-v1.0.0.md",
+    "title": "SNSManager 운영 지침과 게시 이력을 중앙 아카이브로 이관",
+    "date": "2026-11-22T14:43:39.732Z"
+  },
+  {
+    "path": "projects/snsmanager/posts/2026-11-22-result-20261122143606811-v1.0.0.md",
+    "title": "모든 SNS 작성 전 중앙 글쓰기 가이드 확인 의무 명시",
+    "date": "2026-11-22T14:36:06.811Z"
+  },
+  {
+    "path": "projects/snsmanager/posts/2026-11-22-result-20261122005448680-v1.0.0.md",
+    "title": "캐릭터 제작 과정 쇼츠 YouTube·Threads·X 게시",
+    "date": "2026-11-22T00:54:48.680Z"
+  },
+  {
+    "path": "projects/snsmanager/posts/2026-11-22-result-20261122002720235-v1.0.0.md",
+    "title": "캐릭터 제작 과정40초 쇼츠 초안과 롱폼 재편집 원본 보관",
+    "date": "2026-11-22T00:27:20.235Z"
+  },
+  {
+    "path": "projects/snsmanager/posts/2026-11-21-result-20261121134851893-v1.0.0.md",
+    "title": "원화팀 제작 자동화 소식을 세 플랫폼에 게시",
+    "date": "2026-11-21T13:48:51.893Z"
+  },
+  {
+    "path": "projects/sampleprojectforunity/posts/2026-11-20-result-20261120192121060-v1.0.0.md",
+    "title": "샘플 다큐먼트와 README의 AGENTS.md 관계도 이름 통일",
+    "date": "2026-11-20T19:21:21.060Z"
+  },
+  {
+    "path": "projects/sampleprojectforunity/posts/2026-11-20-result-20261120191146006-v1.0.0.md",
+    "title": "샘플 프로젝트 관계도와 AGENTS.md 팝업의 문서 계층 일치",
+    "date": "2026-11-20T19:11:46.006Z"
+  },
+  {
+    "path": "projects/sampleprojectforunity/posts/2026-11-20-result-20261120190333919-v1.0.0.md",
+    "title": "샘플 프로젝트 관계도의 시작점을 실제 AGENTS.md에 연결",
+    "date": "2026-11-20T19:03:33.919Z"
+  },
+  {
+    "path": "projects/sampleprojectforunity/posts/2026-11-20-result-20261120185632867-v1.0.0.md",
+    "title": "샘플 프로젝트 AGENTS.md 영문화 및 원문 링크",
+    "date": "2026-11-20T18:56:32.867Z"
+  },
+  {
+    "path": "projects/sampleprojectforunity/posts/2026-11-20-result-20261120184521602-v1.0.0.md",
+    "title": "Unity 샘플 다큐먼트 Markdown 관계도와 포트폴리오 진입 경로",
+    "date": "2026-11-20T18:45:21.602Z"
+  },
+  {
+    "path": "projects/snsmanager/posts/2026-11-20-result-20261120111651379-v1.0.0.md",
+    "title": "마네킹 표기로 기존 세 글 삭제 후 새 게시",
+    "date": "2026-11-20T11:16:51.379Z"
+  },
+  {
+    "path": "projects/turnroom/posts/2026-11-20-result-20261120111130707-v1.0.0.md",
+    "title": "Turnlume Pages 릴리스 데이터 경로 수정",
+    "date": "2026-11-20T11:11:30.707Z"
+  },
+  {
+    "path": "projects/turnroom/posts/2026-11-20-result-20261120094118343-v1.0.0.md",
+    "title": "Turnlume 작업 변경 18개 파일 커밋 및 푸시",
+    "date": "2026-11-20T09:41:18.343Z"
+  },
+  {
+    "path": "projects/snsmanager/posts/2026-11-20-result-20261120093017649-v1.0.0.md",
+    "title": "마네퀸 기준 제작 소식을 세 플랫폼에 게시",
+    "date": "2026-11-20T09:30:17.649Z"
+  },
+  {
+    "path": "projects/turnroom/posts/2026-11-20-result-20261120091807759-v1.0.0.md",
+    "title": "Turnlume 로컬 문서 인덱스에서 제품별 가이드 선택",
+    "date": "2026-11-20T09:18:07.759Z"
+  },
+  {
+    "path": "projects/turnroom/posts/2026-11-20-result-20261120091314334-v1.0.0.md",
+    "title": "Turnlume 문서를 제품별로 재배치하고 구형 Pixora 문서 제거",
+    "date": "2026-11-20T09:13:14.334Z"
+  },
+  {
+    "path": "projects/turnroom/posts/2026-11-20-result-20261120090219031-v1.0.0.md",
+    "title": "Turnlume 지정 작업 폴더 네 곳 정리",
+    "date": "2026-11-20T09:02:19.031Z"
+  },
+  {
+    "path": "projects/turnroom/posts/2026-11-20-result-20261120084622230-v1.0.0.md",
+    "title": "Turnlume 추가 디스크 정리 및 작업 복제본 분류",
+    "date": "2026-11-20T08:46:22.230Z"
+  },
+  {
+    "path": "projects/turnroom/posts/2026-11-20-result-20261120081145745-v1.0.0.md",
+    "title": "Unity 작업 폴더의 재생성 캐시 66.7 GiB 정리",
+    "date": "2026-11-20T08:11:45.745Z"
+  },
+  {
+    "path": "projects/snsmanager/posts/2026-11-18-result-20261118105537924-v1.0.0.md",
+    "title": "개발 쇼츠·SNS 직접 게시·채널 소개·보관 지침 통합",
+    "date": "2026-11-18T10:55:37.924Z"
+  },
+  {
+    "path": "projects/snsmanager/posts/2026-11-18-result-20261118095207080-v1.0.0.md",
+    "title": "YouTube 채널 첫 소개 인사글과 이미지3장 게시",
+    "date": "2026-11-18T09:52:07.080Z"
+  },
+  {
+    "path": "projects/snsmanager/posts/2026-11-18-result-20261118094438888-v1.0.0.md",
+    "title": "개발 쇼츠를 X와 Threads에 영상 직접 첨부로 게시",
+    "date": "2026-11-18T09:44:38.888Z"
+  },
+  {
+    "path": "projects/snsmanager/posts/2026-11-18-result-20261118091628647-v1.0.0.md",
+    "title": "게시된 첫 YouTube 쇼츠와 편집 원본 GitHub 보관",
+    "date": "2026-11-18T09:16:28.647Z"
+  },
+  {
+    "path": "projects/snsmanager/posts/2026-11-18-result-20261118085838595-v1.0.0.md",
+    "title": "쇼츠 첫 화면 소개 문구와 썸네일 이미지 제작",
+    "date": "2026-11-18T08:58:38.595Z"
+  },
+  {
+    "path": "projects/snsmanager/posts/2026-11-18-result-20261118085125660-v1.0.0.md",
+    "title": "쇼츠 개발 일지 표기 및 시작 페이드 제거",
+    "date": "2026-11-18T08:51:25.660Z"
+  },
+  {
+    "path": "projects/snsmanager/posts/2026-11-18-result-20261118084316704-v1.0.0.md",
+    "title": "쇼츠 상단 페이드 제거와 개발 일지 회차 위치 수정",
+    "date": "2026-11-18T08:43:16.704Z"
+  },
+  {
+    "path": "projects/snsmanager/posts/2026-11-18-result-20261118083722159-v1.0.0.md",
+    "title": "쇼츠 상단 사용자 이미지 적용 및 저프레임 장면 교체",
+    "date": "2026-11-18T08:37:22.159Z"
+  },
+  {
+    "path": "projects/github-blog/posts/2026-11-17-result-20261117121712830-v1.0.0.md",
+    "title": "프로젝트 이름과 로고를 MIRO로 갱신",
+    "date": "2026-11-17T12:17:12.830Z"
+  },
+  {
+    "path": "projects/snsmanager/posts/2026-11-17-result-20261117083733245-v1.0.0.md",
+    "title": "SNSManager 비공개 저장소 및 SNS 활동 기록 구성",
+    "date": "2026-11-17T08:37:33.245Z"
+  },
+  {
+    "path": "projects/github-blog/posts/2026-11-16-result-20261116084707159-v1.0.0.md",
+    "title": "변경 이력 대조 후 원래 관리자 톱니바퀴 복원",
+    "date": "2026-11-16T08:47:07.159Z"
+  },
+  {
+    "path": "projects/github-blog/posts/2026-11-16-result-20261116083949892-v1.0.0.md",
+    "title": "푸터 사이트 관리 버튼 복원과 노출 확인",
+    "date": "2026-11-16T08:39:49.892Z"
+  },
+  {
+    "path": "projects/pixelcamera/posts/2026-11-16-result-20261116082655770-v1.0.0.md",
+    "title": "Midnight Run — Blender 러너·네온 도시·연속 횡스크롤 재제작",
+    "date": "2026-11-16T08:26:55.770Z"
+  },
+  {
+    "path": "projects/pixelcamera/posts/2026-11-16-result-20261116054620385-v1.0.0.md",
+    "title": "Pixel Camera — 승인 후 main 푸시·소개 글 공개 완료",
+    "date": "2026-11-16T05:46:20.385Z"
+  },
+  {
+    "path": "projects/pixelcamera/posts/2026-11-16-result-20261116045614080-v1.0.0.md",
+    "title": "Pixora Studio1.0.1 — Pixel Camera 보완본 초안 재등록",
+    "date": "2026-11-16T04:56:14.080Z"
+  },
+  {
+    "path": "projects/pixelcamera/posts/2026-11-16-result-20261116045612680-v1.0.0.md",
+    "title": "Pixel Camera — 네온 옥상 러너 새 예제",
+    "date": "2026-11-16T04:56:12.680Z"
+  },
+  {
+    "path": "projects/pixelcamera/posts/2026-11-16-result-20261116045611311-v1.0.0.md",
+    "title": "Pixel Camera — OKLab과 최종 팔레트·디더 보완",
+    "date": "2026-11-16T04:56:11.311Z"
+  },
+  {
+    "path": "projects/overdox/posts/2026-11-13-result-20261113152108277-v1.0.0.md",
+    "title": "OVERDOX 탈진의 세 자세 회복 배율 복구와 검증기 시작 예외 수정",
+    "date": "2026-11-13T15:21:08.277Z"
+  },
+  {
+    "path": "projects/overdox/posts/2026-11-13-result-20261113143921927-v1.0.0.md",
+    "title": "OVERDOX 원본30×350 장비 버튼 입력 영역과 로딩 뒤 자동 전투 진입 복구",
+    "date": "2026-11-13T14:39:21.927Z"
+  },
+  {
+    "path": "projects/overdox/posts/2026-11-13-result-20261113140543093-v1.0.0.md",
+    "title": "OVERDOX 장비 세트 제목 depth·실제 장착 표시 복구와 S 표식 정정",
+    "date": "2026-11-13T14:05:43.093Z"
+  },
+  {
+    "path": "projects/overdox/posts/2026-11-13-result-20261113130433745-v1.0.0.md",
+    "title": "OVERDOX 재화 그림자·UI depth 복구와 현재 남녀 아바타 보존 확인",
+    "date": "2026-11-13T13:04:33.745Z"
+  },
+  {
+    "path": "projects/overdox/posts/2026-11-13-result-20261113121639592-v1.0.0.md",
+    "title": "OVERDOX 저장 Excel 수식을 DDT와 Windows 장비 표시까지 검증",
+    "date": "2026-11-13T12:16:39.592Z"
+  },
+  {
+    "path": "projects/overdox/posts/2026-11-13-result-20261113114237480-v1.0.0.md",
+    "title": "OVERDOX 사망 전후 비교 캡션 정정: 두 실행 모두 무기10140",
+    "date": "2026-11-13T11:42:37.480Z"
+  },
+  {
+    "path": "projects/overdox/posts/2026-11-13-result-20261113113343934-v1.0.0.md",
+    "title": "OVERDOX 장비 빈 영역 입력을 원작 클리핑 크기에 맞춰 수정",
+    "date": "2026-11-13T11:33:43.934Z"
+  },
+  {
+    "path": "projects/overdox/posts/2026-11-13-result-20261113111408715-v1.0.0.md",
+    "title": "OVERDOX 무기군별 영웅 사망 클립 연결과 0HP 자세 수정",
+    "date": "2026-11-13T11:14:08.715Z"
+  },
+  {
+    "path": "projects/overdox/posts/2026-11-13-result-20261113111406784-v1.0.0.md",
+    "title": "OVERDOX 장비 캐러셀과 열람·장착 분리 복원",
+    "date": "2026-11-13T11:14:06.784Z"
+  },
+  {
+    "path": "projects/overdox/posts/2026-11-13-result-20261113095547115-v1.0.0.md",
+    "title": "OVERDOX 샘플 기준 코드 주석과 개발 다큐먼트 최초 적용",
+    "date": "2026-11-13T09:55:47.115Z"
+  },
+  {
+    "path": "projects/overdox/posts/2026-11-13-result-20261113090841436-v1.0.0.md",
+    "title": "OVERDOX 원본 전투 HUD와 조이스틱 입력 연결",
+    "date": "2026-11-13T09:08:41.436Z"
+  },
+  {
+    "path": "projects/overdox/posts/2026-11-13-result-20261113090840126-v1.0.0.md",
+    "title": "OVERDOX 원본 로비·장비 UI 연결과 Windows 진입 흐름 검증",
+    "date": "2026-11-13T09:08:40.126Z"
+  },
+  {
+    "path": "projects/overdox/posts/2026-11-13-bug-20261113053504340-v1.0.0.md",
+    "title": "팬텀 하데스 비전투 은신 패시브 미구현",
+    "date": "2026-11-13T05:35:04.340Z"
+  },
+  {
+    "path": "projects/overdox/posts/2026-11-13-bug-20261113053502809-v1.0.0.md",
+    "title": "히드라 탈진 미적용과 앞선 구현 설명 정정",
+    "date": "2026-11-13T05:35:02.809Z"
+  },
+  {
+    "path": "projects/overdox/posts/2026-11-13-result-20261113052415634-v1.0.0.md",
+    "title": "OVERDOX 검토 빌드 전달·38종 명중·초기10시간 검증 결과",
+    "date": "2026-11-13T05:24:15.634Z"
+  },
+  {
+    "path": "projects/overdox/posts/2026-11-13-result-20261113051936494-v1.0.0.md",
+    "title": "OVERDOX 전설 검 투척·순간이동과 지연 피해 검토",
+    "date": "2026-11-13T05:19:36.494Z"
+  },
+  {
+    "path": "projects/overdox/posts/2026-11-13-result-20261113051934942-v1.0.0.md",
+    "title": "OVERDOX 고유 스킬 분기와 돌진 접촉 폭발 검토",
+    "date": "2026-11-13T05:19:34.942Z"
+  },
+  {
+    "path": "projects/overdox/posts/2026-11-13-result-20261113051933394-v1.0.0.md",
+    "title": "OVERDOX 종류별 상태 중첩·만료 검토",
+    "date": "2026-11-13T05:19:33.394Z"
+  },
+  {
+    "path": "projects/overdox/posts/2026-11-13-result-20261113051931871-v1.0.0.md",
+    "title": "OVERDOX 방향 가드·패링과 스킬 피해 분류 검토",
+    "date": "2026-11-13T05:19:31.871Z"
+  },
+  {
+    "path": "projects/overdox/posts/2026-11-13-result-20261113051930336-v1.0.0.md",
+    "title": "OVERDOX 공격·가드·상태 실행과 전체 무기 명중 검토",
+    "date": "2026-11-13T05:19:30.336Z"
+  },
+  {
+    "path": "projects/turnroom/posts/2026-11-11-result-20261111164414605-v1.0.0.md",
+    "title": "Pixora Studio / Pixel Camera에 URP 인스턴싱 반짝임 수정 반영",
+    "date": "2026-11-11T16:44:14.605Z"
+  },
+  {
+    "path": "projects/fantasya/posts/2026-11-11-bug-20261111155151183-v1.0.0.md",
+    "title": "캐릭터 픽셀 카메라 실행 중 반짝임과 부분 소실 수정",
+    "date": "2026-11-11T15:51:51.183Z"
+  },
+  {
+    "path": "projects/fantasya/posts/2026-11-11-result-20261111134634009-v1.0.0.md",
+    "title": "AI 동료 제거에 함께 누락된 기존 몬스터 행동 코드 복원",
+    "date": "2026-11-11T13:46:34.009Z"
+  },
+  {
+    "path": "projects/fantasya/posts/2026-11-11-result-20261111134632367-v1.0.0.md",
+    "title": "Pixora Studio 도입과 플레이어·몬스터 전용 픽셀 카메라",
+    "date": "2026-11-11T13:46:32.367Z"
+  },
+  {
+    "path": "projects/fantasya/posts/2026-11-11-result-20261111130655924-v1.0.0.md",
+    "title": "AI 동료·대화·마이크·PC 에이전트 연결 제거",
+    "date": "2026-11-11T13:06:55.924Z"
+  },
+  {
+    "path": "projects/fantasya/posts/2026-11-11-result-20261111123835057-v1.0.0.md",
+    "title": "동료 대화창을 작은 왼쪽 투명 UI로 정리",
+    "date": "2026-11-11T12:38:35.057Z"
+  },
+  {
+    "path": "projects/fantasya/posts/2026-11-11-result-20261111110712583-v1.0.0.md",
+    "title": "채팅·마이크 모드 분리와 로컬 한국어 음성 인식·확인 후 전송",
+    "date": "2026-11-11T11:07:12.583Z"
+  },
+  {
+    "path": "projects/fantasya/posts/2026-11-11-result-20261111110710940-v1.0.0.md",
+    "title": "사용자 PC의 Codex·Claude·Cursor가 같은 게임 동료에 참여하는 MCP 연결",
+    "date": "2026-11-11T11:07:10.940Z"
+  },
+  {
+    "path": "projects/fantasya/posts/2026-11-11-result-20261111110709384-v1.0.0.md",
+    "title": "같은 동료와 게임 안팎에서 대화하고 기억·약속을 실제 행동에 연결",
+    "date": "2026-11-11T11:07:09.384Z"
+  },
+  {
+    "path": "projects/turnroom/posts/2026-11-11-result-20261111105200868-v1.0.0.md",
+    "title": "Turnlume 자동 배포를 사이트 게시 변경으로 제한",
+    "date": "2026-11-11T10:52:00.868Z"
+  },
+  {
+    "path": "projects/github-blog/posts/2026-11-11-result-20261111103538288-v1.0.0.md",
+    "title": "댓글 등록 실패 수정과 댓글 목록 배경 적용",
+    "date": "2026-11-11T10:35:38.288Z"
+  },
+  {
+    "path": "projects/github-blog/posts/2026-11-11-result-20261111101828970-v1.0.0.md",
+    "title": "이전·다음 버튼 제거와 댓글 입력란 두 열 압축",
+    "date": "2026-11-11T10:18:28.970Z"
+  },
+  {
+    "path": "projects/github-blog/posts/2026-11-11-result-20261111095223380-v1.0.0.md",
+    "title": "추천 카드 튕기는 등장과 최초 노출 유지",
+    "date": "2026-11-11T09:52:23.380Z"
+  },
+  {
+    "path": "projects/github-blog/posts/2026-11-11-result-20261111094350536-v1.0.0.md",
+    "title": "본문 하단 진입 시 추천 게시물 카드 표시",
+    "date": "2026-11-11T09:43:50.536Z"
+  },
+  {
+    "path": "projects/sampleprojectforunity/posts/2026-11-11-result-20261111091517893-v1.0.0.md",
+    "title": "Fantasya에서 환류한 공용 모델 통신과 요청 슬롯",
+    "date": "2026-11-11T09:15:17.893Z"
+  },
+  {
+    "path": "projects/fantasya/posts/2026-11-11-result-20261111091516119-v1.0.0.md",
+    "title": "플레이어 모터를 공유하는 AI 동료와 로컬 모델 실측",
+    "date": "2026-11-11T09:15:16.119Z"
+  },
+  {
+    "path": "projects/turnroom/posts/2026-11-11-result-20261111090457813-v1.0.0.md",
+    "title": "Turnlume 폴더 변경과 푸시 자동 배포 완료",
+    "date": "2026-11-11T09:04:57.813Z"
+  },
+  {
+    "path": "projects/github-blog/posts/2026-11-11-result-20261111081218663-v1.0.0.md",
+    "title": "MIRO 전용 GA4 속성으로 포트폴리오와 통계 분리",
+    "date": "2026-11-11T08:12:18.663Z"
+  },
+  {
+    "path": "projects/github-blog/posts/2026-11-11-result-20261111075955183-v1.0.0.md",
+    "title": "MIRO 팀 프로필과 공용 로고 적용, Analytics 속성 연결 확인",
+    "date": "2026-11-11T07:59:55.183Z"
+  },
+  {
+    "path": "projects/github-blog/posts/2026-11-11-result-20261111061147787-v1.0.0.md",
+    "title": "MIRO 방문 상세 수집과 본인 방문 제외 연결",
+    "date": "2026-11-11T06:11:47.787Z"
+  },
+  {
+    "path": "projects/turnroom/posts/2026-11-11-result-20261111055145125-v1.0.0.md",
+    "title": "Turnlume 저장소 이름과 공개 사이트 주소 적용",
+    "date": "2026-11-11T05:51:45.125Z"
+  },
+  {
+    "path": "projects/turnroom/posts/2026-11-11-result-20261111000804863-v1.0.0.md",
+    "title": "Ternlume의 Design Data Table 로고 교체",
+    "date": "2026-11-11T00:08:04.863Z"
+  },
+  {
+    "path": "projects/turnroom/posts/2026-11-10-result-20261110235710019-v1.0.0.md",
+    "title": "Ternlume 9개 언어 사이트와 푸시 배포 구성",
+    "date": "2026-11-10T23:57:10.019Z"
+  },
+  {
+    "path": "projects/github-blog/posts/2026-11-10-result-20261110234527912-v1.0.0.md",
+    "title": "MIRO 홈과 게시물 상세의 1년 기준 시간 표시",
+    "date": "2026-11-10T23:45:27.912Z"
+  },
+  {
+    "path": "projects/turnroom/posts/2026-11-10-result-20261110232228961-v1.0.0.md",
+    "title": "Ternlume 사이트 병합과 제품 버전별 Journal 공개",
+    "date": "2026-11-10T23:22:28.961Z"
+  },
+  {
+    "path": "projects/github-blog/posts/2026-11-10-result-20261110230955808-v1.0.0.md",
+    "title": "MIRO 게시판 목록의 글별 NEW 표시",
+    "date": "2026-11-10T23:09:55.808Z"
+  },
+  {
+    "path": "projects/github-blog/posts/2026-11-10-result-20261110230340519-v1.0.0.md",
+    "title": "MIRO 홈의 게시물 발행 시각을 경과 시간으로 표시",
+    "date": "2026-11-10T23:03:40.519Z"
+  },
+  {
+    "path": "projects/github-blog/posts/2026-11-10-result-20261110225528675-v1.0.0.md",
+    "title": "MIRO 카테고리 NEW 표시를 발행 후 24시간으로 변경",
+    "date": "2026-11-10T22:55:28.675Z"
+  },
+  {
+    "path": "projects/github-blog/posts/2026-11-10-result-20261110153036338-v1.0.0.md",
+    "title": "MIRO 블로그를 miro-lab.pages.dev로 이전했습니다",
+    "date": "2026-11-10T15:30:36.338Z"
+  },
+  {
+    "path": "projects/github-blog/posts/2026-11-10-result-20261110143627961-v1.0.0.md",
+    "title": "관리자 댓글 체크박스와 전체 IP 표시",
+    "date": "2026-11-10T14:36:27.961Z"
+  },
+  {
+    "path": "projects/github-blog/posts/2026-11-10-result-20261110130919104-v1.0.0.md",
+    "title": "MIRO 홈 최근 개발일지 항목 높이 고정",
+    "date": "2026-11-10T13:09:19.104Z"
+  },
+  {
+    "path": "projects/github-blog/posts/2026-11-10-result-20261110130058244-v1.0.0.md",
+    "title": "관리자 댓글 목록의 색과 구분선 정리",
+    "date": "2026-11-10T13:00:58.244Z"
+  },
+  {
+    "path": "projects/github-blog/posts/2026-11-10-result-20261110124800582-v1.0.0.md",
+    "title": "관리자 댓글 목록을 행으로 정리하고 원글 제목 연결",
+    "date": "2026-11-10T12:48:00.582Z"
+  },
+  {
+    "path": "projects/github-blog/posts/2026-11-10-result-20261110122705807-v1.0.0.md",
+    "title": "댓글 폭을 본문에 맞추고 세로 크기 줄이기",
+    "date": "2026-11-10T12:27:05.807Z"
+  },
+  {
+    "path": "projects/fantasya/posts/2026-11-10-result-20261110111108899-v1.0.2.md",
+    "title": "Fantasya 11월 9~10일 작업 기록 보완",
+    "date": "2026-11-10T12:23:20.530Z"
+  },
+  {
+    "path": "projects/fantasya/posts/2026-11-10-result-20261110111038571-v1.0.2.md",
+    "title": "Robot Kyle 플레이어와 카메라 기준 조작",
+    "date": "2026-11-10T12:23:20.527Z"
+  },
+  {
+    "path": "projects/fantasya/posts/2026-11-10-result-20261110111037114-v1.0.1.md",
+    "title": "Playground 터레인과 파스텔 배경",
+    "date": "2026-11-10T12:23:20.519Z"
+  },
+  {
+    "path": "projects/fantasya/posts/2026-11-10-result-20261110111108899-v1.0.1.md",
+    "title": "Fantasya 11월 9~10일 작업 기록 보완",
+    "date": "2026-11-10T11:26:27.557Z"
+  },
+  {
+    "path": "projects/fantasya/posts/2026-11-10-result-20261110111038571-v1.0.1.md",
+    "title": "Robot Kyle 플레이어와 카메라 기준 조작",
+    "date": "2026-11-10T11:26:27.555Z"
+  },
+  {
+    "path": "projects/fantasya/posts/2026-11-10-result-20261110111035632-v1.0.1.md",
+    "title": "Unity Behavior 몬스터 순찰과 팀 전투",
+    "date": "2026-11-10T11:26:27.554Z"
+  },
+  {
+    "path": "projects/fantasya/posts/2026-11-10-result-20261110111032667-v1.0.1.md",
+    "title": "DDT Addressables 전환과 캐릭터 프리팹",
+    "date": "2026-11-10T11:26:27.543Z"
+  },
+  {
+    "path": "projects/fantasya/posts/2026-11-10-result-20261110111108899-v1.0.0.md",
+    "title": "Fantasya 11월 9~10일 작업 기록 보완",
+    "date": "2026-11-10T11:11:08.899Z"
+  },
+  {
+    "path": "projects/fantasya/posts/2026-11-10-result-20261110111038571-v1.0.0.md",
+    "title": "Robot Kyle 플레이어와 카메라 기준 조작",
+    "date": "2026-11-10T11:10:38.571Z"
+  },
+  {
+    "path": "projects/fantasya/posts/2026-11-10-result-20261110111037114-v1.0.0.md",
+    "title": "Playground 터레인과 파스텔 배경",
+    "date": "2026-11-10T11:10:37.114Z"
+  },
+  {
+    "path": "projects/fantasya/posts/2026-11-10-result-20261110111035632-v1.0.0.md",
+    "title": "Unity Behavior 몬스터 순찰과 팀 전투",
+    "date": "2026-11-10T11:10:35.632Z"
+  },
+  {
+    "path": "projects/turnroom/posts/2026-11-10-result-20261110053915525-v1.0.0.md",
+    "title": "세 Publisher 업로드본의 Unity 설치·실행 및 공식 Validator 결과",
+    "date": "2026-11-10T05:39:15.525Z"
+  },
+  {
+    "path": "projects/turnroom/posts/2026-11-10-result-20261110052621625-v1.0.0.md",
+    "title": "템플릿 변경을 세 제품의 Publisher 초안에 반영",
+    "date": "2026-11-10T05:26:21.625Z"
+  },
+  {
+    "path": "projects/turnroom/posts/2026-11-10-result-20261110051441762-v1.0.0.md",
+    "title": "최소화 목록 클릭의 메인 창 덮임 완화",
+    "date": "2026-11-10T05:14:41.762Z"
+  },
+  {
+    "path": "projects/turnroom/posts/2026-11-09-result-20261109161505594-v1.0.0.md",
+    "title": "제품 지정 정정 및 Pixora Studio 1.0.1 초안 바이너리 갱신",
+    "date": "2026-11-09T16:15:05.594Z"
+  },
+  {
+    "path": "projects/turnroom/posts/2026-11-09-result-20261109155426712-v1.0.0.md",
+    "title": "TurnRoom main 푸시 및 원격 커밋 확인",
+    "date": "2026-11-09T15:54:26.712Z"
+  },
+  {
+    "path": "projects/turnroom/posts/2026-11-09-result-20261109153850576-v1.0.0.md",
+    "title": "TurnRoom 변경 커밋과 Unity Asset Store 초안 바이너리 갱신",
+    "date": "2026-11-09T15:38:50.576Z"
+  },
+  {
+    "path": "projects/designdatatable/posts/2026-11-09-result-20261109145315072-v1.0.0.md",
+    "title": "DDT 테이블별 Addressables 선택",
+    "date": "2026-11-09T14:53:15.072Z"
+  },
+  {
+    "path": "projects/designdatatable/posts/2026-11-09-result-20261109142641920-v1.0.0.md",
+    "title": "DDT 영어 입력란 대비 수정과 Addressables 미설치 표시 정리",
+    "date": "2026-11-09T14:26:41.920Z"
+  },
+  {
+    "path": "projects/designdatatable/posts/2026-11-09-result-20261109141915167-v1.0.0.md",
+    "title": "DDT Addressables 주소 편집과 Inspector 형식",
+    "date": "2026-11-09T14:19:15.167Z"
+  },
+  {
+    "path": "projects/designdatatable/posts/2026-11-09-result-20261109140048187-v1.0.0.md",
+    "title": "DDT 테이블별 Addressables 등록과 Unity 기본 팝업",
+    "date": "2026-11-09T14:00:48.187Z"
+  },
+  {
+    "path": "projects/designdatatable/posts/2026-11-09-result-20261109134243397-v1.0.0.md",
+    "title": "DDT 바이너리 저장 위치와 테이블 관리 바로가기",
+    "date": "2026-11-09T13:42:43.397Z"
+  },
+  {
+    "path": "projects/pixora/posts/2026-11-09-result-20261109125008013-v1.0.0.md",
+    "title": "아이소매트릭 시점 설명을 설정 아래로 이동",
+    "date": "2026-11-09T12:50:08.013Z"
+  },
+  {
+    "path": "projects/pixora/posts/2026-11-09-result-20261109124615405-v1.0.0.md",
+    "title": "아이소매트릭 시점 이름과 자유 회전 설정",
+    "date": "2026-11-09T12:46:15.405Z"
+  },
+  {
+    "path": "projects/pixora/posts/2026-11-09-result-20261109123146042-v1.0.0.md",
+    "title": "아이소매트릭 카메라 자유 이동 및 시장 픽셀 효과 복원",
+    "date": "2026-11-09T12:31:46.042Z"
+  },
+  {
+    "path": "projects/pixora/posts/2026-11-09-result-20261109121019085-v1.0.0.md",
+    "title": "Pixel Camera와 Isometric Camera 분리",
+    "date": "2026-11-09T12:10:19.085Z"
+  },
+  {
+    "path": "projects/blog-manager/posts/2026-11-09-result-20261109055427491-v1.0.0.md",
+    "title": "네이버 예약글 두 건 본문 개선 원고 준비",
+    "date": "2026-11-09T05:54:27.491Z"
+  },
+  {
+    "path": "projects/blog-manager/posts/2026-11-09-result-20261109054830681-v1.0.0.md",
+    "title": "블로그 소유자 확인과 검색 API 설정 바로가기 0.11.1",
+    "date": "2026-11-09T05:48:30.681Z"
+  },
+  {
+    "path": "projects/blog-manager/posts/2026-11-08-result-20261108162904926-v1.0.0.md",
+    "title": "매일 오전 10시·오후 6시 예약과 통일된 달력 UI 0.11.0",
+    "date": "2026-11-08T16:29:04.926Z"
+  },
+  {
+    "path": "projects/blog-manager/posts/2026-11-08-result-20261108154747895-v1.0.0.md",
+    "title": "하단 관리 기능을 확장 기능 박스로 구분 0.10.5",
+    "date": "2026-11-08T15:47:47.895Z"
+  },
+  {
+    "path": "projects/blog-manager/posts/2026-11-08-result-20261108154251342-v1.0.0.md",
+    "title": "게시물 하단 UI 실제 크롬 반영 확인 0.10.4",
+    "date": "2026-11-08T15:42:51.342Z"
+  },
+  {
+    "path": "projects/blog-manager/posts/2026-11-08-result-20261108153651790-v1.0.0.md",
+    "title": "게시물 하단 관리 UI 정리·중복 편집기 버튼 제거 0.10.4",
+    "date": "2026-11-08T15:36:51.790Z"
+  },
+  {
+    "path": "projects/blog-manager/posts/2026-11-08-bug-20261108150323973-v1.0.0.md",
+    "title": "예약 수정 기능 미적용 확인·실행 런타임 0.10.3 갱신",
+    "date": "2026-11-08T15:03:23.973Z"
+  },
+  {
+    "path": "projects/blog-manager/posts/2026-11-08-result-20261108145118690-v1.0.0.md",
+    "title": "예약 원본 수정 저장·검증 후 원고 동기화 0.10.3",
+    "date": "2026-11-08T14:51:18.690Z"
+  },
+  {
+    "path": "projects/blog-manager/posts/2026-11-08-result-20261108143121535-v1.0.0.md",
+    "title": "네이버 6시간 간격 예약글 3건 등록·자동 예약 0.10.2",
+    "date": "2026-11-08T14:31:21.535Z"
+  },
+  {
+    "path": "projects/blog-manager/posts/2026-11-08-bug-20261108125914743-v1.0.0.md",
+    "title": "원고 복구창 자동 처리 0.9.1·발행 실행 주체 구분",
+    "date": "2026-11-08T12:59:14.743Z"
+  },
+  {
+    "path": "projects/blog-manager/posts/2026-11-08-bug-20261108121624858-v1.0.0.md",
+    "title": "즉시 발행 0.9.0 구현·설치와 브라우저 적용 제한",
+    "date": "2026-11-08T12:16:24.858Z"
+  },
+  {
+    "path": "projects/blog-manager/posts/2026-11-08-bug-20261108115828816-v1.0.0.md",
+    "title": "즉시 게시 중단 원인 확인·본문 복구·0.8.8 설치",
+    "date": "2026-11-08T11:58:28.816Z"
+  },
+  {
+    "path": "projects/blog-manager/posts/2026-11-08-bug-20261108114629499-v1.0.0.md",
+    "title": "네이버 전송 서식 불일치 확인·클립보드 서식 보완",
+    "date": "2026-11-08T11:46:29.499Z"
+  },
+  {
+    "path": "projects/blog-manager/posts/2026-11-08-result-20261108102847856-v1.0.0.md",
+    "title": "미게시3개 자동 유지 최종 설치본·직접 발행 관찰 연결",
+    "date": "2026-11-08T10:28:47.856Z"
+  },
+  {
+    "path": "projects/blog-manager/posts/2026-11-08-bug-20261108102228347-v1.0.0.md",
+    "title": "게시하기 후 빈 네이버 편집기: 전송 단계 진단 보강",
+    "date": "2026-11-08T10:22:28.347Z"
+  },
+  {
+    "path": "projects/blog-manager/posts/2026-11-08-result-20261108102227085-v1.0.0.md",
+    "title": "미게시 원고3개 자동 보충과 직접 이웃 후보 추가",
+    "date": "2026-11-08T10:22:27.085Z"
+  },
+  {
+    "path": "projects/blog-manager/posts/2026-11-08-bug-20261108095131460-v1.0.0.md",
+    "title": "로컬 원고 썸네일 크기 수정 후 실제 화면 확인",
+    "date": "2026-11-08T09:51:31.460Z"
+  },
+  {
+    "path": "projects/blog-manager/posts/2026-11-08-bug-20261108093527060-v1.0.0.md",
+    "title": "로컬 원고 썸네일이 가로로 납작하게 표시됨",
+    "date": "2026-11-08T09:35:27.060Z"
+  },
+  {
+    "path": "projects/blog-manager/posts/2026-11-08-result-20261108083957545-v1.0.0.md",
+    "title": "예제6개 정리와 실제 개발일지3편 작성",
+    "date": "2026-11-08T08:39:57.545Z"
+  },
+  {
+    "path": "projects/blog-manager/posts/2026-11-08-result-20261108082437114-v1.0.0.md",
+    "title": "네이버 글감10개·원고 파일 보관·게임 이웃 추천",
+    "date": "2026-11-08T08:24:37.114Z"
+  },
+  {
+    "path": "projects/growingcity/posts/2026-11-06-result-20261106202327159-v1.0.0.md",
+    "title": "GrowingCity GitHub 공개 및 WebGL Pages 실행 검증",
+    "date": "2026-11-06T20:23:27.159Z"
+  },
+  {
+    "path": "projects/growingcity/posts/2026-11-06-result-20261106193016058-v1.0.0.md",
+    "title": "초기 도시·분산4칸 성장·유한 지도·후반 고레벨 건설",
+    "date": "2026-11-06T19:30:16.058Z"
+  },
+  {
+    "path": "projects/growingcity/posts/2026-11-06-result-20261106190410645-v1.0.0.md",
+    "title": "파란 특수 건물·다양한 붕괴와 구조 파편",
+    "date": "2026-11-06T19:04:10.645Z"
+  },
+  {
+    "path": "projects/growingcity/posts/2026-11-06-bug-20261106190409409-v1.0.0.md",
+    "title": "언어별 버튼·스코어 누락의 씬 연결 수정",
+    "date": "2026-11-06T19:04:09.409Z"
+  },
+  {
+    "path": "projects/growingcity/posts/2026-11-06-result-20261106181111130-v1.0.1.md",
+    "title": "자동 도시 성장·3레벨 방어·특수 건물 연쇄 폭발",
+    "date": "2026-11-06T18:11:11.130Z"
+  },
+  {
+    "path": "projects/growingcity/posts/2026-11-06-result-20261106180317290-v1.0.0.md",
+    "title": "자동 도시 성장·3레벨 방어·특수 건물 연쇄 폭발",
+    "date": "2026-11-06T18:03:17.290Z"
+  },
+  {
+    "path": "projects/growingcity/posts/2026-11-06-result-20261106174159238-v1.0.0.md",
+    "title": "9개 언어·시스템 기본 선택·핵폭격 100초",
+    "date": "2026-11-06T17:41:59.238Z"
+  },
+  {
+    "path": "projects/growingcity/posts/2026-11-06-bug-20261106171915922-v1.0.0.md",
+    "title": "투하 속도·기체 추가 버튼 숨김 수정",
+    "date": "2026-11-06T17:19:15.922Z"
+  },
+  {
+    "path": "projects/growingcity/posts/2026-11-06-result-20261106165227814-v1.0.0.md",
+    "title": "초당 투하·V자 편대·대공 미사일과 고정50% 연속 출격",
+    "date": "2026-11-06T16:52:27.814Z"
+  },
+  {
+    "path": "projects/growingcity/posts/2026-11-06-bug-20261106160428757-v1.0.0.md",
+    "title": "드래그 표시선을 화면 좌표의2D Canvas 선으로 수정",
+    "date": "2026-11-06T16:04:28.757Z"
+  },
+  {
+    "path": "projects/growingcity/posts/2026-11-06-result-20261106153730880-v1.0.0.md",
+    "title": "드래그 방향으로 화면 밖 통과 비행과 폭격기·도시 성장 레벨",
+    "date": "2026-11-06T15:37:30.880Z"
+  },
+  {
+    "path": "projects/growingcity/posts/2026-11-07-bombardment-upgrades-camera-v1.0.1.md",
+    "title": "골드로 폭격 범위·폭탄 수 강화와 가까운 도시 카메라",
+    "date": "2026-11-07T00:03:59+09:00"
+  },
+  {
+    "path": "projects/growingcity/posts/2026-11-06-result-20261106145005347-v1.0.0.md",
+    "title": "골드로 폭격 범위·폭탄 수 강화와 가까운 도시 카메라",
+    "date": "2026-11-06T14:50:05.347Z"
+  },
+  {
+    "path": "projects/growingcity/posts/2026-11-06-result-20261106142214133-v1.0.0.md",
+    "title": "골드 획득 HUD·단계별 체력·피격과 건물 파괴 피드백",
+    "date": "2026-11-06T14:22:14.133Z"
+  },
+  {
+    "path": "projects/growingcity/posts/2026-11-06-drag-airstrike-v1.0.1.md",
+    "title": "드래그 경로를 따라 비행기가 순차 폭격",
+    "date": "2026-11-06T13:53:48.986Z"
+  },
+  {
+    "path": "projects/growingcity/posts/2026-11-06-result-20261106134031649-v1.0.0.md",
+    "title": "드래그 경로를 따라 비행기가 순차 폭격",
+    "date": "2026-11-06T13:40:31.649Z"
+  },
+  {
+    "path": "projects/growingcity/posts/2026-11-06-result-20261106103059085-v1.0.0.md",
+    "title": "진화 도약·발전도 증가 연출과 도로 렌더링 묶음",
+    "date": "2026-11-06T10:30:59.085Z"
+  },
+  {
+    "path": "projects/growingcity/posts/2026-11-06-building-combinations-development-v1.0.1.md",
+    "title": "건물 조합으로 성장하는 도시와 현재 발전도",
+    "date": "2026-11-06T10:10:42.125Z"
+  },
+  {
+    "path": "projects/growingcity/posts/2026-11-06-result-20261106095524361-v1.0.0.md",
+    "title": "건물 조합으로 성장하는 도시와 현재 발전도",
+    "date": "2026-11-06T09:55:24.361Z"
+  },
+  {
+    "path": "projects/growingcity/posts/2026-11-06-result-20261106093112022-v1.0.0.md",
+    "title": "UI 폰트를 씬에 직접 저장하고 런타임 UI 설정 제거",
+    "date": "2026-11-06T09:31:12.022Z"
+  },
+  {
+    "path": "projects/pixora/posts/2026-11-06-result-20261106032021325-v1.0.0.md",
+    "title": "Pixora Studio 1.0.1 제출 작업 보관과 탭 종료",
+    "date": "2026-11-06T03:20:21.325Z"
+  },
+  {
+    "path": "projects/pixora/posts/2026-11-05-result-20261105233436573-v1.0.0.md",
+    "title": "Pixora Studio 1.0.1 새 초안 업로드와 제출 직전 설정",
+    "date": "2026-11-05T23:34:36.573Z"
+  },
+  {
+    "path": "projects/pixora/posts/2026-11-05-result-20261105173443354-v1.0.0.md",
+    "title": "Pixora Studio 1.0.1 제출 대기 후보 확정",
+    "date": "2026-11-05T17:34:43.354Z"
+  },
+  {
+    "path": "projects/pixora/posts/2026-11-05-result-20261105170247663-v1.0.0.md",
+    "title": "아이소매트릭·전체 카메라 옵션 위치와 제출 후 버전 검토",
+    "date": "2026-11-05T17:02:47.663Z"
+  },
+  {
+    "path": "projects/pixora/posts/2026-11-05-bug-20261105165538095-v1.0.0.md",
+    "title": "Pixel Camera 타깃 범위 복원과 즉시 미리보기·Undo 스크롤 수정",
+    "date": "2026-11-05T16:55:38.095Z"
+  },
+  {
+    "path": "projects/entityforge/posts/2026-11-05-result-20261105162938599-v1.0.0.md",
+    "title": "Entity Forge 0.3.2-preview 제출 심사 사유 입력",
+    "date": "2026-11-05T16:29:38.599Z"
+  },
+  {
+    "path": "projects/designdatatable/posts/2026-11-05-result-20261105162938094-v1.0.0.md",
+    "title": "DDT 2.0.2 제출 심사 사유 입력",
+    "date": "2026-11-05T16:29:38.094Z"
+  },
+  {
+    "path": "projects/pixora/posts/2026-11-05-result-20261105160943311-v1.0.0.md",
+    "title": "Pixora Studio 최신 패키지 교체와 제출 직전 준비",
+    "date": "2026-11-05T16:09:43.311Z"
+  },
+  {
+    "path": "projects/pixora/posts/2026-11-05-result-20261105153507040-v1.0.0.md",
+    "title": "시장·숲 외곽선 — 각 경계 표면색과 다색텍스처를 따르도록 수정",
+    "date": "2026-11-05T15:35:07.040Z"
+  },
+  {
+    "path": "projects/pixora/posts/2026-11-05-result-20261105150241590-v1.0.0.md",
+    "title": "Pixel Camera — 기존3예제의 실제 아이소매트릭 투영·전체 격자 재구현",
+    "date": "2026-11-05T15:02:41.590Z"
+  },
+  {
+    "path": "projects/pixora/posts/2026-11-05-result-20261105133207955-v1.0.0.md",
+    "title": "Pixel Camera — 잘못 적용한 고정색 윤곽선을 표면색·출력1px로 교정",
+    "date": "2026-11-05T13:32:07.955Z"
+  },
+  {
+    "path": "projects/pixora/posts/2026-11-05-result-20261105131031036-v1.0.0.md",
+    "title": "Pixel Camera — 기존 세 예제에 외곽/내부 아웃라인 분리",
+    "date": "2026-11-05T13:10:31.036Z"
+  },
+  {
+    "path": "projects/pixora/posts/2026-11-05-result-20261105123902443-v1.0.0.md",
+    "title": "Pixel Camera — 하늘정원 시장 주변 숲 추가",
+    "date": "2026-11-05T12:39:02.443Z"
+  },
+  {
+    "path": "projects/pixora/posts/2026-11-05-result-20261105121926271-v1.0.0.md",
+    "title": "Pixel Camera — 240개 오브젝트의 하늘정원 시장 예제",
+    "date": "2026-11-05T12:19:26.271Z"
+  },
+  {
+    "path": "projects/pixora/posts/2026-11-05-result-20261105115511321-v1.0.0.md",
+    "title": "Pixel Camera — 짙은 외곽선과 광원 반응 내부 모서리 분리",
+    "date": "2026-11-05T11:55:11.321Z"
+  },
+  {
+    "path": "projects/pixora/posts/2026-11-05-result-20261105113239987-v1.0.0.md",
+    "title": "아이소매트릭 선 비교 — 바깥 실루엣과 내부 모서리 표현 차이",
+    "date": "2026-11-05T11:32:39.987Z"
+  },
+  {
+    "path": "projects/pixora/posts/2026-11-05-result-20261105094715117-v1.0.0.md",
+    "title": "아이소매트릭 재학습 — 투영·면 음영·투사 그림자·자발광 구분",
+    "date": "2026-11-05T09:47:15.117Z"
+  },
+  {
+    "path": "projects/pixora/posts/2026-11-05-result-20261105085748264-v1.0.1.md",
+    "title": "아이소매트릭 윤곽선 — 실제 1픽셀과 부드러운 참고 색상",
+    "date": "2026-11-05T08:57:48.264Z"
+  },
+  {
+    "path": "projects/entityforge/posts/2026-11-05-result-20261105071255026-v1.0.0.md",
+    "title": "Entity Forge 실제 예제 영상 실제 내용 교체",
+    "date": "2026-11-05T07:12:55.026Z"
+  },
+  {
+    "path": "projects/designdatatable/posts/2026-11-05-result-20261105071254085-v1.0.0.md",
+    "title": "DDT 세 테이블 영상 실제 내용 교체",
+    "date": "2026-11-05T07:12:54.085Z"
+  },
+  {
+    "path": "projects/entityforge/posts/2026-11-05-result-20261105063312544-v1.0.0.md",
+    "title": "Entity Forge 대표 구성: 실제 예제 장면 강조",
+    "date": "2026-11-05T06:33:12.544Z"
+  },
+  {
+    "path": "projects/designdatatable/posts/2026-11-05-result-20261105063308864-v1.0.0.md",
+    "title": "DDT 대표 구성: 겹친 테이블 세 개 복원",
+    "date": "2026-11-05T06:33:08.864Z"
+  },
+  {
+    "path": "projects/entityforge/posts/2026-11-05-result-20261105051935750-v1.0.0.md",
+    "title": "Entity Forge 스토어 미디어 실제 반영",
+    "date": "2026-11-05T05:19:35.750Z"
+  },
+  {
+    "path": "projects/designdatatable/posts/2026-11-05-result-20261105051935140-v1.0.0.md",
+    "title": "Design Data Table 스토어 미디어 실제 반영",
+    "date": "2026-11-05T05:19:35.140Z"
+  },
+  {
+    "path": "projects/designdatatable/posts/2026-11-04-result-20261104153501418-v1.0.0.md",
+    "title": "DDT 로고 둥근 모서리 적용",
+    "date": "2026-11-04T15:35:01.418Z"
+  },
+  {
+    "path": "projects/designdatatable/posts/2026-11-04-result-20261104151018245-v1.0.0.md",
+    "title": "DDT 다큐먼트에 전용 로고와 파비콘 적용",
+    "date": "2026-11-04T15:10:18.245Z"
+  },
+  {
+    "path": "projects/entityforge/posts/2026-11-04-result-20261104151017729-v1.0.0.md",
+    "title": "Entity Forge 다큐먼트를 DDT 디자인으로 통일",
+    "date": "2026-11-04T15:10:17.729Z"
+  },
+  {
+    "path": "projects/entityforge/posts/2026-11-04-result-20261104150351808-v1.0.0.md",
+    "title": "Entity Forge 스토어 이미지 반영 — 직접 업로드 거부 확인",
+    "date": "2026-11-04T15:03:51.808Z"
+  },
+  {
+    "path": "projects/designdatatable/posts/2026-11-04-result-20261104150351304-v1.0.0.md",
+    "title": "DDT 스토어 이미지 반영 — 직접 업로드 거부 확인",
+    "date": "2026-11-04T15:03:51.304Z"
+  },
+  {
+    "path": "projects/entityforge/posts/2026-11-04-result-20261104143729888-v1.0.0.md",
+    "title": "Entity Forge 로고 배경 정리와 마케팅 자료 재제작",
+    "date": "2026-11-04T14:37:29.888Z"
+  },
+  {
+    "path": "projects/designdatatable/posts/2026-11-04-result-20261104143729175-v1.0.0.md",
+    "title": "DDT 새 로고와 마케팅 이미지·영상 재제작",
+    "date": "2026-11-04T14:37:29.175Z"
+  },
+  {
+    "path": "projects/entityforge/posts/2026-11-04-result-20261104131837149-v1.0.0.md",
+    "title": "Entity Forge 상단 Measure·Build 중복 메뉴 제거",
+    "date": "2026-11-04T13:18:37.149Z"
+  },
+  {
+    "path": "projects/entityforge/posts/2026-11-04-result-20261104131232900-v1.0.0.md",
+    "title": "실행 중 Unity에서 Entity Forge 메뉴 제거 반영 확인",
+    "date": "2026-11-04T13:12:32.900Z"
+  },
+  {
+    "path": "projects/entityforge/posts/2026-11-04-result-20261104130659786-v1.0.0.md",
+    "title": "Entity Forge의 중복 Unity 창 진입 제거",
+    "date": "2026-11-04T13:06:59.786Z"
+  },
+  {
+    "path": "projects/afternoon-pause/posts/2026-11-04-result-20261104122017378-v1.0.0.md",
+    "title": "나무10개 충돌 해제와 이동 경로 재베이크",
+    "date": "2026-11-04T12:20:17.378Z"
+  },
+  {
+    "path": "projects/afternoon-pause/posts/2026-11-04-result-20261104113519103-v1.0.0.md",
+    "title": "점프 착지 재상승·비행기 낙하 자세 보정",
+    "date": "2026-11-04T11:35:19.103Z"
+  },
+  {
+    "path": "projects/afternoon-pause/posts/2026-11-04-result-20261104112751689-v1.0.0.md",
+    "title": "점프 착지 재상승·비행기 낙하 자세 보정",
+    "date": "2026-11-04T11:27:51.689Z"
+  },
+  {
+    "path": "projects/afternoon-pause/posts/2026-11-04-result-20261104104726537-v1.0.0.md",
+    "title": "제공 Standing-Jump 원본 복원 — 화면 검증 보류",
+    "date": "2026-11-04T10:47:26.537Z"
+  },
+  {
+    "path": "projects/afternoon-pause/posts/2026-11-04-result-20261104102207924-v1.0.0.md",
+    "title": "공중 자세·낙하산·점프 단계·인기도 여백 — 파일 구현",
+    "date": "2026-11-04T10:22:07.924Z"
+  },
+  {
+    "path": "projects/pixelfoliage/posts/2026-11-04-result-20261104101105049-v1.0.0.md",
+    "title": "식생 창 프레임 복구 구현·화면 검증 보류",
+    "date": "2026-11-04T10:11:05.049Z"
+  },
+  {
+    "path": "projects/afternoon-pause/posts/2026-11-04-result-20261104095146480-v1.0.0.md",
+    "title": "블록 구름·프리팹·전용 캐릭터 리그·비행기 낙하 입장",
+    "date": "2026-11-04T09:51:46.480Z"
+  },
+  {
+    "path": "projects/afternoon-pause/posts/2026-11-04-result-20261104094652834-v1.0.0.md",
+    "title": "블록 구름·프리팹·전용 캐릭터 리그·비행기 낙하 입장",
+    "date": "2026-11-04T09:46:52.834Z"
+  },
+  {
+    "path": "projects/afternoon-pause/posts/2026-11-04-result-20261104083118873-v1.0.0.md",
+    "title": "가판대·고정 상인 적용과 최종 QA 완료",
+    "date": "2026-11-04T08:31:18.873Z"
+  },
+  {
+    "path": "projects/afternoon-pause/posts/2026-11-04-result-20261104082603516-v1.0.0.md",
+    "title": "가판대3구역·고정 상인 적용과 최종 웹 QA",
+    "date": "2026-11-04T08:26:03.516Z"
+  },
+  {
+    "path": "projects/pixelfoliage/posts/2026-11-04-result-20261104074942950-v1.0.0.md",
+    "title": "식생 나머지11씬 색감·명암 통일",
+    "date": "2026-11-04T07:49:42.950Z"
+  },
+  {
+    "path": "projects/afternoon-pause/posts/2026-11-04-result-20261104072650557-v1.0.0.md",
+    "title": "옥상 소셜 광장: 멀티·공동 게임·스폰서·이미지판 구현과 상인 검증 대기",
+    "date": "2026-11-04T07:26:50.557Z"
+  },
+  {
+    "path": "projects/pixelfoliage/posts/2026-11-04-result-20261104072331362-v1.0.0.md",
+    "title": "Woodland 숲 후경과 하늘 디테일 개선",
+    "date": "2026-11-04T07:23:31.362Z"
+  },
+  {
+    "path": "projects/pixelfoliage/posts/2026-11-04-result-20261104070447875-v1.0.0.md",
+    "title": "Woodland의 흐린 색 보정과 3색 수관·하늘 개선 · 최종 검증",
+    "date": "2026-11-04T07:04:47.875Z"
+  },
+  {
+    "path": "projects/entityforge/posts/2026-11-04-result-20261104064307448-v1.0.0.md",
+    "title": "Entity Forge에 실측 성능 사례 표시",
+    "date": "2026-11-04T06:43:07.448Z"
+  },
+  {
+    "path": "projects/pixelcamera/posts/2026-11-04-result-20261104063105410-v1.0.0.md",
+    "title": "Pixel Camera 전용 로고 연결 복원",
+    "date": "2026-11-04T06:31:05.410Z"
+  },
+  {
+    "path": "projects/entityforge/posts/2026-11-04-result-20261104061238820-v1.0.0.md",
+    "title": "Entity Forge 제출 준비 완료: UI QA·Validator·초안 저장",
+    "date": "2026-11-04T06:12:38.820Z"
+  },
+  {
+    "path": "projects/entityforge/posts/2026-11-04-result-20261104060703817-v1.0.0.md",
+    "title": "Entity Forge 출시 QA·공식 Validator와 판매 초안",
+    "date": "2026-11-04T06:07:03.817Z"
+  },
+  {
+    "path": "projects/pixelfoliage/posts/2026-11-04-result-20261104054757606-v1.0.0.md",
+    "title": "Pixel Foliage 창·Inspector 전후 비교",
+    "date": "2026-11-04T05:47:57.606Z"
+  },
+  {
+    "path": "projects/entityforge/posts/2026-11-04-result-20261104054756365-v1.0.0.md",
+    "title": "Entity Forge 창·Inspector 전후 비교",
+    "date": "2026-11-04T05:47:56.365Z"
+  },
+  {
+    "path": "projects/pixelcamera/posts/2026-11-04-result-20261104054754585-v1.0.0.md",
+    "title": "Pixel Camera 창·Inspector 전후 비교",
+    "date": "2026-11-04T05:47:54.585Z"
+  },
+  {
+    "path": "projects/designdatatable/posts/2026-11-04-result-20261104054751218-v1.0.0.md",
+    "title": "Design Data Table 창·Inspector 전후 비교",
+    "date": "2026-11-04T05:47:51.218Z"
+  },
+  {
+    "path": "projects/pixelfoliage/posts/2026-11-04-result-20261104051337902-v1.0.1.md",
+    "title": "식생 밝기·팔레트 저장 흐름·전용 창과 로고 개선",
+    "date": "2026-11-04T05:13:37.902Z"
+  },
+  {
+    "path": "projects/afternoon-pause/posts/2026-11-04-result-20261104050504458-v1.0.1.md",
+    "title": "최종 화면 보정: 프로필 버튼·최대 닉네임과 웹 회귀",
+    "date": "2026-11-04T05:05:04.458Z"
+  },
+  {
+    "path": "projects/pixelfoliage/posts/2026-11-04-result-20261104045257294-v1.0.0.md",
+    "title": "식생 밝기·팔레트 저장 흐름·전용 창과 로고 개선",
+    "date": "2026-11-04T04:52:57.294Z"
+  },
+  {
+    "path": "projects/afternoon-pause/posts/2026-11-04-result-20261104044606136-v1.0.0.md",
+    "title": "읽기 쉬운 HUD·자연스러운 이동·넓어진 오후 광장과 로컬 AI 보충",
+    "date": "2026-11-04T04:46:06.136Z"
+  },
+  {
+    "path": "projects/entityforge/posts/2026-11-04-result-20261104033116004-v1.0.0.md",
+    "title": "Entity Forge 0.3.2 자동 렌더링 병목 제거와 실제 플레이어 QA",
+    "date": "2026-11-04T03:31:16.004Z"
+  },
+  {
+    "path": "projects/afternoon-pause/posts/2026-11-04-result-20261104030253242-v1.0.0.md",
+    "title": "PC 웹 경량화와 한글 입력·AI 0/6/12명 실측",
+    "date": "2026-11-04T03:02:53.242Z"
+  },
+  {
+    "path": "projects/pixelfoliage/posts/2026-11-03-result-20261103212200336-v1.0.0.md",
+    "title": "식생 팔레트 구현 — 혼합 브러시·지우기·영역 채우기",
+    "date": "2026-11-03T21:22:00.336Z"
+  },
+  {
+    "path": "projects/pixelcamera/posts/2026-11-03-result-20261103202530506-v1.0.0.md",
+    "title": "Camera 예제3개 이전 디자인 복원·폐기된16개 제거",
+    "date": "2026-11-03T20:25:30.506Z"
+  },
+  {
+    "path": "projects/pixelfoliage/posts/2026-11-03-result-20261103201117332-v1.0.0.md",
+    "title": "식생 전체13예제 — 파스텔 숲·풍성한 경계·이끼 동상",
+    "date": "2026-11-03T20:11:17.332Z"
+  },
+  {
+    "path": "projects/pixelcamera/posts/2026-11-03-result-20261103201116602-v1.0.0.md",
+    "title": "Camera 전체19예제 — 따뜻한 파스텔·풍성한 정원 보강",
+    "date": "2026-11-03T20:11:16.602Z"
+  },
+  {
+    "path": "projects/afternoon-pause/posts/2026-11-03-result-20261103200727326-v1.0.0.md",
+    "title": "1920×1080 미니멀 UI와 상대 선택·따라가기",
+    "date": "2026-11-03T20:07:27.326Z"
+  },
+  {
+    "path": "projects/pixelfoliage/posts/2026-11-03-result-20261103193417268-v1.0.0.md",
+    "title": "몽환적인 숲 보완 — 강물 반사·밝은 수관·풍성한 수목",
+    "date": "2026-11-03T19:34:17.268Z"
+  },
+  {
+    "path": "projects/pixelfoliage/posts/2026-11-03-result-20261103190302554-v1.0.0.md",
+    "title": "Prismatic Woodland 실제 Unity 촬영과 Pixel Camera 전후 GIF",
+    "date": "2026-11-03T19:03:02.554Z"
+  },
+  {
+    "path": "projects/afternoon-pause/posts/2026-11-03-result-20261103190059283-v1.0.0.md",
+    "title": "전체147개 동작·비루프 반복 보완과 최종 Unity QA515개",
+    "date": "2026-11-03T19:00:59.283Z"
+  },
+  {
+    "path": "projects/afternoon-pause/posts/2026-11-03-bug-20261103185829401-v1.0.0.md",
+    "title": "이동하면 사라지던 로컬 AI 직접 답장 수정",
+    "date": "2026-11-03T18:58:29.401Z"
+  },
+  {
+    "path": "projects/afternoon-pause/posts/2026-11-03-result-20261103185644039-v1.0.0.md",
+    "title": "휠·채팅 포커스·달리기·원형 표시·147개 동작과 Unity QA",
+    "date": "2026-11-03T18:56:44.039Z"
+  },
+  {
+    "path": "projects/pixelfoliage/posts/2026-11-03-result-20261103181943837-v1.0.0.md",
+    "title": "Prismatic Woodland — 참고 이미지 기반 숲·절벽 예제",
+    "date": "2026-11-03T18:19:43.837Z"
+  },
+  {
+    "path": "projects/pixelfoliage/posts/2026-11-03-result-20261103170222314-v1.0.0.md",
+    "title": "식생 미구현 기능 추가와 예제·통합 패키지 갱신",
+    "date": "2026-11-03T17:02:22.314Z"
+  },
+  {
+    "path": "projects/afternoon-pause/posts/2026-11-03-result-20261103164911014-v1.0.0.md",
+    "title": "3인 벤치·캐릭터 선택·로컬 소셜 기능 파일 구현",
+    "date": "2026-11-03T16:49:11.014Z"
+  },
+  {
+    "path": "projects/afternoon-pause/posts/2026-11-03-bug-20261103151737455-v1.0.0.md",
+    "title": "AI 실행 시 NavMeshPath 생성자 초기화 오류 수정",
+    "date": "2026-11-03T15:17:37.455Z"
+  },
+  {
+    "path": "projects/pixelfoliage/posts/2026-11-03-result-20261103145412068-v1.0.0.md",
+    "title": "Pixel Studio 제품명 Unity Asset Store 중복 검색",
+    "date": "2026-11-03T14:54:12.068Z"
+  },
+  {
+    "path": "projects/afternoon-pause/posts/2026-11-03-result-20261103145357996-v1.0.0.md",
+    "title": "TPS 캐릭터 구조·확장 광장·배회 AI 구현 — 실행 검증 대기",
+    "date": "2026-11-03T14:53:57.996Z"
+  },
+  {
+    "path": "projects/pixelfoliage/posts/2026-11-03-foliage-feature-comparison-v1.0.1.md",
+    "title": "Dylearn 원본과 Pixel Foliage·Camera 기능별 상세 대조",
+    "date": "2026-11-03T14:35:57.200Z"
+  },
+  {
+    "path": "projects/pixelfoliage/posts/2026-11-03-result-20261103143106296-v1.0.0.md",
+    "title": "Dylearn 원본과 Pixel Foliage·Camera 기능별 상세 대조",
+    "date": "2026-11-03T14:31:06.296Z"
+  },
+  {
+    "path": "projects/pixelfoliage/posts/2026-11-03-result-20261103141824519-v1.0.0.md",
+    "title": "식생 밀도·잔류 반응·공통 UI 개선과 원본 기능 대조",
+    "date": "2026-11-03T14:18:24.519Z"
+  },
+  {
+    "path": "projects/pixelfoliage/posts/2026-11-03-PixelFoliage-scene-captures-v1.0.1.md",
+    "title": "Pixel Foliage 11개 씬 실제 실행 GIF",
+    "date": "2026-11-03T13:24:40.513Z"
+  },
+  {
+    "path": "projects/pixelfoliage/posts/2026-11-03-result-20261103114755800-v1.0.0.md",
+    "title": "Pixel Tooler 독립 식생 도구와 확인용 예제 구현",
+    "date": "2026-11-03T11:47:55.800Z"
+  },
+  {
+    "path": "projects/pixelcamera/posts/2026-11-03-result-20261103105431453-v1.0.0.md",
+    "title": "샘플 3개 픽셀 기본 크기 4px 통일",
+    "date": "2026-11-03T10:54:31.453Z"
+  },
+  {
+    "path": "projects/windowsfoldersize/posts/2026-11-03-result-20261103104038656-v1.0.0.md",
+    "title": "WindowsFolderSize 1.0.16 GitHub 릴리스 배포",
+    "date": "2026-11-03T10:40:38.656Z"
+  },
+  {
+    "path": "projects/windowsfoldersize/posts/2026-11-03-result-20261103103007437-v1.0.0.md",
+    "title": "WindowsFolderSize 1.0.16 메모리·계산 CPU 최적화",
+    "date": "2026-11-03T10:30:07.437Z"
+  },
+  {
+    "path": "projects/pixelcamera/posts/2026-11-03-result-20261103102905884-v1.0.0.md",
+    "title": "Pixel Camera 부드러운 톤 기본값과 예제 스타일 조정",
+    "date": "2026-11-03T10:29:05.884Z"
+  },
+  {
+    "path": "projects/windowsfoldersize/posts/2026-11-03-result-20261103092358231-v1.0.0.md",
+    "title": "WindowsFolderSize 1.0.15 설치 및 GUI QA 보류",
+    "date": "2026-11-03T09:23:58.231Z"
+  },
+  {
+    "path": "projects/entityforge/posts/2026-11-03-result-20261103092346868-v1.0.1.md",
+    "title": "EntityForge 0.3.1-preview 최종 설치·재검증·업로드 확인",
+    "date": "2026-11-03T09:23:46.868Z"
+  },
+  {
+    "path": "projects/pixelcamera/posts/2026-11-03-result-20261103092344318-v1.0.1.md",
+    "title": "PixelCamera 0.6.1-preview 최종 설치·재검증·업로드 확인",
+    "date": "2026-11-03T09:23:44.318Z"
+  },
+  {
+    "path": "projects/designdatatable/posts/2026-11-03-result-20261103092340421-v1.0.1.md",
+    "title": "DesignDataTable 2.0.2 최종 설치·재검증·업로드 확인",
+    "date": "2026-11-03T09:23:40.421Z"
+  },
+  {
+    "path": "projects/entityforge/posts/2026-11-03-result-20261103074739492-v1.0.0.md",
+    "title": "Entity Forge 0.3.1-preview 설치·공식 검사·최신 패키지 업로드",
+    "date": "2026-11-03T07:47:39.492Z"
+  },
+  {
+    "path": "projects/pixelcamera/posts/2026-11-03-result-20261103074738965-v1.0.0.md",
+    "title": "Pixel Camera 0.6.1-preview 설치·공식 검사·최신 패키지 업로드",
+    "date": "2026-11-03T07:47:38.965Z"
+  },
+  {
+    "path": "projects/designdatatable/posts/2026-11-03-result-20261103074738106-v1.0.0.md",
+    "title": "DDT 2.0.2 설치·공식 검사·최신 패키지 업로드",
+    "date": "2026-11-03T07:47:38.106Z"
+  },
+  {
+    "path": "projects/windowsfoldersize/posts/2026-11-03-bug-20261103073314431-v1.0.0.md",
+    "title": "여러 폴더 크기 조회의 탐색기 대기 제거",
+    "date": "2026-11-03T07:33:14.431Z"
+  },
+  {
+    "path": "projects/entityforge/posts/2026-11-03-result-20261103061800745-v1.0.0.md",
+    "title": "Entity Forge 0.3.1 반복 렌더링 보강과 비모달 분석",
+    "date": "2026-11-03T06:18:00.745Z"
+  },
+  {
+    "path": "projects/entityforge/posts/2026-11-03-result-20261103052210136-v1.0.0.md",
+    "title": "빌드 기록을 날짜·상태·변환 개수의 요약 행으로 정리",
+    "date": "2026-11-03T05:22:10.136Z"
+  },
+  {
+    "path": "projects/entityforge/posts/2026-11-03-result-20261103051404916-v1.0.0.md",
+    "title": "빌드 기록 목록과 상세 로그를 하나의 박스로 정리",
+    "date": "2026-11-03T05:14:04.916Z"
+  },
+  {
+    "path": "projects/pixelcamera/posts/2026-11-03-result-20261103034126405-v1.0.0.md",
+    "title": "Pixel Camera 심사 전 현황 — 패키지 최신화·최종 QA 보류",
+    "date": "2026-11-03T03:41:26.405Z"
+  },
+  {
+    "path": "projects/designdatatable/posts/2026-11-03-result-20261103034125185-v1.0.0.md",
+    "title": "DDT 심사 전 현황 — 패키지 최신화·최종 QA 보류",
+    "date": "2026-11-03T03:41:25.185Z"
+  },
+  {
+    "path": "projects/pixelcamera/posts/2026-11-03-result-20261103032836164-v1.0.0.md",
+    "title": "ProPixelizer 2.0.3 대비 Pixel Camera 구현·검증 현황",
+    "date": "2026-11-03T03:28:36.164Z"
+  },
+  {
+    "path": "projects/pixelcamera/posts/2026-11-02-result-20261102194029344-v1.0.0.md",
+    "title": "Pixel Camera 판매 영상·갤러리 교체 및 저장 검증",
+    "date": "2026-11-02T19:40:29.344Z"
+  },
+  {
+    "path": "projects/designdatatable/posts/2026-11-02-result-20261102194027491-v1.0.0.md",
+    "title": "DDT 판매 영상·갤러리 교체 및 저장 검증",
+    "date": "2026-11-02T19:40:27.491Z"
+  },
+  {
+    "path": "projects/pixelcamera/posts/2026-11-02-result-20261102180247550-v1.0.0.md",
+    "title": "PixelCamera 판매 초안 최신화 및 제출 전 검토",
+    "date": "2026-11-02T18:02:47.550Z"
+  },
+  {
+    "path": "projects/designdatatable/posts/2026-11-02-result-20261102180246632-v1.0.0.md",
+    "title": "DesignDataTable 판매 초안 최신화 및 제출 전 검토",
+    "date": "2026-11-02T18:02:46.632Z"
+  },
+  {
+    "path": "projects/pengutown/posts/2026-11-02-result-20261102103017432-v1.0.0.md",
+    "title": "펭귄 실녹음 사운드와 비행·액세서리·말풍선 확장",
+    "date": "2026-11-02T10:30:17.432Z"
+  },
+  {
+    "path": "projects/pengutown/posts/2026-11-02-result-20261102103016976-v1.0.0.md",
+    "title": "넓은 빙하·오로라·눈보라·펭귄 군집 리소스",
+    "date": "2026-11-02T10:30:16.976Z"
+  },
+  {
+    "path": "projects/pengutown/posts/2026-11-02-result-20261102103016506-v1.0.0.md",
+    "title": "리얼 펭귄 모델 4종 — 외형과 실제 이동 애니메이션 비교",
+    "date": "2026-11-02T10:30:16.506Z"
+  },
+  {
+    "path": "projects/pixelcamera/posts/2026-11-02-result-20261102095022233-v1.0.0.md",
+    "title": "Pixel Camera 카메라 심볼과 공통 배경 규격 적용",
+    "date": "2026-11-02T09:50:22.233Z"
+  },
+  {
+    "path": "projects/pixelcamera/posts/2026-11-02-result-20261102082815915-v1.0.0.md",
+    "title": "Pixel Camera 곡선 광학 심볼 로고 교체",
+    "date": "2026-11-02T08:28:15.915Z"
+  },
+  {
+    "path": "projects/pixelcamera/posts/2026-11-02-result-20261102054750013-v1.0.0.md",
+    "title": "Pixel Camera · 제출 전 최종 점검 결과 · 화면 근거 정정",
+    "date": "2026-11-02T05:47:50.013Z"
+  },
+  {
+    "path": "projects/designdatatable/posts/2026-11-02-result-20261102054748980-v1.0.0.md",
+    "title": "Design Data Table · 제출 전 최종 점검 결과 · 화면 근거 정정",
+    "date": "2026-11-02T05:47:48.980Z"
+  },
+  {
+    "path": "projects/sampleprojectforunity/posts/2026-11-01-result-20261101220456873-v1.0.0.md",
+    "title": "한글 커밋 지침 추가와 검증된 전투 구현 푸시",
+    "date": "2026-11-01T22:04:56.873Z"
+  },
+  {
+    "path": "projects/sampleprojectforunity/posts/2026-11-01-result-20261101184318119-v1.0.0.md",
+    "title": "공통 전투 프레임워크·무기 전환·검 뽑기와 Unity Behavior AI 구현",
+    "date": "2026-11-01T18:43:18.119Z"
+  },
+  {
+    "path": "projects/sampleprojectforunity/posts/2026-11-01-result-20261101094002511-v1.0.0.md",
+    "title": "Splash → Playground ↔ CharacterStage와 씬 배치 UI 적용",
+    "date": "2026-11-01T09:40:02.511Z"
+  },
+  {
+    "path": "projects/sampleprojectforunity/posts/2026-11-01-result-20261101084552999-v1.0.0.md",
+    "title": "Bootstrap 씬 제거와 공통 초기화 프리팹·A/B 직접 Play 검증",
+    "date": "2026-11-01T08:45:52.999Z"
+  },
+  {
+    "path": "projects/pengutown/posts/2026-11-01-result-20261101075702678-v1.0.0.md",
+    "title": "Unity 6 펭귄 에셋과 걷기·미끄러짐·다이빙·수영 프로토타입",
+    "date": "2026-11-01T07:57:02.678Z"
+  },
+  {
+    "path": "projects/sampleprojectforunity/posts/2026-11-01-result-20261101072220998-v1.0.0.md",
+    "title": "씬·UI 시스템을 기존 프로젝트 폴더로 통합",
+    "date": "2026-11-01T07:22:20.998Z"
+  },
+  {
+    "path": "projects/sampleprojectforunity/posts/2026-11-01-result-20261101065737606-v1.0.0.md",
+    "title": "SceneControlManager·UIManager 구현 및 씬 예제 검증",
+    "date": "2026-11-01T06:57:37.606Z"
+  },
+  {
+    "path": "projects/sampleprojectforunity/posts/2026-11-01-result-20261101061915292-v1.0.0.md",
+    "title": "Addressables 기반 씬 전환·UI 관리 설계 제안",
+    "date": "2026-11-01T06:19:15.292Z"
+  },
+  {
+    "path": "projects/last37n/posts/2026-10-31-result-20261031094635880-v1.0.0.md",
+    "title": "LAST37N 플레이 품질 재작업: 실제 Affinity·Blender 원본과 적용 검증",
+    "date": "2026-10-31T09:46:35.880Z"
+  },
+  {
+    "path": "projects/last37n/posts/2026-10-31-result-20261031094401862-v1.0.0.md",
+    "title": "LAST37N 플레이 품질 재작업: 실제 Affinity·Blender 원본과 적용 검증",
+    "date": "2026-10-31T09:44:01.862Z"
+  },
+  {
+    "path": "projects/last37n/posts/2026-10-31-result-20261031030056257-v1.0.0.md",
+    "title": "LAST37N 전체 개발 종합: 구현 범위·구조·개선 수치·미구현 항목",
+    "date": "2026-10-31T03:00:56.257Z"
+  },
+  {
+    "path": "projects/last37n/posts/2026-10-31-result-20261031024803085-v1.0.0.md",
+    "title": "경량화 최종 검증: 6.75MB 적용본·1시간 반복 시험 통과",
+    "date": "2026-10-31T02:48:03.085Z"
+  },
+  {
+    "path": "projects/last37n/posts/2026-10-31-bug-20261031001042500-v1.0.0.md",
+    "title": "웹 HUD 클릭 후 빠른 포인터 이동의 의도치 않은 발사 수정",
+    "date": "2026-10-31T00:10:42.500Z"
+  },
+  {
+    "path": "projects/last37n/posts/2026-10-31-bug-20261031001042277-v1.0.0.md",
+    "title": "반복 월드 전환의 지형 머티리얼 누적 수정",
+    "date": "2026-10-31T00:10:42.277Z"
+  },
+  {
+    "path": "projects/last37n/posts/2026-10-31-result-20261031000340832-v1.0.0.md",
+    "title": "6시간 경량화4차: 6.75MB 기본 게임 적용·전체 기능 회귀 통과",
+    "date": "2026-10-31T00:03:40.832Z"
+  },
+  {
+    "path": "projects/last37n/posts/2026-10-30-result-20261030233925329-v1.0.0.md",
+    "title": "6시간 경량화3차: 동일100명 장면19→53FPS와 반복 전환 재질 누적 수정",
+    "date": "2026-10-30T23:39:25.329Z"
+  },
+  {
+    "path": "projects/last37n/posts/2026-10-30-result-20261030221642564-v1.0.0.md",
+    "title": "6시간 경량화2차: 상태 전송81.2% 감소와 현장 생존 루프",
+    "date": "2026-10-30T22:16:42.564Z"
+  },
+  {
+    "path": "projects/last37n/posts/2026-10-30-bug-20261030211946330-v1.0.0.md",
+    "title": "반복 캐릭터 빌드의 참조 없는 AvatarMask 누적 수정",
+    "date": "2026-10-30T21:19:46.330Z"
+  },
+  {
+    "path": "projects/last37n/posts/2026-10-30-result-20261030211946118-v1.0.0.md",
+    "title": "6시간 경량화1차: 용량 증가 차단과6.78MB 검증 후보",
+    "date": "2026-10-30T21:19:46.118Z"
+  },
+  {
+    "path": "projects/last37n/posts/2026-10-30-result-20261030201030723-v1.0.0.md",
+    "title": "수원 도시 최종 전달·화재 상세 실행 화면",
+    "date": "2026-10-30T20:10:30.723Z"
+  },
+  {
+    "path": "projects/last37n/posts/2026-10-30-result-20261030200610018-v1.0.0.md",
+    "title": "수원 도시 작업 최종 전달·공개 검증 완료",
+    "date": "2026-10-30T20:06:10.018Z"
+  },
+  {
+    "path": "projects/last37n/posts/2026-10-30-bug-20261030200231800-v1.0.0.md",
+    "title": "성문 복합 부재 중복과 거리 간판 벽 투과 수정",
+    "date": "2026-10-30T20:02:31.800Z"
+  },
+  {
+    "path": "projects/last37n/posts/2026-10-30-bug-20261030200231591-v1.0.0.md",
+    "title": "WebGL 월드 ID 입력이 단축키로 처리되는 문제 수정",
+    "date": "2026-10-30T20:02:31.591Z"
+  },
+  {
+    "path": "projects/last37n/posts/2026-10-30-result-20261030200231363-v1.0.0.md",
+    "title": "수원 도시·반파/화재 적용 및 실제 서버 테스트",
+    "date": "2026-10-30T20:02:31.363Z"
+  },
+  {
+    "path": "projects/last37n/posts/2026-10-30-result-20261030191219933-v1.0.0.md",
+    "title": "수원 TPS 확장 · 최종 검증과 배포 완료 확인",
+    "date": "2026-10-30T19:12:19.933Z"
+  },
+  {
+    "path": "projects/last37n/posts/2026-10-30-bug-20261030185520988-v1.0.0.md",
+    "title": "공용 리그 행동 FBX 바인딩·빈 이동 상태 예외 수정",
+    "date": "2026-10-30T18:55:20.988Z"
+  },
+  {
+    "path": "projects/last37n/posts/2026-10-30-bug-20261030185520833-v1.0.0.md",
+    "title": "Unity Web 한국어 이름·채팅 입력 손실 수정",
+    "date": "2026-10-30T18:55:20.833Z"
+  },
+  {
+    "path": "projects/last37n/posts/2026-10-30-result-20261030185416169-v1.0.0.md",
+    "title": "수원 TPS 생존 확장 · 구조·채팅·장비12종·행동10종",
+    "date": "2026-10-30T18:54:16.169Z"
+  },
+  {
+    "path": "projects/moa/posts/2026-10-30-result-20261030065010009-v1.0.0.md",
+    "title": "최초 모델 미포함 설치와 선택형 AI 모델 다운로드",
+    "date": "2026-10-30T06:50:10.009Z"
+  },
+  {
+    "path": "projects/enginemigrator/posts/2026-10-30-QA-8종-수정-기록-v1.0.1.md",
+    "title": "지난 QA에서 재현·수정한 8종의 문제와 검증 한계",
+    "date": "2026-10-29T18:18:49.728Z"
+  },
+  {
+    "path": "projects/enginemigrator/posts/2026-10-30-실행-QA-범위-재확인-v1.0.1.md",
+    "title": "실제로 실행한 QA와 미실행 엔진 왕복을 구분합니다",
+    "date": "2026-10-29T18:18:49.647Z"
+  },
+  {
+    "path": "projects/enginemigrator/posts/2026-10-30-QA-8종-수정-기록-v1.0.0.md",
+    "title": "지난 QA에서 재현·수정한 8종의 문제와 검증 한계",
+    "date": "2026-10-29T18:13:05.536Z"
+  },
+  {
+    "path": "projects/enginemigrator/posts/2026-10-30-실행-QA-범위-재확인-v1.0.0.md",
+    "title": "실제로 실행한 QA와 미실행 엔진 왕복을 구분합니다",
+    "date": "2026-10-29T18:13:05.478Z"
+  },
+  {
+    "path": "projects/enginemigrator/posts/2026-10-29-report-cleanup-push-v1.0.0.md",
+    "title": "EngineMigrator — 중앙 보고서 이전 정리 원격 반영",
+    "date": "2026-10-29T21:05:21+09:00"
+  },
+  {
+    "path": "projects/codeassist/posts/2026-10-29-report-cleanup-push-v1.0.0.md",
+    "title": "CodeAssist — 중앙 보고서 이전 정리 원격 반영",
+    "date": "2026-10-29T21:05:21+09:00"
+  },
+  {
+    "path": "projects/windowsfoldersize/posts/2026-10-29-report-cleanup-push-v1.0.0.md",
+    "title": "WindowsFolderSize — 중앙 보고서 이전 정리 원격 반영",
+    "date": "2026-10-29T21:05:21+09:00"
+  },
+  {
+    "path": "projects/affinity-cli/posts/2026-10-29-Affinity-CLI-native-connection-v1.0.1.md",
+    "title": "Affinity CLI — 실제 연결 프로토콜과 문서 조회 수정",
+    "date": "2026-10-29T20:50:34+09:00"
+  },
+  {
+    "path": "projects/affinity-cli/posts/2026-10-29-Affinity-전용CLI-구현-v1.0.0.md",
+    "title": "Affinity 전용 CLI 구현·보관 및 전역 지침 연동",
+    "date": "2026-10-29T19:53:51+09:00"
+  },
+  {
+    "path": "projects/enginemigrator/posts/2026-10-29-EngineMigrator-QA-v1.0.1.md",
+    "title": "EngineMigrator QA — 재현한 문제와 수정 결과",
+    "date": "2026-10-29T19:18:38+09:00"
+  },
+  {
+    "path": "projects/enginemigrator/posts/2026-10-29-EngineMigrator-QA-v1.0.0.md",
+    "title": "EngineMigrator QA — 재현한 문제와 수정 결과",
+    "date": "2026-10-29T19:09:27+09:00"
+  },
+  {
+    "path": "projects/enginemigrator/posts/2026-10-29-import-enginemigrator-a678a73d064c-v1.0.0.md",
+    "title": "2026-10-29 QA 수정",
+    "date": "2026-10-29T10:07:37.054Z"
+  },
+  {
+    "path": "projects/affinity-cli/posts/2026-10-29-Affinity-CLI-개발견적-v1.0.0.md",
+    "title": "Affinity 전용 CLI 개발 범위와 예상 시간",
+    "date": "2026-10-29T18:54:56+09:00"
+  },
+  {
+    "path": "projects/enginemigrator/posts/2026-10-29-EngineMigrator-외부의존성-동의와-사전진단-v1.0.0.md",
+    "title": "EngineMigrator — 외부 의존성 직접 동의와 사전 진단 업그레이드",
+    "date": "2026-10-29T17:45:43+09:00"
+  },
+  {
+    "path": "projects/codeassist/posts/2026-10-29-import-codeassist-2c7193b10292-v1.0.0.md",
+    "title": "Display·Source Links 수정 ·0.0.175",
+    "date": "2026-10-24T08:05:07.711Z"
+  },
+  {
+    "path": "projects/codeassist/posts/2026-10-29-import-codeassist-253b9680542d-v1.0.0.md",
+    "title": "옵션·참조 창 보완 · 0.0.174",
+    "date": "2026-10-24T07:26:11.328Z"
+  },
+  {
+    "path": "projects/codeassist/posts/2026-10-29-import-codeassist-eb28bd69adf4-v1.0.0.md",
+    "title": "VA·CA: 위치·개수·누락 기준 재평가",
+    "date": "2026-10-24T06:36:12.300Z"
+  },
+  {
+    "path": "projects/codeassist/posts/2026-10-29-import-codeassist-758307ed2ca1-v1.0.0.md",
+    "title": "최신0.0.172 — 전체 검증 미완료",
+    "date": "2026-10-24T06:20:05.121Z"
+  },
+  {
+    "path": "projects/codeassist/posts/2026-10-29-import-codeassist-2393c5b4592d-v1.0.0.md",
+    "title": "전체 카탈로그 집계와 최신172 검증",
+    "date": "2026-10-24T05:40:49.163Z"
+  },
+  {
+    "path": "projects/codeassist/posts/2026-10-29-import-codeassist-c3ee10835cf8-v1.0.0.md",
+    "title": "다중선택·상속 정렬 — 0.0.171",
+    "date": "2026-10-24T05:11:19.545Z"
+  },
+  {
+    "path": "projects/codeassist/posts/2026-10-29-import-codeassist-7b545b929856-v1.0.0.md",
+    "title": "자동 추천 세션·하단 필터 연결",
+    "date": "2026-10-24T01:47:11.759Z"
+  },
+  {
+    "path": "projects/codeassist/posts/2026-10-29-import-codeassist-aab5516a3385-v1.0.0.md",
+    "title": "최신 멤버 추천 누락·혼입·중복 수정",
+    "date": "2026-10-24T01:13:24.584Z"
+  },
+  {
+    "path": "projects/codeassist/posts/2026-10-29-import-codeassist-19eb63555565-v1.0.0.md",
+    "title": "VA·CA 색상 On/Off 대조 및 옵션 배치 수정",
+    "date": "2026-10-24T00:47:29.098Z"
+  },
+  {
+    "path": "projects/codeassist/posts/2026-10-29-import-codeassist-63c73886ddca-v1.0.0.md",
+    "title": "0.0.159 — 자체 툴팁 색상 연결·원본 실행 대조",
+    "date": "2026-10-24T00:10:31.852Z"
+  },
+  {
+    "path": "projects/codeassist/posts/2026-10-29-import-codeassist-c4145d5140e4-v1.0.0.md",
+    "title": "0.0.158 — 툴팁 중복 원인 수정·실제 대조",
+    "date": "2026-10-23T23:33:32.991Z"
+  },
+  {
+    "path": "projects/codeassist/posts/2026-10-29-import-codeassist-334f189a6817-v1.0.0.md",
+    "title": "QuickInfo 실제 대조 — 0.0.156",
+    "date": "2026-10-23T23:05:35.635Z"
+  },
+  {
+    "path": "projects/codeassist/posts/2026-10-29-import-codeassist-6d05f54d7154-v1.0.0.md",
+    "title": "0.0.152 — 색상 팝업 수정·실행 검사",
+    "date": "2026-10-23T22:36:25.518Z"
+  },
+  {
+    "path": "projects/codeassist/posts/2026-10-29-import-codeassist-d9e9374f6517-v1.0.0.md",
+    "title": "CA0.0.151 색상 선택기",
+    "date": "2026-10-23T22:14:18.759Z"
+  },
+  {
+    "path": "projects/codeassist/posts/2026-10-29-import-codeassist-4a2a945594e9-v1.0.0.md",
+    "title": "enum·namespace 사용자 지정 색상 실행 대조",
+    "date": "2026-10-23T21:43:29.135Z"
+  },
+  {
+    "path": "projects/codeassist/posts/2026-10-29-import-codeassist-eff47cbc48ae-v1.0.0.md",
+    "title": "추천 색상 누락 수정 및 실제 입력 재검증",
+    "date": "2026-10-23T21:21:25.547Z"
+  },
+  {
+    "path": "projects/codeassist/posts/2026-10-29-import-codeassist-4ab97cd56774-v1.0.0.md",
+    "title": "실제 키 입력 대조 147",
+    "date": "2026-10-23T20:58:19.979Z"
+  },
+  {
+    "path": "projects/codeassist/posts/2026-10-29-import-codeassist-ff1404d7835b-v1.0.0.md",
+    "title": "최신 검증0.0.146",
+    "date": "2026-10-23T20:32:58.994Z"
+  },
+  {
+    "path": "projects/codeassist/posts/2026-10-29-import-codeassist-f854b850839c-v1.0.0.md",
+    "title": "VA·CA 실제 실행 대조 — 최신 설치0.0.146",
+    "date": "2026-10-23T20:32:58.991Z"
+  },
+  {
+    "path": "projects/windowsfoldersize/posts/2026-10-29-import-windowsfoldersize-b70ea328ef17-v1.0.0.md",
+    "title": "Installer security remediation — 1.0.1 candidate",
+    "date": "2026-10-23T17:42:47.358Z"
+  },
+  {
+    "path": "projects/enginemigrator/posts/2026-10-29-import-enginemigrator-27f5cd9757a3-v1.0.0.md",
+    "title": "테스트 산출물 정리",
+    "date": "2026-10-23T12:50:26.393Z"
+  }
+]

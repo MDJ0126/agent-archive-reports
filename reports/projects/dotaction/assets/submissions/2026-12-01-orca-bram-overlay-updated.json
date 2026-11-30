@@ -1,0 +1,14 @@
+{
+  "report": {
+    "summary": "교체된 오르카 PNG와 현재 브람 PNG를 원본 좌표에서 비교했습니다.",
+    "state": "complete",
+    "outcome": "브람의 실루엣 높이는 108px이고 오르카는 103px입니다. 브람의 발끝이 3px 아래에 있고 방패와 검이 오른쪽으로 돌출됩니다.",
+    "kind": "result",
+    "title": "교체된 오르카와 브람 대기 도트 겹침 비교",
+    "project": "dotaction",
+    "type": "검토",
+    "remaining": "게임 화면에서의 표시 크기는 미확인입니다.",
+    "verification": "오르카 1060747d와 브람 c99c4bd5의 128×128 원본을 각 50%로 합성하고 실루엣을 확인했습니다. ![겹침 비교](../assets/2026-12-01-orca-bram-overlay-updated.png)",
+    "schemaVersion": 2
+  }
+}

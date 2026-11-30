@@ -1,0 +1,14 @@
+{
+  "report": {
+    "remaining": "게임 화면에서의 표시 크기는 미확인입니다.",
+    "project": "dotaction",
+    "title": "오르카·브람 대기 도트 겹침 비교",
+    "state": "complete",
+    "type": "검토",
+    "verification": "128×128 원본 2장과 50% 오버레이를 확인했습니다. ![겹침 비교](../assets/2026-12-01-orca-bram-overlay.png)",
+    "summary": "현재 대기 도트의 원본 좌표와 실루엣을 비교했습니다.",
+    "schemaVersion": 2,
+    "kind": "result",
+    "outcome": "브람의 실루엣이 5px 더 높으며 방패와 갑옷 어깨가 옆으로 돌출됩니다. 오르카는 망토가 다리 양쪽으로 퍼집니다."
+  }
+}

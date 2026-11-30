@@ -1,0 +1,28 @@
+{
+  "report": {
+    "schemaVersion": 2,
+    "project": "dotaction",
+    "kind": "result",
+    "title": "대시보드 알림음 단일 재생",
+    "summary": "새 알림음을 재생하기 전에 재생 중인 알림음을 멈춥니다.",
+    "reporter": "",
+    "assignee": "",
+    "environment": "",
+    "steps": "",
+    "expected": "",
+    "actual": "",
+    "cause": "",
+    "changes": "브라우저는 재생 중인 음원을 교체하고, Windows 트레이는 토스트와 Windows 알림에 공용 플레이어를 사용해 정지 후 재생합니다.",
+    "verification": "브라우저 재생 코드를 연속 호출해 이전 음원의 정지와 늦게 도착한 종료 이벤트 처리를 확인했습니다. Windows 트레이 함수에서 정지 후 재생 호출 순서를 확인했습니다. JavaScript와 PowerShell 구문 검사를 통과했습니다.",
+    "remaining": "실제 Windows 오디오 출력과 영상은 미확인입니다. 원격 main에 없는 별도 선행 커밋이 있어 main 푸시는 보류했습니다.",
+    "outcome": "대시보드 토스트와 Windows 트레이 알림음 재생을 수정하고 d5506bcd로 커밋했습니다.",
+    "proposedTime": "",
+    "actualTime": "",
+    "xerjEvidence": "",
+    "priority": "normal",
+    "severity": "normal",
+    "xerjUsage": "미사용",
+    "type": "작업 결과",
+    "state": "verification"
+  }
+}

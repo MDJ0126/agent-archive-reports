@@ -1,0 +1,13 @@
+{
+  "report": {
+    "kind": "result",
+    "outcome": "카드에서 사용하는 루아 이미지가 오른쪽 16px 이동한 보정본으로 교체되었습니다.",
+    "schemaVersion": 2,
+    "verification": "제작 정보가 가리키는 current PNG의 해시가 보정본과 일치합니다. 로컬 대시보드 HTTP 200 응답의 PNG도 일치합니다. ![루아 PNG](../assets/2026-12-01-lua-dashboard-feet-e7a07f71.png)",
+    "state": "complete",
+    "changes": "대시보드 첨부 PNG 한 장을 커밋 e7a07f71에서 수정했습니다.",
+    "title": "루아 발 위치 보정을 제작대 첨부에 적용",
+    "summary": "제작대 카드가 읽는 current 폴더의 PNG에 발 위치 보정을 적용했습니다.",
+    "project": "dotaction"
+  }
+}

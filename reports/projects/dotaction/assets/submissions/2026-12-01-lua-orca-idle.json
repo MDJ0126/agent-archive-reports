@@ -1,0 +1,14 @@
+{
+  "report": {
+    "outcome": "남색 후드, 청록 망토, 호박색 수정 지팡이를 적용한 5시 방향 대기 도트입니다.",
+    "state": "complete",
+    "title": "오르카 구도를 참고한 루아 대기 도트",
+    "summary": "현재 오르카 도트와 루아 전신 일러스트를 참고해 128×128 시안 한 장을 추가했습니다.",
+    "project": "dotaction",
+    "schemaVersion": 2,
+    "changes": "도트 라이브러리에 새 시안 파일을 추가했고 커밋 3871ff8b에 기록했습니다.",
+    "remaining": "게임 화면에서의 표시 상태와 원격 반영은 미확인입니다.",
+    "kind": "result",
+    "verification": "128×128 투명 PNG를 열어 전신과 지팡이를 확인했습니다. ![루아 대기 도트](../assets/2026-12-01-lua-orca-idle.png)"
+  }
+}
