@@ -1,5 +1,60 @@
 [
   {
+    "path": "projects/dotaction/posts/2026-12-01-lua-dashboard-feet-e7a07f71.md",
+    "title": "루아 발 위치 보정을 제작대 첨부에 적용",
+    "date": "2026-11-30T16:44:50.198Z"
+  },
+  {
+    "path": "projects/codex-config/posts/2026-11-30-result-20261130164333356-v1.0.0.md",
+    "title": "보고서 게시판 요약·더보기와 경량 배포 적용",
+    "date": "2026-11-30T16:43:33.356Z"
+  },
+  {
+    "path": "projects/dotaction/posts/2026-12-01-lua-feet-aligned-8bbaec16.md",
+    "title": "루아 대기 도트 발 위치 정렬",
+    "date": "2026-11-30T16:40:33.261Z"
+  },
+  {
+    "path": "projects/dotaction/posts/2026-12-01-lua-pixellab-orca.md",
+    "title": "PixelLab 루아 대기 도트와 오르카 겹침 검수",
+    "date": "2026-11-30T16:27:42.657Z"
+  },
+  {
+    "path": "projects/dotaction/posts/2026-12-01-lua-orca-idle.md",
+    "title": "오르카 구도를 참고한 루아 대기 도트",
+    "date": "2026-11-30T16:23:20.099Z"
+  },
+  {
+    "path": "projects/dotaction/posts/2026-12-01-windows-alert-replacement.md",
+    "title": "Windows 알림 즉시 교체",
+    "date": "2026-11-30T16:20:43.8256742Z"
+  },
+  {
+    "path": "projects/dotaction/posts/2026-12-01-orca-bram-overlay-updated.md",
+    "title": "교체된 오르카와 브람 대기 도트 겹침 비교",
+    "date": "2026-11-30T15:56:48.359Z"
+  },
+  {
+    "path": "projects/dotaction/posts/2026-11-30-result-20261130155534910-v1.0.0.md",
+    "title": "Git 자동 푸시 알림 설정 분리 및 제작 기준 명시",
+    "date": "2026-11-30T15:55:34.910Z"
+  },
+  {
+    "path": "projects/dotaction/posts/2026-12-01-orca-bram-overlay.md",
+    "title": "오르카·브람 대기 도트 겹침 비교",
+    "date": "2026-11-30T15:53:18.541Z"
+  },
+  {
+    "path": "projects/dotaction/posts/2026-11-30-result-20261130154937019-v1.0.0.md",
+    "title": "대시보드 알림음 단일 재생",
+    "date": "2026-11-30T15:49:37.019Z"
+  },
+  {
+    "path": "projects/dotaction/posts/2026-11-30-result-20261130154727093-v1.0.0.md",
+    "title": "이미지 모달을 닫을 때 마지막 이미지 선택",
+    "date": "2026-11-30T15:47:27.093Z"
+  },
+  {
     "path": "projects/codex-config/posts/2026-11-30-result-20261130154522648-v1.0.0.md",
     "title": "중앙 아카이브 보고서 폴더 전환 검증",
     "date": "2026-11-30T15:45:22.648Z"

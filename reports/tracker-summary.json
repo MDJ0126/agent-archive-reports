@@ -1,5 +1,60 @@
 [
   {
+    "path": "projects/dotaction/posts/2026-12-01-lua-dashboard-feet-e7a07f71.md",
+    "title": "루아 발 위치 보정을 제작대 첨부에 적용",
+    "date": "2026-11-30T16:44:50.198Z"
+  },
+  {
+    "path": "projects/codex-config/posts/2026-11-30-result-20261130164333356-v1.0.0.md",
+    "title": "보고서 게시판 요약·더보기와 경량 배포 적용",
+    "date": "2026-11-30T16:43:33.356Z"
+  },
+  {
+    "path": "projects/dotaction/posts/2026-12-01-lua-feet-aligned-8bbaec16.md",
+    "title": "루아 대기 도트 발 위치 정렬",
+    "date": "2026-11-30T16:40:33.261Z"
+  },
+  {
+    "path": "projects/dotaction/posts/2026-12-01-lua-pixellab-orca.md",
+    "title": "PixelLab 루아 대기 도트와 오르카 겹침 검수",
+    "date": "2026-11-30T16:27:42.657Z"
+  },
+  {
+    "path": "projects/dotaction/posts/2026-12-01-lua-orca-idle.md",
+    "title": "오르카 구도를 참고한 루아 대기 도트",
+    "date": "2026-11-30T16:23:20.099Z"
+  },
+  {
+    "path": "projects/dotaction/posts/2026-12-01-windows-alert-replacement.md",
+    "title": "Windows 알림 즉시 교체",
+    "date": "2026-11-30T16:20:43.8256742Z"
+  },
+  {
+    "path": "projects/dotaction/posts/2026-12-01-orca-bram-overlay-updated.md",
+    "title": "교체된 오르카와 브람 대기 도트 겹침 비교",
+    "date": "2026-11-30T15:56:48.359Z"
+  },
+  {
+    "path": "projects/dotaction/posts/2026-11-30-result-20261130155534910-v1.0.0.md",
+    "title": "Git 자동 푸시 알림 설정 분리 및 제작 기준 명시",
+    "date": "2026-11-30T15:55:34.910Z"
+  },
+  {
+    "path": "projects/dotaction/posts/2026-12-01-orca-bram-overlay.md",
+    "title": "오르카·브람 대기 도트 겹침 비교",
+    "date": "2026-11-30T15:53:18.541Z"
+  },
+  {
+    "path": "projects/dotaction/posts/2026-11-30-result-20261130154937019-v1.0.0.md",
+    "title": "대시보드 알림음 단일 재생",
+    "date": "2026-11-30T15:49:37.019Z"
+  },
+  {
+    "path": "projects/dotaction/posts/2026-11-30-result-20261130154727093-v1.0.0.md",
+    "title": "이미지 모달을 닫을 때 마지막 이미지 선택",
+    "date": "2026-11-30T15:47:27.093Z"
+  },
+  {
     "path": "projects/codex-config/posts/2026-11-30-result-20261130154522648-v1.0.0.md",
     "title": "중앙 아카이브 보고서 폴더 전환 검증",
     "date": "2026-11-30T15:45:22.648Z"
@@ -95,56 +150,6 @@
     "date": "2026-11-30T13:10:22.442Z"
   },
   {
-    "path": "projects/dotaction/posts/2026-11-30-result-20261130130913721-v1.0.0.md",
-    "title": "프로젝트 임시 작업 파일 정리",
-    "date": "2026-11-30T13:09:13.721Z"
-  },
-  {
-    "path": "projects/dotaction/posts/2026-11-30-result-20261130130405956-v1.0.0.md",
-    "title": "대시보드 프로젝트 용량 증가 원인 조사",
-    "date": "2026-11-30T13:04:05.956Z"
-  },
-  {
-    "path": "projects/dotaction/posts/2026-11-30-result-20261130130056773-v1.0.0.md",
-    "title": "마을 비교 캡처에서 캐릭터 강제 축소 제거",
-    "date": "2026-11-30T13:00:56.773Z"
-  },
-  {
-    "path": "projects/dotaction/posts/2026-11-30-result-20261130125822257-v1.0.0.md",
-    "title": "128px 도트 대표 시안 10종의 마을 비교",
-    "date": "2026-11-30T12:58:22.257Z"
-  },
-  {
-    "path": "projects/dotaction/posts/2026-11-30-result-20261130123658239-v1.0.0.md",
-    "title": "제작대 미리보기 중복 문구 제거",
-    "date": "2026-11-30T12:36:58.239Z"
-  },
-  {
-    "path": "projects/dotaction/posts/2026-11-30-result-20261130123416492-v1.0.0.md",
-    "title": "도트 라이브러리 128px 사본과 제작대 크기 배지",
-    "date": "2026-11-30T12:34:16.492Z"
-  },
-  {
-    "path": "projects/dotaction/posts/2026-11-30-result-20261130122549810-v1.0.0.md",
-    "title": "파일 선택창 폴더 행 호버",
-    "date": "2026-11-30T12:25:49.810Z"
-  },
-  {
-    "path": "projects/dotaction/posts/2026-11-30-result-20261130122215996-v1.0.0.md",
-    "title": "복사 토스트의 알림음 재생 요청 복구",
-    "date": "2026-11-30T12:22:15.996Z"
-  },
-  {
-    "path": "projects/dotaction/posts/2026-11-30-result-20261130121812772-v1.0.0.md",
-    "title": "이미지 모달 배율을 페이지 메모리에서 유지",
-    "date": "2026-11-30T12:18:12.772Z"
-  },
-  {
-    "path": "projects/dotaction/posts/2026-11-30-result-20261130121812770-v1.0.0.md",
-    "title": "중첩 이미지 모달의 복사 토스트",
-    "date": "2026-11-30T12:18:12.770Z"
-  },
-  {
     "path": "projects/codex-config/posts/2026-11-30-result-20261130084259033-v1.0.0.md",
     "title": "SpriteGen Codex 스킬 설치 및 로컬 동작 검증",
     "date": "2026-11-30T08:42:59.033Z"
@@ -203,11 +208,6 @@
     "path": "projects/codex-config/posts/2026-11-29-result-20261129063635327-v1.0.0.md",
     "title": "GitHub Preview에 상·하위 문서 관계 표시",
     "date": "2026-11-29T06:36:35.327Z"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-11-29-result-20261129061845676-v1.0.0.md",
-    "title": "Unity와 중앙 아카이브 진입 지침 축소 및 Markdown 전수 검사",
-    "date": "2026-11-29T06:18:45.676Z"
   },
   {
     "path": "projects/sampleprojectforunity/posts/2026-11-29-result-20261129060157965-v1.0.0.md",
