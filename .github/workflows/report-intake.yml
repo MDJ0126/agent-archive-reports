@@ -1,0 +1,40 @@
+name: Register a Tracefolio report
+on:
+  issues:
+    types: [opened, edited, closed, reopened]
+permissions:
+  contents: write
+concurrency:
+  group: report-intake
+  cancel-in-progress: false
+jobs:
+  register:
+    if: contains(github.event.issue.body, '<!-- tracefolio:v2 -->') && contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.issue.author_association)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/checkout@v4
+        with:
+          repository: MDJ0126/agent-archive
+          path: .archive-site
+          persist-credentials: false
+          sparse-checkout: |
+            site
+            tools
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: node .archive-site/site/sync-issue.mjs
+        env:
+          REPORT_DATA_ROOT: reports
+      - name: Commit the report and updated listing
+        run: |
+          git config user.name 'Tracefolio'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- reports
+          if ! git diff --cached --quiet; then
+            git commit -m 'Publish Tracefolio report from GitHub Issues'
+            git push origin HEAD:main
+          fi

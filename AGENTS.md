@@ -11,7 +11,7 @@
 
 ## 등록과 확인
 
-보고서 작성 화면에서 등록하거나, 중앙 아카이브 저장소 루트에서 `node 리포트/create-report.mjs --input <보고서.json>`으로 원본을 생성합니다. Markdown 원본은 `리포트/projects/<project>/posts/`, 첨부와 구조화된 원본은 같은 프로젝트의 `assets/`에 둡니다. 등록 전에 프로젝트 분류와 첨부 링크를 확인합니다. 게시 여부를 언급할 때는 실제 확인 범위를 적습니다.
+보고서 작성 화면에서 등록하거나, 중앙 아카이브 저장소 루트에서 `node site/create-report.mjs --input <보고서.json>`으로 원본을 생성합니다. 파일 등록 시 `REPORT_DATA_ROOT`를 이 저장소의 `reports` 폴더로 설정합니다. Markdown 원본은 `reports/projects/<project>/posts/`, 첨부와 구조화된 원본은 같은 프로젝트의 `assets/`에 둡니다. 등록 전에 프로젝트 분류와 첨부 링크를 확인합니다. 게시 여부를 언급할 때는 실제 확인 범위를 적습니다.
 
 <!-- 문서 관계도
 상위 문서: 중앙 아카이브 AGENTS.md (https://github.com/MDJ0126/agent-archive/blob/main/AGENTS.md)
