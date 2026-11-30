@@ -1,0 +1,28 @@
+{
+  "report": {
+    "schemaVersion": 2,
+    "project": "dotaction",
+    "kind": "result",
+    "title": "이미지 모달을 닫을 때 마지막 이미지 선택",
+    "summary": "도트 미리보기에서 마지막으로 본 이미지가 파일 선택창에 선택됩니다.",
+    "reporter": "",
+    "assignee": "",
+    "environment": "",
+    "steps": "",
+    "expected": "",
+    "actual": "",
+    "cause": "",
+    "changes": "",
+    "verification": "실제 대시보드에서 다음 이미지 후 닫기 버튼, 썸네일 이동 후 Esc, 선택 이름·포커스와 첨부 결과를 확인했습니다.\n\n![마지막 이미지 선택](../assets/dot-viewer-selection-20261201/viewer-selection.gif)",
+    "remaining": "",
+    "outcome": "로컬 커밋 c3b57062에서 마지막 이미지 선택과 포커스 복귀를 구현했습니다.",
+    "proposedTime": "",
+    "actualTime": "",
+    "xerjEvidence": "",
+    "priority": "normal",
+    "severity": "normal",
+    "xerjUsage": "미사용",
+    "type": "작업 결과",
+    "state": "complete"
+  }
+}
