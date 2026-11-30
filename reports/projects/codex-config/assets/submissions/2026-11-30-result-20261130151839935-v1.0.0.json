@@ -1,0 +1,28 @@
+{
+  "report": {
+    "schemaVersion": 2,
+    "project": "codex-config",
+    "kind": "result",
+    "title": "보고서 전용 저장소 발행 연결 검증",
+    "summary": "중앙 아카이브 게시판이 별도 보고서 저장소를 읽는 기능을 배포하고 이 글로 확인합니다.",
+    "reporter": "",
+    "assignee": "",
+    "environment": "",
+    "steps": "",
+    "expected": "",
+    "actual": "",
+    "cause": "",
+    "changes": "",
+    "verification": "로컬 빌드에서 Markdown 및 HTML 2,953쌍과 로컬 링크 64,936개 검사를 통과했습니다. 새 보고서 목록과 본문은 공개 원격에서 읽을 수 있음을 확인했습니다.",
+    "remaining": "이 글의 기존 게시판 표시와 구 저장소 데이터 정리는 검증 중입니다.",
+    "outcome": "보고서 전용 저장소에만 기록되는 발행 검증용 결과입니다.",
+    "proposedTime": "",
+    "actualTime": "",
+    "xerjEvidence": "",
+    "priority": "normal",
+    "severity": "normal",
+    "xerjUsage": "미사용",
+    "type": "작업 결과",
+    "state": "complete"
+  }
+}
