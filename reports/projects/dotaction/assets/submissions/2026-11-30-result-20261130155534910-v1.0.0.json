@@ -1,0 +1,28 @@
+{
+  "report": {
+    "schemaVersion": 2,
+    "project": "dotaction",
+    "kind": "result",
+    "title": "Git 자동 푸시 알림 설정 분리 및 제작 기준 명시",
+    "summary": "Git 자동 푸시를 독립 알림으로 표시하고 폰·Windows·대시보드 스위치를 제공합니다.",
+    "reporter": "",
+    "assignee": "",
+    "environment": "",
+    "steps": "",
+    "expected": "",
+    "actual": "",
+    "cause": "",
+    "changes": "",
+    "verification": "격리된 로컬 Git 원격으로 타이머의 자동 푸시 성공, 채널 설정 저장 및 독립성, Windows 전달용 이벤트와 서버 알림 기록을 확인했습니다. Chrome에서 스위치 세 개와 대시보드 토스트 켜기·끄기를 확인했습니다.\n\n![Git 자동 푸시 알림 설정](../assets/git-auto-push-alert-20261201/settings.png)",
+    "remaining": "실제 폰과 Windows 기기로 알림을 받는 검증 및 기존 실행 서버의 반영 상태는 미확인입니다.",
+    "outcome": "로컬 커밋 bcf7cf91에 설정 행, 전달 분류, 개발 지침 및 기존 알림 제작 기준을 반영했습니다.",
+    "proposedTime": "",
+    "actualTime": "",
+    "xerjEvidence": "",
+    "priority": "normal",
+    "severity": "normal",
+    "xerjUsage": "미사용",
+    "type": "작업 결과",
+    "state": "complete"
+  }
+}
