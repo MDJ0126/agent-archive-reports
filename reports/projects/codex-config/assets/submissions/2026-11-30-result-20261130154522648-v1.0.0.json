@@ -1,0 +1,28 @@
+{
+  "report": {
+    "schemaVersion": 2,
+    "project": "codex-config",
+    "kind": "result",
+    "title": "중앙 아카이브 보고서 폴더 전환 검증",
+    "summary": "중앙 아카이브에서 사이트 코드를 site로 옮기고 기존 보고서 파일을 전용 저장소에서 공급하도록 변경했습니다.",
+    "reporter": "",
+    "assignee": "",
+    "environment": "",
+    "steps": "",
+    "expected": "",
+    "actual": "",
+    "cause": "",
+    "changes": "",
+    "verification": "로컬 빌드, 기존 보고서와 첨부 링크, 원본 해시, 모듈 테스트를 통과했습니다.\n\n[이전 검증 수치](../assets/archive-cutover-verification-20261201.json)",
+    "remaining": "공개 배포와 이번 글의 추가 빌드 없는 반영을 확인 중입니다.",
+    "outcome": "이 보고서는 새 CLI로 전용 저장소에 직접 발행한 검증 자료입니다.",
+    "proposedTime": "",
+    "actualTime": "",
+    "xerjEvidence": "",
+    "priority": "normal",
+    "severity": "normal",
+    "xerjUsage": "미사용",
+    "type": "작업 결과",
+    "state": "complete"
+  }
+}
