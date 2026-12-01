@@ -5,6 +5,11 @@
     "date": "2026-12-01T22:10:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-01-dot-library-drag.md",
+    "title": "도트 라이브러리 파일 드래그 이동",
+    "date": "2026-12-01T22:00:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-linkedin-character-banner.md",
     "title": "LinkedIn 캐릭터 배너 제작",
     "date": "2026-12-01T22:00:00+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-01-mercenary-rename-sheet-request.md",
     "title": "용병 7명 이름 및 앞뒤 원화 재제작 요청 확인",
     "date": "2026-12-01T20:52:18+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-01-color-sheet-background-investigation.md",
-    "title": "앞뒤 컬러 시안 불투명 배경 원인",
-    "date": "2026-12-01T20:40:43+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-01-archive-refresh-exact-time.md",
