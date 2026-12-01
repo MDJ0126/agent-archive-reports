@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-01-new-character-gender.md",
+    "title": "새 캐릭터 만들기 성별 선택 복원",
+    "date": "2026-12-01T20:26:34+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-dot-request-running-server.md",
     "title": "도트 제작 요청 서버 재시작과 확인",
     "date": "2026-12-01T20:23:50+09:00"
@@ -123,11 +128,6 @@
     "path": "projects/camp-guardian/posts/2026-12-01-image-viewer-explorer-label.md",
     "title": "이미지 모달 탐색기 버튼 이름 변경",
     "date": "2026-12-01T18:09:07+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-01-production-image-context-menu.md",
-    "title": "캐릭터 제작 관계도 이미지 우클릭 메뉴",
-    "date": "2026-12-01T18:05:06+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-01-journal-main-work-heading.md",
