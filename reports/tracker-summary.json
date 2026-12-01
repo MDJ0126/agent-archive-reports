@@ -10,6 +10,11 @@
     "date": "2026-12-01T21:06:34+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-01-flat-dot-library-archive.md",
+    "title": "기타 도트 라이브러리 하위 폴더 정리",
+    "date": "2026-12-01T21:05:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-dot-library-character-folders.md",
     "title": "캐릭터 대표 도트와 기타 도트 정리",
     "date": "2026-12-01T20:59:00+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-01-new-character-gender.md",
     "title": "새 캐릭터 만들기 성별 선택 복원",
     "date": "2026-12-01T20:26:34+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-01-dot-request-running-server.md",
-    "title": "도트 제작 요청 서버 재시작과 확인",
-    "date": "2026-12-01T20:23:50+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-01-archive-refresh-exact-time.md",
