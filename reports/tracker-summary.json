@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-01-archive-visible-refresh.md",
+    "title": "중앙 아카이브 화면 표시 중 자동 갱신",
+    "date": "2026-12-01T18:16:03+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-image-viewer-explorer-label.md",
     "title": "이미지 모달 탐색기 버튼 이름 변경",
     "date": "2026-12-01T18:09:07+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-12-01-report-publish-lock-two-minutes.md",
     "title": "보고서 발행 잠금 대기를 2분으로 단축",
     "date": "2026-12-01T03:53:48.6571026+00:00"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-12-01-report-publish-lock-timeout.md",
-    "title": "보고서 발행 잠금 대기 시간 제한",
-    "date": "2026-12-01T03:52:26.4899919+00:00"
   },
   {
     "path": "projects/sampleprojectforunity/posts/2026-11-29-result-20261129070835734-v1.0.0.md",
