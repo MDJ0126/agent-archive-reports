@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-01-git-push-notifications.md",
+    "title": "Git 푸시 알림 적용 범위 확대",
+    "date": "2026-12-01T13:42:43+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-git-push-notification-scope.md",
     "title": "Git 푸시 알림 적용 범위 확인",
     "date": "2026-12-01T13:37:32+09:00"
