@@ -50,6 +50,11 @@
     "date": "2026-12-01T16:09:09+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-01-project-file-picker-sort.md",
+    "title": "프로젝트 파일 선택 팝업 정렬 기억",
+    "date": "2026-12-01T16:06:30+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-01-report-dialog-and-copy.md",
     "title": "게시물 모달 애니메이션과 링크 복사",
     "date": "2026-12-01T16:05:39+09:00"
@@ -168,11 +173,6 @@
     "path": "projects/camp-guardian/posts/2026-12-01-lua-style-new-four-01a4e945.md",
     "title": "루아 스타일 신규 캐릭터 단일 호출",
     "date": "2026-12-01T03:03:18.499Z"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-01-lua-consistent-style-bb2b7fba.md",
-    "title": "루아 Consistent Style 토르벤·렌 시험",
-    "date": "2026-12-01T02:57:18.279Z"
   },
   {
     "path": "projects/codex-config/posts/2026-12-01-report-publication-audit.md",
