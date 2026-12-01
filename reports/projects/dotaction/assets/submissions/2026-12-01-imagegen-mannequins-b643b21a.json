@@ -1,0 +1,14 @@
+{
+  "report": {
+    "verification": "여성형 y=15~117, 남성형 y=13~120을 검증했습니다. ![원본과 마네킹 비교](../assets/2026-12-01-imagegen-mannequins-b643b21a.png)",
+    "project": "dotaction",
+    "kind": "result",
+    "summary": "두 도트 원본을 참조해 여성형과 남성형 마네킹을 ImageGen으로 만들었습니다.",
+    "title": "ImageGen으로 오르카·브람 도트 마네킹 제작",
+    "outcome": "별도 128×128 투명 PNG 두 장을 저장하고 각 원본의 머리 꼭대기와 발바닥 높이를 맞췄습니다.",
+    "remaining": "얼굴 면과 관절 위치에는 원본과 차이가 있습니다.",
+    "schemaVersion": 2,
+    "state": "complete",
+    "changes": "두 PNG를 커밋 b643b21a에 기록했습니다."
+  }
+}
