@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/dotaction/posts/2026-12-01-pixellab-help-icon-a7506d63.md",
+    "title": "Pixellab API 가이드 도움말 아이콘",
+    "date": "2026-12-01T12:56:34+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-01-report-publish-lock-two-minutes.md",
     "title": "보고서 발행 잠금 대기를 2분으로 단축",
     "date": "2026-12-01T03:53:48.6571026+00:00"
@@ -133,11 +138,6 @@
     "path": "projects/codex-config/posts/2026-11-30-result-20261130164333356-v1.0.0.md",
     "title": "보고서 게시판 요약·더보기와 경량 배포 적용",
     "date": "2026-11-30T16:43:33.356Z"
-  },
-  {
-    "path": "projects/dotaction/posts/2026-12-01-lua-feet-aligned-8bbaec16.md",
-    "title": "루아 대기 도트 발 위치 정렬",
-    "date": "2026-11-30T16:40:33.261Z"
   },
   {
     "path": "projects/codex-config/posts/2026-11-30-result-20261130154522648-v1.0.0.md",
