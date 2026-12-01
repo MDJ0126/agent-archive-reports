@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-01-report-publish-lock-timeout.md",
+    "title": "보고서 발행 잠금 대기 시간 제한",
+    "date": "2026-12-01T03:52:26.4899919+00:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-01-report-attachment-inventory.md",
     "title": "보고서 첨부 목록 복원",
     "date": "2026-12-01T03:50:25.9539086+00:00"
