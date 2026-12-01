@@ -10,6 +10,11 @@
     "date": "2026-12-01T22:10:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-01-git-pending-list-and-push-conflict.md",
+    "title": "대시보드 Git 목록 모달과 푸시 충돌 확인",
+    "date": "2026-12-01T22:09:40+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-character-artwork-library.md",
     "title": "캐릭터 제작하기 원화 라이브러리",
     "date": "2026-12-01T22:07:06+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-01-dot-picker-backspace.md",
     "title": "도트 파일 선택창 Backspace 뒤로 가기",
     "date": "2026-12-01T21:06:34+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-01-flat-dot-library-archive.md",
-    "title": "기타 도트 라이브러리 하위 폴더 정리",
-    "date": "2026-12-01T21:05:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-01-archive-refresh-exact-time.md",
