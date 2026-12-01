@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-01-rua-woman-b15e29b6.md",
+    "title": "루아 여성 캐릭터 PixelLab 시안",
+    "date": "2026-12-01T16:40:00+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-01-report-journal-tabs.md",
     "title": "보고서·일지 공통 게시판과 프로젝트 분류",
     "date": "2026-12-01T16:38:09+09:00"
@@ -173,11 +178,6 @@
     "path": "projects/camp-guardian/posts/2026-12-01-pixellab-api-guide-f57e02d5.md",
     "title": "PixelLab API 가이드 분리",
     "date": "2026-12-01T12:10:08+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-01-lua-style-new-four-01a4e945.md",
-    "title": "루아 스타일 신규 캐릭터 단일 호출",
-    "date": "2026-12-01T03:03:18.499Z"
   },
   {
     "path": "projects/codex-config/posts/2026-12-01-report-publication-audit.md",
