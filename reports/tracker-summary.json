@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-01-character-bilingual-concepts-and-artwork.md",
+    "title": "캐릭터 영문명 병기와 원화 라이브러리 폴더 정리",
+    "date": "2026-12-01T22:39:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-project-file-picker-states.md",
     "title": "원화 라이브러리 목록 복구와 파일 선택창 상태 표시",
     "date": "2026-12-01T22:31:00+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-01-leon-concept-sheet-c771e5e8.md",
     "title": "레온 앞뒤 컬러 시안 등록",
     "date": "2026-12-01T21:47:27+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-01-knight-armor-pixen.md",
-    "title": "기사 4종 방어구 교체",
-    "date": "2026-12-01T21:47:02+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-01-archive-refresh-exact-time.md",
