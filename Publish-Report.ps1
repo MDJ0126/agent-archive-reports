@@ -2,6 +2,7 @@
 [CmdletBinding()]
 param(
     [Parameter(Mandatory)]
+    [Alias('Journal')]
     [string] $Report,
     [string[]] $Attachment = @(),
     [ValidateRange(1, 10)]
@@ -97,15 +98,24 @@ try {
     }
 
     $reportPath = $Report.Replace('\', '/')
-    if ($reportPath -cnotmatch '^reports/projects/([a-z0-9-]+)/posts/[^/]+\.md$') {
-        throw 'Report must be a repository-relative Markdown path under reports/projects/<project>/posts/.'
+    $project = $null
+    if ($reportPath -cmatch '^journals/entries/[^/]+\.md$') {
+        $attachmentRoot = 'journals/assets/'
+        $indexes = @('journals/index.json')
+        $kind = 'journal'
+    } elseif ($reportPath -cmatch '^reports/projects/([a-z0-9-]+)/posts/[^/]+\.md$') {
+        $project = $Matches[1]
+        $attachmentRoot = "reports/projects/$project/assets/"
+        $indexes = @('reports/tracker-data.json', 'reports/tracker-summary.json', 'reports/tracker-activity.json')
+        $kind = 'report'
+    } else {
+        throw 'Markdown path must be under reports/projects/<project>/posts/ or journals/entries/.'
     }
-    $project = $Matches[1]
     $files = @($reportPath)
     foreach ($asset in $Attachment) {
         $assetPath = $asset.Replace('\', '/')
-        if (!$assetPath.StartsWith("reports/projects/$project/assets/", [StringComparison]::Ordinal)) {
-            throw "Attachment must be under the report project's assets directory: $asset"
+        if (!$assetPath.StartsWith($attachmentRoot, [StringComparison]::Ordinal)) {
+            throw "Attachment must be under ${attachmentRoot}: $asset"
         }
         $files += $assetPath
     }
@@ -140,7 +150,7 @@ try {
 
     $base = Get-RemoteMain
     for ($attempt = 1; $attempt -le $MaxAttempts; $attempt++) {
-        if (!(Invoke-Git $tempRepo @('ls-tree', $base, '--', "reports/projects/$project"))) {
+        if ($project -and !(Invoke-Git $tempRepo @('ls-tree', $base, '--', "reports/projects/$project"))) {
             throw "Project '$project' is not registered on origin/main. Use an existing project directory under reports/projects/."
         }
         Invoke-Git $tempRepo @('read-tree', $base)
@@ -158,7 +168,7 @@ try {
 
         & node (Join-Path $repo 'tools/update-report-indexes.mjs') $tempRepo $base $reportPath
         if ($LASTEXITCODE -ne 0) { throw 'Report index generation failed.' }
-        Invoke-Git $tempRepo @('add', '--', 'reports/tracker-data.json', 'reports/tracker-summary.json', 'reports/tracker-activity.json')
+        Invoke-Git $tempRepo (@('add', '--') + $indexes)
         $tree = Invoke-Git $tempRepo @('write-tree')
         $baseTree = Invoke-Git $tempRepo @('rev-parse', "${base}^{tree}")
         if ($tree -eq $baseTree) {
@@ -168,7 +178,7 @@ try {
         }
         $commit = Invoke-Git $tempRepo @(
             '-c', "user.name=$authorName", '-c', "user.email=$authorEmail",
-            'commit-tree', $tree, '-p', $base, '-m', "Publish report: $([IO.Path]::GetFileName($reportPath))"
+            'commit-tree', $tree, '-p', $base, '-m', "Publish ${kind}: $([IO.Path]::GetFileName($reportPath))"
         )
         & git -C $tempRepo push origin "${commit}:refs/heads/main"
         if ($LASTEXITCODE -eq 0) {
