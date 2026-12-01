@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-01-journal-opening-summary.md",
+    "title": "일지 첫머리에 대표 결과 요약 적용",
+    "date": "2026-12-01T17:47:34+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-pc-phone-alert-routing.md",
     "title": "PC와 휴대폰 알림 자동 전환 가능 여부",
     "date": "2026-12-01T17:42:35+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-12-01-inline-report-evidence.md",
     "title": "보고서 본문에 관련 첨부 배치",
     "date": "2026-12-01T03:48:27.5535840+00:00"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-12-01-simplify-report-publishing-guide.md",
-    "title": "보고서 자동 발행 지침 간소화",
-    "date": "2026-12-01T03:43:40.0225002+00:00"
   },
   {
     "path": "projects/sampleprojectforunity/posts/2026-11-29-result-20261129070835734-v1.0.0.md",

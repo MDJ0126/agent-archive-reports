@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-01-journal-opening-summary.md",
+    "title": "일지 첫머리에 대표 결과 요약 적용",
+    "date": "2026-12-01T17:47:34+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-pc-phone-alert-routing.md",
     "title": "PC와 휴대폰 알림 자동 전환 가능 여부",
     "date": "2026-12-01T17:42:35+09:00"
