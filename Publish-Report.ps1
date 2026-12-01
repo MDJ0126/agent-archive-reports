@@ -12,6 +12,7 @@ $ErrorActionPreference = 'Stop'
 $PSNativeCommandUseErrorActionPreference = $false
 $repo = $PSScriptRoot
 $mutex = [Threading.Mutex]::new($false, 'Global\AgentArchiveReports.Publish.Main')
+$lockWaitMinutes = 2
 $locked = $false
 $tempRepo = $null
 
@@ -31,12 +32,12 @@ function Get-RemoteMain {
 
 try {
     try {
-        $locked = $mutex.WaitOne([TimeSpan]::FromMinutes(5))
+        $locked = $mutex.WaitOne([TimeSpan]::FromMinutes($lockWaitMinutes))
     } catch [Threading.AbandonedMutexException] {
         $locked = $true
     }
     if (!$locked) {
-        throw 'Timed out after 5 minutes waiting for the report publishing lock. Rerun the command after the other publication finishes.'
+        throw "Timed out after $lockWaitMinutes minutes waiting for the report publishing lock. Rerun the command after the other publication finishes."
     }
 
     $reportPath = $Report.Replace('\', '/')
