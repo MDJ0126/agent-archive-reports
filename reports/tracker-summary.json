@@ -10,6 +10,11 @@
     "date": "2026-12-01T20:38:21+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-01-mercenary-6-production-91287c22.md",
+    "title": "새 캐릭터 설정과 앞뒤 시안 등록",
+    "date": "2026-12-01T20:37:46+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-mercenary-5-production-79142d8a.md",
     "title": "새 캐릭터 용병 궁수 설정과 앞·뒤 컬러 시안 등록",
     "date": "2026-12-01T20:37:10+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-01-dashboard-skip-empty-auto-push.md",
     "title": "대기 작업이 없는 대시보드 자동 푸시 건너뛰기",
     "date": "2026-12-01T19:55:29+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-01-legacy-archive-heroes.md",
-    "title": "실반·마렌·엘리스의 아카이브 표시 원인",
-    "date": "2026-12-01T19:50:51+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-01-archive-refresh-exact-time.md",
