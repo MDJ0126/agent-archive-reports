@@ -30,6 +30,62 @@ function Get-RemoteMain {
     Invoke-Git $tempRepo @('rev-parse', 'FETCH_HEAD')
 }
 
+function Sync-LocalMain {
+    param([string] $PublishedCommit, [string[]] $Files)
+
+    $branch = Invoke-Git $repo @('branch', '--show-current')
+    if ($branch -ne 'main') {
+        throw 'Local synchronization requires main to be checked out.'
+    }
+
+    Invoke-Git $repo @('fetch', '--quiet', '--no-tags', 'origin', 'refs/heads/main:refs/remotes/origin/main')
+    $target = Invoke-Git $repo @('rev-parse', 'refs/remotes/origin/main')
+    foreach ($ancestor in @('HEAD', $PublishedCommit)) {
+        Invoke-Git $repo @('merge-base', '--is-ancestor', $ancestor, $target)
+    }
+    if ((Invoke-Git $repo @('status', '--porcelain', '--untracked-files=no'))) {
+        throw 'Local synchronization requires a clean index and tracked working tree.'
+    }
+
+    # Git can refuse a fast-forward that would replace untracked inputs. Set aside
+    # only byte-equivalent inputs (after Git filters), and recover them on failure.
+    $setAside = [Collections.Generic.List[object]]::new()
+    try {
+        foreach ($file in $Files) {
+            $original = Join-Path $repo $file
+            if (!(Test-Path -LiteralPath $original -PathType Leaf)) { continue }
+            if ((Invoke-Git $repo @('--literal-pathspecs', 'ls-files', '--', $file))) { continue }
+            $publishedBlob = Invoke-Git $repo @('rev-parse', "${target}:$file")
+            $localBlob = Invoke-Git $repo @('hash-object', "--path=$file", '--', $original)
+            if ($publishedBlob -ne $localBlob) {
+                throw "Local input differs from origin/main: $file"
+            }
+            $temporary = "$original.publish-backup-$([guid]::NewGuid())"
+            [IO.File]::Move($original, $temporary)
+            $setAside.Add(@{ Original = $original; Temporary = $temporary })
+        }
+        Invoke-Git $repo @('merge', '--ff-only', $target)
+    } finally {
+        foreach ($entry in $setAside) {
+            if (!(Test-Path -LiteralPath $entry.Original)) {
+                [IO.File]::Move($entry.Temporary, $entry.Original)
+            } else {
+                $originalHash = (Get-FileHash -LiteralPath $entry.Original).Hash
+                $backupHash = (Get-FileHash -LiteralPath $entry.Temporary).Hash
+                if ($originalHash -ne $backupHash) {
+                    $backupBlob = Invoke-Git $repo @('hash-object', "--path=$([IO.Path]::GetRelativePath($repo, $entry.Original).Replace('\', '/'))", '--', $entry.Temporary)
+                    $checkedOutBlob = Invoke-Git $repo @('hash-object', "--path=$([IO.Path]::GetRelativePath($repo, $entry.Original).Replace('\', '/'))", '--', $entry.Original)
+                    if ($backupBlob -ne $checkedOutBlob) {
+                        Write-Warning "Preserved local copy: $($entry.Temporary)"
+                        continue
+                    }
+                }
+                Remove-Item -LiteralPath $entry.Temporary
+            }
+        }
+    }
+    Write-Output "Synchronized local main to origin/main: $target"
+}
 try {
     try {
         $locked = $mutex.WaitOne([TimeSpan]::FromMinutes($lockWaitMinutes))
@@ -104,6 +160,7 @@ try {
         $baseTree = Invoke-Git $tempRepo @('rev-parse', "${base}^{tree}")
         if ($tree -eq $baseTree) {
             Write-Output "Already published on origin/main: $base"
+            Sync-LocalMain -PublishedCommit $base -Files $files
             return
         }
         $commit = Invoke-Git $tempRepo @(
@@ -113,6 +170,7 @@ try {
         & git -C $tempRepo push origin "${commit}:refs/heads/main"
         if ($LASTEXITCODE -eq 0) {
             Write-Output "Published to origin/main: $commit"
+            Sync-LocalMain -PublishedCommit $commit -Files $files
             return
         }
         $latest = Get-RemoteMain
