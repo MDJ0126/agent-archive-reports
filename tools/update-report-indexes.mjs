@@ -22,6 +22,14 @@ const existing = JSON.parse(raw);
 const source = journal ? path.posix.basename(reportPath) : reportPath.slice('reports/'.length);
 const recordPath = row => typeof row === 'string' ? row : row.path;
 const record = {path: source, title, date};
+if (journal) {
+  const project = /^project:[ \t]*([a-z0-9-]+)[ \t]*\r?$/mu.exec(header)?.[1];
+  const registered = project && execFileSync('git', ['ls-tree', base, '--', `reports/projects/${project}`], {
+    cwd: directory, encoding: 'utf8',
+  }).trim();
+  if (!registered) throw new Error('Journal front matter must specify an existing report project.');
+  record.project = project;
+}
 const prior = existing.find(row => recordPath(row) === source);
 const rows = prior
   ? existing.map(row => recordPath(row) === source ? record : row)
