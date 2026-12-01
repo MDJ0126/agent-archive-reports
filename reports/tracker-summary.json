@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-02-bram-executioner-dot-comparison.md",
+    "title": "브람과 처형자 후보 4번 도트 비교",
+    "date": "2026-12-02T00:41:59+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-02-dialog-heading-focus.md",
     "title": "게시물 모달 제목의 자동 포커스 테두리 제거",
     "date": "2026-12-02T00:40:40+09:00"
@@ -113,11 +118,6 @@
     "path": "projects/camp-guardian/posts/2026-12-01-project-size-growth-investigation.md",
     "title": "프로젝트 용량 증가 원인 조사",
     "date": "2026-12-01T21:49:12+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-01-mira-character-production-72fdb3ab.md",
-    "title": "미라 캐릭터 설정과 앞·뒤 컬러 시안 등록",
-    "date": "2026-12-01T21:48:14.6156291+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-01-archive-refresh-exact-time.md",
