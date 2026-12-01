@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-01-reconcile-report-repository.md",
+    "title": "보고서 저장소 미발행 작업 정리",
+    "date": "2026-12-01T03:57:22.4204525+00:00"
+  },
+  {
     "path": "projects/dotaction/posts/2026-12-01-pixellab-help-icon-a7506d63.md",
     "title": "Pixellab API 가이드 도움말 아이콘",
     "date": "2026-12-01T12:56:34+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-11-29-result-20261129170050918-v1.0.0.md",
     "title": "작업별 커밋·푸시 지침 간결화",
     "date": "2026-11-29T17:00:50.918Z"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-11-29-result-20261129165353065-v1.0.0.md",
-    "title": "작업 단위 커밋과 푸시를 전역 지침에 명시",
-    "date": "2026-11-29T16:53:53.065Z"
   },
   {
     "path": "projects/sampleprojectforunity/posts/2026-11-29-result-20261129070835734-v1.0.0.md",
