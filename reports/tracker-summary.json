@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-01-archive-refresh-exact-time.md",
+    "title": "중앙 아카이브 갱신 날짜와 시각 표시",
+    "date": "2026-12-01T19:34:23+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-orca-style-four-cb072534.md",
     "title": "오르카 스타일 무기 캐릭터 네 종",
     "date": "2026-12-01T19:31:59+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-12-01-report-published-time.md",
     "title": "게시물 제목 아래 게시 시각 표시",
     "date": "2026-12-01T16:13:23+09:00"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-12-01-report-dialog-polish.md",
-    "title": "게시물 모달의 날짜, 버튼과 중앙 로딩 개선",
-    "date": "2026-12-01T16:09:09+09:00"
   },
   {
     "path": "projects/sampleprojectforunity/posts/2026-11-29-result-20261129070835734-v1.0.0.md",
