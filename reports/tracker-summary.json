@@ -5,6 +5,11 @@
     "date": "2026-12-01T13:42:43+09:00"
   },
   {
+    "path": "projects/codex-config/posts/2026-12-01-reports-project-cleanup.md",
+    "title": "보고서 저장소의 프로젝트와 내비게이션 정리",
+    "date": "2026-12-01T13:41:25+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-git-push-notification-scope.md",
     "title": "Git 푸시 알림 적용 범위 확인",
     "date": "2026-12-01T13:37:32+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-11-30-result-20261130084259033-v1.0.0.md",
     "title": "SpriteGen Codex 스킬 설치 및 로컬 동작 검증",
     "date": "2026-11-30T08:42:59.033Z"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-11-29-result-20261129170050918-v1.0.0.md",
-    "title": "작업별 커밋·푸시 지침 간결화",
-    "date": "2026-11-29T17:00:50.918Z"
   },
   {
     "path": "projects/sampleprojectforunity/posts/2026-11-29-result-20261129070835734-v1.0.0.md",
