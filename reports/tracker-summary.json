@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-01-inline-report-evidence.md",
+    "title": "보고서 본문에 관련 첨부 배치",
+    "date": "2026-12-01T03:48:27.5535840+00:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-01-simplify-report-publishing-guide.md",
     "title": "보고서 자동 발행 지침 간소화",
     "date": "2026-12-01T03:43:40.0225002+00:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-11-29-result-20261129101352787-v1.0.0.md",
     "title": "Tracefolio 보고서 작성 가이드 간소화",
     "date": "2026-11-29T10:13:52.787Z"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-11-29-result-20261129101213664-v1.0.0.md",
-    "title": "실제 작업의 중앙 보고 의무 명확화",
-    "date": "2026-11-29T10:12:13.664Z"
   },
   {
     "path": "projects/sampleprojectforunity/posts/2026-11-29-result-20261129070835734-v1.0.0.md",
