@@ -35,6 +35,11 @@
     "date": "2026-12-01T08:00:00+09:00"
   },
   {
+    "path": "projects/dotaction/posts/2026-12-01-female-mannequin-v2-0dddd09f.md",
+    "title": "여성형 도트 마네킹 ImageGen 보정",
+    "date": "2026-11-30T17:49:02.207Z"
+  },
+  {
     "path": "projects/dotaction/posts/2026-12-01-lua-dashboard-feet-e7a07f71.md",
     "title": "루아 발 위치 보정을 제작대 첨부에 적용",
     "date": "2026-11-30T16:44:50.198Z"
@@ -178,11 +183,6 @@
     "path": "projects/dotaction/posts/2026-11-30-result-20261130132408441-v1.0.0.md",
     "title": "PixelLab 오르카 5시 방향 도트 제작",
     "date": "2026-11-30T13:24:08.441Z"
-  },
-  {
-    "path": "projects/dotaction/posts/2026-11-30-result-20261130131022442-v1.0.0.md",
-    "title": "오르카 스프라이트 도트 라이브러리 정리",
-    "date": "2026-11-30T13:10:22.442Z"
   },
   {
     "path": "projects/codex-config/posts/2026-11-30-result-20261130084259033-v1.0.0.md",

@@ -1,0 +1,13 @@
+{
+  "report": {
+    "project": "dotaction",
+    "state": "complete",
+    "schemaVersion": 2,
+    "verification": "머리와 발 세로 범위 y=15~117을 검증하고 오르카 원본과 겹쳐 확인했습니다. ![원본과 보정본](../assets/2026-12-01-female-mannequin-v2-0dddd09f.png)",
+    "kind": "result",
+    "changes": "여성형 후보 한 장을 커밋 0dddd09f에 기록했습니다.",
+    "outcome": "여성형 보정 후보를 128×128 투명 PNG로 저장했습니다. 어깨와 골반의 변화는 확인되며 얼굴 면 변화는 작습니다.",
+    "summary": "얼굴 면은 줄이고 어깨와 골반을 넓히도록 이미지 편집을 요청했습니다.",
+    "title": "여성형 도트 마네킹 ImageGen 보정"
+  }
+}
