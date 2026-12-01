@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-01-standing-publication-approval.md",
+    "title": "작업 푸시와 보고서 발행 상시 승인 명시",
+    "date": "2026-12-01T16:57:11+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-chat-transcript-wheel.md",
     "title": "캐릭터 제작 모달 대화 영역 마우스 휠 수정",
     "date": "2026-12-01T16:55:00+09:00"
@@ -153,11 +158,6 @@
     "path": "projects/codex-config/posts/2026-12-01-reconcile-report-repository.md",
     "title": "보고서 저장소 미발행 작업 정리",
     "date": "2026-12-01T03:57:22.4204525+00:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-01-pixellab-help-icon-a7506d63.md",
-    "title": "Pixellab API 가이드 도움말 아이콘",
-    "date": "2026-12-01T12:56:34+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-01-report-publish-lock-two-minutes.md",
