@@ -10,6 +10,11 @@
     "date": "2026-12-01T22:10:00+09:00"
   },
   {
+    "path": "projects/codex-config/posts/2026-12-01-future-report-timestamps.md",
+    "title": "보고서 목록에 미래 시각이 표시된 원인 확인",
+    "date": "2026-12-01T22:04:01+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-dot-library-drag.md",
     "title": "도트 라이브러리 파일 드래그 이동",
     "date": "2026-12-01T22:00:00+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-12-01-report-dialog-scrollbar.md",
     "title": "게시물 모달 스크롤바 위치와 테마 색상 수정",
     "date": "2026-12-01T16:15:04+09:00"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-12-01-report-published-time.md",
-    "title": "게시물 제목 아래 게시 시각 표시",
-    "date": "2026-12-01T16:13:23+09:00"
   },
   {
     "path": "projects/sampleprojectforunity/posts/2026-11-29-result-20261129070835734-v1.0.0.md",
