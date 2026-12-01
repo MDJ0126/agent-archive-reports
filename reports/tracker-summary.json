@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-02-sprite-comparison-inline-viewer.md",
+    "title": "도트 비교 모달에서 직접 확대와 이동",
+    "date": "2026-12-02T02:37:49+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-02-sprite-comparison-zoom.md",
     "title": "도트 비교 확대와 투명 배경",
     "date": "2026-12-02T02:30:38+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-02-lua-style-male-knights.md",
     "title": "루아 도트 스타일 남성 투구 기사 4후보",
     "date": "2026-12-02T01:30:10+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-02-rowen-pixen-open-helmet.md",
-    "title": "Pixen 로웬 개방형 투구 편집",
-    "date": "2026-12-02T01:23:52+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-dialog-heading-focus.md",
