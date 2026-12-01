@@ -63,9 +63,13 @@ try {
         $remote = [IO.Path]::GetFullPath($remote, $repo)
     }
     $localHead = Invoke-Git $repo @('rev-parse', 'HEAD')
+    $localObjects = Invoke-Git $repo @('rev-parse', '--path-format=absolute', '--git-path', 'objects')
     $tempRepo = Join-Path ([IO.Path]::GetTempPath()) ("agent-archive-publish-" + [guid]::NewGuid())
-    Invoke-Git $repo @('clone', '--quiet', '--shared', '--no-checkout', '--', $repo, $tempRepo)
-    Invoke-Git $tempRepo @('remote', 'set-url', 'origin', $remote)
+    Invoke-Git $repo @('init', '--quiet', '--initial-branch=main', $tempRepo)
+    # Borrow existing objects without copying the report archive's media history.
+    [IO.File]::WriteAllText((Join-Path $tempRepo '.git/objects/info/alternates'), "$localObjects`n")
+    Invoke-Git $tempRepo @('update-ref', 'refs/heads/main', $localHead)
+    Invoke-Git $tempRepo @('remote', 'add', 'origin', $remote)
     $authorName = Invoke-Git $repo @('config', 'user.name')
     $authorEmail = Invoke-Git $repo @('config', 'user.email')
     foreach ($file in $files) {
