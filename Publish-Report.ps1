@@ -1,0 +1,129 @@
+#requires -Version 7.0
+[CmdletBinding()]
+param(
+    [Parameter(Mandatory)]
+    [string] $Report,
+    [string[]] $Attachment = @(),
+    [ValidateRange(1, 10)]
+    [int] $MaxAttempts = 4
+)
+
+$ErrorActionPreference = 'Stop'
+$PSNativeCommandUseErrorActionPreference = $false
+$repo = $PSScriptRoot
+$mutex = [Threading.Mutex]::new($false, 'Global\AgentArchiveReports.Publish.Main')
+$locked = $false
+$tempRepo = $null
+
+function Invoke-Git {
+    param([string] $Directory, [string[]] $Arguments)
+    $result = & git -C $Directory @Arguments
+    if ($LASTEXITCODE -ne 0) {
+        throw "Git failed: $($Arguments[0]) (exit $LASTEXITCODE)"
+    }
+    $result
+}
+
+function Get-RemoteMain {
+    Invoke-Git $tempRepo @('fetch', '--quiet', '--no-tags', 'origin', 'refs/heads/main')
+    Invoke-Git $tempRepo @('rev-parse', 'FETCH_HEAD')
+}
+
+try {
+    try {
+        $locked = $mutex.WaitOne()
+    } catch [Threading.AbandonedMutexException] {
+        $locked = $true
+    }
+
+    $reportPath = $Report.Replace('\', '/')
+    if ($reportPath -cnotmatch '^reports/projects/([a-z0-9-]+)/posts/[^/]+\.md$') {
+        throw 'Report must be a repository-relative Markdown path under reports/projects/<project>/posts/.'
+    }
+    $project = $Matches[1]
+    $files = @($reportPath)
+    foreach ($asset in $Attachment) {
+        $assetPath = $asset.Replace('\', '/')
+        if (!$assetPath.StartsWith("reports/projects/$project/assets/", [StringComparison]::Ordinal)) {
+            throw "Attachment must be under the report project's assets directory: $asset"
+        }
+        $files += $assetPath
+    }
+    $files = @($files | Select-Object -Unique)
+    foreach ($file in $files) {
+        if ($file -match '[:*?"<>|\x00-\x1f]' -or
+            ($file.Split('/') | Where-Object { !$_ -or $_.EndsWith('.') -or $_.EndsWith(' ') }) -or
+            !(Test-Path -LiteralPath (Join-Path $repo $file) -PathType Leaf)) {
+            throw "Invalid or missing input file: $file"
+        }
+    }
+
+    $remote = Invoke-Git $repo @('remote', 'get-url', 'origin')
+    if (!$remote.Contains(':') -and ![IO.Path]::IsPathRooted($remote)) {
+        $remote = [IO.Path]::GetFullPath($remote, $repo)
+    }
+    $localHead = Invoke-Git $repo @('rev-parse', 'HEAD')
+    $tempRepo = Join-Path ([IO.Path]::GetTempPath()) ("agent-archive-publish-" + [guid]::NewGuid())
+    Invoke-Git $repo @('clone', '--quiet', '--shared', '--no-checkout', '--', $repo, $tempRepo)
+    Invoke-Git $tempRepo @('remote', 'set-url', 'origin', $remote)
+    $authorName = Invoke-Git $repo @('config', 'user.name')
+    $authorEmail = Invoke-Git $repo @('config', 'user.email')
+    foreach ($file in $files) {
+        $destination = Join-Path $tempRepo $file
+        $null = New-Item -ItemType Directory -Force -Path (Split-Path -Parent $destination)
+        Copy-Item -LiteralPath (Join-Path $repo $file) -Destination $destination
+    }
+
+    $base = Get-RemoteMain
+    for ($attempt = 1; $attempt -le $MaxAttempts; $attempt++) {
+        Invoke-Git $tempRepo @('read-tree', $base)
+        Invoke-Git $tempRepo (@('--literal-pathspecs', 'add', '--') + $files)
+        foreach ($file in $files) {
+            $previousFile = Invoke-Git $tempRepo @('--literal-pathspecs', 'ls-tree', $localHead, '--', $file)
+            $remoteFile = Invoke-Git $tempRepo @('--literal-pathspecs', 'ls-tree', $base, '--', $file)
+            if ($remoteFile -ne $previousFile) {
+                $fileDiff = Invoke-Git $tempRepo @('--literal-pathspecs', 'diff', '--cached', '--name-only', $base, '--', $file)
+                if ($fileDiff) {
+                    throw "Remote report or attachment changed independently: $file"
+                }
+            }
+        }
+
+        & node (Join-Path $repo 'tools/update-report-indexes.mjs') $tempRepo $base $reportPath
+        if ($LASTEXITCODE -ne 0) { throw 'Report index generation failed.' }
+        Invoke-Git $tempRepo @('add', '--', 'reports/tracker-data.json', 'reports/tracker-summary.json', 'reports/tracker-activity.json')
+        $tree = Invoke-Git $tempRepo @('write-tree')
+        $baseTree = Invoke-Git $tempRepo @('rev-parse', "${base}^{tree}")
+        if ($tree -eq $baseTree) {
+            Write-Output "Already published on origin/main: $base"
+            return
+        }
+        $commit = Invoke-Git $tempRepo @(
+            '-c', "user.name=$authorName", '-c', "user.email=$authorEmail",
+            'commit-tree', $tree, '-p', $base, '-m', "Publish report: $([IO.Path]::GetFileName($reportPath))"
+        )
+        & git -C $tempRepo push origin "${commit}:refs/heads/main"
+        if ($LASTEXITCODE -eq 0) {
+            Write-Output "Published to origin/main: $commit"
+            return
+        }
+        $latest = Get-RemoteMain
+        if ($latest -eq $base -or $attempt -eq $MaxAttempts) {
+            throw "Push failed on attempt $attempt. Report and attachments are still in the source directory."
+        }
+        $base = $latest
+        Write-Output "Remote main advanced. Rebuilding indexes for attempt $($attempt + 1)."
+    }
+} finally {
+    try {
+        if ($tempRepo -and (Test-Path -LiteralPath $tempRepo)) {
+            $resolved = (Resolve-Path -LiteralPath $tempRepo).ProviderPath
+            if ($resolved -eq $tempRepo -and [IO.Path]::GetFileName($resolved) -match '^agent-archive-publish-[a-f0-9-]{36}$') {
+                Remove-Item -LiteralPath $resolved -Recurse -Force
+            }
+        }
+    } finally {
+        if ($locked) { $mutex.ReleaseMutex() }
+        $mutex.Dispose()
+    }
+}
