@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-01-project-file-picker-states.md",
+    "title": "원화 라이브러리 목록 복구와 파일 선택창 상태 표시",
+    "date": "2026-12-01T22:31:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-git-clean-tree-pending-commits.md",
     "title": "Git 푸시 대기 57개와 미커밋 파일 0개 확인",
     "date": "2026-12-01T22:28:27+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-01-knight-armor-pixen.md",
     "title": "기사 4종 방어구 교체",
     "date": "2026-12-01T21:47:02+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-01-new-mercenary-concept-names.md",
-    "title": "신규 용병 콘셉트에 캐릭터 이름 반영",
-    "date": "2026-12-01T21:47:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-01-archive-refresh-exact-time.md",
