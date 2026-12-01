@@ -1,0 +1,13 @@
+{
+  "report": {
+    "changes": "여성형 채택본을 커밋 96b9cbe8 에 저장했습니다.",
+    "project": "dotaction",
+    "state": "complete",
+    "summary": "마지막 여성형 ImageGen 출력과 이미 확인된 남성형을 도트 라이브러리 마네킹 폴더에 보관했습니다.",
+    "title": "채택 마네킹 보관과 오르카·브람 비교",
+    "schemaVersion": 2,
+    "verification": "여성형 채택 PNG가 사용자가 확인한 128×128 ImageGen 전체 출력과 해시가 같으며, 저장된 두 PNG로 비교했습니다. ![겹침 비교](../assets/2026-12-01-selected-mannequins-96b9cbe8.png)",
+    "outcome": "두 128×128 투명 PNG를 각각 오르카·브람 원본과 50%로 겹쳐 비교했습니다.",
+    "kind": "result"
+  }
+}
