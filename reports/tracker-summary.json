@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-02-sprite-comparison-multiple-rows.md",
+    "title": "도트 비교 여러 줄 배치",
+    "date": "2026-12-02T03:15:19+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-02-sprite-comparison-persist-replace.md",
     "title": "도트 비교 슬롯 저장과 교체 대상 포커스",
     "date": "2026-12-02T03:11:40+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-02-all-knights-rien-mira-lineup.md",
     "title": "기사 후보 12장과 리엔·미라 비교",
     "date": "2026-12-02T01:59:39+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-02-mira-style-male-knights.md",
-    "title": "미라 도트 스타일 남성 투구 기사 네 후보",
-    "date": "2026-12-02T01:58:25+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-dialog-heading-focus.md",
