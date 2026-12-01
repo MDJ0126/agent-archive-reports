@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-01-dashboard-shared-file-picker-component.md",
+    "title": "프로젝트 파일 선택창 공통 버튼과 컴포넌트 설계 지침",
+    "date": "2026-12-01T22:10:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-git-pending-list-and-push-conflict.md",
     "title": "대시보드 Git 목록 모달과 푸시 충돌 확인",
     "date": "2026-12-01T22:09:40+09:00"
