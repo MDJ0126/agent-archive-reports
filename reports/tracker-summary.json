@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-01-linkedin-character-banner.md",
+    "title": "LinkedIn 캐릭터 배너 제작",
+    "date": "2026-12-01T22:00:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-project-size-growth-investigation.md",
     "title": "프로젝트 용량 증가 원인 조사",
     "date": "2026-12-01T21:49:12+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-01-new-character-auto-name.md",
     "title": "새 캐릭터 이름 자동 추천 복원",
     "date": "2026-12-01T20:38:21+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-01-mercenary-6-production-91287c22.md",
-    "title": "새 캐릭터 설정과 앞뒤 시안 등록",
-    "date": "2026-12-01T20:37:46+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-01-archive-refresh-exact-time.md",
