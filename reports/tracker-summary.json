@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-01-orca-waist-86710c38.md",
+    "title": "오르카 허리선 조정 Pixen 시안",
+    "date": "2026-12-01T19:56:10+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-dashboard-skip-empty-auto-push.md",
     "title": "대기 작업이 없는 대시보드 자동 푸시 건너뛰기",
     "date": "2026-12-01T19:55:29+09:00"
@@ -158,11 +163,6 @@
     "path": "projects/codex-config/posts/2026-12-01-adopt-markdown-guidance.md",
     "title": "캠프 가디언 Markdown 문서 관리 지침 도입",
     "date": "2026-12-01T16:53:24+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-01-modal-scrollbar-edge.md",
-    "title": "대시보드 모달 오른쪽 스크롤바",
-    "date": "2026-12-01T16:49:28+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-01-report-and-journal-templates.md",
