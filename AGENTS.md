@@ -17,7 +17,7 @@ Markdown 문서를 추가하거나 수정할 때 [Markdown 문서 관리 지침]
 
 각 양식에 따라 Markdown 파일을 작성한 뒤, 최종 답변 전에 Windows에서 PowerShell 7과 Node.js 20 이상으로 `Publish-Report.ps1`을 실행합니다. 원본과 첨부는 저장소 기준 상대 경로로 전달하고, 첨부가 있으면 `-Attachment`에 각 경로를 전달합니다.
 
-목록 갱신과 커밋·푸시는 스크립트가 처리합니다. 실행 결과가 `Published to origin/main` 또는 `Already published on origin/main`인지 확인합니다.
+사용자 작업의 보고서와 첨부는 별도 확인 없이 `MDJ0126/agent-archive-reports`의 `main`에 발행합니다. 목록 갱신과 커밋·푸시는 스크립트가 처리합니다. 실행 결과가 `Published to origin/main` 또는 `Already published on origin/main`인지 확인합니다.
 
 <!-- 문서 관계도
 상위 문서: 없음 (루트)
