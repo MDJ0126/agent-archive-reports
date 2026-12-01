@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-01-project-library-shared-move.md",
+    "title": "도트와 원화 라이브러리 이동 기능 공용화",
+    "date": "2026-12-01T22:18:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-git-list-text-buttons.md",
     "title": "대시보드 Git 목록 버튼의 기존 디자인 복원",
     "date": "2026-12-01T22:14:00+09:00"
