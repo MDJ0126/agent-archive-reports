@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-01-report-dialog-polish.md",
+    "title": "게시물 모달의 날짜, 버튼과 중앙 로딩 개선",
+    "date": "2026-12-01T16:09:09+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-01-report-dialog-and-copy.md",
     "title": "게시물 모달 애니메이션과 링크 복사",
     "date": "2026-12-01T16:05:39+09:00"

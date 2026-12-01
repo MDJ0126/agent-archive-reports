@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-01-report-dialog-polish.md",
+    "title": "게시물 모달의 날짜, 버튼과 중앙 로딩 개선",
+    "date": "2026-12-01T16:09:09+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-01-report-dialog-and-copy.md",
     "title": "게시물 모달 애니메이션과 링크 복사",
     "date": "2026-12-01T16:05:39+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-11-30-result-20261130134805084-v1.0.0.md",
     "title": "중앙 아카이브 Markdown 관리와 보고서 작성 지침 추가",
     "date": "2026-11-30T13:48:05.084Z"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-11-30-result-20261130134312233-v1.0.0.md",
-    "title": "중앙 아카이브를 프로젝트 보고서 중심으로 정리",
-    "date": "2026-11-30T13:43:12.233Z"
   },
   {
     "path": "projects/sampleprojectforunity/posts/2026-11-29-result-20261129070835734-v1.0.0.md",
