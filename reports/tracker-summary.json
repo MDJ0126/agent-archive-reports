@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-02-dialog-heading-focus.md",
+    "title": "게시물 모달 제목의 자동 포커스 테두리 제거",
+    "date": "2026-12-02T00:40:40+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-02-mobile-close-button-color.md",
     "title": "모바일 닫기 버튼 글자색 맞춤",
     "date": "2026-12-02T00:39:12+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-12-01-journal-board.md",
     "title": "일지 게시판 분리와 예제 일지 발행",
     "date": "2026-12-01T16:31:26+09:00"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-12-01-remove-report-close-button.md",
-    "title": "게시물 모달의 X 버튼 제거",
-    "date": "2026-12-01T16:24:48+09:00"
   },
   {
     "path": "projects/sampleprojectforunity/posts/2026-11-29-result-20261129070835734-v1.0.0.md",
