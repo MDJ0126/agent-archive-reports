@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/dotaction/posts/2026-12-01-pixellab-guide-examples-859e503c.md",
+    "title": "Pixellab API 가이드 공식 예시",
+    "date": "2026-12-01T12:59:54+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-01-reconcile-report-repository.md",
     "title": "보고서 저장소 미발행 작업 정리",
     "date": "2026-12-01T03:57:22.4204525+00:00"
@@ -133,11 +138,6 @@
     "path": "projects/dotaction/posts/2026-12-01-orca-pixellab-four-b0c16177.md",
     "title": "오르카 구도 기반 PixelLab 도트 4건",
     "date": "2026-11-30T17:22:25.704Z"
-  },
-  {
-    "path": "projects/dotaction/posts/2026-12-01-lua-dashboard-feet-e7a07f71.md",
-    "title": "루아 발 위치 보정을 제작대 첨부에 적용",
-    "date": "2026-11-30T16:44:50.198Z"
   },
   {
     "path": "projects/codex-config/posts/2026-11-30-result-20261130164333356-v1.0.0.md",
