@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-01-production-image-context-menu.md",
+    "title": "캐릭터 제작 관계도 이미지 우클릭 메뉴",
+    "date": "2026-12-01T18:05:06+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-01-journal-main-work-heading.md",
     "title": "일지 첫 섹션을 금일 주요 작업으로 통일",
     "date": "2026-12-01T18:00:59+09:00"
@@ -178,11 +183,6 @@
     "path": "projects/camp-guardian/posts/2026-12-01-git-push-notification-scope.md",
     "title": "Git 푸시 알림 적용 범위 확인",
     "date": "2026-12-01T13:37:32+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-01-pixellab-inputs-results-e1fe2ee5.md",
-    "title": "Pixellab API 가이드 입력 항목과 결과 배치 수정",
-    "date": "2026-12-01T13:28:34+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-01-reconcile-report-repository.md",
