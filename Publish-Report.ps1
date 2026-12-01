@@ -31,9 +31,12 @@ function Get-RemoteMain {
 
 try {
     try {
-        $locked = $mutex.WaitOne()
+        $locked = $mutex.WaitOne([TimeSpan]::FromMinutes(5))
     } catch [Threading.AbandonedMutexException] {
         $locked = $true
+    }
+    if (!$locked) {
+        throw 'Timed out after 5 minutes waiting for the report publishing lock. Rerun the command after the other publication finishes.'
     }
 
     $reportPath = $Report.Replace('\', '/')
