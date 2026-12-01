@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-01-adopt-markdown-guidance.md",
+    "title": "캠프 가디언 Markdown 문서 관리 지침 도입",
+    "date": "2026-12-01T16:53:24+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-modal-scrollbar-edge.md",
     "title": "대시보드 모달 오른쪽 스크롤바",
     "date": "2026-12-01T16:49:28+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-11-30-result-20261130164333356-v1.0.0.md",
     "title": "보고서 게시판 요약·더보기와 경량 배포 적용",
     "date": "2026-11-30T16:43:33.356Z"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-11-30-result-20261130154522648-v1.0.0.md",
-    "title": "중앙 아카이브 보고서 폴더 전환 검증",
-    "date": "2026-11-30T15:45:22.648Z"
   },
   {
     "path": "projects/sampleprojectforunity/posts/2026-11-29-result-20261129070835734-v1.0.0.md",
