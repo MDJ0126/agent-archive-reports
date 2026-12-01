@@ -1,0 +1,13 @@
+{
+  "report": {
+    "outcome": "정비공 남성, 궁수 남성, 창과 방패를 든 여성, 약초사 여성의 128×128 투명 PNG를 비교했습니다.",
+    "kind": "result",
+    "state": "complete",
+    "verification": "Create Image Pro from Style 한 건, 실제 10회 차감, 잔량 1316/2000회입니다. ![스타일 비교](../assets/2026-12-01-lua-style-new-four-01a4e945.png)",
+    "title": "루아 스타일 신규 캐릭터 단일 호출",
+    "summary": "루아 도트 한 장을 스타일 참조로 넣어 한 번의 PixelLab 호출에서 신규 캐릭터 네 장을 받았습니다.",
+    "changes": "시안 네 장과 작업 기록을 커밋 01a4e945 에 저장했습니다.",
+    "schemaVersion": 2,
+    "project": "dotaction"
+  }
+}
