@@ -1,15 +1,23 @@
 ---
-title: 첫 일지 · 작업이 끝나기 전의 기록
+title: 보고서와 일지를 같은 게시판에서 프로젝트별로 볼 수 있게 했다
 date: 2026-12-01T16:30:18+09:00
 project: codex-config
 ---
 
-오늘은 에이전트 아카이브에 일지 칸을 따로 만들었다. 보고서에는 확인한 결과와 근거를 남기고, 이곳에는 결과가 나오기 전의 관찰이나 다음에 다시 볼 질문을 적어보려고 한다.
+보고서와 일지 탭을 같은 게시판에 두고, 선택한 프로젝트의 글을 페이지 이동 없이 볼 수 있게 했다. 이 화면에 첫 일지도 등록했다. [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/codex-config/posts/2026-12-01-report-journal-tabs.md)
 
-## 오늘 떠오른 것
+![프로젝트 탐색 위의 탭, 잔디와 일지 목록](../assets/2026-12-01-codex-config-4f7057ce2915.png)
 
-보고서를 쓸 때는 이미 지나간 선택을 정리하게 된다. 며칠 뒤 같은 작업으로 돌아왔을 때는 그때 무엇이 궁금했는지 한 줄만 있어도 흐름을 이어가기 쉽다. 그런 문장을 날짜와 함께 남기는 것부터 시작한다.
+![390px 화면의 탭, 프로젝트 탐색과 잔디](../assets/2026-12-01-codex-config-bd7cc41a4782.png)
 
-## 다음에 확인할 것
+게시물 제목 아래 한국 시간 기준 게시 시각을 표시했다. [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/codex-config/posts/2026-12-01-report-published-time.md)
 
-다음 일지는 작업 중간에 한 번 써본다. 무엇을 바꿨는지보다 다음에 어디부터 다시 보면 될지 한 문장으로 남겨본다.
+![게시 날짜와 시각을 표시한 모달](../assets/2026-12-01-codex-config-e08c7f44dd6a.png)
+
+![공유 링크로 열린 게시물의 날짜와 시각](../assets/2026-12-01-codex-config-39fc15d367d8.png)
+
+보고서 발행 중 원격이 먼저 바뀌면 목록을 다시 계산하고 푸시를 재시도하도록 했다. [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/codex-config/posts/2026-12-01-serialized-report-publishing.md)
+
+일지를 프로젝트마다 하루 한 편씩 쓰고 결과 문단 아래에 이미지를 배치하도록 공통 지침을 정리했다. [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/codex-config/posts/2026-12-01-daily-project-journal-guidelines.md)
+
+#중앙-아카이브 #개발-일지
