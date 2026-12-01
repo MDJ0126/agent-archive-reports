@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-01-pc-phone-alert-routing.md",
+    "title": "PC와 휴대폰 알림 자동 전환 가능 여부",
+    "date": "2026-12-01T17:42:35+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-01-publish-daily-project-journals.md",
     "title": "프로젝트별 일지 45편 소급 발행",
     "date": "2026-12-01T17:24:25+09:00"
@@ -163,11 +168,6 @@
     "path": "projects/camp-guardian/posts/2026-12-01-report-publisher-local-sync-40560c20.md",
     "title": "보고서 발행 후 로컬 저장소 동기화",
     "date": "2026-12-01T13:25:50+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-01-pixellab-section-descriptions-4a45d67f.md",
-    "title": "Pixellab API 가이드 기능 설명 추가",
-    "date": "2026-12-01T13:17:37+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-01-reconcile-report-repository.md",
