@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-01-journal-main-work-heading.md",
+    "title": "일지 첫 섹션을 금일 주요 작업으로 통일",
+    "date": "2026-12-01T18:00:59+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-01-journal-sections-and-report-links.md",
     "title": "일지 작업별 섹션과 관련 보고서 링크 개선",
     "date": "2026-12-01T17:53:04+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-12-01-report-publish-lock-timeout.md",
     "title": "보고서 발행 잠금 대기 시간 제한",
     "date": "2026-12-01T03:52:26.4899919+00:00"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-12-01-report-attachment-inventory.md",
-    "title": "보고서 첨부 목록 복원",
-    "date": "2026-12-01T03:50:25.9539086+00:00"
   },
   {
     "path": "projects/sampleprojectforunity/posts/2026-11-29-result-20261129070835734-v1.0.0.md",

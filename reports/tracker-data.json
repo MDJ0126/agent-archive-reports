@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-01-journal-main-work-heading.md",
+    "title": "일지 첫 섹션을 금일 주요 작업으로 통일",
+    "date": "2026-12-01T18:00:59+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-01-journal-sections-and-report-links.md",
     "title": "일지 작업별 섹션과 관련 보고서 링크 개선",
     "date": "2026-12-01T17:53:04+09:00"
