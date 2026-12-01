@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-01-report-journal-tabs.md",
+    "title": "보고서·일지 공통 게시판과 프로젝트 분류",
+    "date": "2026-12-01T16:38:09+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-next-fest-korean-news.md",
     "title": "플랜 A 취소 안내에 국내 기사 연결",
     "date": "2026-12-01T16:32:03+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-11-30-result-20261130151839935-v1.0.0.md",
     "title": "보고서 전용 저장소 발행 연결 검증",
     "date": "2026-11-30T15:18:39.935Z"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-11-30-result-20261130141212961-v1.0.0.md",
-    "title": "AGENTS.md Markdown 관리 지침 중복 문구 정리",
-    "date": "2026-11-30T14:12:12.961Z"
   },
   {
     "path": "projects/sampleprojectforunity/posts/2026-11-29-result-20261129070835734-v1.0.0.md",
