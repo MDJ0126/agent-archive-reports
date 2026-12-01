@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-01-git-clean-tree-pending-commits.md",
+    "title": "Git 푸시 대기 57개와 미커밋 파일 0개 확인",
+    "date": "2026-12-01T22:28:27+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-linkedin-pixeloe-campsite.md",
     "title": "첨부 야영지 이미지 PixelOE 적용",
     "date": "2026-12-01T22:20:00+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-01-new-mercenary-concept-names.md",
     "title": "신규 용병 콘셉트에 캐릭터 이름 반영",
     "date": "2026-12-01T21:47:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-01-rowen-concept-sheet-a1fd3010.md",
-    "title": "로웬 앞·뒤 컬러 시안 등록",
-    "date": "2026-12-01T21:14:30+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-01-archive-refresh-exact-time.md",
