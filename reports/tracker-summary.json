@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-01-character-archive-deletion.md",
+    "title": "캐릭터 제작 데이터 삭제 후 아카이브에 남는 이유",
+    "date": "2026-12-01T19:26:14+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-mira-bow-redraw-5f1abe88.md",
     "title": "미라 첨부 도트 은색 활 재작업",
     "date": "2026-12-01T19:22:53+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-12-01-report-dialog-polish.md",
     "title": "게시물 모달의 날짜, 버튼과 중앙 로딩 개선",
     "date": "2026-12-01T16:09:09+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-01-project-file-picker-sort.md",
-    "title": "프로젝트 파일 선택 팝업 정렬 기억",
-    "date": "2026-12-01T16:06:30+09:00"
   },
   {
     "path": "projects/sampleprojectforunity/posts/2026-11-29-result-20261129070835734-v1.0.0.md",
