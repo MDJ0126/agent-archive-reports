@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-01-journal-board.md",
+    "title": "일지 게시판 분리와 예제 일지 발행",
+    "date": "2026-12-01T16:31:26+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-next-fest-warning-links.md",
     "title": "플랜 A 경고 상자와 외부 링크 수정",
     "date": "2026-12-01T16:31:05+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-11-30-result-20261130141212961-v1.0.0.md",
     "title": "AGENTS.md Markdown 관리 지침 중복 문구 정리",
     "date": "2026-11-30T14:12:12.961Z"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-11-30-result-20261130140724185-v1.0.0.md",
-    "title": "공통 푸터의 날짜 및 버전 문구 제거",
-    "date": "2026-11-30T14:07:24.185Z"
   },
   {
     "path": "projects/sampleprojectforunity/posts/2026-11-29-result-20261129070835734-v1.0.0.md",
