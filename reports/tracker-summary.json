@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-01-simplify-report-publishing-guide.md",
+    "title": "보고서 자동 발행 지침 간소화",
+    "date": "2026-12-01T03:43:40.0225002+00:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-01-serialized-report-publishing.md",
     "title": "보고서 동시 발행과 푸시 충돌 재시도",
     "date": "2026-12-01T03:38:46.9254217+00:00"
@@ -198,11 +203,6 @@
     "path": "projects/sampleprojectforunity/posts/2026-11-29-result-20261129070835734-v1.0.0.md",
     "title": "Unity 문서 관계도 모달 배경 스크롤 잠금",
     "date": "2026-11-29T07:08:35.734Z"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-11-29-result-20261129070301901-v1.0.0.md",
-    "title": "중앙 아카이브 관계도 복원 및 연결선 정리",
-    "date": "2026-11-29T07:03:01.901Z"
   },
   {
     "path": "projects/sampleprojectforunity/posts/2026-11-29-result-20261129065848223-v1.0.0.md",
