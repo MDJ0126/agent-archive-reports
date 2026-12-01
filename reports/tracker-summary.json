@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-01-serialized-report-publishing.md",
+    "title": "보고서 동시 발행과 푸시 충돌 재시도",
+    "date": "2026-12-01T03:38:46.9254217+00:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-01-report-publication-audit.md",
     "title": "중앙 아카이브 보고서 발행 누락 점검",
     "date": "2026-12-01T08:00:00+09:00"
@@ -203,11 +208,6 @@
     "path": "projects/sampleprojectforunity/posts/2026-11-29-result-20261129065848223-v1.0.0.md",
     "title": "Unity Pages AGENTS.md 미리보기의 중복 트리 제거",
     "date": "2026-11-29T06:58:48.223Z"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-11-29-result-20261129065515807-v1.0.0.md",
-    "title": "중앙 아카이브 AGENTS.md 관계도 화면 정리",
-    "date": "2026-11-29T06:55:15.807Z"
   },
   {
     "path": "projects/sampleprojectforunity/posts/2026-11-29-result-20261129060157965-v1.0.0.md",

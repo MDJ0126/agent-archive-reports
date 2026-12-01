@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-01-serialized-report-publishing.md",
+    "title": "보고서 동시 발행과 푸시 충돌 재시도",
+    "date": "2026-12-01T03:38:46.9254217+00:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-01-report-publication-audit.md",
     "title": "중앙 아카이브 보고서 발행 누락 점검",
     "date": "2026-12-01T08:00:00+09:00"
