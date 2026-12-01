@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-01-dashboard-skip-empty-auto-push.md",
+    "title": "대기 작업이 없는 대시보드 자동 푸시 건너뛰기",
+    "date": "2026-12-01T19:55:29+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-legacy-archive-heroes.md",
     "title": "실반·마렌·엘리스의 아카이브 표시 원인",
     "date": "2026-12-01T19:50:51+09:00"
@@ -163,11 +168,6 @@
     "path": "projects/codex-config/posts/2026-12-01-report-and-journal-templates.md",
     "title": "보고서와 일지 양식 분리",
     "date": "2026-12-01T16:46:11+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-01-new-character-dot-attachment.md",
-    "title": "새 캐릭터 만들기 모달의 도트 첨부 개선",
-    "date": "2026-12-01T16:43:04+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-01-report-journal-tabs.md",
