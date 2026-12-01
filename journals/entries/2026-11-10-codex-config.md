@@ -4,7 +4,7 @@ date: 2026-11-10T21:03:36+09:00
 project: codex-config
 ---
 
-기존 개발 기록 31편에 코드 구문 강조를 적용했다. 흐름과 의존 관계가 드러나는 글 28편에는 Mermaid도 붙였다. [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/codex-config/posts/2026-11-10-result-20261110085650583-v1.0.0.md)
+**기존 개발 기록 31편에 코드 구문 강조를 적용했다. 흐름과 의존 관계가 드러나는 글 28편에는 Mermaid도 붙였다.** [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/codex-config/posts/2026-11-10-result-20261110085650583-v1.0.0.md)
 
 ![변경 전 · JavaScript 코드 블록](../assets/2026-11-10-codex-config-554f00d376e1.png)
 

@@ -4,7 +4,7 @@ date: 2026-12-01T16:54:05+09:00
 project: camp-guardian
 ---
 
-Windows 트레이에 새 알림이 들어오면 열린 카드를 최신 알림으로 교체하고 표시 시간을 다시 15초로 잡게 했다. 실제 Windows 카드와 알림음 출력은 당시 기록에서 확인되지 않았다. [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/camp-guardian/posts/2026-12-01-windows-alert-replacement.md)
+**Windows 트레이에 새 알림이 들어오면 열린 카드를 최신 알림으로 교체하고 표시 시간을 다시 15초로 잡게 했다. 실제 Windows 카드와 알림음 출력은 당시 기록에서 확인되지 않았다.** [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/camp-guardian/posts/2026-12-01-windows-alert-replacement.md)
 
 앞뒤 시안과 마네킹으로 토르벤과 렌 도트를 시험했다. 두 결과 모두 기준 자세보다 오른쪽에 배치됐다. [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/camp-guardian/posts/2026-12-01-torben-ren-concept-mannequins-8b8b452b.md)
 

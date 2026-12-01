@@ -4,7 +4,7 @@ date: 2026-10-30T17:09:29+09:00
 project: codex-config
 ---
 
-QA 보고서에서 연결된 토론을 열고 후속 글을 쓸 수 있게 했다. 보고서와 토론의 건수도 따로 표시했다. [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/codex-config/posts/2026-10-30-result-20261030070056390-v1.0.0.md)
+**QA 보고서에서 연결된 토론을 열고 후속 글을 쓸 수 있게 했다. 보고서와 토론의 건수도 따로 표시했다.** [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/codex-config/posts/2026-10-30-result-20261030070056390-v1.0.0.md)
 
 ![실제 브라우저의 QA 토론 목록과 프로젝트·분류·상태 필터](../assets/2026-10-30-codex-config-bc02955c455f.webp)
 

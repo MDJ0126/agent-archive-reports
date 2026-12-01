@@ -4,7 +4,7 @@ date: 2026-11-23T18:16:38+09:00
 project: codex-config
 ---
 
-보고서에 게시하는 GIF·영상은 최적화본을 제공하고 원본은 별도 보관했다. [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/codex-config/posts/2026-11-22-result-20261122151836167-v1.0.0.md)
+**보고서에 게시하는 GIF·영상은 최적화본을 제공하고 원본은 별도 보관했다.** [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/codex-config/posts/2026-11-22-result-20261122151836167-v1.0.0.md)
 
 ![실제 미디어 보관함](../assets/2026-11-23-codex-config-c828286c6582.png)
 

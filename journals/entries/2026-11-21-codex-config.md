@@ -4,7 +4,7 @@ date: 2026-11-21T14:53:46+09:00
 project: codex-config
 ---
 
-전역 관계도 시작점에서 실제 AGENTS.md의 영문 지침과 Markdown 원문을 열 수 있게 했다. [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/codex-config/posts/2026-11-20-result-20261120190331925-v1.0.0.md)
+**전역 관계도 시작점에서 실제 AGENTS.md의 영문 지침과 Markdown 원문을 열 수 있게 했다.** [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/codex-config/posts/2026-11-20-result-20261120190331925-v1.0.0.md)
 
 ![전역 관계도에서 AGENTS.md 영어 원문을 여는 동작](../assets/2026-11-21-codex-config-6cba35b20f37.gif)
 

@@ -4,7 +4,7 @@ date: 2026-11-30T23:07:24+09:00
 project: codex-config
 ---
 
-프로젝트별 작업 기록을 한 게시판에서 탐색할 수 있게 메인 화면과 작성 흐름을 정리했다. [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/codex-config/posts/2026-11-30-result-20261130134312233-v1.0.0.md)
+**프로젝트별 작업 기록을 한 게시판에서 탐색할 수 있게 메인 화면과 작성 흐름을 정리했다.** [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/codex-config/posts/2026-11-30-result-20261130134312233-v1.0.0.md)
 
 ![프로젝트 보고서 화면](../assets/2026-11-30-codex-config-a6026545ceb6.png)
 

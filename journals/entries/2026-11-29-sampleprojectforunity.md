@@ -4,7 +4,7 @@ date: 2026-11-29T16:08:35+09:00
 project: sampleprojectforunity
 ---
 
-AGENTS.md 미리보기에는 본문과 바로 아래 문서를 표시하고, 전체 트리는 별도 관계도에서 탐색하도록 했다. [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/sampleprojectforunity/posts/2026-11-29-result-20261129065848223-v1.0.0.md)
+**AGENTS.md 미리보기에는 본문과 바로 아래 문서를 표시하고, 전체 트리는 별도 관계도에서 탐색하도록 했다.** [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/sampleprojectforunity/posts/2026-11-29-result-20261129065848223-v1.0.0.md)
 
 ![Pages 배포 패키지에서 확인한 Unity AGENTS.md 미리보기](../assets/2026-11-29-sampleprojectforunity-cef09e1a9d87.png)
 

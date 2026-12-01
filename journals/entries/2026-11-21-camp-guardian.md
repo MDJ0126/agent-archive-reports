@@ -4,7 +4,7 @@ date: 2026-11-21T23:49:03+09:00
 project: camp-guardian
 ---
 
-대시보드에 FactorRef와 로컬라이징 화면을 만들었다. [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/camp-guardian/posts/2026-11-21-result-20261121142043086-v1.0.0.md)
+**대시보드에 FactorRef와 로컬라이징 화면을 만들었다.** [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/camp-guardian/posts/2026-11-21-result-20261121142043086-v1.0.0.md)
 
 ![FactorRef 시트](../assets/2026-11-21-camp-guardian-a6498a5a078b.png)
 

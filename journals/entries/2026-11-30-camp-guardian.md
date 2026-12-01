@@ -4,7 +4,7 @@ date: 2026-11-30T23:06:55+09:00
 project: camp-guardian
 ---
 
-도트 라이브러리에서 여러 항목을 선택하고 파일 작업을 할 수 있게 했다. [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/camp-guardian/posts/2026-11-30-result-20261130132516727-v1.0.0.md)
+**도트 라이브러리에서 여러 항목을 선택하고 파일 작업을 할 수 있게 했다.** [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/camp-guardian/posts/2026-11-30-result-20261130132516727-v1.0.0.md)
 
 ![다중 선택과 파일 관리 검수](../assets/2026-11-30-camp-guardian-0e733d622ccb.gif)
 

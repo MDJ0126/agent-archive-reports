@@ -4,7 +4,7 @@ date: 2026-11-19T20:18:21+09:00
 project: camp-guardian
 ---
 
-덱과 코스트를 기반으로 양측이 카드를 쓰는 실시간 전투를 구현했다. 적 AI도 전투 구간에 맞춰 소환과 보호, 약화 카드를 사용한다. [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/camp-guardian/posts/2026-11-19-result-20261119103806006-v1.0.0.md)
+**덱과 코스트를 기반으로 양측이 카드를 쓰는 실시간 전투를 구현했다. 적 AI도 전투 구간에 맞춰 소환과 보호, 약화 카드를 사용한다.** [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/camp-guardian/posts/2026-11-19-result-20261119103806006-v1.0.0.md)
 
 카드 사용 횟수에 따라 슬롯을 열고 페어, 잭팟, 팀 회복 보상을 처리하도록 했다. [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/camp-guardian/posts/2026-11-19-result-20261119104402744-v1.0.0.md)
 

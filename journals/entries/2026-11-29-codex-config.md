@@ -4,7 +4,7 @@ date: 2026-11-29T19:12:13+09:00
 project: codex-config
 ---
 
-GitHub 미리보기 본문에서 상위와 하위 문서 링크를 열 수 있게 했다. [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/codex-config/posts/2026-11-29-result-20261129063635327-v1.0.0.md)
+**GitHub 미리보기 본문에서 상위와 하위 문서 링크를 열 수 있게 했다.** [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/codex-config/posts/2026-11-29-result-20261129063635327-v1.0.0.md)
 
 ![Unity GitHub Preview 문서 관계](../assets/2026-11-29-codex-config-ff68da544417.png)
 

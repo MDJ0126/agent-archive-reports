@@ -4,7 +4,7 @@ date: 2026-11-20T23:55:05+09:00
 project: camp-guardian
 ---
 
-붉은 장교의 발도 횡베기와 내려베기 등 기본 검격에 이펙트를 넣어 다시 제작했다. [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/camp-guardian/posts/2026-11-20-result-20261120145156579-v1.0.0.md)
+**붉은 장교의 발도 횡베기와 내려베기 등 기본 검격에 이펙트를 넣어 다시 제작했다.** [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/camp-guardian/posts/2026-11-20-result-20261120145156579-v1.0.0.md)
 
 ![기본 공격 1 · 발도 횡베기](../assets/2026-11-20-camp-guardian-95f7ff994417.gif)
 

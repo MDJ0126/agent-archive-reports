@@ -4,7 +4,7 @@ date: 2026-11-26T21:20:09+09:00
 project: camp-guardian
 ---
 
-용병 부대와 원정, 카드 개입을 중심으로 세계관을 정리하고 소개 화면을 만들었다. [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/camp-guardian/posts/2026-11-26-result-20261126014657405-v1.0.0.md)
+**용병 부대와 원정, 카드 개입을 중심으로 세계관을 정리하고 소개 화면을 만들었다.** [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/camp-guardian/posts/2026-11-26-result-20261126014657405-v1.0.0.md)
 
 ![복구한 세계관 화면](../assets/2026-11-26-camp-guardian-352e4d21b80a.webp)
 

@@ -4,7 +4,7 @@ date: 2026-11-21T04:21:21+09:00
 project: sampleprojectforunity
 ---
 
-Unity 샘플 문서 관계도를 실제 루트 AGENTS.md에 연결했다. [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/sampleprojectforunity/posts/2026-11-20-result-20261120190333919-v1.0.0.md)
+**Unity 샘플 문서 관계도를 실제 루트 AGENTS.md에 연결했다.** [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/sampleprojectforunity/posts/2026-11-20-result-20261120190333919-v1.0.0.md)
 
 ![샘플 프로젝트 관계도에서 AGENTS.md 영어 원문을 여는 동작](../assets/2026-11-21-sampleprojectforunity-7fd784660886.gif)
 

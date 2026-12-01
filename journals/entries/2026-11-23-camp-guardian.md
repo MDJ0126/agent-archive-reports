@@ -4,7 +4,7 @@ date: 2026-11-23T19:18:34+09:00
 project: camp-guardian
 ---
 
-Windows 작업 표시줄의 이전 아이콘을 캠프 가디언 불꽃 아이콘으로 갱신했다. [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/camp-guardian/posts/2026-11-23-result-20261123101834068-v1.0.0.md)
+**Windows 작업 표시줄의 이전 아이콘을 캠프 가디언 불꽃 아이콘으로 갱신했다.** [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/camp-guardian/posts/2026-11-23-result-20261123101834068-v1.0.0.md)
 
 ![실제 Windows 작업 표시줄에 표시된 새 대시보드 아이콘](../assets/2026-11-23-camp-guardian-274c3e1a16c5.png)
 

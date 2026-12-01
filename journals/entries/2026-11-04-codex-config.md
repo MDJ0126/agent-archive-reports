@@ -4,7 +4,7 @@ date: 2026-11-04T23:57:09+09:00
 project: codex-config
 ---
 
-디자인 작업에서 편집 가능한 원본을 저장하고 다시 열어 결과를 확인하는 절차를 정리했다. [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/codex-config/posts/2026-11-04-result-20261104072215036-v1.0.0.md)
+**디자인 작업에서 편집 가능한 원본을 저장하고 다시 열어 결과를 확인하는 절차를 정리했다.** [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/codex-config/posts/2026-11-04-result-20261104072215036-v1.0.0.md)
 
 외부 에셋과 패키지 원본을 보존하도록 전역 지침에 적었다. [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/codex-config/posts/2026-11-03-result-20261103202012703-v1.0.0.md)
 

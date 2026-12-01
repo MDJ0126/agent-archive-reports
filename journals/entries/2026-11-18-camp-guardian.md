@@ -4,7 +4,7 @@ date: 2026-11-18T23:45:02+09:00
 project: camp-guardian
 ---
 
-5시 방향 마네킹을 파츠 리그로 구성해 걷기 시트와 GIF를 만들었다. [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/camp-guardian/posts/2026-11-18-result-20261118144502629-v1.0.0.md)
+**5시 방향 마네킹을 파츠 리그로 구성해 걷기 시트와 GIF를 만들었다.** [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/camp-guardian/posts/2026-11-18-result-20261118144502629-v1.0.0.md)
 
 ![5시 마네킹 4자세 걷기](../assets/2026-11-18-camp-guardian-a0ef3b5b7ead.png)
 

@@ -4,7 +4,7 @@ date: 2026-11-17T16:31:49+09:00
 project: camp-guardian
 ---
 
-마을 시설 14개를 최종 표시 크기에 맞춰 새 원본으로 만들었다. [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/camp-guardian/posts/2026-11-17-result-history-01a1e858-c091-7941-a1e6-cfb1db43e79a-v1.0.0.md)
+**마을 시설 14개를 최종 표시 크기에 맞춰 새 원본으로 만들었다.** [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/camp-guardian/posts/2026-11-17-result-history-01a1e858-c091-7941-a1e6-cfb1db43e79a-v1.0.0.md)
 
 ![새 건물 실제 Godot 영상](../assets/2026-11-17-camp-guardian-89ac79b78f9b.gif)
 

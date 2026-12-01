@@ -4,7 +4,7 @@ date: 2026-11-02T17:24:03+09:00
 project: codex-config
 ---
 
-보고서는 결과부터 짧게 쓰고, 긴 내용은 주제별로 나누도록 가이드를 정리했다. [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/codex-config/posts/2026-11-01-result-20261101215817429-v1.0.0.md)
+**보고서는 결과부터 짧게 쓰고, 긴 내용은 주제별로 나누도록 가이드를 정리했다.** [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/codex-config/posts/2026-11-01-result-20261101215817429-v1.0.0.md)
 
 화면 변경은 가능하면 짧은 GIF로 전후나 실제 동작을 보여주도록 했다. [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/codex-config/posts/2026-11-01-result-20261101220750437-v1.0.0.md)
 

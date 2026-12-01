@@ -4,7 +4,7 @@ date: 2026-11-22T23:59:37+09:00
 project: camp-guardian
 ---
 
-전투 화면에 드로우 더미와 사용한 카드 더미를 배치하고 카드가 손패에서 이동하는 동작을 붙였다. [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/camp-guardian/posts/2026-11-22-result-20261122143538551-v1.0.0.md)
+**전투 화면에 드로우 더미와 사용한 카드 더미를 배치하고 카드가 손패에서 이동하는 동작을 붙였다.** [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/camp-guardian/posts/2026-11-22-result-20261122143538551-v1.0.0.md)
 
 ![전투 드로우와 사용한 카드 더미](../assets/2026-11-22-camp-guardian-09f75bef9840.gif)
 

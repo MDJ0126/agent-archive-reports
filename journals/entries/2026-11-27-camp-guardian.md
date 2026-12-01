@@ -4,7 +4,7 @@ date: 2026-11-27T19:26:17+09:00
 project: camp-guardian
 ---
 
-작업 로그를 본문 위에 띄워 화면 배치를 유지하면서 열고 닫을 수 있게 했다. [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/camp-guardian/posts/2026-11-27-result-20261127092624995-v1.0.0.md)
+**작업 로그를 본문 위에 띄워 화면 배치를 유지하면서 열고 닫을 수 있게 했다.** [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/camp-guardian/posts/2026-11-27-result-20261127092624995-v1.0.0.md)
 
 ![위쪽 본문이 어두워진 작업 로그 오버레이](../assets/2026-11-27-camp-guardian-b7ecff75b37b.png)
 

@@ -4,7 +4,7 @@ date: 2026-11-22T23:19:24+09:00
 project: codex-config
 ---
 
-Pages의 빌드와 업로드, 배포 단계를 나눠 보고 실패한 단계에 맞춰 복구할 수 있게 했다. [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/codex-config/posts/2026-11-22-result-20261122070906970-v1.0.0.md)
+**Pages의 빌드와 업로드, 배포 단계를 나눠 보고 실패한 단계에 맞춰 복구할 수 있게 했다.** [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/codex-config/posts/2026-11-22-result-20261122070906970-v1.0.0.md)
 
 누적 보고서 사이트는 최초 화면에 50개 행을 표시하도록 바꿔 첫 HTML과 DOM 크기를 줄였다. [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/codex-config/posts/2026-11-22-result-20261122140344095-v1.0.0.md)
 

@@ -4,7 +4,7 @@ date: 2026-11-01T18:40:02+09:00
 project: sampleprojectforunity
 ---
 
-Splash에서 Playground로 들어가고, 메뉴를 통해 Character Stage에 있는 Robot Kyle의 장비와 코스튬을 살펴본 뒤 돌아올 수 있게 했다. [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/sampleprojectforunity/posts/2026-11-01-result-20261101094002511-v1.0.0.md)
+**Splash에서 Playground로 들어가고, 메뉴를 통해 Character Stage에 있는 Robot Kyle의 장비와 코스튬을 살펴본 뒤 돌아올 수 있게 했다.** [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/sampleprojectforunity/posts/2026-11-01-result-20261101094002511-v1.0.0.md)
 
 ![실제 Splash 화면](../assets/2026-11-01-sampleprojectforunity-48777b355117.png)
 

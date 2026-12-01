@@ -4,7 +4,7 @@ date: 2026-12-01T16:30:18+09:00
 project: codex-config
 ---
 
-보고서와 일지 탭을 같은 게시판에 두고, 선택한 프로젝트의 글을 페이지 이동 없이 볼 수 있게 했다. 이 화면에 첫 일지도 등록했다. [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/codex-config/posts/2026-12-01-report-journal-tabs.md)
+**보고서와 일지 탭을 같은 게시판에 두고, 선택한 프로젝트의 글을 페이지 이동 없이 볼 수 있게 했다. 이 화면에 첫 일지도 등록했다.** [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/codex-config/posts/2026-12-01-report-journal-tabs.md)
 
 ![프로젝트 탐색 위의 탭, 잔디와 일지 목록](../assets/2026-12-01-codex-config-4f7057ce2915.png)
 

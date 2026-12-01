@@ -4,7 +4,7 @@ date: 2026-10-31T14:05:30+09:00
 project: codex-config
 ---
 
-글별 주소와 현재 필터가 적용된 게시판 주소를 각각 복사할 수 있게 했다. [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/codex-config/posts/2026-10-31-result-20261031034602587-v1.0.0.md)
+**글별 주소와 현재 필터가 적용된 게시판 주소를 각각 복사할 수 있게 했다.** [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/codex-config/posts/2026-10-31-result-20261031034602587-v1.0.0.md)
 
 ![실제 공개 목록의 글별 링크 복사와 성공 표시](../assets/2026-10-31-codex-config-821c36b96036.webp)
 

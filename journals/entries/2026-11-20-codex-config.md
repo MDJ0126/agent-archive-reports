@@ -4,7 +4,7 @@ date: 2026-11-20T15:55:06+09:00
 project: codex-config
 ---
 
-검증한 변경을 작업 단위로 커밋하고 푸시하는 기준을 지침에 넣었다. [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/codex-config/posts/2026-11-20-result-20261120065506598-v1.0.0.md)
+**검증한 변경을 작업 단위로 커밋하고 푸시하는 기준을 지침에 넣었다.** [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/codex-config/posts/2026-11-20-result-20261120065506598-v1.0.0.md)
 
 캐릭터 결과는 개별 시안과 모션 GIF를 보여주도록 정리했다. [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/codex-config/posts/2026-11-20-result-20261120013812014-v1.0.0.md)
 

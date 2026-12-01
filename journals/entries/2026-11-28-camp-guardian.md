@@ -4,7 +4,7 @@ date: 2026-11-28T22:55:45+09:00
 project: camp-guardian
 ---
 
-장비 제작을 마네킹의 5시 방향과 2시 방향별 출력으로 나눴다. [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/camp-guardian/posts/2026-11-28-result-20261128133349307-v1.0.0.md)
+**장비 제작을 마네킹의 5시 방향과 2시 방향별 출력으로 나눴다.** [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/camp-guardian/posts/2026-11-28-result-20261128133349307-v1.0.0.md)
 
 ![대시보드에서 분리된 장비 두 단계와 방향별 마네킹](../assets/2026-11-28-camp-guardian-ba047ba0d5f0.png)
 

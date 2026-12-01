@@ -4,7 +4,7 @@ date: 2026-11-02T07:04:56+09:00
 project: sampleprojectforunity
 ---
 
-검과 총을 바꾸고 검을 뽑거나 수납하는 모션을 붙였다. 근접·원거리 공격과 체력, 사망, 재시작 흐름을 연결하고 Unity Behavior로 교전을 구성했다. [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/sampleprojectforunity/posts/2026-11-01-result-20261101184318119-v1.0.0.md)
+**검과 총을 바꾸고 검을 뽑거나 수납하는 모션을 붙였다. 근접·원거리 공격과 체력, 사망, 재시작 흐름을 연결하고 Unity Behavior로 교전을 구성했다.** [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/sampleprojectforunity/posts/2026-11-01-result-20261101184318119-v1.0.0.md)
 
 ![Unity Behavior 상대의 근접 공격과 플레이어 HP70 — 실제 게임 캡처](../assets/2026-11-02-sampleprojectforunity-ea602664acca.png)
 
