@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-01-orca-contours-46bbf23f.md",
+    "title": "검방패 도트 참고 오르카 선명도 편집",
+    "date": "2026-12-01T19:38:43+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-01-archive-refresh-exact-time.md",
     "title": "중앙 아카이브 갱신 날짜와 시각 표시",
     "date": "2026-12-01T19:34:23+09:00"
@@ -173,11 +178,6 @@
     "path": "projects/camp-guardian/posts/2026-12-01-next-fest-warning-links.md",
     "title": "플랜 A 경고 상자와 외부 링크 수정",
     "date": "2026-12-01T16:31:05+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-01-next-fest-plan-a-help.md",
-    "title": "플랜 A 취소 안내 상자 적용",
-    "date": "2026-12-01T16:26:24+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-01-remove-report-close-button.md",
