@@ -5,6 +5,11 @@
     "date": "2026-12-01T22:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-01-project-size-and-old-character-art-cleanup.md",
+    "title": "프로젝트 용량과 교체된 캐릭터 시안 정리",
+    "date": "2026-12-01T21:56:49+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-knight-weapon-retention.md",
     "title": "기사 4종 무기 유지 및 방어구 편집",
     "date": "2026-12-01T21:50:51+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-01-mira-idle-021b971a.md",
     "title": "미라 대기 자세 Pixen 후보",
     "date": "2026-12-01T11:40:16.645Z"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-01-dot-picker-windows-menu-order.md",
-    "title": "도트 라이브러리 우클릭 메뉴 순서 정리",
-    "date": "2026-12-01T20:39:48+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-01-archive-refresh-exact-time.md",
