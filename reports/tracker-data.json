@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-01-report-published-time.md",
+    "title": "게시물 제목 아래 게시 시각 표시",
+    "date": "2026-12-01T16:13:23+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-01-report-dialog-polish.md",
     "title": "게시물 모달의 날짜, 버튼과 중앙 로딩 개선",
     "date": "2026-12-01T16:09:09+09:00"
