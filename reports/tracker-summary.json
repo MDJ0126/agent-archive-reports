@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-01-project-size-growth-investigation.md",
+    "title": "프로젝트 용량 증가 원인 조사",
+    "date": "2026-12-01T21:49:12+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-garen-concept-sheet-08b3eed7.md",
     "title": "가렌 앞·뒤 컬러 시안 제작대 등록",
     "date": "2026-12-01T21:48:04.2689667+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-01-mercenary-6-production-91287c22.md",
     "title": "새 캐릭터 설정과 앞뒤 시안 등록",
     "date": "2026-12-01T20:37:46+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-01-mercenary-5-production-79142d8a.md",
-    "title": "새 캐릭터 용병 궁수 설정과 앞·뒤 컬러 시안 등록",
-    "date": "2026-12-01T20:37:10+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-01-archive-refresh-exact-time.md",
