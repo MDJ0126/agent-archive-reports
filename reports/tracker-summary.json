@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-01-archive-refresh-indicator.md",
+    "title": "중앙 아카이브 자동 갱신 상태 표시",
+    "date": "2026-12-01T18:31:13+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-01-archive-refresh-scroll.md",
     "title": "중앙 아카이브 자동 갱신 시 스크롤 유지",
     "date": "2026-12-01T18:19:26+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-12-01-reports-project-cleanup.md",
     "title": "보고서 저장소의 프로젝트와 내비게이션 정리",
     "date": "2026-12-01T13:41:25+09:00"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-12-01-reconcile-report-repository.md",
-    "title": "보고서 저장소 미발행 작업 정리",
-    "date": "2026-12-01T03:57:22.4204525+00:00"
   },
   {
     "path": "projects/sampleprojectforunity/posts/2026-11-29-result-20261129070835734-v1.0.0.md",
