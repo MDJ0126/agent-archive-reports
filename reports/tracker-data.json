@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-01-auto-push-ai-recovery.md",
+    "title": "자동 푸시 분기 시 Codex 검토와 병합",
+    "date": "2026-12-01T17:02:16+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-auto-push-divergence.md",
     "title": "자동 푸시 브랜치 분기 확인",
     "date": "2026-12-01T16:57:14+09:00"
