@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-01-image-viewer-explorer-label.md",
+    "title": "이미지 모달 탐색기 버튼 이름 변경",
+    "date": "2026-12-01T18:09:07+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-production-image-context-menu.md",
     "title": "캐릭터 제작 관계도 이미지 우클릭 메뉴",
     "date": "2026-12-01T18:05:06+09:00"
@@ -178,11 +183,6 @@
     "path": "projects/codex-config/posts/2026-12-01-reports-project-cleanup.md",
     "title": "보고서 저장소의 프로젝트와 내비게이션 정리",
     "date": "2026-12-01T13:41:25+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-01-git-push-notification-scope.md",
-    "title": "Git 푸시 알림 적용 범위 확인",
-    "date": "2026-12-01T13:37:32+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-01-reconcile-report-repository.md",
