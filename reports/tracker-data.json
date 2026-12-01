@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-01-legacy-archive-heroes.md",
+    "title": "실반·마렌·엘리스의 아카이브 표시 원인",
+    "date": "2026-12-01T19:50:51+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-dashboard-auto-push-empty-queue.md",
     "title": "대시보드 푸시 대기 0개에서 자동 커밋 오류가 표시되는 조건",
     "date": "2026-12-01T19:50:14+09:00"
