@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-01-report-and-journal-templates.md",
+    "title": "보고서와 일지 양식 분리",
+    "date": "2026-12-01T16:46:11+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-new-character-dot-attachment.md",
     "title": "새 캐릭터 만들기 모달의 도트 첨부 개선",
     "date": "2026-12-01T16:43:04+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-11-30-result-20261130154522648-v1.0.0.md",
     "title": "중앙 아카이브 보고서 폴더 전환 검증",
     "date": "2026-11-30T15:45:22.648Z"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-11-30-result-20261130151839935-v1.0.0.md",
-    "title": "보고서 전용 저장소 발행 연결 검증",
-    "date": "2026-11-30T15:18:39.935Z"
   },
   {
     "path": "projects/sampleprojectforunity/posts/2026-11-29-result-20261129070835734-v1.0.0.md",
