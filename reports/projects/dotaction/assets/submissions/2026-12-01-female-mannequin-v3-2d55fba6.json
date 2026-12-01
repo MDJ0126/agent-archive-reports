@@ -1,0 +1,13 @@
+{
+  "report": {
+    "verification": "머리 꼭대기와 발바닥이 y=15~117인 것을 확인했고 세 가지 조합을 50%로 겹쳐 검수했습니다. ![겹침 비교](../assets/2026-12-01-female-mannequin-v3-2d55fba6.png)",
+    "title": "여성형 마네킹 얼굴 면과 골반 ImageGen 보정",
+    "outcome": "얼굴 면이 조금 좁아지고 골반 주변 실루엣의 변화는 작습니다.",
+    "summary": "여성형 v3를 만들고 오르카 및 v2와 겹쳤습니다.",
+    "kind": "result",
+    "project": "dotaction",
+    "changes": "128×128 투명 PNG 후보 한 장을 커밋 2d55fba6에 기록했습니다.",
+    "schemaVersion": 2,
+    "state": "complete"
+  }
+}
