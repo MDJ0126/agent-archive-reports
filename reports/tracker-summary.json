@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-01-auto-push-divergence.md",
+    "title": "자동 푸시 브랜치 분기 확인",
+    "date": "2026-12-01T16:57:14+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-standing-publication-approval.md",
     "title": "작업 푸시와 보고서 발행 상시 승인 명시",
     "date": "2026-12-01T16:57:11+09:00"
@@ -148,11 +153,6 @@
     "path": "projects/camp-guardian/posts/2026-12-01-pixellab-per-feature-8e576185.md",
     "title": "Pixellab API 가이드 기능별 예시",
     "date": "2026-12-01T13:06:06+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-01-pixellab-guide-examples-859e503c.md",
-    "title": "Pixellab API 가이드 공식 예시",
-    "date": "2026-12-01T12:59:54+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-01-reconcile-report-repository.md",
