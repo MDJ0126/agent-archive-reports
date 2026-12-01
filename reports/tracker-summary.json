@@ -5,6 +5,11 @@
     "date": "2026-12-01T22:20:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-01-git-list-text-buttons.md",
+    "title": "대시보드 Git 목록 버튼의 기존 디자인 복원",
+    "date": "2026-12-01T22:14:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-dashboard-shared-file-picker-component.md",
     "title": "프로젝트 파일 선택창 공통 버튼과 컴포넌트 설계 지침",
     "date": "2026-12-01T22:10:00+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-01-dashboard-picker-context-menus.md",
     "title": "대시보드와 프로젝트 파일 선택창 우클릭 메뉴 정리",
     "date": "2026-12-01T21:10:08+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-01-transparent-color-sheet.md",
-    "title": "앞·뒤 컬러 시안도 투명 배경 적용",
-    "date": "2026-12-01T21:09:12+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-01-archive-refresh-exact-time.md",
