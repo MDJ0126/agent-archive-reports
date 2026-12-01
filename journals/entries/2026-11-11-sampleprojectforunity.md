@@ -4,7 +4,7 @@ date: 2026-11-11T18:15:17+09:00
 project: sampleprojectforunity
 ---
 
-## 그날의 대표 결과
+## 금일 주요 작업
 
 **Fantasya에서 사용한 설정과 JSON 통신, 설정별 동시 요청 제한을 Game.AgentModels 독립 어셈블리로 옮겼다.**
 

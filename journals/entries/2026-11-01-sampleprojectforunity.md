@@ -4,7 +4,7 @@ date: 2026-11-01T18:40:02+09:00
 project: sampleprojectforunity
 ---
 
-## 그날의 대표 결과
+## 금일 주요 작업
 
 **Splash에서 Playground로 들어가고, 메뉴를 통해 Character Stage에 있는 Robot Kyle의 장비와 코스튬을 살펴본 뒤 돌아올 수 있게 했다.**
 

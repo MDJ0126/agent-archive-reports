@@ -4,7 +4,7 @@ date: 2026-11-21T04:21:21+09:00
 project: sampleprojectforunity
 ---
 
-## 그날의 대표 결과
+## 금일 주요 작업
 
 **Unity 샘플 문서 관계도를 실제 루트 AGENTS.md에 연결했다.**
 
