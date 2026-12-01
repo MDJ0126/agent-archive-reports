@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-02-lua-candidate-two-pixen-height.md",
+    "title": "루아 2번 후보 Pixen 키 조정",
+    "date": "2026-12-02T02:46:33+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-02-sprite-comparison-rulers.md",
     "title": "도트 비교 모달 가로·세로 기준선과 슬롯 제거",
     "date": "2026-12-02T02:44:31+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-02-blue-knight-direct-leg-extension.md",
     "title": "청색 목천 기사 다리 12픽셀 연장과 리엔 비교",
     "date": "2026-12-02T01:44:17+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-02-blue-knight-pixen-height.md",
-    "title": "청색 목천 기사 Pixen 신장 조정",
-    "date": "2026-12-02T01:42:45+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-dialog-heading-focus.md",
