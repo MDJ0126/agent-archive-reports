@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-02-sprite-comparison-slot-reorder.md",
+    "title": "도트 비교 슬롯 추가와 순서 변경",
+    "date": "2026-12-02T02:24:57+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-02-lua-female-mages-knights.md",
     "title": "루아 도트 기준 여성 마법사와 기사 네 후보",
     "date": "2026-12-02T02:23:14+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-02-bram-pixen-helmet-removal.md",
     "title": "Pixen 브람 투구 제거 실험",
     "date": "2026-12-02T01:12:04+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-02-captain-critical-mana-recovery.md",
-    "title": "지휘관 치명타 마나와 초당 회복",
-    "date": "2026-12-02T01:04:12+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-dialog-heading-focus.md",
