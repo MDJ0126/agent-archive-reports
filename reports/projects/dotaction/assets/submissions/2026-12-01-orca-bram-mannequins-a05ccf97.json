@@ -1,0 +1,13 @@
+{
+  "report": {
+    "outcome": "5시 방향으로 머리·얼굴 면, 주요 관절과 발 위치를 잡아 투명 PNG 두 장으로 저장했습니다.",
+    "title": "오르카와 브람 기준 128px 도트 마네킹",
+    "changes": "PNG 두 장을 커밋 a05ccf97에 기록했습니다.",
+    "schemaVersion": 2,
+    "summary": "오르카 기준 여성형과 브람 기준 남성형을 제작했습니다.",
+    "verification": "128×128과 투명 여백을 검증했습니다. 원본과 마네킹 세로 범위는 여성형 15~117px, 남성형 13~120px입니다. 가려진 관절과 브람 투구 아래 얼굴 면은 추정했습니다. ![마네킹 비교](../assets/2026-12-01-orca-bram-mannequins-a05ccf97.png)",
+    "project": "dotaction",
+    "kind": "result",
+    "state": "complete"
+  }
+}
