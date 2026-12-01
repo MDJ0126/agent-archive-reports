@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-01-archive-refresh-scroll.md",
+    "title": "중앙 아카이브 자동 갱신 시 스크롤 유지",
+    "date": "2026-12-01T18:19:26+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-01-archive-visible-refresh.md",
     "title": "중앙 아카이브 화면 표시 중 자동 갱신",
     "date": "2026-12-01T18:16:03+09:00"
