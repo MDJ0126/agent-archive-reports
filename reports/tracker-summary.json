@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-01-report-project-heading.md",
+    "title": "보고서 프로젝트 제목 위 표시와 상태 항목 제거",
+    "date": "2026-12-01T16:22:16+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-01-report-dialog-scrollbar.md",
     "title": "게시물 모달 스크롤바 위치와 테마 색상 수정",
     "date": "2026-12-01T16:15:04+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-11-30-result-20261130140543103-v1.0.0.md",
     "title": "보고서 게시물 활동 잔디 복구",
     "date": "2026-11-30T14:05:43.103Z"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-11-30-result-20261130135926370-v1.0.0.md",
-    "title": "AGENTS.md 관계도 복구",
-    "date": "2026-11-30T13:59:26.370Z"
   },
   {
     "path": "projects/sampleprojectforunity/posts/2026-11-29-result-20261129070835734-v1.0.0.md",

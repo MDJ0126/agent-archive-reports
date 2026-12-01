@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-01-report-project-heading.md",
+    "title": "보고서 프로젝트 제목 위 표시와 상태 항목 제거",
+    "date": "2026-12-01T16:22:16+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-01-report-dialog-scrollbar.md",
     "title": "게시물 모달 스크롤바 위치와 테마 색상 수정",
     "date": "2026-12-01T16:15:04+09:00"
