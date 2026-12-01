@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-01-report-publish-lock-two-minutes.md",
+    "title": "보고서 발행 잠금 대기를 2분으로 단축",
+    "date": "2026-12-01T03:53:48.6571026+00:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-01-report-publish-lock-timeout.md",
     "title": "보고서 발행 잠금 대기 시간 제한",
     "date": "2026-12-01T03:52:26.4899919+00:00"

@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-01-report-publish-lock-two-minutes.md",
+    "title": "보고서 발행 잠금 대기를 2분으로 단축",
+    "date": "2026-12-01T03:53:48.6571026+00:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-01-report-publish-lock-timeout.md",
     "title": "보고서 발행 잠금 대기 시간 제한",
     "date": "2026-12-01T03:52:26.4899919+00:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-11-29-result-20261129165353065-v1.0.0.md",
     "title": "작업 단위 커밋과 푸시를 전역 지침에 명시",
     "date": "2026-11-29T16:53:53.065Z"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-11-29-result-20261129104944096-v1.0.0.md",
-    "title": "세션 간 Git 승인 재사용과 권한 재시도",
-    "date": "2026-11-29T10:49:44.096Z"
   },
   {
     "path": "projects/sampleprojectforunity/posts/2026-11-29-result-20261129070835734-v1.0.0.md",
