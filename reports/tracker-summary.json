@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/dotaction/posts/2026-12-01-pixellab-workflow-sets-b102df25.md",
+    "title": "Pixellab API 가이드 기능별 예시 재구성",
+    "date": "2026-12-01T13:12:15+09:00"
+  },
+  {
     "path": "projects/dotaction/posts/2026-12-01-pixellab-per-feature-8e576185.md",
     "title": "Pixellab API 가이드 기능별 예시",
     "date": "2026-12-01T13:06:06+09:00"
@@ -133,11 +138,6 @@
     "path": "projects/dotaction/posts/2026-12-01-torben-orca-proportion-25d97acc.md",
     "title": "오르카 비율 기준 토르벤 단일 시안",
     "date": "2026-11-30T17:36:52.341Z"
-  },
-  {
-    "path": "projects/dotaction/posts/2026-12-01-pixellab-character-builds-9a1aa65b.md",
-    "title": "PixelLab 캐릭터 고유 얼굴과 체형 반영",
-    "date": "2026-11-30T17:29:21.084Z"
   },
   {
     "path": "projects/codex-config/posts/2026-11-30-result-20261130164333356-v1.0.0.md",
