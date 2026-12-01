@@ -1,0 +1,14 @@
+{
+  "report": {
+    "remaining": "채택 시안은 미지정입니다.",
+    "title": "PixelLab 캐릭터 고유 얼굴과 체형 반영",
+    "summary": "토르벤·렌·세라·미라의 전신 일러스트로 캐릭터별 대기 도트를 4장씩 생성했습니다.",
+    "schemaVersion": 2,
+    "state": "complete",
+    "verification": "128×128 PNG 16장을 비교판에서 검수했습니다. Create Image Pro 4건으로 40회 차감, 잔량 1372/2000입니다. ![시안 비교](../assets/2026-12-01-pixellab-character-builds-9a1aa65b.png)",
+    "outcome": "캐릭터마다 얼굴, 머리색, 체형과 장비가 다르게 표현되었습니다. 후보별 시선 방향과 발 기준선에는 편차가 있습니다.",
+    "kind": "result",
+    "project": "dotaction",
+    "changes": "투명 PNG 16장과 작업 기록 네 건을 커밋 9a1aa65b에 저장했습니다."
+  }
+}
