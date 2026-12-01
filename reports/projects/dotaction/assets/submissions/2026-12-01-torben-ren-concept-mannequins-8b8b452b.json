@@ -1,0 +1,13 @@
+{
+  "report": {
+    "project": "dotaction",
+    "changes": "PNG 두 장과 작업 기록을 커밋 8b8b452b 에 저장했습니다.",
+    "summary": "남성형 토르벤과 여성형 렌을 Edit Image Pro로 한 장씩 생성했습니다.",
+    "title": "앞뒤 시안도와 채택 마네킹으로 토르벤·렌 PixelLab 시험",
+    "verification": "128×128 투명 PNG 두 장을 원본 좌표에서 마네킹과 겹쳤습니다. 각각 10회 차감, 잔량 1346/2000회입니다. ![겹침 비교](../assets/2026-12-01-torben-ren-concept-mannequins-8b8b452b.png)",
+    "outcome": "고유 얼굴과 머리, 의상은 반영됐으나 원본 마네킹보다 오른쪽에 배치되었고 발바닥은 각각 2px, 1px 내려갔습니다.",
+    "state": "complete",
+    "kind": "result",
+    "schemaVersion": 2
+  }
+}
