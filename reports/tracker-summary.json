@@ -50,6 +50,11 @@
     "date": "2026-11-30T17:49:02.207Z"
   },
   {
+    "path": "projects/dotaction/posts/2026-12-01-imagegen-mannequin-overlays.md",
+    "title": "오르카·브람과 ImageGen 마네킹 겹침 비교",
+    "date": "2026-11-30T17:45:38.263Z"
+  },
+  {
     "path": "projects/dotaction/posts/2026-12-01-lua-dashboard-feet-e7a07f71.md",
     "title": "루아 발 위치 보정을 제작대 첨부에 적용",
     "date": "2026-11-30T16:44:50.198Z"
@@ -178,11 +183,6 @@
     "path": "projects/dotaction/posts/2026-11-30-result-20261130133737202-v1.0.0.md",
     "title": "도트 라이브러리 이름 제자리 편집",
     "date": "2026-11-30T13:37:37.202Z"
-  },
-  {
-    "path": "projects/dotaction/posts/2026-11-30-result-20261130133208231-v1.0.0.md",
-    "title": "도트 라이브러리 F2와 우클릭 이름 변경",
-    "date": "2026-11-30T13:32:08.231Z"
   },
   {
     "path": "projects/codex-config/posts/2026-11-30-result-20261130084259033-v1.0.0.md",

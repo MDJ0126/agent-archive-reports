@@ -1,0 +1,13 @@
+{
+  "report": {
+    "title": "오르카·브람과 ImageGen 마네킹 겹침 비교",
+    "verification": "투명 PNG 네 장의 원본 좌표를 유지한 채 50%씩 합성하고 비교판을 확인했습니다. ![겹침 비교](../assets/2026-12-01-imagegen-mannequin-overlays.png)",
+    "summary": "오르카와 여성형, 브람과 남성형의 128×128 원본을 같은 좌표에서 비교했습니다.",
+    "kind": "result",
+    "state": "complete",
+    "type": "검토",
+    "schemaVersion": 2,
+    "project": "dotaction",
+    "outcome": "두 쌍의 발바닥 높이는 일치하나 얼굴 면과 각 발의 위치에는 차이가 있습니다."
+  }
+}
