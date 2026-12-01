@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-01-chat-transcript-wheel.md",
+    "title": "캐릭터 제작 모달 대화 영역 마우스 휠 수정",
+    "date": "2026-12-01T16:55:00+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-01-adopt-markdown-guidance.md",
     "title": "캠프 가디언 Markdown 문서 관리 지침 도입",
     "date": "2026-12-01T16:53:24+09:00"
@@ -178,11 +183,6 @@
     "path": "projects/codex-config/posts/2026-12-01-simplify-report-publishing-guide.md",
     "title": "보고서 자동 발행 지침 간소화",
     "date": "2026-12-01T03:43:40.0225002+00:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-01-pixellab-production-guide-button-ff6d5d82.md",
-    "title": "캐릭터 제작 제목에 Pixellab API 가이드 연결",
-    "date": "2026-12-01T12:42:50+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-01-serialized-report-publishing.md",
