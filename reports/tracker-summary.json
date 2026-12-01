@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-01-journal-sections-and-report-links.md",
+    "title": "일지 작업별 섹션과 관련 보고서 링크 개선",
+    "date": "2026-12-01T17:53:04+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-windows-activity-alert-delivery.md",
     "title": "Windows 사용 상태에 따른 알림 전달",
     "date": "2026-12-01T17:51:52+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-12-01-report-attachment-inventory.md",
     "title": "보고서 첨부 목록 복원",
     "date": "2026-12-01T03:50:25.9539086+00:00"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-12-01-inline-report-evidence.md",
-    "title": "보고서 본문에 관련 첨부 배치",
-    "date": "2026-12-01T03:48:27.5535840+00:00"
   },
   {
     "path": "projects/sampleprojectforunity/posts/2026-11-29-result-20261129070835734-v1.0.0.md",
