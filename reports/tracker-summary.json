@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-02-mobile-close-button-color.md",
+    "title": "모바일 닫기 버튼 글자색 맞춤",
+    "date": "2026-12-02T00:39:12+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-02-mobile-dialog-and-refresh.md",
     "title": "모바일 게시물 닫기 버튼과 자동 갱신",
     "date": "2026-12-02T00:36:47+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-12-01-remove-report-close-button.md",
     "title": "게시물 모달의 X 버튼 제거",
     "date": "2026-12-01T16:24:48+09:00"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-12-01-report-project-heading.md",
-    "title": "보고서 프로젝트 제목 위 표시와 상태 항목 제거",
-    "date": "2026-12-01T16:22:16+09:00"
   },
   {
     "path": "projects/sampleprojectforunity/posts/2026-11-29-result-20261129070835734-v1.0.0.md",
