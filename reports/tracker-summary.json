@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-02-blue-knight-pixen-thicker-legs.md",
+    "title": "청색 목천 기사 Pixen 다리 갑옷 보강",
+    "date": "2026-12-02T01:48:45+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-02-blue-knight-pixen-knees.md",
     "title": "청색 목천 기사 Pixen 무릎 정리",
     "date": "2026-12-02T01:46:40+09:00"
@@ -108,11 +113,6 @@
     "path": "projects/camp-guardian/posts/2026-12-01-executioner-rowen-pixellab-0a7b3e71.md",
     "title": "로웬 도트 스타일의 처형자 PixelLab 후보",
     "date": "2026-12-01T23:22:09+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-01-temporary-worktrees.md",
-    "title": "캠프 가디언 임시 워크트리 등록 현황 확인",
-    "date": "2026-12-01T22:50:02+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-01-future-report-timestamps.md",
