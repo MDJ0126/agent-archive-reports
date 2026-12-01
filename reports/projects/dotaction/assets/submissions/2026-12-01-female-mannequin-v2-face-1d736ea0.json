@@ -1,0 +1,13 @@
+{
+  "report": {
+    "verification": "128×128 PNG의 알파와 얼굴 영역 밖 픽셀이 v2와 일치합니다. ![겹침 비교](../assets/2026-12-01-female-mannequin-v2-face-1d736ea0.png)",
+    "state": "complete",
+    "summary": "ImageGen 결과에서 얼굴 면의 경계만 반영했습니다.",
+    "kind": "result",
+    "schemaVersion": 2,
+    "title": "여성형 마네킹 v2 얼굴 면만 보정",
+    "changes": "별도 PNG를 커밋 1d736ea0 에 저장했습니다.",
+    "outcome": "v2의 얼굴 내부 24픽셀만 바뀌었습니다.",
+    "project": "dotaction"
+  }
+}
