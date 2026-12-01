@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/dotaction/posts/2026-12-01-pixellab-per-feature-8e576185.md",
+    "title": "Pixellab API 가이드 기능별 예시",
+    "date": "2026-12-01T13:06:06+09:00"
+  },
+  {
     "path": "projects/dotaction/posts/2026-12-01-pixellab-guide-examples-859e503c.md",
     "title": "Pixellab API 가이드 공식 예시",
     "date": "2026-12-01T12:59:54+09:00"
@@ -133,11 +138,6 @@
     "path": "projects/dotaction/posts/2026-12-01-pixellab-character-builds-9a1aa65b.md",
     "title": "PixelLab 캐릭터 고유 얼굴과 체형 반영",
     "date": "2026-11-30T17:29:21.084Z"
-  },
-  {
-    "path": "projects/dotaction/posts/2026-12-01-orca-pixellab-four-b0c16177.md",
-    "title": "오르카 구도 기반 PixelLab 도트 4건",
-    "date": "2026-11-30T17:22:25.704Z"
   },
   {
     "path": "projects/codex-config/posts/2026-11-30-result-20261130164333356-v1.0.0.md",
