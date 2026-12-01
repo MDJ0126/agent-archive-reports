@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-01-dot-library-character-folders.md",
+    "title": "캐릭터 대표 도트와 기타 도트 정리",
+    "date": "2026-12-01T20:59:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-helmeted-knight-variants.md",
     "title": "투구를 쓴 기사 도트 4종",
     "date": "2026-12-01T20:54:53+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-01-new-character-request-focus.md",
     "title": "새 캐릭터 제작 요청 입력 조건 확인",
     "date": "2026-12-01T20:16:38+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-01-orca-style-faces-91ef762b.md",
-    "title": "활과 검방패 캐릭터의 눈·코·입 Pixen 편집",
-    "date": "2026-12-01T20:13:01+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-01-archive-refresh-exact-time.md",
