@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-01-mercenary-4-production-registration.md",
+    "title": "새 캐릭터 mercenary_4 제작 및 등록",
+    "date": "2026-12-01T20:35:59.5458361+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-dot-picker-delete-aseprite.md",
     "title": "도트 이미지 선택창에서 삭제 및 에이스프라이트 열기",
     "date": "2026-12-01T20:35:00+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-01-orca-capeless-e0bd352a.md",
     "title": "오르카 망토 제거 Pixen 시안",
     "date": "2026-12-01T19:44:43+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-01-orca-contours-46bbf23f.md",
-    "title": "검방패 도트 참고 오르카 선명도 편집",
-    "date": "2026-12-01T19:38:43+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-01-archive-refresh-exact-time.md",
