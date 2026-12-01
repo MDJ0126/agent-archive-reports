@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/goblin-current-appearance.md",
+    "title": "고블린 현재 외형 교체",
+    "date": "2026-12-02T02:22:57+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-02-sprite-comparison-modal.md",
     "title": "캐릭터 도트 비교 모달",
     "date": "2026-12-02T02:16:46+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-02-bram-pixen-helmet-width.md",
     "title": "Pixen 브람 투구 폭과 안면 편집",
     "date": "2026-12-02T01:03:38+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-02-captain-attack-mana.md",
-    "title": "지휘관 기본 공격 적중 시 전투 마나 회복",
-    "date": "2026-12-02T00:59:05+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-dialog-heading-focus.md",

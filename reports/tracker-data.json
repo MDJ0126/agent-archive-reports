@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/goblin-current-appearance.md",
+    "title": "고블린 현재 외형 교체",
+    "date": "2026-12-02T02:22:57+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/goblin-imagegen-128.md",
     "title": "캠프 가디언 고블린 128픽셀 스프라이트",
     "date": "2026-12-02T00:00:00+09:00"
