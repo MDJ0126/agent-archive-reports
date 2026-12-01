@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-02-lua-consistent-style-female-candidates.md",
+    "title": "루아 Consistent Style 여성 모험가 네 후보",
+    "date": "2026-12-02T02:28:06+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-02-sprite-comparison-slot-reorder.md",
     "title": "도트 비교 슬롯 추가와 순서 변경",
     "date": "2026-12-02T02:24:57+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-02-bram-pixen-young-jrpg.md",
     "title": "Pixen 브람 일본 RPG풍 얼굴 편집",
     "date": "2026-12-02T01:16:25+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-02-bram-pixen-helmet-removal.md",
-    "title": "Pixen 브람 투구 제거 실험",
-    "date": "2026-12-02T01:12:04+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-dialog-heading-focus.md",
