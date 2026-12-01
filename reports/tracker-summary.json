@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-01-notification-history-only.md",
+    "title": "알림 페이지에서 안내문 숨기기",
+    "date": "2026-12-01T14:09:19+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-git-push-notifications.md",
     "title": "Git 푸시 알림 적용 범위 확대",
     "date": "2026-12-01T13:42:43+09:00"
@@ -138,11 +143,6 @@
     "path": "projects/camp-guardian/posts/2026-12-01-female-mannequin-v3-2d55fba6.md",
     "title": "여성형 마네킹 얼굴 면과 골반 ImageGen 보정",
     "date": "2026-11-30T17:53:33.741Z"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-01-orca-female-three-overlays.md",
-    "title": "오르카와 여성형 마네킹 세 가지 겹침 비교",
-    "date": "2026-11-30T17:50:24.135Z"
   },
   {
     "path": "projects/codex-config/posts/2026-11-30-result-20261130164333356-v1.0.0.md",
