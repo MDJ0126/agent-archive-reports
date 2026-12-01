@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-01-garen-concept-sheet-08b3eed7.md",
+    "title": "가렌 앞·뒤 컬러 시안 제작대 등록",
+    "date": "2026-12-01T21:48:04.2689667+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-rien-concept-sheet-1a1ca7d4.md",
     "title": "리엔 앞·뒤 컬러 시안 등록",
     "date": "2026-12-01T21:47:35.1551650+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-01-mercenary-4-production-registration.md",
     "title": "새 캐릭터 mercenary_4 제작 및 등록",
     "date": "2026-12-01T20:35:59.5458361+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-01-dot-picker-delete-aseprite.md",
-    "title": "도트 이미지 선택창에서 삭제 및 에이스프라이트 열기",
-    "date": "2026-12-01T20:35:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-01-archive-refresh-exact-time.md",
