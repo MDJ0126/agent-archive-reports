@@ -1,0 +1,14 @@
+{
+  "report": {
+    "verification": "128×128 투명 원본 4장을 확인했습니다. Edit Image Pro 참조 편집 각 10회, 총 40회 차감, 잔량 1412/2000회입니다. ![도트 비교](../assets/2026-12-01-orca-pixellab-four-b0c16177.png)",
+    "changes": "투명 PNG 4장과 작업 기록을 b0c16177에 저장했습니다.",
+    "title": "오르카 구도 기반 PixelLab 도트 4건",
+    "project": "dotaction",
+    "summary": "토르벤·렌·세라·미라의 전신 일러스트를 각각 참조해 생성했습니다.",
+    "schemaVersion": 2,
+    "outcome": "토르벤에 원본 오르카 외형이 거의 그대로 남았습니다. 렌·세라·미라에는 의상과 장비 일부가 반영됐으나 오르카 얼굴과 머리가 남았습니다.",
+    "state": "partial",
+    "remaining": "외형 반영이 부족해 생성 시안으로 보관했습니다.",
+    "kind": "result"
+  }
+}
