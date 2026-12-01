@@ -140,6 +140,9 @@ try {
 
     $base = Get-RemoteMain
     for ($attempt = 1; $attempt -le $MaxAttempts; $attempt++) {
+        if (!(Invoke-Git $tempRepo @('ls-tree', $base, '--', "reports/projects/$project"))) {
+            throw "Project '$project' is not registered on origin/main. Use an existing project directory under reports/projects/."
+        }
         Invoke-Git $tempRepo @('read-tree', $base)
         Invoke-Git $tempRepo (@('--literal-pathspecs', 'add', '--') + $files)
         foreach ($file in $files) {
