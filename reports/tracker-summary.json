@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-01-report-dialog-and-copy.md",
+    "title": "게시물 모달 애니메이션과 링크 복사",
+    "date": "2026-12-01T16:05:39+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-notification-history-only.md",
     "title": "알림 페이지에서 안내문 숨기기",
     "date": "2026-12-01T14:09:19+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-11-30-result-20261130134312233-v1.0.0.md",
     "title": "중앙 아카이브를 프로젝트 보고서 중심으로 정리",
     "date": "2026-11-30T13:43:12.233Z"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-11-30-result-20261130084259033-v1.0.0.md",
-    "title": "SpriteGen Codex 스킬 설치 및 로컬 동작 검증",
-    "date": "2026-11-30T08:42:59.033Z"
   },
   {
     "path": "projects/sampleprojectforunity/posts/2026-11-29-result-20261129070835734-v1.0.0.md",
