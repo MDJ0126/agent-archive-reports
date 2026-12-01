@@ -6,12 +6,7 @@
 
 ## 자동 발행
 
-1. reports/tracker-data.json에 모든 게시물을 누적합니다. 각 항목에는 보고서 원본 경로, 제목, 날짜만 기록합니다.
-2. reports/tracker-summary.json은 전체 목록을 기준으로 프로젝트별 최신 20건으로 갱신합니다. 요약에서 빠진 게시물도 전체 목록에 보존합니다.
-3. reports/tracker-activity.json은 전체 목록을 기준으로 한국 시간(KST) 날짜별·프로젝트별 게시물 수를 집계해 갱신합니다.
-4. 최종 답변 전에 Windows에서 PowerShell 7과 Node.js 20 이상으로 저장소의 `Publish-Report.ps1`을 실행합니다. 보고서 Markdown 상단에 YAML 구분선(`---`)으로 감싼 `title`과 시간대가 포함된 ISO 8601 `date`를 기입합니다. 보고서와 첨부 경로는 저장소 기준 상대 경로로 전달합니다. 첨부가 없으면 `-Attachment`를 생략합니다.
-5. 스크립트는 이름 있는 뮤텍스로 같은 PC의 실행을 직렬화합니다. 격리된 임시 저장소에서 최신 `origin/main`을 기준으로 보고서 원본, 지정한 첨부, 세 JSON 파일을 한 커밋에 포함해 푸시합니다. 다른 발행이 먼저 올라가면 최신 `main`부터 목록을 다시 갱신해 재시도합니다. `Published to origin/main` 또는 `Already published on origin/main`과 종료 코드 0을 확인합니다.
-6. 발행 후 로컬 작업 폴더의 브랜치와 스테이징은 그대로입니다. 발행 확인은 스크립트 출력에 표시된 원격 커밋을 기준으로 합니다.
+아래 양식으로 보고서를 작성한 뒤, 최종 답변 전에 Windows에서 PowerShell 7과 Node.js 20 이상으로 `Publish-Report.ps1`을 실행합니다. 보고서·첨부 경로는 저장소 기준 상대 경로로 전달하고, 첨부가 없으면 `-Attachment`를 생략합니다.
 
 ```powershell
 & 'C:/Projects/agent-archive-reports/Publish-Report.ps1' `
@@ -19,9 +14,18 @@
   -Attachment @('reports/projects/<project>/assets/<attachment>.png')
 ```
 
+목록 갱신과 커밋·푸시는 스크립트가 처리합니다. 실행 결과가 `Published to origin/main` 또는 `Already published on origin/main`인지 확인합니다.
+
 ## 보고서 양식
 
+보고서 상단에 `---`로 감싼 제목과 시간대가 포함된 ISO 8601 작성 시각을 넣습니다.
+
 ```markdown
+---
+title: <작업 제목>
+date: 2026-12-01T12:00:00+09:00
+---
+
 # <작업 제목>
 
 - 프로젝트: <프로젝트명>
