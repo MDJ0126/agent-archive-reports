@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-01-windows-activity-alert-delivery.md",
+    "title": "Windows 사용 상태에 따른 알림 전달",
+    "date": "2026-12-01T17:51:52+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-01-journal-opening-summary.md",
     "title": "일지 첫머리에 대표 결과 요약 적용",
     "date": "2026-12-01T17:47:34+09:00"
@@ -168,11 +173,6 @@
     "path": "projects/camp-guardian/posts/2026-12-01-pixellab-inputs-results-e1fe2ee5.md",
     "title": "Pixellab API 가이드 입력 항목과 결과 배치 수정",
     "date": "2026-12-01T13:28:34+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-01-report-publisher-local-sync-40560c20.md",
-    "title": "보고서 발행 후 로컬 저장소 동기화",
-    "date": "2026-12-01T13:25:50+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-01-reconcile-report-repository.md",
