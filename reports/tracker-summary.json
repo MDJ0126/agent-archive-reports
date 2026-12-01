@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-01-daily-project-journal-guidelines.md",
+    "title": "프로젝트별 하루 결과 일지 작성 지침",
+    "date": "2026-12-01T17:17:58+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-01-journal-date-count.md",
     "title": "날짜별 일지 작성 편수 확인",
     "date": "2026-12-01T17:08:57+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-12-01-serialized-report-publishing.md",
     "title": "보고서 동시 발행과 푸시 충돌 재시도",
     "date": "2026-12-01T03:38:46.9254217+00:00"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-12-01-report-publication-audit.md",
-    "title": "중앙 아카이브 보고서 발행 누락 점검",
-    "date": "2026-12-01T08:00:00+09:00"
   },
   {
     "path": "projects/sampleprojectforunity/posts/2026-11-29-result-20261129070835734-v1.0.0.md",
