@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-01-dashboard-auto-push-empty-queue.md",
+    "title": "대시보드 푸시 대기 0개에서 자동 커밋 오류가 표시되는 조건",
+    "date": "2026-12-01T19:50:14+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-character-deletion-and-goblin.md",
     "title": "삭제된 캐릭터 도트 이관과 고블린 등록",
     "date": "2026-12-01T19:47:42+09:00"

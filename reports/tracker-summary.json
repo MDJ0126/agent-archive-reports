@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-01-dashboard-auto-push-empty-queue.md",
+    "title": "대시보드 푸시 대기 0개에서 자동 커밋 오류가 표시되는 조건",
+    "date": "2026-12-01T19:50:14+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-01-character-deletion-and-goblin.md",
     "title": "삭제된 캐릭터 도트 이관과 고블린 등록",
     "date": "2026-12-01T19:47:42+09:00"
@@ -168,11 +173,6 @@
     "path": "projects/codex-config/posts/2026-12-01-report-journal-tabs.md",
     "title": "보고서·일지 공통 게시판과 프로젝트 분류",
     "date": "2026-12-01T16:38:09+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-01-dot-picker-folder-name-wrap.md",
-    "title": "도트 파일 선택창 폴더 이름 줄바꿈 수정",
-    "date": "2026-12-01T16:37:45+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-01-journal-board.md",
