@@ -1,0 +1,13 @@
+{
+  "report": {
+    "kind": "result",
+    "state": "complete",
+    "outcome": "루아와 비슷한 어두운 외곽선 및 명암으로 새로운 외형이 나왔으며, 토르벤은 머리와 몸통이 크고 다리가 짧고 렌은 정면 쪽으로 더 돌아가 있습니다.",
+    "project": "dotaction",
+    "title": "루아 Consistent Style 토르벤·렌 시험",
+    "summary": "루아 현재 도트를 스타일 참조로 사용해 토르벤과 렌을 각각 네 장 생성했습니다.",
+    "changes": "128×128 투명 PNG 8장과 PixelLab 작업 기록을 커밋 bb2b7fba 에 저장했습니다.",
+    "schemaVersion": 2,
+    "verification": "Create Image Pro from Style 두 건, 각각 10회 차감, 잔량 1326/2000회입니다. 여덟 장을 루아 원본과 나란히 확인했습니다. ![스타일 비교](../assets/2026-12-01-lua-consistent-style-bb2b7fba.png)"
+  }
+}

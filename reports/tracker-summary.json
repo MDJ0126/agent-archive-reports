@@ -30,6 +30,11 @@
     "date": "2026-12-01T03:38:46.9254217+00:00"
   },
   {
+    "path": "projects/dotaction/posts/2026-12-01-lua-consistent-style-bb2b7fba.md",
+    "title": "루아 Consistent Style 토르벤·렌 시험",
+    "date": "2026-12-01T02:57:18.279Z"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-01-report-publication-audit.md",
     "title": "중앙 아카이브 보고서 발행 누락 점검",
     "date": "2026-12-01T08:00:00+09:00"
@@ -178,11 +183,6 @@
     "path": "projects/codex-config/posts/2026-11-30-result-20261130134312233-v1.0.0.md",
     "title": "중앙 아카이브를 프로젝트 보고서 중심으로 정리",
     "date": "2026-11-30T13:43:12.233Z"
-  },
-  {
-    "path": "projects/dotaction/posts/2026-11-30-result-20261130134049206-v1.0.0.md",
-    "title": "도트 라이브러리 이름 입력칸 너비 자동 조절",
-    "date": "2026-11-30T13:40:49.206Z"
   },
   {
     "path": "projects/codex-config/posts/2026-11-30-result-20261130084259033-v1.0.0.md",
