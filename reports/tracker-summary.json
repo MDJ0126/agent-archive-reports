@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/manual-push-ai-commit.md",
+    "title": "대시보드 수동 푸시에 AI 커밋 적용",
+    "date": "2026-12-02T13:45:33+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/bram-running-dashboard-concept.md",
     "title": "PC 제작대에 브람 콘셉트 반영",
     "date": "2026-12-02T13:42:52+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-02-versa-production.md",
     "title": "베르사 캐릭터 설정과 앞뒤 컬러 시안 등록",
     "date": "2026-12-02T12:35:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-02-rogue-archer-ponytail.md",
-    "title": "여성 궁수 긴 묶음머리 Pixen 시안",
-    "date": "2026-12-02T12:29:56+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-dialog-heading-focus.md",
