@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-02-crossbow-spear-fragment-cleanup.md",
+    "title": "석궁병 도트 창끝 조각 제거",
+    "date": "2026-12-02T12:11:31+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-02-bram-style-spear-restored.md",
     "title": "브람 스타일 창병 창끝 복원",
     "date": "2026-12-02T12:05:11+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-02-sprite-comparison-pixel-ruler.md",
     "title": "도트 비교 픽셀 눈금과 추가 슬롯 디자인",
     "date": "2026-12-02T02:49:25+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-02-lua-candidate-two-pixen-height.md",
-    "title": "루아 2번 후보 Pixen 키 조정",
-    "date": "2026-12-02T02:46:33+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-dialog-heading-focus.md",
