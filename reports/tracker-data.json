@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/goblin-local-remote-merge-conflict.md",
+    "title": "고블린 로컬·원격 병합 충돌 확인",
+    "date": "2026-12-02T15:12:18+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-02-sprite-comparison-flip-memory.md",
     "title": "도트 비교 좌우 반전 상태 저장",
     "date": "2026-12-02T15:07:34+09:00"
