@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/dashboard-git-commit-file-selection.md",
+    "title": "대시보드 Git 버튼과 파일 일괄 선택",
+    "date": "2026-12-02T14:14:42+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/bram-small-monsters-64-fbe00b87.md",
     "title": "브람 스타일 64×64 소형 몬스터 시안",
     "date": "2026-12-02T14:07:54+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-02-temporary-worktrees.md",
     "title": "캠프 가디언 임시 워크트리 2개 확인",
     "date": "2026-12-02T13:16:51+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-02-bram-monster-matchups-150.md",
-    "title": "등 굽은 괴물 1.5배와 브람 비교",
-    "date": "2026-12-02T12:56:44+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-dialog-heading-focus.md",
