@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-02-active-character-dot-baseline.md",
+    "title": "대표 도트 하단 여백 0픽셀 정렬",
+    "date": "2026-12-02T14:46:52+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-02-pixellab-details-button.md",
     "title": "PixelLab 자세히 보기 버튼 디자인 변경",
     "date": "2026-12-02T14:46:52+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/dashboard-push-progress-phases.md",
     "title": "대시보드 Git 푸시 진행 상태 확인",
     "date": "2026-12-02T13:49:47+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-02-bram-concept-reset-5cfd7315.md",
-    "title": "브람 캐릭터 콘셉트 재설정",
-    "date": "2026-12-02T13:47:03+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-dialog-heading-focus.md",
