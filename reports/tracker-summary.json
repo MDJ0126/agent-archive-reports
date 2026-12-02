@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-02-sprite-comparison-flip-memory.md",
+    "title": "도트 비교 좌우 반전 상태 저장",
+    "date": "2026-12-02T15:07:34+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-02-daily-journal-run.md",
     "title": "12월 1일 프로젝트 일지 두 편 보완",
     "date": "2026-12-02T15:03:26+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/dashboard-git-commit-group-checks.md",
     "title": "Git 커밋 모달 유형별 선택과 열 조절",
     "date": "2026-12-02T14:20:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-02-sprite-comparison-missing-slot.md",
-    "title": "캐릭터 도트 비교 오류 슬롯 크기 고정",
-    "date": "2026-12-02T14:17:47+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-dialog-heading-focus.md",
