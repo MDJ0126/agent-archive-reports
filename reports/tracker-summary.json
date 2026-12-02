@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-02-lua-height-090.md",
+    "title": "잿불지기 루아 도트 세로 0.9배 시안",
+    "date": "2026-12-02T11:17:18+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-02-sprite-comparison-scroll-pan.md",
     "title": "도트 비교 모달 빈 영역 드래그 스크롤",
     "date": "2026-12-02T03:20:07+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-02-lua-female-mages-knights.md",
     "title": "루아 도트 기준 여성 마법사와 기사 네 후보",
     "date": "2026-12-02T02:23:14+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/goblin-current-appearance.md",
-    "title": "고블린 현재 외형 교체",
-    "date": "2026-12-02T02:22:57+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-dialog-heading-focus.md",
