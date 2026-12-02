@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-02-character-roster-128.md",
+    "title": "캐릭터 제작 목록 썸네일 확대",
+    "date": "2026-12-02T15:27:22+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-02-production-hit-and-air-hit.md",
     "title": "제작대 피격과 공중 피격 정지 카드",
     "date": "2026-12-02T15:26:38+09:00"
@@ -103,11 +108,6 @@
     "path": "projects/camp-guardian/posts/dashboard-git-image-auto-fit.md",
     "title": "Git 변경 비교 이미지 자동 맞춤",
     "date": "2026-12-02T14:30:59+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-02-production-dot-foot-baseline-review.md",
-    "title": "도트 캐릭터 발 기준선 검토",
-    "date": "2026-12-02T14:25:40+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-dialog-heading-focus.md",
