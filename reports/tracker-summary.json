@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-02-production-unified-movement.md",
+    "title": "제작대 이동 단계 통합과 로컬 대시보드 갱신",
+    "date": "2026-12-02T15:43:41+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-02-production-knockdown-get-up.md",
     "title": "제작대 다운 자세와 기상 준비 자세 추가",
     "date": "2026-12-02T15:34:27+09:00"
@@ -103,11 +108,6 @@
     "path": "projects/camp-guardian/posts/2026-12-02-production-dot-library-cleanup.md",
     "title": "캐릭터 도트 라이브러리 미적용 파일 정리",
     "date": "2026-12-02T14:33:09+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/dashboard-manual-push-divergence-check.md",
-    "title": "대시보드 수동 푸시 거절 원인 확인",
-    "date": "2026-12-02T14:32:37+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-dialog-heading-focus.md",
