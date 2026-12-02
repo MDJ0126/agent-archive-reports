@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/empty-party-and-character-deletion.md",
+    "title": "빈 파티 출정 제한과 오르카·미라 제작 삭제",
+    "date": "2026-12-02T12:20:05+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-02-crossbow-spear-fragment-cleanup.md",
     "title": "석궁병 도트 창끝 조각 제거",
     "date": "2026-12-02T12:11:31+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-02-mira-candidate-two-pixen-younger.md",
     "title": "미라 2번 후보 Pixen 외형과 키 조정",
     "date": "2026-12-02T02:56:17+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-02-sprite-comparison-direct-add.md",
-    "title": "도트 비교 슬롯에서 라이브러리 바로 열기",
-    "date": "2026-12-02T02:54:53+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-dialog-heading-focus.md",
