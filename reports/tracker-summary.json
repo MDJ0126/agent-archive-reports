@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-02-daily-journal-run.md",
+    "title": "12월 1일 프로젝트 일지 두 편 보완",
+    "date": "2026-12-02T15:03:26+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-02-dashboard-local-file-saves.md",
     "title": "대시보드 파일 저장에서 자동 Git 작업 제거",
     "date": "2026-12-02T14:57:00+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-12-01-report-journal-tabs.md",
     "title": "보고서·일지 공통 게시판과 프로젝트 분류",
     "date": "2026-12-01T16:38:09+09:00"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-12-01-journal-board.md",
-    "title": "일지 게시판 분리와 예제 일지 발행",
-    "date": "2026-12-01T16:31:26+09:00"
   },
   {
     "path": "projects/sampleprojectforunity/posts/2026-11-29-result-20261129070835734-v1.0.0.md",
