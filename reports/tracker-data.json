@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-02-pixellab-details-button.md",
+    "title": "PixelLab 자세히 보기 버튼 디자인 변경",
+    "date": "2026-12-02T14:46:52+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/dashboard-status-matching-buttons.md",
     "title": "대시보드 Git 버튼과 자세히 보기 스타일 통일",
     "date": "2026-12-02T14:45:17+09:00"
