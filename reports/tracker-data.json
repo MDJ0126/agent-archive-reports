@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/dashboard-git-file-diff.md",
+    "title": "Git 커밋 모달의 변경 내용 비교",
+    "date": "2026-12-02T14:25:26+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-02-production-dot-foot-baseline-review.md",
     "title": "도트 캐릭터 발 기준선 검토",
     "date": "2026-12-02T14:25:40+09:00"
