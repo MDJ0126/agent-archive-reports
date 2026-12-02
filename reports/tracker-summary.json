@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-02-dashboard-local-file-saves.md",
+    "title": "대시보드 파일 저장에서 자동 Git 작업 제거",
+    "date": "2026-12-02T14:57:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-02-dot-context-aseprite.md",
     "title": "제작대 도트 이미지의 에이스프라이트 우클릭 메뉴",
     "date": "2026-12-02T14:55:44+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-02-sprite-comparison-missing-slot.md",
     "title": "캐릭터 도트 비교 오류 슬롯 크기 고정",
     "date": "2026-12-02T14:17:47+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/dashboard-git-commit-file-selection.md",
-    "title": "대시보드 Git 버튼과 파일 일괄 선택",
-    "date": "2026-12-02T14:14:42+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-dialog-heading-focus.md",
