@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-02-leon-character-production.md",
+    "title": "레온 캐릭터 설정과 앞뒤 컬러 시안 등록",
+    "date": "2026-12-02T12:41:20+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/character-deletion-dashboard-restart.md",
     "title": "대시보드 재시작과 오르카·미라 삭제 확인",
     "date": "2026-12-02T12:38:02+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-02-lua-height-090.md",
     "title": "잿불지기 루아 도트 세로 0.9배 시안",
     "date": "2026-12-02T11:17:18+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-02-sprite-comparison-scroll-pan.md",
-    "title": "도트 비교 모달 빈 영역 드래그 스크롤",
-    "date": "2026-12-02T03:20:07+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-dialog-heading-focus.md",
