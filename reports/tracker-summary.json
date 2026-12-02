@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-02-concept-skip-review.md",
+    "title": "시안도 생성 결과 즉시 등록",
+    "date": "2026-12-02T13:36:06+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-02-monster-concept-views.md",
     "title": "몬스터 시안도 앞모습과 옆모습 적용",
     "date": "2026-12-02T13:33:46+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-02-rogue-style-women.md",
     "title": "도적 스타일 여성 직업 도트 4종",
     "date": "2026-12-02T12:21:26+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/empty-party-and-character-deletion.md",
-    "title": "빈 파티 출정 제한과 오르카·미라 제작 삭제",
-    "date": "2026-12-02T12:20:05+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-dialog-heading-focus.md",
