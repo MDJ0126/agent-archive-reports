@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/dashboard-git-commit-group-checks.md",
+    "title": "Git 커밋 모달 유형별 선택과 열 조절",
+    "date": "2026-12-02T14:20:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-02-sprite-comparison-missing-slot.md",
     "title": "캐릭터 도트 비교 오류 슬롯 크기 고정",
     "date": "2026-12-02T14:17:47+09:00"
@@ -92,11 +97,6 @@
   {
     "path": "projects/camp-guardian/posts/2026-12-02-drukharr-character-production.md",
     "title": "드룩하르 캐릭터 설정 등록과 앞·뒤 시안 검수",
-    "date": "2026-12-02T13:19:23+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-02-gravent-concept-sheet.md",
-    "title": "그라벤트 앞·뒤 컬러 시안 등록",
     "date": "2026-12-02T13:19:23+09:00"
   },
   {
