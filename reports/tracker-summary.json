@@ -5,6 +5,11 @@
     "date": "2026-12-02T14:41:28+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/fork-main-merge-push-recovery.md",
+    "title": "Fork 병합 충돌과 main 푸시 복구",
+    "date": "2026-12-02T14:40:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/fork-merge-untracked-gitkeep.md",
     "title": "Fork 병합을 막은 미추적 gitkeep 확인",
     "date": "2026-12-02T14:37:24+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/manual-push-ai-commit.md",
     "title": "대시보드 수동 푸시에 AI 커밋 적용",
     "date": "2026-12-02T13:45:33+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/bram-running-dashboard-concept.md",
-    "title": "PC 제작대에 브람 콘셉트 반영",
-    "date": "2026-12-02T13:42:52+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-dialog-heading-focus.md",
