@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-02-rogue-archer-scarf.md",
+    "title": "여성 궁수 Pixen 후드와 망토 제거",
+    "date": "2026-12-02T12:24:39+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-02-rogue-style-women.md",
     "title": "도적 스타일 여성 직업 도트 4종",
     "date": "2026-12-02T12:21:26+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-02-sprite-comparison-multiple-rows.md",
     "title": "도트 비교 여러 줄 배치",
     "date": "2026-12-02T03:15:19+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-02-sprite-comparison-persist-replace.md",
-    "title": "도트 비교 슬롯 저장과 교체 대상 포커스",
-    "date": "2026-12-02T03:11:40+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-dialog-heading-focus.md",
