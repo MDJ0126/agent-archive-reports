@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/remove-dashboard-git-push.md",
+    "title": "대시보드 푸시 제거 및 Git 이력 병합",
+    "date": "2026-12-02T14:00:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/dashboard-push-progress-phases.md",
     "title": "대시보드 Git 푸시 진행 상태 확인",
     "date": "2026-12-02T13:49:47+09:00"
