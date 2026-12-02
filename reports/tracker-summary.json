@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-02-temporary-worktree-cleanup.md",
+    "title": "임시 워크트리 제거와 프로젝트 지침 갱신",
+    "date": "2026-12-02T13:21:40+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-02-garen-previous-concepts.md",
     "title": "가렌 이전 컬러 시안 확인",
     "date": "2026-12-02T13:20:33+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-02-bram-style-spear-restored.md",
     "title": "브람 스타일 창병 창끝 복원",
     "date": "2026-12-02T12:05:11+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-02-bram-style-roles.md",
-    "title": "브람 스타일 남성 직업 도트 4종",
-    "date": "2026-12-02T12:01:50+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-dialog-heading-focus.md",
