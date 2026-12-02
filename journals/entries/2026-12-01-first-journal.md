@@ -36,4 +36,24 @@ project: codex-config
 
 [관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/codex-config/posts/2026-12-01-daily-project-journal-guidelines.md)
 
+## 화면을 보는 동안 자동 갱신
+
+목록을 보고 있는 동안 자동 갱신하고, 화면 오른쪽 아래에 원형 진행 표시와 마지막 갱신 시각을 표시하도록 했다. 숨긴 탭에서는 타이머를 멈추고, 변경 데이터를 반영한 뒤 갱신 시각을 기록하도록 정리했다. 한국 시간 자정 전환과 Pages 빌드를 확인했고, 최종 표시의 브라우저 검증은 미확인이다.
+
+[관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/codex-config/posts/2026-12-01-archive-refresh-exact-time.md) · [갱신 애니메이션 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/codex-config/posts/2026-12-01-archive-refresh-animation.md)
+
+## 게시물 모달의 중앙 로딩과 링크 복사
+
+본문을 가져오는 동안 모달 중앙에 진행 표시를 띄우고, 링크를 복사하면 완료 표시가 뜨도록 했다. Edge에서 요청을 지연시켜 본문으로 전환되는 모습과 공유 링크, 390px 화면의 배치를 확인했다.
+
+[관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/codex-config/posts/2026-12-01-report-dialog-polish.md)
+
+![게시물 모달이 열리고 본문을 불러온 뒤 링크를 복사하는 동작](../assets/2026-12-01-codex-config-dialog-loading.gif)
+
+## 매일 오후 3시 일지 작성 예약
+
+전날과 밀린 프로젝트 일지를 한국 시간 오후 3시에 정리하도록 Codex 자동화를 등록했다. 같은 프로젝트와 날짜에 일지가 있으면 기존 글을 갱신하도록 했다.
+
+[관련 보고서](https://github.com/MDJ0126/agent-archive-reports/blob/main/reports/projects/codex-config/posts/2026-12-01-daily-journal-automation.md)
+
 #중앙-아카이브 #개발-일지
