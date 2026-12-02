@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/character-concept-reset-progress.md",
+    "title": "캐릭터 콘셉트 재설정 진행 표시 수정",
+    "date": "2026-12-02T13:46:57+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/manual-push-ai-commit.md",
     "title": "대시보드 수동 푸시에 AI 커밋 적용",
     "date": "2026-12-02T13:45:33+09:00"
