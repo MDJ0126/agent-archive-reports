@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-02-goblin-archer-production-927a5e1b.md",
+    "title": "고블린 궁수 제작 등록",
+    "date": "2026-12-02T14:54:18+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-02-goblin-facing.md",
     "title": "고블린 제작대 대표 이미지 좌우 반전",
     "date": "2026-12-02T14:51:11+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/dashboard-manual-git-commit-and-push.md",
     "title": "대시보드 Git 커밋 대기와 수동 푸시",
     "date": "2026-12-02T14:05:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/remove-dashboard-git-push.md",
-    "title": "대시보드 푸시 제거 및 Git 이력 병합",
-    "date": "2026-12-02T14:00:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-dialog-heading-focus.md",
