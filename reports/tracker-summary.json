@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-02-shared-character-production-stages.md",
+    "title": "캐릭터 제작 문서의 공용 단계 정리",
+    "date": "2026-12-02T16:01:17+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-02-linkedin-snow-pixeloe.md",
     "title": "링크드인 설원 배너와 PixelOE 후처리",
     "date": "2026-12-02T15:50:04+09:00"
@@ -103,11 +108,6 @@
     "path": "projects/camp-guardian/posts/fork-main-merge-push-recovery.md",
     "title": "Fork 병합 충돌과 main 푸시 복구",
     "date": "2026-12-02T14:40:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/fork-merge-untracked-gitkeep.md",
-    "title": "Fork 병합을 막은 미추적 gitkeep 확인",
-    "date": "2026-12-02T14:37:24+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-dialog-heading-focus.md",
