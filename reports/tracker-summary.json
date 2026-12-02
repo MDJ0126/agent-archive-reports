@@ -35,6 +35,11 @@
     "date": "2026-12-02T11:31:08+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-02-production-dot-filename-replacement.md",
+    "title": "대표 이미지 교체 시 파일명 갱신",
+    "date": "2026-12-02T11:26:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-02-lua-height-095.md",
     "title": "잿불지기 루아 도트 세로 0.95배 시안",
     "date": "2026-12-02T11:25:21+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-02-bram-pro-height-edit.md",
     "title": "브람 대표 도트 Pro 키 조정",
     "date": "2026-12-02T02:50:24+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-02-sprite-comparison-pixel-ruler.md",
-    "title": "도트 비교 픽셀 눈금과 추가 슬롯 디자인",
-    "date": "2026-12-02T02:49:25+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-dialog-heading-focus.md",
