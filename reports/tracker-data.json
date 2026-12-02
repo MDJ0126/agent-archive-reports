@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/fork-merge-untracked-gitkeep.md",
+    "title": "Fork 병합을 막은 미추적 gitkeep 확인",
+    "date": "2026-12-02T14:37:24+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-02-production-dot-library-cleanup.md",
     "title": "캐릭터 도트 라이브러리 미적용 파일 정리",
     "date": "2026-12-02T14:33:09+09:00"
