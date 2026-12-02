@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/goblin-merge-push-complete.md",
+    "title": "고블린 충돌 해결과 main 푸시",
+    "date": "2026-12-02T15:16:22+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-02-archive-remaining-changes-push.md",
     "title": "중앙 아카이브 관계도 페이지 커밋과 푸시",
     "date": "2026-12-02T15:14:37+09:00"
@@ -103,11 +108,6 @@
     "path": "projects/camp-guardian/posts/dashboard-git-file-diff.md",
     "title": "Git 커밋 모달의 변경 내용 비교",
     "date": "2026-12-02T14:25:26+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-02-production-dot-native-size.md",
-    "title": "제작대 도트 캐릭터 미리보기 원본 크기 표시",
-    "date": "2026-12-02T14:20:12+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-dialog-heading-focus.md",
