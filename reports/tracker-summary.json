@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-02-production-dot-filename.md",
+    "title": "제작대 대표 이미지 파일명 표시",
+    "date": "2026-12-02T11:17:44+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-02-lua-height-090.md",
     "title": "잿불지기 루아 도트 세로 0.9배 시안",
     "date": "2026-12-02T11:17:18+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-02-sprite-comparison-slot-reorder.md",
     "title": "도트 비교 슬롯 추가와 순서 변경",
     "date": "2026-12-02T02:24:57+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-02-lua-female-mages-knights.md",
-    "title": "루아 도트 기준 여성 마법사와 기사 네 후보",
-    "date": "2026-12-02T02:23:14+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-dialog-heading-focus.md",
