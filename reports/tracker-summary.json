@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-02-dot-attachment-filename.md",
+    "title": "제작대 도트 이미지의 실제 파일명 표시",
+    "date": "2026-12-02T14:49:26+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-02-active-character-dot-baseline.md",
     "title": "대표 도트 하단 여백 0픽셀 정렬",
     "date": "2026-12-02T14:46:52+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/character-concept-reset-heading.md",
     "title": "캐릭터 콘셉트 제목에 재설정 중 표시",
     "date": "2026-12-02T13:49:48+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/dashboard-push-progress-phases.md",
-    "title": "대시보드 Git 푸시 진행 상태 확인",
-    "date": "2026-12-02T13:49:47+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-dialog-heading-focus.md",
