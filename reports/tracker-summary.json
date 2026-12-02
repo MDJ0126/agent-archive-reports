@@ -30,6 +30,11 @@
     "date": "2026-12-02T11:41:09+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-02-roster-thumbnail-bottom-crop.md",
+    "title": "캐릭터 목록 이미지 하단 정렬",
+    "date": "2026-12-02T11:35:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-02-lua-095-pixen.md",
     "title": "잿불지기 루아 0.95배 도트 Pixen 정리",
     "date": "2026-12-02T11:31:08+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-02-sprite-comparison-direct-add.md",
     "title": "도트 비교 슬롯에서 라이브러리 바로 열기",
     "date": "2026-12-02T02:54:53+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-02-bram-pro-height-edit.md",
-    "title": "브람 대표 도트 Pro 키 조정",
-    "date": "2026-12-02T02:50:24+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-dialog-heading-focus.md",
