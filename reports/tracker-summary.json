@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-02-garen-previous-concepts.md",
+    "title": "가렌 이전 컬러 시안 확인",
+    "date": "2026-12-02T13:20:33+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-02-gravent-concept-sheet.md",
     "title": "그라벤트 앞·뒤 컬러 시안 등록",
     "date": "2026-12-02T13:19:23+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-02-leon-110-pixen.md",
     "title": "레온 1.1배 도트 Pixen 리터치",
     "date": "2026-12-02T11:53:55+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-02-leon-height-110.md",
-    "title": "레온 대표 도트 세로 1.1배 시안",
-    "date": "2026-12-02T11:50:13+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-dialog-heading-focus.md",
