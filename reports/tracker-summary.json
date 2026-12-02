@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-02-bram-style-monsters.md",
+    "title": "브람 스타일 랜덤 몬스터 도트 4종",
+    "date": "2026-12-02T12:49:30+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-02-color-sheet-shared-example.md",
     "title": "공용 앞·뒤 컬러 시안도 예제 보관",
     "date": "2026-12-02T12:48:07+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-02-production-dot-filename-replacement.md",
     "title": "대표 이미지 교체 시 파일명 갱신",
     "date": "2026-12-02T11:26:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-02-lua-height-095.md",
-    "title": "잿불지기 루아 도트 세로 0.95배 시안",
-    "date": "2026-12-02T11:25:21+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-dialog-heading-focus.md",
