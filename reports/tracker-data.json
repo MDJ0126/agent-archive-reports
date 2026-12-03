@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-pixellab-request-current-prompts.md",
+    "title": "PixelLab 접수 프롬프트 불일치 수정",
+    "date": "2026-12-03T17:02:13+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-production-request-progress.md",
     "title": "PixelLab 제작 중 표시와 접수 실패 안내 보완",
     "date": "2026-12-03T16:57:56+09:00"
