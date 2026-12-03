@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-pixellab-api-cards.md",
+    "title": "PixelLab 공식 API 순서의 기능 카드",
+    "date": "2026-12-03T22:37:43+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-production-error-dismiss.md",
     "title": "제작 요청 오류 배너 닫기 복구",
     "date": "2026-12-03T22:31:06+09:00"
