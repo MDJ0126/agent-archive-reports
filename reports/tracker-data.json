@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-remove-tmp-reinstall-pixel-tools.md",
+    "title": "대시보드 임시 폴더 삭제 및 픽셀 도구 복구",
+    "date": "2026-12-03T12:56:30+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-dashboard-local-backup-cleanup.md",
     "title": "대시보드 로컬 운영 폴더와 백업 정리",
     "date": "2026-12-03T12:47:36+09:00"
