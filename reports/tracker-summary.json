@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-production-prompt-simplification.md",
+    "title": "제작대 보행 시작 자세 삭제 및 PixelLab 프롬프트 간소화",
+    "date": "2026-12-03T22:06:04.360+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-animation-click-zones.md",
     "title": "대시보드 애니메이션 클릭 영역 확대",
     "date": "2026-12-03T22:04:17+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-walk-start-prompt.md",
     "title": "제작대 공통 보행 시작 자세 프롬프트",
     "date": "2026-12-03T20:33:46+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-pixellab-transparent-motion.md",
-    "title": "픽셀랩 공통 바닥 금지와 이동 발동작 개선",
-    "date": "2026-12-03T20:24:40+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
