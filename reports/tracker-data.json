@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-pixen-prompt-validation.md",
+    "title": "Pixen 영문 설명 길이 명세와 회귀 검증",
+    "date": "2026-12-03T20:41:52+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-pixen-description-limit.md",
     "title": "Pixen 정지 자세 프롬프트 길이 초과 수정",
     "date": "2026-12-03T20:40:11+09:00"
