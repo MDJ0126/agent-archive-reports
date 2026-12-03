@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-bram-recovery-pose-concept.md",
+    "title": "브람 공중 피격·다운·기상 준비 예상 자세 시안",
+    "date": "2026-12-04T01:13:23+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-pixellab-generation-badges.md",
     "title": "PixelLab 모델 설명 아래에 차감량 배지 배치",
     "date": "2026-12-04T01:08:24+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-idle-8-frames.md",
     "title": "대기 모션 8프레임과 호흡 동작 조정",
     "date": "2026-12-03T22:55:46.490+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-motion-dimensions-browser-check.md",
-    "title": "모션 관계도 이미지 크기 글자색 수정 및 화면 검증",
-    "date": "2026-12-03T22:54:21+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
