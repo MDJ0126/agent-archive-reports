@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-motion-dimensions-browser-check.md",
+    "title": "모션 관계도 이미지 크기 글자색 수정 및 화면 검증",
+    "date": "2026-12-03T22:54:21+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-image-dimensions-theme.md",
     "title": "대시보드 이미지 크기 표기 테마 색상 수정",
     "date": "2026-12-03T22:48:28+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-restore-production-prompts.md",
     "title": "제작 프롬프트 간소화 이전 문구 복원",
     "date": "2026-12-03T22:13:06.348+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-pixel-preview.md",
-    "title": "제작대 도트 미리보기 원본 크기 표시",
-    "date": "2026-12-03T22:10:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
