@@ -5,6 +5,11 @@
     "date": "2026-12-03T23:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-remove-legacy-game-assets.md",
+    "title": "캠프 가디언 이전 게임 리소스 정리",
+    "date": "2026-12-03T12:37:20+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-remove-godot-dashboard-plugin.md",
     "title": "Godot 대시보드 자동 시작 플러그인 제거",
     "date": "2026-12-03T12:33:56+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-02-production-hit-and-air-hit.md",
     "title": "제작대 피격과 공중 피격 정지 카드",
     "date": "2026-12-02T15:26:38+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/goblin-merge-push-complete.md",
-    "title": "고블린 충돌 해결과 main 푸시",
-    "date": "2026-12-02T15:16:22+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-archive-remaining-changes-push.md",
