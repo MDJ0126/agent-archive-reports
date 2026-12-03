@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-reserved-card-design.md",
+    "title": "제작대 예약 카드의 배경과 가독성 개선",
+    "date": "2026-12-03T18:20:35+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-03-remove-reddit-shared-sidebar.md",
     "title": "보고서와 일지 사이드바의 reddit 메뉴 제거",
     "date": "2026-12-03T18:18:00+09:00"
@@ -113,11 +118,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-motion-pixellab-usage.md",
     "title": "제작대 항목별 PixelLab 모델과 사용량 표시",
     "date": "2026-12-03T16:52:45+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-shared-motion-request-button.md",
-    "title": "제작대 항목 요청 버튼 공용 스타일 적용",
-    "date": "2026-12-03T16:46:41+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-report-publication-backlog.md",
