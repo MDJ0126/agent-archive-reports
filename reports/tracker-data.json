@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-document-map-scroll-position.md",
+    "title": "전체 문서 관계도 스크롤 위치 복원",
+    "date": "2026-12-03T12:47:32+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-live-document-map.md",
     "title": "전체 문서 관계도를 현재 Markdown에서 구성",
     "date": "2026-12-03T12:46:46+09:00"
