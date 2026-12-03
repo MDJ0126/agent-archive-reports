@@ -5,6 +5,11 @@
     "date": "2026-12-03T23:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-dashboard-tools-prune.md",
+    "title": "대시보드 tools 필수 도구 정리",
+    "date": "2026-12-03T13:03:42+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-local-dashboard-runtime-files.md",
     "title": "대시보드 로컬 실행 데이터 확인",
     "date": "2026-12-03T13:01:20+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-workspace-cleanup.md",
     "title": "캠프 가디언 임시 파일 및 루트 정리",
     "date": "2026-12-03T12:07:50+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-slotbound-language-table.md",
-    "title": "슬롯바운드 기준 언어 테이블 13종 구성",
-    "date": "2026-12-03T12:05:26+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-report-standing-publication-and-backlog.md",
