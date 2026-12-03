@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-sheet-modal-button-sizing.md",
+    "title": "스프라이트 모달 상단 버튼 크기 통일",
+    "date": "2026-12-03T21:58:23+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-dashboard-idle-animation-controls.md",
     "title": "대시보드 공용 애니메이션 조작과 좌우 클릭 영역",
     "date": "2026-12-03T21:56:49+09:00"
