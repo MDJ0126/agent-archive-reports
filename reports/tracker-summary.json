@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-markdown-find-overlay.md",
+    "title": "Markdown 모달 검색창 디자인 개선",
+    "date": "2026-12-03T22:28:26+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-pixminimax-production-default.md",
     "title": "제작대 애니메이션 생성 모델 PixMiniMax 통일",
     "date": "2026-12-03T22:26:05.725+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-pixellab-result-refresh.md",
     "title": "열린 제작대 상세 창의 PixelLab 결과 갱신",
     "date": "2026-12-03T21:10:53+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-walk-start-short-prompt.md",
-    "title": "공통 보행 시작 자세 프롬프트 단축",
-    "date": "2026-12-03T20:56:46+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
