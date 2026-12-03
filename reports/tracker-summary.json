@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-remove-image-outline-editor.md",
+    "title": "이미지 모달 외곽선 정리 기능 제거",
+    "date": "2026-12-04T02:30:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-outline-toolbar-design.md",
     "title": "외곽선 편집 모달 아이콘 도구막대",
     "date": "2026-12-04T02:15:00+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-pixellab-pricing-rows.md",
     "title": "PixelLab 차감량 예시를 조건별 표로 변경",
     "date": "2026-12-04T01:03:41+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-dashboard-reuse-chrome.md",
-    "title": "대시보드 외부 링크의 Chrome 창 재사용",
-    "date": "2026-12-04T01:01:26+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
