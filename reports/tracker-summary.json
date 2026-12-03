@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-bram-regeneration-storage.md",
+    "title": "브람 재생성 결과 저장 확인",
+    "date": "2026-12-04T01:50:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-in-place-native-chrome-translation.md",
     "title": "제작대 같은 창에서 Chrome 내장 한글 번역 복구",
     "date": "2026-12-04T01:44:04+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-pixellab-death-weapon-drop.md",
     "title": "PixelLab 사망 모션 무기 떨어뜨리기",
     "date": "2026-12-04T00:08:26+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-pixellab-death-fall-direction.md",
-    "title": "PixelLab 사망 모션 쓰러지는 방향 지정",
-    "date": "2026-12-03T23:38:43+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
