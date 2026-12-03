@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-bram-pixellab-inline-input.md",
+    "title": "브람 대기 요청의 PixelLab 전송 경로 통일",
+    "date": "2026-12-03T18:29:48+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
     "title": "중앙 아카이브와 보고서 발행 도구의 원격 반영 확인",
     "date": "2026-12-03T18:23:05+09:00"
@@ -118,11 +123,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-pixellab-request-current-prompts.md",
     "title": "PixelLab 접수 프롬프트 불일치 수정",
     "date": "2026-12-03T17:02:13+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-production-request-progress.md",
-    "title": "PixelLab 제작 중 표시와 접수 실패 안내 보완",
-    "date": "2026-12-03T16:57:56+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-report-publication-backlog.md",
