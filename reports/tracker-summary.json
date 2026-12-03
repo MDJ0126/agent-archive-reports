@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-production-motion-slot-standard.md",
+    "title": "제작대 모션 이미지 슬롯 표준화",
+    "date": "2026-12-03T19:15:15+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-production-site-image-cleanup.md",
     "title": "제작대 미사용 이미지의 사이트 노출 제거",
     "date": "2026-12-03T19:12:29+09:00"
@@ -118,11 +123,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-pixellab-request-reservations.md",
     "title": "제작대 PixelLab 항목 예약과 순차 실행",
     "date": "2026-12-03T17:36:27+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-pixellab-worker-launcher-fix.md",
-    "title": "PixelLab 제작 실행 경로와 브람 도트 버전 수정",
-    "date": "2026-12-03T17:28:36+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-report-publication-backlog.md",
