@@ -35,6 +35,11 @@
     "date": "2026-12-03T17:39:44+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-bram-pixellab-idle.md",
+    "title": "브람 PixelLab 대기 애니메이션 제작",
+    "date": "2026-12-03T17:36:43+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-pixellab-request-reservations.md",
     "title": "제작대 PixelLab 항목 예약과 순차 실행",
     "date": "2026-12-03T17:36:27+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-production-pose-input-slots.md",
     "title": "제작대 준비 자세 카드의 입력 이미지 표시",
     "date": "2026-12-03T16:34:20+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-production-stored-korean-prompt.md",
-    "title": "제작대 제출 창의 저장된 한국어 프롬프트 표시",
-    "date": "2026-12-03T16:32:40+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-report-publication-backlog.md",
