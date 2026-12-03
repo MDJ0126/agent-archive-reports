@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-pixellab-result-refresh.md",
+    "title": "열린 제작대 상세 창의 PixelLab 결과 갱신",
+    "date": "2026-12-03T21:10:53+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-walk-start-short-prompt.md",
     "title": "공통 보행 시작 자세 프롬프트 단축",
     "date": "2026-12-03T20:56:46+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-production-motion-slot-standard.md",
     "title": "제작대 모션 이미지 슬롯 표준화",
     "date": "2026-12-03T19:15:15+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-production-site-image-cleanup.md",
-    "title": "제작대 미사용 이미지의 사이트 노출 제거",
-    "date": "2026-12-03T19:12:29+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
