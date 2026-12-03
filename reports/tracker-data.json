@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-dashboard-native-chrome-translation.md",
+    "title": "대시보드 Chrome 내장 번역 연결",
+    "date": "2026-12-04T01:30:14+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-chrome-translation-fallback.md",
     "title": "Chrome 내장 번역과 로컬 번역 오류 조사",
     "date": "2026-12-04T01:24:48+09:00"

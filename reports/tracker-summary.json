@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-dashboard-native-chrome-translation.md",
+    "title": "대시보드 Chrome 내장 번역 연결",
+    "date": "2026-12-04T01:30:14+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-chrome-translation-fallback.md",
     "title": "Chrome 내장 번역과 로컬 번역 오류 조사",
     "date": "2026-12-04T01:24:48+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-windows-taskbar-icon.md",
     "title": "Windows 작업 표시줄 캠프파이어 아이콘 복구",
     "date": "2026-12-03T23:14:08.8345663+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-pixellab-motion-intent.md",
-    "title": "PixelLab 사망·다운 및 캐스팅·차지 프롬프트",
-    "date": "2026-12-03T23:13:52+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
