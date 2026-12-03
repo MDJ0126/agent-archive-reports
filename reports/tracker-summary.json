@@ -5,6 +5,11 @@
     "date": "2026-12-03T23:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-dashboard-directory-cleanup.md",
+    "title": "캠프 가디언 대시보드 내부 폴더 정리",
+    "date": "2026-12-03T12:42:49+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-document-map-reload-and-agents-preview.md",
     "title": "문서 관계도 새로고침 위치와 AGENTS.md 미리보기 수정",
     "date": "2026-12-03T12:42:34+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-02-production-knockdown-get-up.md",
     "title": "제작대 다운 자세와 기상 준비 자세 추가",
     "date": "2026-12-02T15:34:27+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-02-character-roster-128.md",
-    "title": "캐릭터 제작 목록 썸네일 확대",
-    "date": "2026-12-02T15:27:22+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-archive-remaining-changes-push.md",
