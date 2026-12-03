@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-pixellab-transparent-motion.md",
+    "title": "픽셀랩 공통 바닥 금지와 이동 발동작 개선",
+    "date": "2026-12-03T20:24:40+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-pixellab-directions.md",
     "title": "픽셀랩 제작대 시작 자세 복구와 공통 방향 명세",
     "date": "2026-12-03T20:18:31+09:00"
@@ -113,11 +118,6 @@
     "path": "projects/codex-config/posts/2026-12-03-require-post-images.md",
     "title": "보고서와 일지에 본문 이미지 필수 적용",
     "date": "2026-12-03T18:11:25+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-bram-dot-dimensions-history.md",
-    "title": "브람 대표 도트의 캔버스 크기 변경 경위",
-    "date": "2026-12-03T18:10:42+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-remove-reddit-archive-entry.md",
