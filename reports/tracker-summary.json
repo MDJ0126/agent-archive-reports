@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-pixellab-guide-rendering.md",
+    "title": "PixelLab 가이드 카드 표시 복구",
+    "date": "2026-12-03T22:40:26+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-image-dimensions.md",
     "title": "대시보드 이미지 크기 표기 개선",
     "date": "2026-12-03T22:40:00+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-bram-move-8-frames.md",
     "title": "브람 이동 모션 8프레임 재생성",
     "date": "2026-12-03T21:54:23.478+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-bram-move-without-last-frame.md",
-    "title": "브람 이동 모션 마지막 프레임 제외 미리보기",
-    "date": "2026-12-03T21:50:17+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
