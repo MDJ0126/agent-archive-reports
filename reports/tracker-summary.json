@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-recovery-slots-skeleton-v3.md",
+    "title": "공중 피격·다운·기상 준비 슬롯 골격 v3 적용",
+    "date": "2026-12-04T01:05:59+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-pixellab-generation-count-only.md",
     "title": "PixelLab 가이드 이전 형식과 생성 횟수 표기 복구",
     "date": "2026-12-04T01:05:26+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-image-dimensions-theme.md",
     "title": "대시보드 이미지 크기 표기 테마 색상 수정",
     "date": "2026-12-03T22:48:28+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-pixellab-motion-detail.md",
-    "title": "PixelLab 모션 상세의 현재 결과와 다음 요청 구분",
-    "date": "2026-12-03T22:46:03.549+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
