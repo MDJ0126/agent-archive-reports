@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-development-guidelines-under-agents.md",
+    "title": "개발 지침을 AGENTS.md 직속으로 이동",
+    "date": "2026-12-03T12:14:21+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-split-development-guides.md",
     "title": "게임 개발 가이드와 대시보드 개발 가이드 분리",
     "date": "2026-12-03T12:09:51+09:00"
