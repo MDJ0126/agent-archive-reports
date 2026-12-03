@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-production-site-image-cleanup.md",
+    "title": "제작대 미사용 이미지의 사이트 노출 제거",
+    "date": "2026-12-03T19:12:29+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-production-move-representative-dot.md",
     "title": "제작대 이동 입력을 대표 도트로 통일",
     "date": "2026-12-03T19:12:28+09:00"
