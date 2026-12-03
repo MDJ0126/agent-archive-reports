@@ -5,6 +5,11 @@
     "date": "2026-12-03T22:46:03.549+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-guide-paragraph-copy.md",
+    "title": "가이드 본문 문단 복사 버튼",
+    "date": "2026-12-03T22:45:53+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-pixellab-guide-title.md",
     "title": "Pixellab API 가이드 이름 통일",
     "date": "2026-12-03T22:43:00+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-animation-click-zones.md",
     "title": "대시보드 애니메이션 클릭 영역 확대",
     "date": "2026-12-03T22:04:17+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-sheet-modal-button-sizing.md",
-    "title": "스프라이트 모달 상단 버튼 크기 통일",
-    "date": "2026-12-03T21:58:23+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
