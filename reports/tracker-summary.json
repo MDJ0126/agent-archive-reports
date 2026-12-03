@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-bram-hit-request-failure.md",
+    "title": "브람 피격 제작 요청 실패 확인",
+    "date": "2026-12-04T01:13:46+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-bram-recovery-pose-concept.md",
     "title": "브람 공중 피격·다운·기상 준비 예상 자세 시안",
     "date": "2026-12-04T01:13:23+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-pixellab-api-category-descriptions.md",
     "title": "PixelLab API 가이드 대분류 설명 추가",
     "date": "2026-12-03T22:57:14+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-idle-8-frames.md",
-    "title": "대기 모션 8프레임과 호흡 동작 조정",
-    "date": "2026-12-03T22:55:46.490+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
