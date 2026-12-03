@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-dashboard-restore-empty-response.md",
+    "title": "Git 되돌리기 요청 빈 응답 수정",
+    "date": "2026-12-03T16:11:22+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-git-image-diff-synchronized-view.md",
     "title": "이미지 변경 비교 확대와 이동 동기화",
     "date": "2026-12-03T16:09:39+09:00"

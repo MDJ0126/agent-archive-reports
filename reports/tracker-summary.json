@@ -5,6 +5,11 @@
     "date": "2026-12-03T23:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-dashboard-restore-empty-response.md",
+    "title": "Git 되돌리기 요청 빈 응답 수정",
+    "date": "2026-12-03T16:11:22+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-git-image-diff-synchronized-view.md",
     "title": "이미지 변경 비교 확대와 이동 동기화",
     "date": "2026-12-03T16:09:39+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-optional-itch-festival.md",
     "title": "itch.io 2월 페스티벌 선택 일정 반영",
     "date": "2026-12-03T15:27:16+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-bram-armored-knight-variants.md",
-    "title": "브람 기반 갑옷 기사 도트 4종",
-    "date": "2026-12-03T15:24:13+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-report-publication-status.md",
