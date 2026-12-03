@@ -5,6 +5,11 @@
     "date": "2026-12-03T23:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-bram-armored-knight-variants.md",
+    "title": "브람 기반 갑옷 기사 도트 4종",
+    "date": "2026-12-03T15:24:13+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-dashboard-git-plain-check-preview.md",
     "title": "대시보드 Git 완료 체크 예시 화면",
     "date": "2026-12-03T15:20:04+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-remove-godot-dashboard-plugin.md",
     "title": "Godot 대시보드 자동 시작 플러그인 제거",
     "date": "2026-12-03T12:33:56+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-dashboard-game-folders.md",
-    "title": "캠프 가디언 대시보드와 게임 폴더 분리",
-    "date": "2026-12-03T12:28:41+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-report-standing-publication-and-backlog.md",
