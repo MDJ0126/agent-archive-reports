@@ -5,6 +5,11 @@
     "date": "2026-12-03T23:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-dashboard-local-backup-cleanup.md",
+    "title": "대시보드 로컬 운영 폴더와 백업 정리",
+    "date": "2026-12-03T12:47:36+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-document-map-scroll-position.md",
     "title": "전체 문서 관계도 스크롤 위치 복원",
     "date": "2026-12-03T12:47:32+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-02-shared-character-production-stages.md",
     "title": "캐릭터 제작 문서의 공용 단계 정리",
     "date": "2026-12-02T16:01:17+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-02-linkedin-snow-pixeloe.md",
-    "title": "링크드인 설원 배너와 PixelOE 후처리",
-    "date": "2026-12-02T15:50:04+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-archive-remaining-changes-push.md",
