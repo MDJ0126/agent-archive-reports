@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-image-dimensions.md",
+    "title": "대시보드 이미지 크기 표기 개선",
+    "date": "2026-12-03T22:40:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-idle-attack-frame-counts.md",
     "title": "제작대 대기 12프레임과 기본 공격 16프레임 적용",
     "date": "2026-12-03T22:39:40.695+09:00"
