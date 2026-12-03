@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-pixellab-prompt-translation.md",
+    "title": "PixelLab 영문 제출 프롬프트와 한글 번역 연결",
+    "date": "2026-12-04T01:23:15+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-shared-hit-pose-prompts.md",
     "title": "공용 피격 자세 프롬프트 길이 수정",
     "date": "2026-12-04T01:19:00+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-aseprite-context-error.md",
     "title": "스프라이트 우클릭 메뉴의 에이스프라이트 오류 처리",
     "date": "2026-12-03T23:04:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-project-size-history.md",
-    "title": "프로젝트 용량 집계 수정 및 기록 복구",
-    "date": "2026-12-03T23:03:40.8163169+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
