@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-dot-library-deleted-location.md",
+    "title": "도트 라이브러리 삭제 파일 보관 위치 표시",
+    "date": "2026-12-03T15:45:12+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-commit-dialog-restore-file.md",
     "title": "커밋 모달에 파일별 변경 되돌리기 추가",
     "date": "2026-12-03T15:44:12+09:00"
