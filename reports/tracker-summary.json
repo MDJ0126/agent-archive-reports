@@ -5,6 +5,11 @@
     "date": "2026-12-03T23:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-local-dashboard-runtime-files.md",
+    "title": "대시보드 로컬 실행 데이터 확인",
+    "date": "2026-12-03T13:01:20+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-document-map-progress.md",
     "title": "전체 문서 관계도 중앙 로딩과 진행률",
     "date": "2026-12-03T12:56:53+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/codex-config/posts/2026-12-02-report-standing-publication-and-backlog.md",
     "title": "보고서 상시 발행 지침과 미발행 보고서 정리",
     "date": "2026-12-02T16:36:19+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-02-production-record-consolidation.md",
-    "title": "캐릭터 제작 기록 통합",
-    "date": "2026-12-02T16:30:14+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-archive-remaining-changes-push.md",
