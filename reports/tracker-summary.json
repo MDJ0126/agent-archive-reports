@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-production-move-representative-dot.md",
+    "title": "제작대 이동 입력을 대표 도트로 통일",
+    "date": "2026-12-03T19:12:28+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-unused-production-assets-cleanup.md",
     "title": "제작대 미사용 리소스 삭제 내역",
     "date": "2026-12-03T19:08:30+09:00"
@@ -118,11 +123,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-bram-idle-request-failure.md",
     "title": "브람 대기 모션 요청 실패 원인 조사",
     "date": "2026-12-03T17:22:14+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-dashboard-motion-policy.md",
-    "title": "대시보드 동작 감소 적용 제거",
-    "date": "2026-12-03T17:09:58+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-report-publication-backlog.md",
