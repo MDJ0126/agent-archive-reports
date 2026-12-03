@@ -5,6 +5,11 @@
     "date": "2026-12-03T22:13:06.348+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-pixel-preview.md",
+    "title": "제작대 도트 미리보기 원본 크기 표시",
+    "date": "2026-12-03T22:10:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-production-prompt-simplification.md",
     "title": "제작대 보행 시작 자세 삭제 및 PixelLab 프롬프트 간소화",
     "date": "2026-12-03T22:06:04.360+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-pixen-prompt-validation.md",
     "title": "Pixen 영문 설명 길이 명세와 회귀 검증",
     "date": "2026-12-03T20:41:52+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-pixen-description-limit.md",
-    "title": "Pixen 정지 자세 프롬프트 길이 초과 수정",
-    "date": "2026-12-03T20:40:11+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
