@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-pixellab-request-reservations.md",
+    "title": "제작대 PixelLab 항목 예약과 순차 실행",
+    "date": "2026-12-03T17:36:27+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-pixellab-worker-launcher-fix.md",
     "title": "PixelLab 제작 실행 경로와 브람 도트 버전 수정",
     "date": "2026-12-03T17:28:36+09:00"
