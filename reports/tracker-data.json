@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-bram-idle-request-failure.md",
+    "title": "브람 대기 모션 요청 실패 원인 조사",
+    "date": "2026-12-03T17:22:14+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-dashboard-motion-policy.md",
     "title": "대시보드 동작 감소 적용 제거",
     "date": "2026-12-03T17:09:58+09:00"
