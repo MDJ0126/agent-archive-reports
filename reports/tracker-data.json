@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-restore-production-prompts.md",
+    "title": "제작 프롬프트 간소화 이전 문구 복원",
+    "date": "2026-12-03T22:13:06.348+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-production-prompt-simplification.md",
     "title": "제작대 보행 시작 자세 삭제 및 PixelLab 프롬프트 간소화",
     "date": "2026-12-03T22:06:04.360+09:00"
