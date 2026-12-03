@@ -5,6 +5,11 @@
     "date": "2026-12-03T23:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-commit-file-selection-marks.md",
+    "title": "커밋 목록 파일 선택 표시 변경",
+    "date": "2026-12-03T15:57:14+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-bram-pixen-shield-retries.md",
     "title": "브람 Pixen 방패 재시안 3종",
     "date": "2026-12-03T15:56:18+09:00"
@@ -108,11 +113,6 @@
     "path": "projects/codex-config/posts/2026-12-03-daily-journal-run.md",
     "title": "12월 2일 프로젝트 일지 두 편 발행",
     "date": "2026-12-03T15:03:35+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-document-map-link-alignment.md",
-    "title": "문서 관계도 링크 우측 정렬",
-    "date": "2026-12-03T14:48:42+09:00"
   },
   {
     "path": "projects/reddit/posts/2026-12-03-account-appeal-response.md",
