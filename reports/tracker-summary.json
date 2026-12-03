@@ -5,6 +5,11 @@
     "date": "2026-12-03T23:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-bram-idle-head-motion.md",
+    "title": "브람 대기 모션의 고개 움직임 원인 확인",
+    "date": "2026-12-03T17:41:59+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-pixellab-completion-status.md",
     "title": "결과 등록 후 PixelLab 진행 상태 지연 수정",
     "date": "2026-12-03T17:39:44+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-dashboard-restore-empty-response.md",
     "title": "Git 되돌리기 요청 빈 응답 수정",
     "date": "2026-12-03T16:11:22+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-git-image-diff-synchronized-view.md",
-    "title": "이미지 변경 비교 확대와 이동 동기화",
-    "date": "2026-12-03T16:09:39+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-report-publication-backlog.md",
