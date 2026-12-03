@@ -5,6 +5,11 @@
     "date": "2026-12-03T23:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-split-development-guides.md",
+    "title": "게임 개발 가이드와 대시보드 개발 가이드 분리",
+    "date": "2026-12-03T12:09:51+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-workspace-cleanup.md",
     "title": "캠프 가디언 임시 파일 및 루트 정리",
     "date": "2026-12-03T12:07:50+09:00"
@@ -108,11 +113,6 @@
     "path": "projects/camp-guardian/posts/2026-12-02-goblin-concept-reset-542b88e5.md",
     "title": "고블린 콘셉트 재설정과 시안도 등록",
     "date": "2026-12-02T14:53:16+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-02-goblin-facing.md",
-    "title": "고블린 제작대 대표 이미지 좌우 반전",
-    "date": "2026-12-02T14:51:11+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-dialog-heading-focus.md",
