@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-pixminimax-production-default.md",
+    "title": "제작대 애니메이션 생성 모델 PixMiniMax 통일",
+    "date": "2026-12-03T22:26:05.725+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-pixellab-api-reference.md",
     "title": "PixelLab API 가이드 확장과 예시 이미지 복구",
     "date": "2026-12-03T22:20:19+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-walk-start-short-prompt.md",
     "title": "공통 보행 시작 자세 프롬프트 단축",
     "date": "2026-12-03T20:56:46+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-walk-start-forward-step.md",
-    "title": "공통 보행 시작 자세의 하체 체중 이동 지시",
-    "date": "2026-12-03T20:53:37+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
