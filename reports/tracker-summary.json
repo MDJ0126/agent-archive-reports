@@ -5,6 +5,11 @@
     "date": "2026-12-04T02:30:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-hit-down-get-up-sequence.md",
+    "title": "제작대 피격·다운·기상 애니메이션 순서",
+    "date": "2026-12-04T02:20:17+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-outline-toolbar-design.md",
     "title": "외곽선 편집 모달 아이콘 도구막대",
     "date": "2026-12-04T02:15:00+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-pixellab-generation-count-only.md",
     "title": "PixelLab 가이드 이전 형식과 생성 횟수 표기 복구",
     "date": "2026-12-04T01:05:26+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-pixellab-pricing-rows.md",
-    "title": "PixelLab 차감량 예시를 조건별 표로 변경",
-    "date": "2026-12-04T01:03:41+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
