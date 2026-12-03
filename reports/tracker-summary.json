@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-production-error-dismiss.md",
+    "title": "제작 요청 오류 배너 닫기 복구",
+    "date": "2026-12-03T22:31:06+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-markdown-find-top-right.md",
     "title": "Markdown 모달 검색창 우상단 배치",
     "date": "2026-12-03T22:30:23+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-production-walk-sprite-sheet.md",
     "title": "제작대 이동 스프라이트 시트와 프레임 조작",
     "date": "2026-12-03T21:31:47+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-bram-move-folder-records.md",
-    "title": "브람 이동 폴더의 기존 프레임 참조 확인",
-    "date": "2026-12-03T21:23:15+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
