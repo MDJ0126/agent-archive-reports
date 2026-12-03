@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-dashboard-retention-audit.md",
+    "title": "대시보드 누적 저장 경로 검수",
+    "date": "2026-12-03T19:43:51+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-production-visual-review-removal.md",
     "title": "제작대 자동 시각 검수 제거와 브람 이동 복원",
     "date": "2026-12-03T19:42:34+09:00"
@@ -118,11 +123,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-dashboard-image-context-actions.md",
     "title": "대시보드 이미지 우클릭 메뉴 공용화",
     "date": "2026-12-03T18:04:46+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-bram-idle-result-check.md",
-    "title": "브람 대기 모션 등록 결과 교체 여부 확인",
-    "date": "2026-12-03T18:01:05+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-report-publication-backlog.md",
