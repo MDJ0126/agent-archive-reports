@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-pixellab-guide-title.md",
+    "title": "Pixellab API 가이드 이름 통일",
+    "date": "2026-12-03T22:43:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-pixellab-guide-rendering.md",
     "title": "PixelLab 가이드 카드 표시 복구",
     "date": "2026-12-03T22:40:26+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-dashboard-idle-animation-controls.md",
     "title": "대시보드 공용 애니메이션 조작과 좌우 클릭 영역",
     "date": "2026-12-03T21:56:49+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-bram-move-8-frames.md",
-    "title": "브람 이동 모션 8프레임 재생성",
-    "date": "2026-12-03T21:54:23.478+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
