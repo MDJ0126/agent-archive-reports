@@ -5,6 +5,11 @@
     "date": "2026-12-03T23:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-document-map-progress.md",
+    "title": "전체 문서 관계도 중앙 로딩과 진행률",
+    "date": "2026-12-03T12:56:53+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-remove-tmp-reinstall-pixel-tools.md",
     "title": "대시보드 임시 폴더 삭제 및 픽셀 도구 복구",
     "date": "2026-12-03T12:56:30+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-02-production-record-consolidation.md",
     "title": "캐릭터 제작 기록 통합",
     "date": "2026-12-02T16:30:14+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-02-character-production-log-inventory.md",
-    "title": "캐릭터 제작 로그 저장 위치 확인",
-    "date": "2026-12-02T16:13:19+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-archive-remaining-changes-push.md",
