@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-shared-pixel-tools.md",
+    "title": "공용 픽셀 도구 폴더 분리",
+    "date": "2026-12-03T13:12:10+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-separate-active-dashboard-tools.md",
     "title": "대시보드 운영 도구와 제작대 도구 분리",
     "date": "2026-12-03T13:09:27+09:00"
