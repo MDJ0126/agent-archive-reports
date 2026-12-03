@@ -5,6 +5,11 @@
     "date": "2026-12-03T23:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-motion-guide-underlines.md",
+    "title": "제작대 모션 가이드 밑줄 제거",
+    "date": "2026-12-03T16:24:10+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-production-animation-guide-preview.md",
     "title": "제작대 애니메이션 요청 흐름과 제작 가이드 미리보기",
     "date": "2026-12-03T16:21:39+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/codex-config/posts/2026-12-03-report-publication-backlog.md",
     "title": "보고서 발행 누락과 로컬 동기화 점검",
     "date": "2026-12-03T15:34:35+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-itch-festival-dashboard-schedule.md",
-    "title": "itch.io 선택 일정의 홈과 출시 계획 반영",
-    "date": "2026-12-03T15:31:24+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-report-publication-status.md",
