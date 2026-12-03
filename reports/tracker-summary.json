@@ -5,6 +5,11 @@
     "date": "2026-12-04T02:30:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-down-nine-oclock-prompt.md",
+    "title": "다운 프롬프트의 9시 방향과 바닥 접지 보강",
+    "date": "2026-12-04T02:28:45+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-pixellab-tier-2-upgrade.md",
     "title": "PixelLab Tier 2 업그레이드 요금과 생성 한도 조사",
     "date": "2026-12-04T02:27:28+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-bram-hit-request-failure.md",
     "title": "브람 피격 제작 요청 실패 확인",
     "date": "2026-12-04T01:13:46+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-bram-recovery-pose-concept.md",
-    "title": "브람 공중 피격·다운·기상 준비 예상 자세 시안",
-    "date": "2026-12-04T01:13:23+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
