@@ -5,6 +5,11 @@
     "date": "2026-12-03T18:13:35+09:00"
   },
   {
+    "path": "projects/codex-config/posts/2026-12-03-reddit-journal-navigation.md",
+    "title": "일지 사이드바의 reddit 메뉴 제거",
+    "date": "2026-12-03T18:13:01+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-03-require-post-images.md",
     "title": "보고서와 일지에 본문 이미지 필수 적용",
     "date": "2026-12-03T18:11:25+09:00"
@@ -198,11 +203,6 @@
     "path": "projects/codex-config/posts/2026-12-01-archive-refresh-animation.md",
     "title": "중앙 아카이브 갱신 애니메이션과 기록 시각 보정",
     "date": "2026-12-01T18:39:22+09:00"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-12-01-archive-refresh-indicator.md",
-    "title": "중앙 아카이브 자동 갱신 상태 표시",
-    "date": "2026-12-01T18:31:13+09:00"
   },
   {
     "path": "projects/sampleprojectforunity/posts/2026-11-29-result-20261129070835734-v1.0.0.md",
