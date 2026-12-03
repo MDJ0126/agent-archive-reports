@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-pixen-description-limit.md",
+    "title": "Pixen 정지 자세 프롬프트 길이 초과 수정",
+    "date": "2026-12-03T20:40:11+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-walk-start-prompt.md",
     "title": "제작대 공통 보행 시작 자세 프롬프트",
     "date": "2026-12-03T20:33:46+09:00"
