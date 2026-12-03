@@ -5,6 +5,11 @@
     "date": "2026-12-03T23:00:00+09:00"
   },
   {
+    "path": "projects/codex-config/posts/2026-12-03-daily-journal-run.md",
+    "title": "12월 2일 프로젝트 일지 두 편 발행",
+    "date": "2026-12-03T15:03:35+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-slotbound-steam-demo-release.md",
     "title": "슬롯 바운드 스팀 데모와 정식 출시 방식 확인",
     "date": "2026-12-03T14:17:44+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-12-01-journal-sections-and-report-links.md",
     "title": "일지 작업별 섹션과 관련 보고서 링크 개선",
     "date": "2026-12-01T17:53:04+09:00"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-12-01-journal-opening-summary.md",
-    "title": "일지 첫머리에 대표 결과 요약 적용",
-    "date": "2026-12-01T17:47:34+09:00"
   },
   {
     "path": "projects/sampleprojectforunity/posts/2026-11-29-result-20261129070835734-v1.0.0.md",
