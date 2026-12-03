@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-image-modal-outline-editor.md",
+    "title": "이미지 모달 외곽선 정리 도구",
+    "date": "2026-12-04T02:00:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-pixminimax-hit-frame-selection.md",
     "title": "피격 계열 제작대 PixMiniMax 프레임 선택",
     "date": "2026-12-04T01:59:12+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-bram-ground-hit-skeleton-v3.md",
     "title": "브람 지상 피격 골격 v3 시험",
     "date": "2026-12-04T00:47:35+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-bram-pixellab-death.md",
-    "title": "브람 사망 모션 PixelLab 제작",
-    "date": "2026-12-04T00:18:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
