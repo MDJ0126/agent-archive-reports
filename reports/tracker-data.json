@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-git-image-diff-synchronized-view.md",
+    "title": "이미지 변경 비교 확대와 이동 동기화",
+    "date": "2026-12-03T16:09:39+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-commit-selection-circle.md",
     "title": "커밋 목록 미선택 표시를 빈 원으로 변경",
     "date": "2026-12-03T16:06:34+09:00"

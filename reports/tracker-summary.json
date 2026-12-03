@@ -5,6 +5,11 @@
     "date": "2026-12-03T23:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-git-image-diff-synchronized-view.md",
+    "title": "이미지 변경 비교 확대와 이동 동기화",
+    "date": "2026-12-03T16:09:39+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-commit-selection-circle.md",
     "title": "커밋 목록 미선택 표시를 빈 원으로 변경",
     "date": "2026-12-03T16:06:34+09:00"
@@ -103,11 +108,6 @@
     "path": "projects/codex-config/posts/2026-12-03-report-publication-status.md",
     "title": "보고서 저장소 커밋·푸시 상태 확인",
     "date": "2026-12-03T15:21:10+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-dashboard-git-plain-check-preview.md",
-    "title": "대시보드 Git 완료 체크 예시 화면",
-    "date": "2026-12-03T15:20:04+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-daily-journal-run.md",
