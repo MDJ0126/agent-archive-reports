@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-report-media-and-time.md",
+    "title": "브람 보고서 GIF 누락과 게시판 미래 시각 수정",
+    "date": "2026-12-03T18:08:45+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-bram-move-ready-input-failure.md",
     "title": "브람 이동 준비 자세 제출 실패 원인 확인",
     "date": "2026-12-03T18:06:46+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-character-motion-defaults.md",
     "title": "캐릭터별 공격 및 스킬 기본값 적용",
     "date": "2026-12-03T16:41:14+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-production-pose-input-slots.md",
-    "title": "제작대 준비 자세 카드의 입력 이미지 표시",
-    "date": "2026-12-03T16:34:20+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-report-publication-backlog.md",
