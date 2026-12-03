@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-pending-git-file-diff.md",
+    "title": "Git 커밋 대기 목록에서 파일 변경 내용 열기",
+    "date": "2026-12-03T16:05:44+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-commit-file-selection-marks.md",
     "title": "커밋 목록 파일 선택 표시 변경",
     "date": "2026-12-03T15:57:14+09:00"
