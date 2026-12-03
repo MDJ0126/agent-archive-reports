@@ -5,6 +5,11 @@
     "date": "2026-12-03T23:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-commit-filename-dark-background.md",
+    "title": "커밋 모달 파일명 배경 우선순위 수정",
+    "date": "2026-12-03T15:51:58+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-commit-selection-restore.md",
     "title": "커밋 모달 선택 표시와 일괄 되돌리기",
     "date": "2026-12-03T15:49:53+09:00"
@@ -108,11 +113,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-small-document-map-hyperlink.md",
     "title": "문서 관계도 하단 하이퍼링크 수정",
     "date": "2026-12-03T14:35:24+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-distinct-document-map-button.md",
-    "title": "문서 관계도 페이지 버튼 디자인 구분",
-    "date": "2026-12-03T14:20:00+09:00"
   },
   {
     "path": "projects/reddit/posts/2026-12-03-account-appeal-response.md",
