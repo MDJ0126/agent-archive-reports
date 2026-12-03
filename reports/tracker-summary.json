@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-walk-start-prompt.md",
+    "title": "제작대 공통 보행 시작 자세 프롬프트",
+    "date": "2026-12-03T20:33:46+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-pixellab-transparent-motion.md",
     "title": "픽셀랩 공통 바닥 금지와 이동 발동작 개선",
     "date": "2026-12-03T20:24:40+09:00"
@@ -103,11 +108,6 @@
     "path": "projects/codex-config/posts/2026-12-03-remove-reddit-shared-sidebar.md",
     "title": "보고서와 일지 사이드바의 reddit 메뉴 제거",
     "date": "2026-12-03T18:18:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-bram-dot-top-crop.md",
-    "title": "브람 대표 도트 상단 여백 자르기",
-    "date": "2026-12-03T18:13:35+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-reddit-journal-navigation.md",
