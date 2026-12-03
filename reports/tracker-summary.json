@@ -5,6 +5,11 @@
     "date": "2026-12-03T23:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-document-map-open-branches.md",
+    "title": "전체 문서 관계도 열린 노드 복원",
+    "date": "2026-12-03T12:22:49+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-trim-game-development-guide.md",
     "title": "게임 개발 가이드 하위 지침 정리",
     "date": "2026-12-03T12:19:29+09:00"
@@ -108,11 +113,6 @@
     "path": "projects/codex-config/posts/2026-12-02-daily-journal-run.md",
     "title": "12월 1일 프로젝트 일지 두 편 보완",
     "date": "2026-12-02T15:03:26+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-02-dashboard-local-file-saves.md",
-    "title": "대시보드 파일 저장에서 자동 Git 작업 제거",
-    "date": "2026-12-02T14:57:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-dialog-heading-focus.md",
