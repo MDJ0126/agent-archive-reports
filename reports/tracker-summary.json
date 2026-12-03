@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-get-up-chained-reservation.md",
+    "title": "다운과 기상 연속 예약의 시작 프레임 연결",
+    "date": "2026-12-04T02:42:53+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-pixellab-motion-output-time.md",
     "title": "제작대 모션 슬롯 출력 시각 표시",
     "date": "2026-12-04T02:40:33+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-dashboard-native-chrome-translation.md",
     "title": "대시보드 Chrome 내장 번역 연결",
     "date": "2026-12-04T01:30:14+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-chrome-translation-fallback.md",
-    "title": "Chrome 내장 번역과 로컬 번역 오류 조사",
-    "date": "2026-12-04T01:24:48+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
