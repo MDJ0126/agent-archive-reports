@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-production-art-only.md",
+    "title": "제작대 기준으로 아트 라이브러리 정리",
+    "date": "2026-12-03T13:15:17+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-shared-pixel-tools.md",
     "title": "공용 픽셀 도구 폴더 분리",
     "date": "2026-12-03T13:12:10+09:00"
