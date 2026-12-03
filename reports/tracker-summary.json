@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-pixellab-motion-intent.md",
+    "title": "PixelLab 사망·다운 및 캐스팅·차지 프롬프트",
+    "date": "2026-12-03T23:13:52+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-aseprite-context-error.md",
     "title": "스프라이트 우클릭 메뉴의 에이스프라이트 오류 처리",
     "date": "2026-12-03T23:04:00+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-pixellab-creator-order.md",
     "title": "PixelLab Creator 메뉴 순서 정리",
     "date": "2026-12-03T22:27:49+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-pixminimax-production-default.md",
-    "title": "제작대 애니메이션 생성 모델 PixMiniMax 통일",
-    "date": "2026-12-03T22:26:05.725+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
