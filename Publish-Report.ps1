@@ -111,8 +111,20 @@ try {
     } else {
         throw 'Markdown path must be under reports/projects/<project>/posts/ or journals/entries/.'
     }
+    $markdown = Get-Content -LiteralPath (Join-Path $repo $reportPath) -Raw -Encoding utf8
+    $imageLinks = [regex]::Matches($markdown, '(?m)^ {0,3}!\[[^\]\r\n]+\]\(<?\.\./assets/([^<>\r\n]+?\.(?:png|jpe?g|gif|webp|avif|svg))>?\)[ \t]*\r?$')
+    if ($imageLinks.Count -eq 0) {
+        throw 'Add at least one local image or GIF to the post body using ![description](../assets/file.png). For video, also embed a still image.'
+    }
+    $imageAttachments = foreach ($link in $imageLinks) {
+        $relative = [Uri]::UnescapeDataString($link.Groups[1].Value)
+        if ($relative.Contains('\') -or ($relative.Split('/') | Where-Object { $_ -in '.', '..' })) {
+            throw "Invalid image path: $relative"
+        }
+        "$attachmentRoot$relative"
+    }
     $files = @($reportPath)
-    foreach ($asset in $Attachment) {
+    foreach ($asset in (@($Attachment) + @($imageAttachments))) {
         $assetPath = $asset.Replace('\', '/')
         if (!$assetPath.StartsWith($attachmentRoot, [StringComparison]::Ordinal)) {
             throw "Attachment must be under ${attachmentRoot}: $asset"
