@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-shared-motion-request-button.md",
+    "title": "제작대 항목 요청 버튼 공용 스타일 적용",
+    "date": "2026-12-03T16:46:41+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-empty-motion-slot-hover.md",
     "title": "제작대 빈 이미지 영역의 호버와 클릭 수정",
     "date": "2026-12-03T16:43:06+09:00"

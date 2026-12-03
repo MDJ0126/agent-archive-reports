@@ -5,6 +5,11 @@
     "date": "2026-12-03T23:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-shared-motion-request-button.md",
+    "title": "제작대 항목 요청 버튼 공용 스타일 적용",
+    "date": "2026-12-03T16:46:41+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-empty-motion-slot-hover.md",
     "title": "제작대 빈 이미지 영역의 호버와 클릭 수정",
     "date": "2026-12-03T16:43:06+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-pending-git-file-badges.md",
     "title": "Git 커밋 대기 목록 파일명과 상태 배지 적용",
     "date": "2026-12-03T15:46:26+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-dot-library-deleted-location.md",
-    "title": "도트 라이브러리 삭제 파일 보관 위치 표시",
-    "date": "2026-12-03T15:45:12+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-report-publication-backlog.md",
