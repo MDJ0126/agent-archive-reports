@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-walk-start-forward-step.md",
+    "title": "공통 보행 시작 자세의 하체 체중 이동 지시",
+    "date": "2026-12-03T20:53:37+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-walk-start-weight-transfer.md",
     "title": "공통 보행 시작 자세의 하체 체중 이동 지시",
     "date": "2026-12-03T20:53:37+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-production-move-representative-dot.md",
     "title": "제작대 이동 입력을 대표 도트로 통일",
     "date": "2026-12-03T19:12:28+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-unused-production-assets-cleanup.md",
-    "title": "제작대 미사용 리소스 삭제 내역",
-    "date": "2026-12-03T19:08:30+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
