@@ -1,10 +1,5 @@
 [
   {
-    "path": "projects/camp-guardian/posts/2026-12-03-game-reset.md",
-    "title": "캠프 가디언 게임과 기획 초기화",
-    "date": "2026-12-03T23:00:00+09:00"
-  },
-  {
     "path": "projects/camp-guardian/posts/2026-12-03-bram-move-ready-input-failure.md",
     "title": "브람 이동 준비 자세 제출 실패 원인 확인",
     "date": "2026-12-03T18:06:46+09:00"
@@ -98,6 +93,11 @@
     "path": "projects/camp-guardian/posts/2026-12-03-production-pose-input-slots.md",
     "title": "제작대 준비 자세 카드의 입력 이미지 표시",
     "date": "2026-12-03T16:34:20+09:00"
+  },
+  {
+    "path": "projects/camp-guardian/posts/2026-12-03-production-stored-korean-prompt.md",
+    "title": "제작대 제출 창의 저장된 한국어 프롬프트 표시",
+    "date": "2026-12-03T16:32:40+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-report-publication-backlog.md",
