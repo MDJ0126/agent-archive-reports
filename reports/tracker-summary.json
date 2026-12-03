@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-pixellab-motion-label.md",
+    "title": "보행 시작 자세 실루엣과 완료 알림 이름 수정",
+    "date": "2026-12-03T21:21:49+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-walk-start-right-leg.md",
     "title": "공통 보행 시작 자세의 오른발 지정",
     "date": "2026-12-03T21:11:59+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-production-motion-usage-layout.md",
     "title": "제작대 모션 카드 사용량 줄바꿈",
     "date": "2026-12-03T19:24:21+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-current-production-board-assets.md",
-    "title": "현행 제작대에서 쓰지 않는 이미지 정리",
-    "date": "2026-12-03T19:15:29+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
