@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-casting-no-effects-prompt.md",
+    "title": "캐스팅 슬롯 이름 통일과 이펙트 제외",
+    "date": "2026-12-04T03:26:16+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-down-fall-weight-prompt.md",
     "title": "다운 프롬프트의 균형 상실과 낙하 동작 보강",
     "date": "2026-12-04T03:01:28+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-bram-regeneration-storage.md",
     "title": "브람 재생성 결과 저장 확인",
     "date": "2026-12-04T01:50:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-in-place-native-chrome-translation.md",
-    "title": "제작대 같은 창에서 Chrome 내장 한글 번역 복구",
-    "date": "2026-12-04T01:44:04+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
