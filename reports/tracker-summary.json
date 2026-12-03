@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-shared-hit-pose-prompts.md",
+    "title": "공용 피격 자세 프롬프트 길이 수정",
+    "date": "2026-12-04T01:19:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-bram-hit-request-failure.md",
     "title": "브람 피격 제작 요청 실패 확인",
     "date": "2026-12-04T01:13:46+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-project-size-history.md",
     "title": "프로젝트 용량 집계 수정 및 기록 복구",
     "date": "2026-12-03T23:03:40.8163169+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-pixellab-api-category-descriptions.md",
-    "title": "PixelLab API 가이드 대분류 설명 추가",
-    "date": "2026-12-03T22:57:14+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",

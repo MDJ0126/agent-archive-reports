@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-shared-hit-pose-prompts.md",
+    "title": "공용 피격 자세 프롬프트 길이 수정",
+    "date": "2026-12-04T01:19:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-bram-hit-request-failure.md",
     "title": "브람 피격 제작 요청 실패 확인",
     "date": "2026-12-04T01:13:46+09:00"
