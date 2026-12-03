@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-bram-move-folder-records.md",
+    "title": "브람 이동 폴더의 기존 프레임 참조 확인",
+    "date": "2026-12-03T21:23:15+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-pixellab-motion-label.md",
     "title": "보행 시작 자세 실루엣과 완료 알림 이름 수정",
     "date": "2026-12-03T21:21:49+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-dashboard-temporary-files.md",
     "title": "대시보드 임시 파일 정리와 저장 경로 갱신",
     "date": "2026-12-03T19:26:40+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-production-motion-usage-layout.md",
-    "title": "제작대 모션 카드 사용량 줄바꿈",
-    "date": "2026-12-03T19:24:21+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
