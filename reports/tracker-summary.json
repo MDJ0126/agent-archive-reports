@@ -5,6 +5,11 @@
     "date": "2026-12-03T23:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-bram-red-kite-shield.md",
+    "title": "브람 적색 연꼴 방패 시안",
+    "date": "2026-12-03T15:43:26+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-project-file-delete-copy.md",
     "title": "프로젝트 파일 삭제 확인 문구 수정",
     "date": "2026-12-03T15:41:16+09:00"
@@ -108,11 +113,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-restore-live-document-map.md",
     "title": "실행 중인 대시보드 문서 관계도 복구",
     "date": "2026-12-03T14:08:36+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-colocate-page-entry-markdown.md",
-    "title": "페이지별 HTML과 Markdown 배치 수정",
-    "date": "2026-12-03T14:04:30+09:00"
   },
   {
     "path": "projects/reddit/posts/2026-12-03-account-appeal-response.md",
