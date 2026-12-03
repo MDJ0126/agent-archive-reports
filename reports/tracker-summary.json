@@ -5,6 +5,11 @@
     "date": "2026-12-04T02:15:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-bram-pixen-air-hit-test.md",
+    "title": "브람 공중 피격 Pixen 정지 자세 시험",
+    "date": "2026-12-04T02:12:46+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-bram-pixminimax-hit-test.md",
     "title": "브람 지상 피격 PixMiniMax 애니메이션 테스트",
     "date": "2026-12-04T02:07:58+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-dashboard-reuse-chrome.md",
     "title": "대시보드 외부 링크의 Chrome 창 재사용",
     "date": "2026-12-04T01:01:26+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-grounded-hit-slot-skeleton-plan.md",
-    "title": "제작대 피격 슬롯 골격 v3 적용",
-    "date": "2026-12-04T00:59:59+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
