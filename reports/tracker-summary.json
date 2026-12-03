@@ -5,6 +5,11 @@
     "date": "2026-12-03T23:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-workspace-cleanup.md",
+    "title": "캠프 가디언 임시 파일 및 루트 정리",
+    "date": "2026-12-03T12:07:50+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-slotbound-language-table.md",
     "title": "슬롯바운드 기준 언어 테이블 13종 구성",
     "date": "2026-12-03T12:05:26+09:00"
@@ -108,11 +113,6 @@
     "path": "projects/camp-guardian/posts/2026-12-02-goblin-facing.md",
     "title": "고블린 제작대 대표 이미지 좌우 반전",
     "date": "2026-12-02T14:51:11+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-02-dot-attachment-filename.md",
-    "title": "제작대 도트 이미지의 실제 파일명 표시",
-    "date": "2026-12-02T14:49:26+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-dialog-heading-focus.md",
