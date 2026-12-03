@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-production-walk-sprite-sheet.md",
+    "title": "제작대 이동 스프라이트 시트와 프레임 조작",
+    "date": "2026-12-03T21:31:47+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-bram-move-folder-records.md",
     "title": "브람 이동 폴더의 기존 프레임 참조 확인",
     "date": "2026-12-03T21:23:15+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-bram-move-generation-rejected.md",
     "title": "브람 이동 생성 미채택 원인 확인",
     "date": "2026-12-03T19:35:14+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-dashboard-temporary-files.md",
-    "title": "대시보드 임시 파일 정리와 저장 경로 갱신",
-    "date": "2026-12-03T19:26:40+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
