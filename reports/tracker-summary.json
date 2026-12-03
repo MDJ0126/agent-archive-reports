@@ -5,6 +5,11 @@
     "date": "2026-12-03T23:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-dashboard-git-plain-check.md",
+    "title": "대시보드 Git 완료 체크 배경 제거",
+    "date": "2026-12-03T15:18:34+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-dashboard-git-success-check.md",
     "title": "대시보드 Git 완료 상태에 초록색 체크 표시",
     "date": "2026-12-03T15:17:00+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-document-map-open-branches.md",
     "title": "전체 문서 관계도 열린 노드 복원",
     "date": "2026-12-03T12:22:49+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-trim-game-development-guide.md",
-    "title": "게임 개발 가이드 하위 지침 정리",
-    "date": "2026-12-03T12:19:29+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-report-standing-publication-and-backlog.md",

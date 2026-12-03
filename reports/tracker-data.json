@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-dashboard-git-plain-check.md",
+    "title": "대시보드 Git 완료 체크 배경 제거",
+    "date": "2026-12-03T15:18:34+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-dashboard-git-success-check.md",
     "title": "대시보드 Git 완료 상태에 초록색 체크 표시",
     "date": "2026-12-03T15:17:00+09:00"
