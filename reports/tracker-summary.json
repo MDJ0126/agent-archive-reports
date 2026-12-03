@@ -5,6 +5,11 @@
     "date": "2026-12-03T23:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-commit-dialog-restore-file.md",
+    "title": "커밋 모달에 파일별 변경 되돌리기 추가",
+    "date": "2026-12-03T15:44:12+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-bram-red-kite-shield.md",
     "title": "브람 적색 연꼴 방패 시안",
     "date": "2026-12-03T15:43:26+09:00"
@@ -108,11 +113,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-document-map-page-link.md",
     "title": "문서 관계도 페이지 링크 배치 개선",
     "date": "2026-12-03T14:12:46+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-restore-live-document-map.md",
-    "title": "실행 중인 대시보드 문서 관계도 복구",
-    "date": "2026-12-03T14:08:36+09:00"
   },
   {
     "path": "projects/reddit/posts/2026-12-03-account-appeal-response.md",
