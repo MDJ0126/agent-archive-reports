@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-windows-taskbar-icon.md",
+    "title": "Windows 작업 표시줄 캠프파이어 아이콘 복구",
+    "date": "2026-12-03T23:14:08.8345663+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-pixellab-motion-intent.md",
     "title": "PixelLab 사망·다운 및 캐스팅·차지 프롬프트",
     "date": "2026-12-03T23:13:52+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-markdown-find-overlay.md",
     "title": "Markdown 모달 검색창 디자인 개선",
     "date": "2026-12-03T22:28:26+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-pixellab-creator-order.md",
-    "title": "PixelLab Creator 메뉴 순서 정리",
-    "date": "2026-12-03T22:27:49+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
