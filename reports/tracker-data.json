@@ -1,5 +1,125 @@
 [
   {
+    "path": "projects/reddit/posts/2026-12-03-account-appeal-response.md",
+    "title": "Reddit 계정 이의제기 답신 확인",
+    "date": "2026-12-03T11:40:17+09:00"
+  },
+  {
+    "path": "projects/codex-config/posts/2026-12-03-report-publication-status.md",
+    "title": "보고서 저장소 커밋·푸시 상태 확인",
+    "date": "2026-12-03T15:21:10+09:00"
+  },
+  {
+    "path": "projects/codex-config/posts/2026-12-03-report-publication-backlog.md",
+    "title": "보고서 발행 누락과 로컬 동기화 점검",
+    "date": "2026-12-03T15:34:35+09:00"
+  },
+  {
+    "path": "projects/camp-guardian/posts/2026-12-03-small-document-map-hyperlink.md",
+    "title": "문서 관계도 하단 하이퍼링크 수정",
+    "date": "2026-12-03T14:35:24+09:00"
+  },
+  {
+    "path": "projects/camp-guardian/posts/2026-12-03-separate-document-sources-and-dashboard.md",
+    "title": "문서 원본과 대시보드 사이트 분리",
+    "date": "2026-12-03T13:35:41+09:00"
+  },
+  {
+    "path": "projects/camp-guardian/posts/2026-12-03-restore-live-document-map.md",
+    "title": "실행 중인 대시보드 문서 관계도 복구",
+    "date": "2026-12-03T14:08:36+09:00"
+  },
+  {
+    "path": "projects/camp-guardian/posts/2026-12-03-remove-legacy-dashboard-videos.md",
+    "title": "이전 게임 영상 두 건 정리",
+    "date": "2026-12-03T13:43:33+09:00"
+  },
+  {
+    "path": "projects/camp-guardian/posts/2026-12-03-release-roadmap-and-steam-prep.md",
+    "title": "출시 계획 다이어그램과 Steam 출시 준비",
+    "date": "2026-12-03T11:48:16+09:00"
+  },
+  {
+    "path": "projects/camp-guardian/posts/2026-12-03-production-art-folder-layout.md",
+    "title": "제작대 아트 폴더 구조 단순화",
+    "date": "2026-12-03T13:25:37+09:00"
+  },
+  {
+    "path": "projects/camp-guardian/posts/2026-12-03-page-markdown-beside-index.md",
+    "title": "대시보드 index.html 옆에 페이지 Markdown 배치",
+    "date": "2026-12-03T14:00:03+09:00"
+  },
+  {
+    "path": "projects/camp-guardian/posts/2026-12-03-optional-itch-festival.md",
+    "title": "itch.io 2월 페스티벌 선택 일정 반영",
+    "date": "2026-12-03T15:27:16+09:00"
+  },
+  {
+    "path": "projects/camp-guardian/posts/2026-12-03-june-2027-steam-release-plan.md",
+    "title": "2027년 6월 넥스트 페스트와 캠프 가디언 출시 계획 갱신",
+    "date": "2026-12-03T14:40:51+09:00"
+  },
+  {
+    "path": "projects/camp-guardian/posts/2026-12-03-itch-festival-dashboard-schedule.md",
+    "title": "itch.io 선택 일정의 홈과 출시 계획 반영",
+    "date": "2026-12-03T15:31:24+09:00"
+  },
+  {
+    "path": "projects/camp-guardian/posts/2026-12-03-game-data-ownership.md",
+    "title": "게임 데이터 원본 위치 정리",
+    "date": "2026-12-03T13:30:05+09:00"
+  },
+  {
+    "path": "projects/camp-guardian/posts/2026-12-03-document-map-page-link.md",
+    "title": "문서 관계도 페이지 링크 배치 개선",
+    "date": "2026-12-03T14:12:46+09:00"
+  },
+  {
+    "path": "projects/camp-guardian/posts/2026-12-03-document-map-link-alignment.md",
+    "title": "문서 관계도 링크 우측 정렬",
+    "date": "2026-12-03T14:48:42+09:00"
+  },
+  {
+    "path": "projects/camp-guardian/posts/2026-12-03-document-map-footer-link.md",
+    "title": "전체 문서 관계도 페이지 링크 하단 배치",
+    "date": "2026-12-03T14:17:01+09:00"
+  },
+  {
+    "path": "projects/camp-guardian/posts/2026-12-03-distinct-document-map-button.md",
+    "title": "문서 관계도 페이지 버튼 디자인 구분",
+    "date": "2026-12-03T14:20:00+09:00"
+  },
+  {
+    "path": "projects/camp-guardian/posts/2026-12-03-dashboard-release-schedule-sync.md",
+    "title": "대시보드 홈 출시 일정 자동 연동과 Steam 지표 확인",
+    "date": "2026-12-03T14:48:41+09:00"
+  },
+  {
+    "path": "projects/camp-guardian/posts/2026-12-03-dashboard-page-markdown-ownership.md",
+    "title": "대시보드 페이지와 Markdown 원본 통합",
+    "date": "2026-12-03T13:50:03+09:00"
+  },
+  {
+    "path": "projects/camp-guardian/posts/2026-12-03-dashboard-markdown-location-correction.md",
+    "title": "대시보드 Markdown 위치 복원 및 오래된 자료 정리",
+    "date": "2026-12-03T13:41:36+09:00"
+  },
+  {
+    "path": "projects/camp-guardian/posts/2026-12-03-consolidate-dashboard-social-records.md",
+    "title": "대시보드 소셜 기록 파일 통합",
+    "date": "2026-12-03T13:46:48+09:00"
+  },
+  {
+    "path": "projects/camp-guardian/posts/2026-12-03-colocate-page-entry-markdown.md",
+    "title": "페이지별 HTML과 Markdown 배치 수정",
+    "date": "2026-12-03T14:04:30+09:00"
+  },
+  {
+    "path": "projects/camp-guardian/posts/2026-12-02-pixellab-animation-prompt-design.md",
+    "title": "캐릭터 제작대 PixelLab 애니메이션 프롬프트 설계",
+    "date": "2026-12-02T22:22:47+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-bram-armored-knight-variants.md",
     "title": "브람 기반 갑옷 기사 도트 4종",
     "date": "2026-12-03T15:24:13+09:00"

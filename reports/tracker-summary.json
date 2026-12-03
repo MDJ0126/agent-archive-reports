@@ -5,9 +5,29 @@
     "date": "2026-12-03T23:00:00+09:00"
   },
   {
+    "path": "projects/codex-config/posts/2026-12-03-report-publication-backlog.md",
+    "title": "보고서 발행 누락과 로컬 동기화 점검",
+    "date": "2026-12-03T15:34:35+09:00"
+  },
+  {
+    "path": "projects/camp-guardian/posts/2026-12-03-itch-festival-dashboard-schedule.md",
+    "title": "itch.io 선택 일정의 홈과 출시 계획 반영",
+    "date": "2026-12-03T15:31:24+09:00"
+  },
+  {
+    "path": "projects/camp-guardian/posts/2026-12-03-optional-itch-festival.md",
+    "title": "itch.io 2월 페스티벌 선택 일정 반영",
+    "date": "2026-12-03T15:27:16+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-bram-armored-knight-variants.md",
     "title": "브람 기반 갑옷 기사 도트 4종",
     "date": "2026-12-03T15:24:13+09:00"
+  },
+  {
+    "path": "projects/codex-config/posts/2026-12-03-report-publication-status.md",
+    "title": "보고서 저장소 커밋·푸시 상태 확인",
+    "date": "2026-12-03T15:21:10+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-03-dashboard-git-plain-check-preview.md",
@@ -30,79 +50,74 @@
     "date": "2026-12-03T15:03:35+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-document-map-link-alignment.md",
+    "title": "문서 관계도 링크 우측 정렬",
+    "date": "2026-12-03T14:48:42+09:00"
+  },
+  {
+    "path": "projects/camp-guardian/posts/2026-12-03-dashboard-release-schedule-sync.md",
+    "title": "대시보드 홈 출시 일정 자동 연동과 Steam 지표 확인",
+    "date": "2026-12-03T14:48:41+09:00"
+  },
+  {
+    "path": "projects/camp-guardian/posts/2026-12-03-june-2027-steam-release-plan.md",
+    "title": "2027년 6월 넥스트 페스트와 캠프 가디언 출시 계획 갱신",
+    "date": "2026-12-03T14:40:51+09:00"
+  },
+  {
+    "path": "projects/camp-guardian/posts/2026-12-03-small-document-map-hyperlink.md",
+    "title": "문서 관계도 하단 하이퍼링크 수정",
+    "date": "2026-12-03T14:35:24+09:00"
+  },
+  {
+    "path": "projects/camp-guardian/posts/2026-12-03-distinct-document-map-button.md",
+    "title": "문서 관계도 페이지 버튼 디자인 구분",
+    "date": "2026-12-03T14:20:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-slotbound-steam-demo-release.md",
     "title": "슬롯 바운드 스팀 데모와 정식 출시 방식 확인",
     "date": "2026-12-03T14:17:44+09:00"
   },
   {
-    "path": "projects/camp-guardian/posts/2026-12-03-production-art-only.md",
-    "title": "제작대 기준으로 아트 라이브러리 정리",
-    "date": "2026-12-03T13:15:17+09:00"
+    "path": "projects/camp-guardian/posts/2026-12-03-document-map-footer-link.md",
+    "title": "전체 문서 관계도 페이지 링크 하단 배치",
+    "date": "2026-12-03T14:17:01+09:00"
   },
   {
-    "path": "projects/camp-guardian/posts/2026-12-03-shared-pixel-tools.md",
-    "title": "공용 픽셀 도구 폴더 분리",
-    "date": "2026-12-03T13:12:10+09:00"
+    "path": "projects/camp-guardian/posts/2026-12-03-document-map-page-link.md",
+    "title": "문서 관계도 페이지 링크 배치 개선",
+    "date": "2026-12-03T14:12:46+09:00"
   },
   {
-    "path": "projects/camp-guardian/posts/2026-12-03-separate-active-dashboard-tools.md",
-    "title": "대시보드 운영 도구와 제작대 도구 분리",
-    "date": "2026-12-03T13:09:27+09:00"
+    "path": "projects/camp-guardian/posts/2026-12-03-restore-live-document-map.md",
+    "title": "실행 중인 대시보드 문서 관계도 복구",
+    "date": "2026-12-03T14:08:36+09:00"
   },
   {
-    "path": "projects/camp-guardian/posts/2026-12-03-dashboard-tools-prune.md",
-    "title": "대시보드 tools 필수 도구 정리",
-    "date": "2026-12-03T13:03:42+09:00"
+    "path": "projects/camp-guardian/posts/2026-12-03-colocate-page-entry-markdown.md",
+    "title": "페이지별 HTML과 Markdown 배치 수정",
+    "date": "2026-12-03T14:04:30+09:00"
   },
   {
-    "path": "projects/camp-guardian/posts/2026-12-03-local-dashboard-runtime-files.md",
-    "title": "대시보드 로컬 실행 데이터 확인",
-    "date": "2026-12-03T13:01:20+09:00"
+    "path": "projects/camp-guardian/posts/2026-12-03-page-markdown-beside-index.md",
+    "title": "대시보드 index.html 옆에 페이지 Markdown 배치",
+    "date": "2026-12-03T14:00:03+09:00"
   },
   {
-    "path": "projects/camp-guardian/posts/2026-12-03-document-map-progress.md",
-    "title": "전체 문서 관계도 중앙 로딩과 진행률",
-    "date": "2026-12-03T12:56:53+09:00"
+    "path": "projects/camp-guardian/posts/2026-12-03-dashboard-page-markdown-ownership.md",
+    "title": "대시보드 페이지와 Markdown 원본 통합",
+    "date": "2026-12-03T13:50:03+09:00"
   },
   {
-    "path": "projects/camp-guardian/posts/2026-12-03-remove-tmp-reinstall-pixel-tools.md",
-    "title": "대시보드 임시 폴더 삭제 및 픽셀 도구 복구",
-    "date": "2026-12-03T12:56:30+09:00"
+    "path": "projects/camp-guardian/posts/2026-12-03-consolidate-dashboard-social-records.md",
+    "title": "대시보드 소셜 기록 파일 통합",
+    "date": "2026-12-03T13:46:48+09:00"
   },
   {
-    "path": "projects/camp-guardian/posts/2026-12-03-dashboard-local-backup-cleanup.md",
-    "title": "대시보드 로컬 운영 폴더와 백업 정리",
-    "date": "2026-12-03T12:47:36+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-document-map-scroll-position.md",
-    "title": "전체 문서 관계도 스크롤 위치 복원",
-    "date": "2026-12-03T12:47:32+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-live-document-map.md",
-    "title": "전체 문서 관계도를 현재 Markdown에서 구성",
-    "date": "2026-12-03T12:46:46+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-dashboard-directory-cleanup.md",
-    "title": "캠프 가디언 대시보드 내부 폴더 정리",
-    "date": "2026-12-03T12:42:49+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-document-map-reload-and-agents-preview.md",
-    "title": "문서 관계도 새로고침 위치와 AGENTS.md 미리보기 수정",
-    "date": "2026-12-03T12:42:34+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-remove-legacy-game-assets.md",
-    "title": "캠프 가디언 이전 게임 리소스 정리",
-    "date": "2026-12-03T12:37:20+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-remove-godot-dashboard-plugin.md",
-    "title": "Godot 대시보드 자동 시작 플러그인 제거",
-    "date": "2026-12-03T12:33:56+09:00"
+    "path": "projects/reddit/posts/2026-12-03-account-appeal-response.md",
+    "title": "Reddit 계정 이의제기 답신 확인",
+    "date": "2026-12-03T11:40:17+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-report-standing-publication-and-backlog.md",
@@ -188,16 +203,6 @@
     "path": "projects/codex-config/posts/2026-12-01-archive-visible-refresh.md",
     "title": "중앙 아카이브 화면 표시 중 자동 갱신",
     "date": "2026-12-01T18:16:03+09:00"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-12-01-journal-main-work-heading.md",
-    "title": "일지 첫 섹션을 금일 주요 작업으로 통일",
-    "date": "2026-12-01T18:00:59+09:00"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-12-01-journal-sections-and-report-links.md",
-    "title": "일지 작업별 섹션과 관련 보고서 링크 개선",
-    "date": "2026-12-01T17:53:04+09:00"
   },
   {
     "path": "projects/sampleprojectforunity/posts/2026-11-29-result-20261129070835734-v1.0.0.md",
