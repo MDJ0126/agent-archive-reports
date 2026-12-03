@@ -5,6 +5,11 @@
     "date": "2026-12-03T23:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-empty-motion-slot-hover.md",
+    "title": "제작대 빈 이미지 영역의 호버와 클릭 수정",
+    "date": "2026-12-03T16:43:06+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-character-motion-defaults.md",
     "title": "캐릭터별 공격 및 스킬 기본값 적용",
     "date": "2026-12-03T16:41:14+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-dot-library-deleted-location.md",
     "title": "도트 라이브러리 삭제 파일 보관 위치 표시",
     "date": "2026-12-03T15:45:12+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-commit-dialog-restore-file.md",
-    "title": "커밋 모달에 파일별 변경 되돌리기 추가",
-    "date": "2026-12-03T15:44:12+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-report-publication-backlog.md",
