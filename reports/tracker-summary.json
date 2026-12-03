@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-pixellab-hit-recoil-poses.md",
+    "title": "브람 피격 결과 확인 및 기본 프롬프트 보강",
+    "date": "2026-12-04T00:11:31+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-pixellab-death-weapon-drop.md",
     "title": "PixelLab 사망 모션 무기 떨어뜨리기",
     "date": "2026-12-04T00:08:26+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-pixellab-api-cards.md",
     "title": "PixelLab 공식 API 순서의 기능 카드",
     "date": "2026-12-03T22:37:43+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-production-error-dismiss.md",
-    "title": "제작 요청 오류 배너 닫기 복구",
-    "date": "2026-12-03T22:31:06+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
