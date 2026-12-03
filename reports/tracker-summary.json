@@ -5,6 +5,11 @@
     "date": "2026-12-03T23:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-bram-idle-result-check.md",
+    "title": "브람 대기 모션 등록 결과 교체 여부 확인",
+    "date": "2026-12-03T18:01:05+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-pixellab-queue-visibility.md",
     "title": "제작대 예약 순번과 실행 준비 표시",
     "date": "2026-12-03T17:57:38+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-motion-guide-default-prompts.md",
     "title": "제작대 모션 기본 프롬프트 연결",
     "date": "2026-12-03T16:27:34+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-motion-guide-underlines.md",
-    "title": "제작대 모션 가이드 밑줄 제거",
-    "date": "2026-12-03T16:24:10+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-report-publication-backlog.md",
