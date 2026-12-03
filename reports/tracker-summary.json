@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-tts-history-restoration.md",
+    "title": "TTS 테스트의 기존 샘플 보관 복구",
+    "date": "2026-12-03T19:48:29+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-dashboard-retention-audit.md",
     "title": "대시보드 누적 저장 경로 검수",
     "date": "2026-12-03T19:43:51+09:00"
@@ -118,11 +123,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-bram-move-ready-input-failure.md",
     "title": "브람 이동 준비 자세 제출 실패 원인 확인",
     "date": "2026-12-03T18:06:46+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-dashboard-image-context-actions.md",
-    "title": "대시보드 이미지 우클릭 메뉴 공용화",
-    "date": "2026-12-03T18:04:46+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-report-publication-backlog.md",
