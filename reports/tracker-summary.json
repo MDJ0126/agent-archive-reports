@@ -5,6 +5,11 @@
     "date": "2026-12-03T23:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-bram-representative-shield.md",
+    "title": "브람 대표 도트 방패 편집",
+    "date": "2026-12-03T15:40:32+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-bram-armored-knight-pro.md",
     "title": "Create Image Pro로 브람 기반 갑옷 기사 4종 제작",
     "date": "2026-12-03T15:35:54+09:00"
@@ -108,11 +113,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-page-markdown-beside-index.md",
     "title": "대시보드 index.html 옆에 페이지 Markdown 배치",
     "date": "2026-12-03T14:00:03+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-dashboard-page-markdown-ownership.md",
-    "title": "대시보드 페이지와 Markdown 원본 통합",
-    "date": "2026-12-03T13:50:03+09:00"
   },
   {
     "path": "projects/reddit/posts/2026-12-03-account-appeal-response.md",
