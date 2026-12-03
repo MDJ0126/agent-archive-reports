@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-current-production-board-assets.md",
+    "title": "현행 제작대에서 쓰지 않는 이미지 정리",
+    "date": "2026-12-03T19:15:29+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-production-motion-slot-standard.md",
     "title": "제작대 모션 이미지 슬롯 표준화",
     "date": "2026-12-03T19:15:15+09:00"
@@ -118,11 +123,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-bram-pixellab-idle.md",
     "title": "브람 PixelLab 대기 애니메이션 제작",
     "date": "2026-12-03T17:36:43+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-pixellab-request-reservations.md",
-    "title": "제작대 PixelLab 항목 예약과 순차 실행",
-    "date": "2026-12-03T17:36:27+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-report-publication-backlog.md",
