@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-commit-selection-restore.md",
+    "title": "커밋 모달 선택 표시와 일괄 되돌리기",
+    "date": "2026-12-03T15:49:53+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-pending-git-file-badges.md",
     "title": "Git 커밋 대기 목록 파일명과 상태 배지 적용",
     "date": "2026-12-03T15:46:26+09:00"

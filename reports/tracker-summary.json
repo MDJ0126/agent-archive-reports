@@ -5,6 +5,11 @@
     "date": "2026-12-03T23:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-commit-selection-restore.md",
+    "title": "커밋 모달 선택 표시와 일괄 되돌리기",
+    "date": "2026-12-03T15:49:53+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-pending-git-file-badges.md",
     "title": "Git 커밋 대기 목록 파일명과 상태 배지 적용",
     "date": "2026-12-03T15:46:26+09:00"
@@ -108,11 +113,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-distinct-document-map-button.md",
     "title": "문서 관계도 페이지 버튼 디자인 구분",
     "date": "2026-12-03T14:20:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-slotbound-steam-demo-release.md",
-    "title": "슬롯 바운드 스팀 데모와 정식 출시 방식 확인",
-    "date": "2026-12-03T14:17:44+09:00"
   },
   {
     "path": "projects/reddit/posts/2026-12-03-account-appeal-response.md",
