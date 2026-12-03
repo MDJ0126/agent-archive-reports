@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-pixminimax-hit-frame-selection.md",
+    "title": "피격 계열 제작대 PixMiniMax 프레임 선택",
+    "date": "2026-12-04T01:59:12+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-bram-sprite-sheets.md",
     "title": "브람 모션 스프라이트 시트 정리",
     "date": "2026-12-04T01:59:00+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-bram-pixellab-death.md",
     "title": "브람 사망 모션 PixelLab 제작",
     "date": "2026-12-04T00:18:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-pixellab-hit-recoil-poses.md",
-    "title": "브람 피격 결과 확인 및 기본 프롬프트 보강",
-    "date": "2026-12-04T00:11:31+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
