@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-get-up-animation-endpoints.md",
+    "title": "기상 애니메이션의 다운 시작 프레임과 대기 종료 프레임 연결",
+    "date": "2026-12-04T02:23:58+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-hit-down-get-up-sequence.md",
     "title": "제작대 피격·다운·기상 애니메이션 순서",
     "date": "2026-12-04T02:20:17+09:00"
