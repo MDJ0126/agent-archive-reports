@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-chrome-translation-fallback.md",
+    "title": "Chrome 내장 번역과 로컬 번역 오류 조사",
+    "date": "2026-12-04T01:24:48+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-pixellab-prompt-translation.md",
     "title": "PixelLab 영문 제출 프롬프트와 한글 번역 연결",
     "date": "2026-12-04T01:23:15+09:00"

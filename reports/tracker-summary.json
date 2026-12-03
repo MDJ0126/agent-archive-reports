@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-chrome-translation-fallback.md",
+    "title": "Chrome 내장 번역과 로컬 번역 오류 조사",
+    "date": "2026-12-04T01:24:48+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-pixellab-prompt-translation.md",
     "title": "PixelLab 영문 제출 프롬프트와 한글 번역 연결",
     "date": "2026-12-04T01:23:15+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-pixellab-motion-intent.md",
     "title": "PixelLab 사망·다운 및 캐스팅·차지 프롬프트",
     "date": "2026-12-03T23:13:52+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-aseprite-context-error.md",
-    "title": "스프라이트 우클릭 메뉴의 에이스프라이트 오류 처리",
-    "date": "2026-12-03T23:04:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
