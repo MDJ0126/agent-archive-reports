@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-pixellab-result-prompt-record.md",
+    "title": "PixelLab 결과 프롬프트 표시와 대기 동작 기준 개선",
+    "date": "2026-12-03T17:48:01+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-bram-idle-head-motion.md",
     "title": "브람 대기 모션의 고개 움직임 원인 확인",
     "date": "2026-12-03T17:41:59+09:00"
