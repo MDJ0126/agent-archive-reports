@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-top-level-document-order.md",
+    "title": "최상위 문서 관계도 순서 변경",
+    "date": "2026-12-03T12:17:36+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-code-diagram-guide-under-game-development.md",
     "title": "코드 다이어그램 반영 지침을 게임 개발 가이드 아래로 이동",
     "date": "2026-12-03T12:15:45+09:00"

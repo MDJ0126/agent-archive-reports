@@ -5,6 +5,11 @@
     "date": "2026-12-03T23:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-top-level-document-order.md",
+    "title": "최상위 문서 관계도 순서 변경",
+    "date": "2026-12-03T12:17:36+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-code-diagram-guide-under-game-development.md",
     "title": "코드 다이어그램 반영 지침을 게임 개발 가이드 아래로 이동",
     "date": "2026-12-03T12:15:45+09:00"
@@ -108,11 +113,6 @@
     "path": "projects/camp-guardian/posts/2026-12-02-dot-context-aseprite.md",
     "title": "제작대 도트 이미지의 에이스프라이트 우클릭 메뉴",
     "date": "2026-12-02T14:55:44+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-02-sprite-comparison-flip.md",
-    "title": "도트 비교 이미지별 좌우 반전",
-    "date": "2026-12-02T14:55:35+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-02-dialog-heading-focus.md",
