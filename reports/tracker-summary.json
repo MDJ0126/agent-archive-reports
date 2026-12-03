@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-outline-toolbar-design.md",
+    "title": "외곽선 편집 모달 아이콘 도구막대",
+    "date": "2026-12-04T02:15:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-image-modal-outline-editor.md",
     "title": "이미지 모달 외곽선 정리 도구",
     "date": "2026-12-04T02:00:00+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-pixellab-api-pricing-chrome.md",
     "title": "PixelLab API 차감량과 대시보드 외부 링크",
     "date": "2026-12-04T00:57:07+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-bram-ground-hit-skeleton-v3.md",
-    "title": "브람 지상 피격 골격 v3 시험",
-    "date": "2026-12-04T00:47:35+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
