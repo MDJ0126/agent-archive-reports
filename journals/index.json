@@ -1,5 +1,11 @@
 [
   {
+    "path": "2026-12-02-camp-guardian.md",
+    "title": "제작대에서 도트를 나란히 놓고 크기와 방향을 비교할 수 있게 했다",
+    "date": "2026-12-02T23:59:00+09:00",
+    "project": "camp-guardian"
+  },
+  {
     "path": "2026-12-01-camp-guardian.md",
     "title": "새 Windows 알림이 오면 표시 중인 카드를 바로 교체하도록 바꿨다",
     "date": "2026-12-01T16:54:05+09:00",
