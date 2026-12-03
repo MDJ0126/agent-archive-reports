@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-live-document-map.md",
+    "title": "전체 문서 관계도를 현재 Markdown에서 구성",
+    "date": "2026-12-03T12:46:46+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-dashboard-directory-cleanup.md",
     "title": "캠프 가디언 대시보드 내부 폴더 정리",
     "date": "2026-12-03T12:42:49+09:00"
