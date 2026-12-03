@@ -5,6 +5,11 @@
     "date": "2026-12-03T23:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-commit-row-click-targets.md",
+    "title": "커밋 모달 행 클릭과 체크박스 영역 수정",
+    "date": "2026-12-03T15:54:09+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-bram-tucked-shield.md",
     "title": "브람 옆으로 든 적색 방패 마스크 편집",
     "date": "2026-12-03T15:52:55+09:00"
@@ -108,11 +113,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-dashboard-release-schedule-sync.md",
     "title": "대시보드 홈 출시 일정 자동 연동과 Steam 지표 확인",
     "date": "2026-12-03T14:48:41+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-june-2027-steam-release-plan.md",
-    "title": "2027년 6월 넥스트 페스트와 캠프 가디언 출시 계획 갱신",
-    "date": "2026-12-03T14:40:51+09:00"
   },
   {
     "path": "projects/reddit/posts/2026-12-03-account-appeal-response.md",
