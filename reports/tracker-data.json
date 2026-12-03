@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-in-place-native-chrome-translation.md",
+    "title": "제작대 같은 창에서 Chrome 내장 한글 번역 복구",
+    "date": "2026-12-04T01:44:04+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-remove-chrome-translation-handoff.md",
     "title": "제작대 번역의 Chrome 탭 전환 철회",
     "date": "2026-12-04T01:32:25+09:00"
