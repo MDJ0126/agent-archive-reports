@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-03-idle-8-frames.md",
+    "title": "대기 모션 8프레임과 호흡 동작 조정",
+    "date": "2026-12-03T22:55:46.490+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-03-motion-dimensions-browser-check.md",
     "title": "모션 관계도 이미지 크기 글자색 수정 및 화면 검증",
     "date": "2026-12-03T22:54:21+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-03-original-motion-prompts.md",
     "title": "PixelLab 초기 대기 및 동작별 프롬프트 복원",
     "date": "2026-12-03T22:16:42.177+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-03-restore-production-prompts.md",
-    "title": "제작 프롬프트 간소화 이전 문구 복원",
-    "date": "2026-12-03T22:13:06.348+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
