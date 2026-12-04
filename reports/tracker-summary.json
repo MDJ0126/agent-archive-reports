@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-dynamic-character-attacks.md",
+    "title": "캐릭터별 역동적인 제작대 공격 프롬프트",
+    "date": "2026-12-04T18:45:46+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-roadmap-focus.md",
     "title": "출시 로드맵 카드 분리와 날짜 강조 연동",
     "date": "2026-12-04T18:43:25+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-pixellab-vfx-video-analysis.md",
     "title": "PixelLab 공식 VFX 영상의 잡티와 브람 비교",
     "date": "2026-12-04T16:00:21+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-restore-pre-magenta-production.md",
-    "title": "제작대 마젠타 도입 전 동작 복원",
-    "date": "2026-12-04T15:49:03+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
