@@ -45,6 +45,11 @@
     "date": "2026-12-04T11:33:02+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-project-size-auto-commit.md",
+    "title": "프로젝트 용량 그래프 기록 자동 커밋",
+    "date": "2026-12-04T03:45:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-shared-casting-setting-instruction.md",
     "title": "설정집 기반 캐스팅 공용 제작 지시",
     "date": "2026-12-04T03:33:04+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-pixellab-motion-output-time.md",
     "title": "제작대 모션 슬롯 출력 시각 표시",
     "date": "2026-12-04T02:40:33+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-production-sprite-zoom.md",
-    "title": "제작대 스프라이트 확대 버튼 제거",
-    "date": "2026-12-04T02:38:25+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
