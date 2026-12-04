@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-05-basic-attack-solid-gray.md",
+    "title": "공격 1·2 이펙트를 단색 회색으로 지정",
+    "date": "2026-12-05T01:26:57+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-05-basic-attack-weapon-palette.md",
     "title": "공격 1·2 이펙트에 시작 이미지의 무기 색상 지정",
     "date": "2026-12-05T01:24:50+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-production-board-special-attack-removal.md",
     "title": "제작대 특수 공격 줄 제거",
     "date": "2026-12-04T23:39:46+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/alchemist-paladin-animation-2x.md",
-    "title": "연금술사와 성기사 애니메이션 2배 확대",
-    "date": "2026-12-04T23:07:05+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
