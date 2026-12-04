@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-05-character-roster-centered.md",
+    "title": "제작대 목록 슬롯 복원 및 도트 중앙 확대",
+    "date": "2026-12-05T01:00:29+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/paladin-forward-shield-mace-thrust.md",
     "title": "전방 방패 성기사 철퇴 찌르기",
     "date": "2026-12-05T00:56:11+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/production-shield-front-continuity.md",
     "title": "방패 레퍼런스에 보이는 면 유지",
     "date": "2026-12-04T22:17:11+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/레온-특수-공격-반복-99916502.md",
-    "title": "레온 특수 공격 반복 PixelLab 모션 등록",
-    "date": "2026-12-04T22:09:06+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
