@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-restore-pre-magenta-production.md",
+    "title": "제작대 마젠타 도입 전 동작 복원",
+    "date": "2026-12-04T15:49:03+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-production-transparent-prompts.md",
     "title": "제작대 PixelLab 프롬프트의 투명 배경 문구 복원",
     "date": "2026-12-04T15:45:30+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-shared-casting-setting-instruction.md",
     "title": "설정집 기반 캐스팅 공용 제작 지시",
     "date": "2026-12-04T03:33:04+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-character-casting-motion-prompts.md",
-    "title": "캐릭터 설정에 맞춘 캐스팅 프롬프트",
-    "date": "2026-12-04T03:30:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
