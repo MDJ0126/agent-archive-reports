@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/leon-motion-reservation-sequence.md",
+    "title": "레온 후속 모션 재예약",
+    "date": "2026-12-04T21:56:57+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/leon-production-failure-recovery.md",
     "title": "레온 PixelLab 제작 실패 표시 조사 및 복구",
     "date": "2026-12-04T21:53:13+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/production-motion-sequence.md",
     "title": "제작대 공격 연속 재생과 외형 유지",
     "date": "2026-12-04T20:09:49+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-bram-first-attack-253d1e70.md",
-    "title": "브람 공격 1 제작대 등록",
-    "date": "2026-12-04T19:57:33+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",

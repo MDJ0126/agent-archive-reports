@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/leon-motion-reservation-sequence.md",
+    "title": "레온 후속 모션 재예약",
+    "date": "2026-12-04T21:56:57+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/leon-production-failure-recovery.md",
     "title": "레온 PixelLab 제작 실패 표시 조사 및 복구",
     "date": "2026-12-04T21:53:13+09:00"
