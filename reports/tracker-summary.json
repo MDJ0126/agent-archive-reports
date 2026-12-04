@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-production-attack-chains.md",
+    "title": "제작대 기본 공격과 특수 공격의 프레임 연계",
+    "date": "2026-12-04T18:54:21+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-roadmap-diagram.md",
     "title": "출시 로드맵 다이어그램 복원",
     "date": "2026-12-04T18:48:00+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-bram-canvas-motion-comparison.md",
     "title": "브람 128·256 프레임 시트 비교",
     "date": "2026-12-04T16:10:34+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-project-size-gaps.md",
-    "title": "프로젝트 용량 추이의 미측정 구간 표시",
-    "date": "2026-12-04T16:08:41+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
