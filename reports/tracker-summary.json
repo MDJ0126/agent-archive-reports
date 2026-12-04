@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-restore-transparent-sprites.md",
+    "title": "브람과 하르덴 이미지의 투명 배경 복원",
+    "date": "2026-12-04T15:40:15+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-pixellab-stray-pixels.md",
     "title": "PixelLab 생성 결과의 잡티 사례 조사",
     "date": "2026-12-04T15:31:11+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-casting-no-effects-prompt.md",
     "title": "캐스팅 슬롯 이름 통일과 이펙트 제외",
     "date": "2026-12-04T03:26:16+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-bram-get-up.md",
-    "title": "브람 기상 애니메이션 제작대 등록",
-    "date": "2026-12-04T03:06:08+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
