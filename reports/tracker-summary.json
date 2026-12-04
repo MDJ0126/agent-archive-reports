@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-release-table-internal-scroll.md",
+    "title": "출시 일정 선택을 표 내부 스크롤로 제한",
+    "date": "2026-12-04T23:51:57+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-production-board-attack-3-removal.md",
     "title": "제작대 공격 3과 연속 재생 버튼 제거",
     "date": "2026-12-04T23:44:08+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-character-archive-removal.md",
     "title": "캐릭터 아카이브 페이지 정리",
     "date": "2026-12-04T21:15:50+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-character-archive-impact.md",
-    "title": "캐릭터 아카이브 제거 영향 확인",
-    "date": "2026-12-04T21:08:17+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
