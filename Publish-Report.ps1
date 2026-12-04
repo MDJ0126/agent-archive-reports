@@ -5,6 +5,8 @@ param(
     [Alias('Journal')]
     [string] $Report,
     [string[]] $Attachment = @(),
+    [switch] $ArchiveMainOnly,
+    [switch] $Preview,
     [ValidateRange(1, 10)]
     [int] $MaxAttempts = 4
 )
@@ -98,6 +100,9 @@ try {
     }
 
     $reportPath = $Report.Replace('\', '/')
+    if ($ArchiveMainOnly -and $reportPath -cnotmatch '^reports/projects/[a-z0-9-]+/posts/[^/]+\.md$') {
+        throw 'This command accepts one project report.'
+    }
     $project = $null
     if ($reportPath -cmatch '^journals/entries/[^/]+\.md$') {
         $attachmentRoot = 'journals/assets/'
@@ -138,9 +143,29 @@ try {
             !(Test-Path -LiteralPath (Join-Path $repo $file) -PathType Leaf)) {
             throw "Invalid or missing input file: $file"
         }
+        if ($ArchiveMainOnly) {
+            $path = $repo
+            foreach ($segment in $file.Split('/')) {
+                $path = Join-Path $path $segment
+                if ((Get-Item -LiteralPath $path -Force).Attributes -band [IO.FileAttributes]::ReparsePoint) {
+                    throw "Linked input paths are not accepted: $file"
+                }
+            }
+        }
     }
 
     $remote = Invoke-Git $repo @('remote', 'get-url', 'origin')
+    if ($ArchiveMainOnly) {
+        $approvedRemote = 'https://github.com/MDJ0126/agent-archive-reports.git'
+        $pushRemotes = @(Invoke-Git $repo @('remote', 'get-url', '--push', '--all', 'origin'))
+        if ($remote -cne $approvedRemote -or $pushRemotes.Count -ne 1 -or $pushRemotes[0] -cne $approvedRemote) {
+            throw 'Origin must point only to MDJ0126/agent-archive-reports for fetch and push.'
+        }
+    }
+    if ($Preview) {
+        [pscustomobject]@{ Remote = $remote; Branch = 'main'; Inputs = $files; Indexes = $indexes }
+        return
+    }
     if (!$remote.Contains(':') -and ![IO.Path]::IsPathRooted($remote)) {
         $remote = [IO.Path]::GetFullPath($remote, $repo)
     }
@@ -152,6 +177,13 @@ try {
     [IO.File]::WriteAllText((Join-Path $tempRepo '.git/objects/info/alternates'), "$localObjects`n")
     Invoke-Git $tempRepo @('update-ref', 'refs/heads/main', $localHead)
     Invoke-Git $tempRepo @('remote', 'add', 'origin', $remote)
+    if ($ArchiveMainOnly) {
+        $effectiveFetch = Invoke-Git $tempRepo @('remote', 'get-url', 'origin')
+        $effectivePush = @(Invoke-Git $tempRepo @('remote', 'get-url', '--push', '--all', 'origin'))
+        if ($effectiveFetch -cne $approvedRemote -or $effectivePush.Count -ne 1 -or $effectivePush[0] -cne $approvedRemote) {
+            throw 'The publication checkout must use the approved archive origin.'
+        }
+    }
     $authorName = Invoke-Git $repo @('config', 'user.name')
     $authorEmail = Invoke-Git $repo @('config', 'user.email')
     foreach ($file in $files) {
@@ -181,6 +213,13 @@ try {
         & node (Join-Path $repo 'tools/update-report-indexes.mjs') $tempRepo $base $reportPath
         if ($LASTEXITCODE -ne 0) { throw 'Report index generation failed.' }
         Invoke-Git $tempRepo (@('add', '--') + $indexes)
+        if ($ArchiveMainOnly) {
+            $stagedCount = @(Invoke-Git $tempRepo @('diff', '--cached', '--name-only', $base)).Count
+            $allowedCount = @(Invoke-Git $tempRepo (@('--literal-pathspecs', 'diff', '--cached', '--name-only', $base, '--') + $files + $indexes)).Count
+            if ($stagedCount -ne $allowedCount) {
+                throw 'The commit contains changes outside the report, its attachments and archive indexes.'
+            }
+        }
         $tree = Invoke-Git $tempRepo @('write-tree')
         $baseTree = Invoke-Git $tempRepo @('rev-parse', "${base}^{tree}")
         if ($tree -eq $baseTree) {
