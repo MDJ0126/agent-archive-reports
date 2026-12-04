@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-05-production-attacks-128px.md",
+    "title": "제작대 공격 1·2 출력 크기 128픽셀 적용",
+    "date": "2026-12-05T00:50:22+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/paladin-64-pixen-shield.md",
     "title": "64픽셀 성기사 방패 추가 시안",
     "date": "2026-12-05T00:49:57+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/leon-production-failure-recovery.md",
     "title": "레온 PixelLab 제작 실패 표시 조사 및 복구",
     "date": "2026-12-04T21:53:13+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-goblin-archer-down-1bc7aff8.md",
-    "title": "고블린 궁수 다운 모션 제작대 등록",
-    "date": "2026-12-04T21:47:11+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
