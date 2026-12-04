@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-05-rowen-attack-1-e0b53b15.md",
+    "title": "로웬 공격 1 승인 요청 실행과 등록",
+    "date": "2026-12-05T01:34:50+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-05-pixellab-progress-availability.md",
     "title": "PixelLab 생성 진행률의 제작대 연동 가능 여부 확인",
     "date": "2026-12-05T01:33:35+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-release-reduced-motion-check.md",
     "title": "출시계획 동작 감소 설정 확인",
     "date": "2026-12-04T23:53:50+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-release-table-internal-scroll.md",
-    "title": "출시 일정 선택을 표 내부 스크롤로 제한",
-    "date": "2026-12-04T23:51:57+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
