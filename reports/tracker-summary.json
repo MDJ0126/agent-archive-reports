@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/human-fantasy-classes-64px.md",
+    "title": "고블린 전사 화풍의 64픽셀 인간 직업 16종",
+    "date": "2026-12-04T22:30:09+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/versa-representative-iron-shield.md",
     "title": "베르사 대표 도트 교체",
     "date": "2026-12-04T22:28:12+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-image-viewer-native-size.md",
     "title": "이미지 확대 모달 재열기 시 1:1 크기 복원",
     "date": "2026-12-04T20:39:48+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/production-distinct-basic-attacks.md",
-    "title": "공용 일반 공격의 연계 동작 구분",
-    "date": "2026-12-04T20:39:20+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
