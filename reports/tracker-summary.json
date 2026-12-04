@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-bram-canvas-motion-comparison.md",
+    "title": "브람 128·256 프레임 시트 비교",
+    "date": "2026-12-04T16:10:34+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-project-size-gaps.md",
     "title": "프로젝트 용량 추이의 미측정 구간 표시",
     "date": "2026-12-04T16:08:41+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-shared-recovery-motion.md",
     "title": "기상 모션의 장비 조건과 프레임 지정 점검",
     "date": "2026-12-04T11:36:01+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-pixellab-shared-character-settings.md",
-    "title": "PixelLab 캐릭터 설정 적용 조건 통일",
-    "date": "2026-12-04T11:33:02+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
