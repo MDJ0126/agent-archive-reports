@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-05-character-roster-64px.md",
+    "title": "제작대 캐릭터 목록을 64픽셀 슬롯으로 조정",
+    "date": "2026-12-05T00:54:08+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/paladin-64-pixen-shield-forward.md",
     "title": "64픽셀 성기사 장비 위치 교체",
     "date": "2026-12-05T00:53:00+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-goblin-warrior-attack-2-2016dd5b.md",
     "title": "고블린 전사 공격 2 PixelLab 결과",
     "date": "2026-12-04T22:01:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/leon-motion-reservation-sequence.md",
-    "title": "레온 후속 모션 재예약",
-    "date": "2026-12-04T21:56:57+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
