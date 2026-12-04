@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-release-visual-sync.md",
+    "title": "출시 로드맵과 캘린더 일정 동기화",
+    "date": "2026-12-04T18:33:59+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-bram-tutorial-fire.md",
     "title": "원본 브람 256×256 불 마법 프롬프트 시험",
     "date": "2026-12-04T18:30:49+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-restore-transparent-sprites.md",
     "title": "브람과 하르덴 이미지의 투명 배경 복원",
     "date": "2026-12-04T15:40:15+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-pixellab-stray-pixels.md",
-    "title": "PixelLab 생성 결과의 잡티 사례 조사",
-    "date": "2026-12-04T15:31:11+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
