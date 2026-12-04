@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-goblin-archer-down-1bc7aff8.md",
+    "title": "고블린 궁수 다운 모션 제작대 등록",
+    "date": "2026-12-04T21:47:11+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-goblin-warrior-hit.md",
     "title": "고블린 전사 피격 모션 등록",
     "date": "2026-12-04T21:41:11+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-release-rating-schedule.md",
     "title": "무료 데모 공개 및 정식판 심의 일정 조정",
     "date": "2026-12-04T19:57:23+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/production-basic-attack-single-strike.md",
-    "title": "일반 공격 클립 단일 타격 명시",
-    "date": "2026-12-04T19:56:54+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
