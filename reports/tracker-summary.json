@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-05-animation-input-grounding.md",
+    "title": "제작대 애니메이션 입력 이미지 바닥 정렬",
+    "date": "2026-12-05T02:59:31+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-05-rowen-poleaxe-pro-96.md",
     "title": "로웬 양손 폴액스 96×96 Pro 후보 4종",
     "date": "2026-12-05T02:55:32+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-05-rowen-casting-request-blocked.md",
     "title": "로웬 캐스팅 요청 제출 중단",
     "date": "2026-12-05T01:51:26.3395695+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-05-motion-result-loading-gauge.md",
-    "title": "제작대 애니메이션 결과 영역에 로딩 게이지 표시",
-    "date": "2026-12-05T01:50:36+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
