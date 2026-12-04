@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-05-pixellab-live-progress.md",
+    "title": "제작대 애니메이션 카드에 PixelLab 생성 퍼센트 표시",
+    "date": "2026-12-05T01:46:47+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-05-motion-prompt-save-controls.md",
     "title": "제작대 모션 프롬프트 저장 버튼 정리",
     "date": "2026-12-05T01:41:25+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/paladin-64-to-128-mace-thrust.md",
     "title": "성기사 철퇴 직선 찌르기 테스트",
     "date": "2026-12-05T00:30:49+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-05-motion-prompt-editor.md",
-    "title": "제작대 한국어 프롬프트 직접 입력과 글자 수 제한",
-    "date": "2026-12-05T00:00:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
