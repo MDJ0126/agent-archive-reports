@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-release-gcrb-refund-plan.md",
+    "title": "통신판매업 확인 메모와 GCRB 환급 조건 반영",
+    "date": "2026-12-04T20:33:07+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-steam-mail-order-recheck.md",
     "title": "Steam 단독 판매의 통신판매업 신고 의무 재확인",
     "date": "2026-12-04T20:25:18+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-bram-attack-3-prompt-limit.md",
     "title": "브람 공격 3 프롬프트 길이 초과 수정",
     "date": "2026-12-04T19:24:52+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-bram-attack-outline-cleanup.md",
-    "title": "공격 이펙트 지시와 브람 공격 1·2 외곽 정리",
-    "date": "2026-12-04T19:22:42+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
