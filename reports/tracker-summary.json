@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/alchemist-64-to-128-walk-test.md",
+    "title": "64픽셀 연금술사 128 캔버스 걷기 테스트",
+    "date": "2026-12-04T22:44:08+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/human-fantasy-classes-64px.md",
     "title": "고블린 전사 화풍의 64픽셀 인간 직업 16종",
     "date": "2026-12-04T22:30:09+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-gcrb-new-business-refund-documents.md",
     "title": "GCRB 신규 1인 사업자 환급 증빙 확인",
     "date": "2026-12-04T20:42:48+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-image-viewer-native-size.md",
-    "title": "이미지 확대 모달 재열기 시 1:1 크기 복원",
-    "date": "2026-12-04T20:39:48+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
