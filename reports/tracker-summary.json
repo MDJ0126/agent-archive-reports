@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-production-attack-workbench.md",
+    "title": "제작대 공격 모션의 Pixel Workbench 후처리 자동 적용",
+    "date": "2026-12-04T19:17:15+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-release-durations.md",
     "title": "출시 일정별 예상 소요 시간 표시",
     "date": "2026-12-04T19:15:54+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-coworking-prices.md",
     "title": "공유오피스 1인 좌석과 독립실 공개 요금",
     "date": "2026-12-04T17:54:53+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-alternative-workspace.md",
-    "title": "자택 등록이 어려울 때 대체 사업장",
-    "date": "2026-12-04T17:52:17+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
