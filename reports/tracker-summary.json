@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-production-transparent-prompts.md",
+    "title": "제작대 PixelLab 프롬프트의 투명 배경 문구 복원",
+    "date": "2026-12-04T15:45:30+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-restore-transparent-sprites.md",
     "title": "브람과 하르덴 이미지의 투명 배경 복원",
     "date": "2026-12-04T15:40:15+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-character-casting-motion-prompts.md",
     "title": "캐릭터 설정에 맞춘 캐스팅 프롬프트",
     "date": "2026-12-04T03:30:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-casting-no-effects-prompt.md",
-    "title": "캐스팅 슬롯 이름 통일과 이펙트 제외",
-    "date": "2026-12-04T03:26:16+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
