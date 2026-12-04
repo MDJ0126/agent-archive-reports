@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-05-motion-result-donut-gauge.md",
+    "title": "제작대 애니메이션 결과에 도넛형 로딩 게이지 적용",
+    "date": "2026-12-05T01:52:21+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-05-motion-result-loading-gauge.md",
     "title": "제작대 애니메이션 결과 영역에 로딩 게이지 표시",
     "date": "2026-12-05T01:50:36+09:00"
