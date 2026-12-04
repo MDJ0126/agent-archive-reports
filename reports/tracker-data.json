@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-horizontal-roadmap.md",
+    "title": "출시 로드맵 가로 스크롤과 가까운 일정 중앙 배치",
+    "date": "2026-12-04T19:20:29+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-production-attack-workbench.md",
     "title": "제작대 공격 모션의 Pixel Workbench 후처리 자동 적용",
     "date": "2026-12-04T19:17:15+09:00"
