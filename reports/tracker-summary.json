@@ -60,6 +60,11 @@
     "date": "2026-12-04T03:01:28+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-bram-down-9712ce9f.md",
+    "title": "브람 다운 애니메이션 등록",
+    "date": "2026-12-04T03:00:34+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-hit-down-get-up-latest-frames.md",
     "title": "피격·다운·기상 이미지 연동과 예약 입력 갱신",
     "date": "2026-12-04T02:49:39+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-down-nine-oclock-prompt.md",
     "title": "다운 프롬프트의 9시 방향과 바닥 접지 보강",
     "date": "2026-12-04T02:28:45+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-pixellab-tier-2-upgrade.md",
-    "title": "PixelLab Tier 2 업그레이드 요금과 생성 한도 조사",
-    "date": "2026-12-04T02:27:28+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
