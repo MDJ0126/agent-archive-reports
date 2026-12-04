@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-stove-game-rating.md",
+    "title": "스토브 입점 등급분류와 일반 심의 수수료",
+    "date": "2026-12-04T17:47:08+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-bram-detail-motion.md",
     "title": "브람 단순화 후보의 256×256 찌르기 시험",
     "date": "2026-12-04T16:56:33+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-harden-magenta-retry.md",
     "title": "하르덴 대기 재신청의 외곽 색상 확인",
     "date": "2026-12-04T12:18:25+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-dashboard-magenta-preview.md",
-    "title": "대시보드 공용 마젠타 제거와 시트 원본 보기",
-    "date": "2026-12-04T12:12:36+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
