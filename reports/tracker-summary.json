@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-dashboard-magenta-preview.md",
+    "title": "대시보드 공용 마젠타 제거와 시트 원본 보기",
+    "date": "2026-12-04T12:12:36+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-pixellab-magenta-background.md",
     "title": "PixelLab 마젠타 배경과 애니메이션 재생",
     "date": "2026-12-04T12:08:08+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-hit-down-get-up-sequence.md",
     "title": "제작대 피격·다운·기상 애니메이션 순서",
     "date": "2026-12-04T02:20:17+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-outline-toolbar-design.md",
-    "title": "외곽선 편집 모달 아이콘 도구막대",
-    "date": "2026-12-04T02:15:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
