@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/paladin-forward-shield-mace-thrust.md",
+    "title": "전방 방패 성기사 철퇴 찌르기",
+    "date": "2026-12-05T00:56:11+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-05-character-roster-64px.md",
     "title": "제작대 캐릭터 목록을 64픽셀 슬롯으로 조정",
     "date": "2026-12-05T00:54:08+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/레온-특수-공격-반복-99916502.md",
     "title": "레온 특수 공격 반복 PixelLab 모션 등록",
     "date": "2026-12-04T22:09:06+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-goblin-warrior-attack-2-2016dd5b.md",
-    "title": "고블린 전사 공격 2 PixelLab 결과",
-    "date": "2026-12-04T22:01:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
