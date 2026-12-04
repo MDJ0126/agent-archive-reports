@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-release-scroll-animation.md",
+    "title": "캘린더 일정 선택 시 통합 출시 일정으로 스크롤",
+    "date": "2026-12-04T21:00:03+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/production-character-specific-attacks.md",
     "title": "캐릭터 콘셉트에 따른 일반 공격 3종",
     "date": "2026-12-04T20:42:53+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-demo-only-clarification.md",
     "title": "무료 데모와 본편 출시 예정 공개 요건",
     "date": "2026-12-04T19:40:37+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/production-fixed-endpoint-preview.md",
-    "title": "캐릭터 제작대 처음·끝 고정 요청 미리보기",
-    "date": "2026-12-04T19:37:14+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
