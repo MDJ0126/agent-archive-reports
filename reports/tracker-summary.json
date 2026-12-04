@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/alchemist-paladin-animation-2x.md",
+    "title": "연금술사와 성기사 애니메이션 2배 확대",
+    "date": "2026-12-04T23:07:05+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/paladin-64-to-128-forward-attack.md",
     "title": "성기사 64픽셀에서 128 캔버스 전방 공격 테스트",
     "date": "2026-12-04T22:57:17+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-release-scroll-animation.md",
     "title": "캘린더 일정 선택 시 통합 출시 일정으로 스크롤",
     "date": "2026-12-04T21:00:03+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/production-character-specific-attacks.md",
-    "title": "캐릭터 콘셉트에 따른 일반 공격 3종",
-    "date": "2026-12-04T20:42:53+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
