@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-pixellab-showcase-canvas-audit.md",
+    "title": "PixelLab 공개 애니메이션의 캔버스와 도트 범위 비교",
+    "date": "2026-12-04T14:13:37+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-representative-dot-library-copies.md",
     "title": "캐릭터 대표 도트 9개를 라이브러리에 복제",
     "date": "2026-12-04T13:39:48+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-get-up-chained-reservation.md",
     "title": "다운과 기상 연속 예약의 시작 프레임 연결",
     "date": "2026-12-04T02:42:53+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-pixellab-motion-output-time.md",
-    "title": "제작대 모션 슬롯 출력 시각 표시",
-    "date": "2026-12-04T02:40:33+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
