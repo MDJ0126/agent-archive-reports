@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-05-pixellab-direct-http-options.md",
+    "title": "PixelLab 웹 통신 직접 제출 방식 확인",
+    "date": "2026-12-05T02:35:53+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-05-pixellab-progress-percentage-contrast.md",
     "title": "PixelLab 진행률 누락 원인 확인과 숫자 대비 개선",
     "date": "2026-12-05T02:35:44+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-05-basic-attack-solid-gray.md",
     "title": "공격 1·2 이펙트를 단색 회색으로 지정",
     "date": "2026-12-05T01:26:57+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-05-basic-attack-weapon-palette.md",
-    "title": "공격 1·2 이펙트에 시작 이미지의 무기 색상 지정",
-    "date": "2026-12-05T01:24:50+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
