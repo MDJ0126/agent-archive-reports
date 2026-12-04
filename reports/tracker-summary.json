@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-steam-mail-order-recheck.md",
+    "title": "Steam 단독 판매의 통신판매업 신고 의무 재확인",
+    "date": "2026-12-04T20:25:18+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-release-registration-fees.md",
     "title": "게임제작업 등록과 통신판매업 신고 비용 확인",
     "date": "2026-12-04T20:21:31+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-bram-attack-outline-cleanup.md",
     "title": "공격 이펙트 지시와 브람 공격 1·2 외곽 정리",
     "date": "2026-12-04T19:22:42+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-horizontal-roadmap.md",
-    "title": "출시 로드맵 가로 스크롤과 가까운 일정 중앙 배치",
-    "date": "2026-12-04T19:20:29+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
