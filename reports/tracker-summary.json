@@ -5,6 +5,11 @@
     "date": "2026-12-04T13:39:48+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-representative-dot-location.md",
+    "title": "제작대 대표 도트 위치 확인",
+    "date": "2026-12-04T13:27:32+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-harden-magenta-retry.md",
     "title": "하르덴 대기 재신청의 외곽 색상 확인",
     "date": "2026-12-04T12:18:25+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-pixellab-tier-2-upgrade.md",
     "title": "PixelLab Tier 2 업그레이드 요금과 생성 한도 조사",
     "date": "2026-12-04T02:27:28+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-bram-pixminimax-model-labels.md",
-    "title": "브람 대기·이동 모델 표기 통일",
-    "date": "2026-12-04T02:26:18+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
