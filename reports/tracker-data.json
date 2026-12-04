@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/production-fixed-endpoint-preview.md",
+    "title": "캐릭터 제작대 처음·끝 고정 요청 미리보기",
+    "date": "2026-12-04T19:37:14+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-regenerate-fixed-endpoints.md",
     "title": "제작대 모션 처음·끝 고정 새로 요청",
     "date": "2026-12-04T19:33:23+09:00"
