@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-bram-skill-1-pixellab.md",
+    "title": "브람 스킬 1 PixelLab 제작대 등록",
+    "date": "2026-12-04T16:43:17+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-bram-attack-1-pixellab.md",
     "title": "브람 공격 1 애니메이션 생성",
     "date": "2026-12-04T16:35:05+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-pixellab-magenta-background.md",
     "title": "PixelLab 마젠타 배경과 애니메이션 재생",
     "date": "2026-12-04T12:08:08+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-harden-bram-edge-comparison.md",
-    "title": "하르덴과 브람의 대기·캐스팅 외곽 픽셀 비교",
-    "date": "2026-12-04T11:57:59+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
