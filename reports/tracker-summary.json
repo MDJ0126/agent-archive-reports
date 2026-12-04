@@ -90,14 +90,14 @@
     "date": "2026-12-05T00:30:49+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-05-motion-prompt-editor.md",
+    "title": "제작대 한국어 프롬프트 직접 입력과 글자 수 제한",
+    "date": "2026-12-05T00:00:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-release-scroll-animation-restored.md",
     "title": "출시계획 내부 스크롤 애니메이션 복구",
     "date": "2026-12-04T23:56:26+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-release-reduced-motion-check.md",
-    "title": "출시계획 동작 감소 설정 확인",
-    "date": "2026-12-04T23:53:50+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
