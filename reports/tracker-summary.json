@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/paladin-64-to-128-mace-thrust.md",
+    "title": "성기사 철퇴 직선 찌르기 테스트",
+    "date": "2026-12-05T00:30:49+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-release-scroll-animation-restored.md",
     "title": "출시계획 내부 스크롤 애니메이션 복구",
     "date": "2026-12-04T23:56:26+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-goblin-warrior-hit.md",
     "title": "고블린 전사 피격 모션 등록",
     "date": "2026-12-04T21:41:11+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-leon-attack-1-pixellab.md",
-    "title": "레온 공격 1 PixelLab 결과 등록",
-    "date": "2026-12-04T21:36:43+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
