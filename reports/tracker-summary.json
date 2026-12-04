@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-05-pixellab-translation-recovery.md",
+    "title": "제작대 한글 프롬프트 변환 실패 복구",
+    "date": "2026-12-05T02:20:15+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-05-pixellab-translate-after-submit.md",
     "title": "제작대 제출 확인 후 상세 영문 프롬프트 준비",
     "date": "2026-12-05T02:16:33+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-05-independent-attack-start.md",
     "title": "제작대 공격 1·2의 시작 이미지를 대표 도트로 통일",
     "date": "2026-12-05T01:05:28+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-05-로웬-시안도.md",
-    "title": "로웬 앞뒤 시안도 제작대 등록",
-    "date": "2026-12-05T01:03:38+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
