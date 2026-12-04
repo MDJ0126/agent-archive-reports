@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/paladin-64-pixen-shield.md",
+    "title": "64픽셀 성기사 방패 추가 시안",
+    "date": "2026-12-05T00:49:57+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/paladin-64-to-128-mace-thrust.md",
     "title": "성기사 철퇴 직선 찌르기 테스트",
     "date": "2026-12-05T00:30:49+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-goblin-archer-down-1bc7aff8.md",
     "title": "고블린 궁수 다운 모션 제작대 등록",
     "date": "2026-12-04T21:47:11+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-goblin-warrior-hit.md",
-    "title": "고블린 전사 피격 모션 등록",
-    "date": "2026-12-04T21:41:11+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
