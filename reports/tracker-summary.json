@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/production-distinct-basic-attacks.md",
+    "title": "공용 일반 공격의 연계 동작 구분",
+    "date": "2026-12-04T20:39:20+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-release-gcrb-refund-plan.md",
     "title": "통신판매업 확인 메모와 GCRB 환급 조건 반영",
     "date": "2026-12-04T20:33:07+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-roadmap-pan.md",
     "title": "출시 로드맵 드래그와 선택 일정 중앙 이동",
     "date": "2026-12-04T19:25:09+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-bram-attack-3-prompt-limit.md",
-    "title": "브람 공격 3 프롬프트 길이 초과 수정",
-    "date": "2026-12-04T19:24:52+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
