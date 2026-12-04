@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-release-scroll-animation-restored.md",
+    "title": "출시계획 내부 스크롤 애니메이션 복구",
+    "date": "2026-12-04T23:56:26+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-release-reduced-motion-check.md",
     "title": "출시계획 동작 감소 설정 확인",
     "date": "2026-12-04T23:53:50+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-leon-attack-1-pixellab.md",
     "title": "레온 공격 1 PixelLab 결과 등록",
     "date": "2026-12-04T21:36:43+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-goblin-warrior-cast-5a0cd461.md",
-    "title": "고블린 전사 공용 캐스팅 제작",
-    "date": "2026-12-04T21:33:25+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
