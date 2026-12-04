@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-05-basic-attack-prompt-save.md",
+    "title": "제작대 공격 1·2 프롬프트 저장 버튼 추가",
+    "date": "2026-12-05T02:45:52+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-05-rowen-pixen-96.md",
     "title": "로웬 Pixen 96×96 도트 후보",
     "date": "2026-12-05T02:45:29+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-05-rowen-attack-1-e0b53b15.md",
     "title": "로웬 공격 1 승인 요청 실행과 등록",
     "date": "2026-12-05T01:34:50+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-05-pixellab-progress-availability.md",
-    "title": "PixelLab 생성 진행률의 제작대 연동 가능 여부 확인",
-    "date": "2026-12-05T01:33:35+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
