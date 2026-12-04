@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-home-business-address.md",
+    "title": "1인 게임 개발자의 자택 사업장 등록",
+    "date": "2026-12-04T17:49:21+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-stove-game-rating.md",
     "title": "스토브 입점 등급분류와 일반 심의 수수료",
     "date": "2026-12-04T17:47:08+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-representative-dot-location.md",
     "title": "제작대 대표 도트 위치 확인",
     "date": "2026-12-04T13:27:32+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-harden-magenta-retry.md",
-    "title": "하르덴 대기 재신청의 외곽 색상 확인",
-    "date": "2026-12-04T12:18:25+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
