@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/production-reservation-missing-reference.md",
+    "title": "연계 모션 예약의 레퍼런스 누락 처리",
+    "date": "2026-12-04T21:04:56+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-release-scroll-animation.md",
     "title": "캘린더 일정 선택 시 통합 출시 일정으로 스크롤",
     "date": "2026-12-04T21:00:03+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/bram-attack-3-first-reference.md",
     "title": "브람 공격 3 시작 레퍼런스 확인",
     "date": "2026-12-04T19:41:46+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-demo-only-clarification.md",
-    "title": "무료 데모와 본편 출시 예정 공개 요건",
-    "date": "2026-12-04T19:40:37+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
