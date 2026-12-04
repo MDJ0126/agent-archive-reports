@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-release-plan-audit.md",
+    "title": "2027년 Steam 출시 계획 최종 점검과 지연 시뮬레이션",
+    "date": "2026-12-04T19:30:31+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-roadmap-pan.md",
     "title": "출시 로드맵 드래그와 선택 일정 중앙 이동",
     "date": "2026-12-04T19:25:09+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-release-visual-sync.md",
     "title": "출시 로드맵과 캘린더 일정 동기화",
     "date": "2026-12-04T18:33:59+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-bram-tutorial-fire.md",
-    "title": "원본 브람 256×256 불 마법 프롬프트 시험",
-    "date": "2026-12-04T18:30:49+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
