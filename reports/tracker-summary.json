@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-05-motion-gauge-contrast-hover.md",
+    "title": "제작대 로딩 게이지 가독성과 재생 호버 수정",
+    "date": "2026-12-05T02:05:15+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-05-pixellab-approved-korean-prompt.md",
     "title": "PixelLab 생성 담당자의 한국어 원문 제출 지침 수정",
     "date": "2026-12-05T01:57:42+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-05-character-roster-centered.md",
     "title": "제작대 목록 슬롯 복원 및 도트 중앙 확대",
     "date": "2026-12-05T01:00:29+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/paladin-forward-shield-mace-thrust.md",
-    "title": "전방 방패 성기사 철퇴 찌르기",
-    "date": "2026-12-05T00:56:11+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
