@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-shared-recovery-motion.md",
+    "title": "기상 모션의 장비 조건과 프레임 지정 점검",
+    "date": "2026-12-04T11:36:01+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-pixellab-shared-character-settings.md",
     "title": "PixelLab 캐릭터 설정 적용 조건 통일",
     "date": "2026-12-04T11:33:02+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-bram-pixminimax-hit-test.md",
     "title": "브람 지상 피격 PixMiniMax 애니메이션 테스트",
     "date": "2026-12-04T02:07:58+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-image-modal-outline-editor.md",
-    "title": "이미지 모달 외곽선 정리 도구",
-    "date": "2026-12-04T02:00:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
