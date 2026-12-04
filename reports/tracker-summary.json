@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-05-pixminimax-display-name.md",
+    "title": "대시보드 PixMiniMax 모델 표시명 통일",
+    "date": "2026-12-05T02:49:02+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-05-basic-attack-prompt-save.md",
     "title": "제작대 공격 1·2 프롬프트 저장 버튼 추가",
     "date": "2026-12-05T02:45:52+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-05-motion-prompt-save-controls.md",
     "title": "제작대 모션 프롬프트 저장 버튼 정리",
     "date": "2026-12-05T01:41:25+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-05-rowen-attack-1-e0b53b15.md",
-    "title": "로웬 공격 1 승인 요청 실행과 등록",
-    "date": "2026-12-05T01:34:50+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
