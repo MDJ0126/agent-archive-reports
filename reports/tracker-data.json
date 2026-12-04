@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/paladin-64-to-128-forward-attack.md",
+    "title": "성기사 64픽셀에서 128 캔버스 전방 공격 테스트",
+    "date": "2026-12-04T22:57:17+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/alchemist-64-to-128-walk-test.md",
     "title": "64픽셀 연금술사 128 캔버스 걷기 테스트",
     "date": "2026-12-04T22:44:08+09:00"
