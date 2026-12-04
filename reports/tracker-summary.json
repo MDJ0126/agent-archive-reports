@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-bram-attack-outline-cleanup.md",
+    "title": "공격 이펙트 지시와 브람 공격 1·2 외곽 정리",
+    "date": "2026-12-04T19:22:42+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-horizontal-roadmap.md",
     "title": "출시 로드맵 가로 스크롤과 가까운 일정 중앙 배치",
     "date": "2026-12-04T19:20:29+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-integrated-release.md",
     "title": "2027년 국내 출시 준비와 Steam 일정 통합",
     "date": "2026-12-04T18:26:17+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-domestic-release.md",
-    "title": "대시보드에 국내 출시 준비 절차 반영",
-    "date": "2026-12-04T17:59:19+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
