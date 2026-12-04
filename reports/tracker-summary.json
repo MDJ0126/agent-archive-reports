@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-character-archive-impact.md",
+    "title": "캐릭터 아카이브 제거 영향 확인",
+    "date": "2026-12-04T21:08:17+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/production-reservation-missing-reference.md",
     "title": "연계 모션 예약의 레퍼런스 누락 처리",
     "date": "2026-12-04T21:04:56+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-steam-demo-unemployment-experiences.md",
     "title": "Steam 무료 데모 공개와 실업급여 후기 조사",
     "date": "2026-12-04T19:44:01+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/bram-attack-3-first-reference.md",
-    "title": "브람 공격 3 시작 레퍼런스 확인",
-    "date": "2026-12-04T19:41:46+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
