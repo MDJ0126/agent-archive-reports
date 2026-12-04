@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/production-regeneration-reservation-labels.md",
+    "title": "캐릭터 제작대 새 요청 예약 문구",
+    "date": "2026-12-04T19:53:01+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-release-plan-demo-example.md",
     "title": "출시계획 표에 무료 체험판 공개 예시 추가",
     "date": "2026-12-04T19:51:29+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-compact-reference-labels.md",
     "title": "제작대 레퍼런스 슬롯 제목 축소",
     "date": "2026-12-04T19:03:53+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-attack-finisher-reference.md",
-    "title": "공격 마무리의 종료 대표 도트 연결",
-    "date": "2026-12-04T19:00:22+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
