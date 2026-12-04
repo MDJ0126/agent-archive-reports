@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-flat-roadmap.md",
+    "title": "출시 로드맵 직접 연결과 금일 자동 강조",
+    "date": "2026-12-04T19:06:45+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-compact-reference-labels.md",
     "title": "제작대 레퍼런스 슬롯 제목 축소",
     "date": "2026-12-04T19:03:53+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-04-bram-detail-motion.md",
     "title": "브람 단순화 후보의 256×256 찌르기 시험",
     "date": "2026-12-04T16:56:33+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-04-bram-skill-1-pixellab.md",
-    "title": "브람 스킬 1 PixelLab 제작대 등록",
-    "date": "2026-12-04T16:43:17+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
