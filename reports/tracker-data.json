@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-04-bram-attack-3-prompt-limit.md",
+    "title": "브람 공격 3 프롬프트 길이 초과 수정",
+    "date": "2026-12-04T19:24:52+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-04-bram-attack-outline-cleanup.md",
     "title": "공격 이펙트 지시와 브람 공격 1·2 외곽 정리",
     "date": "2026-12-04T19:22:42+09:00"
