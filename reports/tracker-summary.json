@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-06-pixen-knight-96.md",
+    "title": "검방 기사 Pixen 96×96 재생성",
+    "date": "2026-12-06T23:38:26.655+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-06-daily-journal-run.md",
     "title": "12월 4일과 5일 프로젝트 일지 세 편 발행",
     "date": "2026-12-06T23:17:31+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-05-pixellab-approved-korean-prompt.md",
     "title": "PixelLab 생성 담당자의 한국어 원문 제출 지침 수정",
     "date": "2026-12-05T01:57:42+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-05-motion-result-donut-gauge.md",
-    "title": "제작대 애니메이션 결과에 도넛형 로딩 게이지 적용",
-    "date": "2026-12-05T01:52:21+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
