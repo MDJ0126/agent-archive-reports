@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-hooded-halberd-blade-shaft.md",
+    "title": "후드 기사 할버드 날 방향과 자루 수정",
+    "date": "2026-12-07T01:25:48+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-hooded-halberd-head-restored.md",
     "title": "후드 기사 초기 할버드 디자인 복원",
     "date": "2026-12-07T01:23:09+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-rowan-imagegen-96.md",
     "title": "로웬 메이스와 방패 96픽셀 시안",
     "date": "2026-12-07T00:27:33+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-red-plume-knight-palette.md",
-    "title": "붉은 머리깃 기사 색조 조정",
-    "date": "2026-12-07T00:23:25+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-06-daily-journal-run.md",
