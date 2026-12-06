@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-sprite-comparison-sticky-controls.md",
+    "title": "캐릭터 도트 비교 버튼 잔류 수정",
+    "date": "2026-12-07T00:23:09+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-red-plume-knight-redraw.md",
     "title": "첨부 기준 붉은 머리깃 기사 다시 그리기",
     "date": "2026-12-07T00:19:06+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-05-pixellab-before-generation-latency.md",
     "title": "제작대 애니메이션 생성 시작 지연 확인",
     "date": "2026-12-05T02:33:55+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-05-pixellab-generation-time.md",
-    "title": "제작대 PixelLab 경과 시간과 총 생성 시간 표시",
-    "date": "2026-12-05T02:31:45+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
