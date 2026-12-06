@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-rowan-shield-imagegen-fix.md",
+    "title": "로웬 방패 이동부 ImageGen 재수정",
+    "date": "2026-12-07T01:13:31+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-rowan-shield-3px.md",
     "title": "로웬 방패 3픽셀 이동",
     "date": "2026-12-07T01:10:16+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-red-plume-knight-iron-sword.md",
     "title": "붉은 머리깃 기사 방패 각도와 철검 수정",
     "date": "2026-12-07T00:16:45+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-red-plume-knight-shield-mantle.md",
-    "title": "붉은 머리깃 기사 방패와 망토 수정",
-    "date": "2026-12-07T00:13:20+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-06-daily-journal-run.md",
