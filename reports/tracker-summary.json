@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-red-plume-knight-palette.md",
+    "title": "붉은 머리깃 기사 색조 조정",
+    "date": "2026-12-07T00:23:25+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-sprite-comparison-sticky-controls.md",
     "title": "캐릭터 도트 비교 버튼 잔류 수정",
     "date": "2026-12-07T00:23:09+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-05-pixellab-progress-percentage-contrast.md",
     "title": "PixelLab 진행률 누락 원인 확인과 숫자 대비 개선",
     "date": "2026-12-05T02:35:44+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-05-pixellab-before-generation-latency.md",
-    "title": "제작대 애니메이션 생성 시작 지연 확인",
-    "date": "2026-12-05T02:33:55+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
