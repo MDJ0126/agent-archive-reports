@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-06-knight-style-four.md",
+    "title": "검방 기사 96px 스타일 후보 4장",
+    "date": "2026-12-06T23:49:39.183+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-06-pixen-knight-96.md",
     "title": "검방 기사 Pixen 96×96 재생성",
     "date": "2026-12-06T23:38:26.655+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-05-motion-gauge-contrast-hover.md",
     "title": "제작대 로딩 게이지 가독성과 재생 호버 수정",
     "date": "2026-12-05T02:05:15+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-05-pixellab-approved-korean-prompt.md",
-    "title": "PixelLab 생성 담당자의 한국어 원문 제출 지침 수정",
-    "date": "2026-12-05T01:57:42+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
