@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-rowan-equipment-alignment.md",
+    "title": "로웬 방패 외곽과 메이스 정렬",
+    "date": "2026-12-07T00:34:44+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-roden-dot-center.md",
     "title": "로덴 대표 도트 중앙 배치 조정",
     "date": "2026-12-07T00:33:08+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-05-basic-attack-prompt-save.md",
     "title": "제작대 공격 1·2 프롬프트 저장 버튼 추가",
     "date": "2026-12-05T02:45:52+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-05-rowen-pixen-96.md",
-    "title": "로웬 Pixen 96×96 도트 후보",
-    "date": "2026-12-05T02:45:29+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
