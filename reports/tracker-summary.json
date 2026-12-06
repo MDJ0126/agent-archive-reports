@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-hooded-halberd-proportion-fix.md",
+    "title": "후드 장병기 기사 비율과 장비 수정",
+    "date": "2026-12-07T01:20:25+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-hooded-halberd-knight-96.md",
     "title": "로덴 구도의 후드 장병기 기사 시안",
     "date": "2026-12-07T01:18:12+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-sprite-comparison-sticky-controls.md",
     "title": "캐릭터 도트 비교 버튼 잔류 수정",
     "date": "2026-12-07T00:23:09+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-red-plume-knight-redraw.md",
-    "title": "첨부 기준 붉은 머리깃 기사 다시 그리기",
-    "date": "2026-12-07T00:19:06+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-06-daily-journal-run.md",
