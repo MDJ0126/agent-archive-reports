@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-rowan-shield-mace-fix.md",
+    "title": "로웬 방패와 한손 메이스 형태 수정",
+    "date": "2026-12-07T00:28:59+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-rowan-imagegen-96.md",
     "title": "로웬 메이스와 방패 96픽셀 시안",
     "date": "2026-12-07T00:27:33+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-05-pixellab-direct-animation-http.md",
     "title": "제작대 애니메이션 직접 제출과 퍼센트 표시 유지",
     "date": "2026-12-05T02:42:42+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-05-pixellab-direct-http-options.md",
-    "title": "PixelLab 웹 통신 직접 제출 방식 확인",
-    "date": "2026-12-05T02:35:53+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
