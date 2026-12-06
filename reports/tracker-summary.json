@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-hooded-knight-pixen-guard.md",
+    "title": "Pixen으로 후드 기사 방어 자세 수정",
+    "date": "2026-12-07T01:35:21+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-kael-style-four-knights.md",
     "title": "카엘 스타일 용병 기사 네 명",
     "date": "2026-12-07T01:31:47+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-roden-dot-center.md",
     "title": "로덴 대표 도트 중앙 배치 조정",
     "date": "2026-12-07T00:33:08+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-rowan-shield-mace-fix.md",
-    "title": "로웬 방패와 한손 메이스 형태 수정",
-    "date": "2026-12-07T00:28:59+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-06-daily-journal-run.md",
