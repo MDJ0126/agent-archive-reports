@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-roden-hooded-knight-96.md",
+    "title": "로덴 구도의 96×96 후드 기사 도트",
+    "date": "2026-12-07T00:35:39.437+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-rowan-equipment-alignment.md",
     "title": "로웬 방패 외곽과 메이스 정렬",
     "date": "2026-12-07T00:34:44+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-05-pixminimax-display-name.md",
     "title": "대시보드 PixMiniMax 모델 표시명 통일",
     "date": "2026-12-05T02:49:02+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-05-basic-attack-prompt-save.md",
-    "title": "제작대 공격 1·2 프롬프트 저장 버튼 추가",
-    "date": "2026-12-05T02:45:52+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
