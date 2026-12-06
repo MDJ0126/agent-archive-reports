@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-red-plume-knight-shield-mantle.md",
+    "title": "붉은 머리깃 기사 방패와 망토 수정",
+    "date": "2026-12-07T00:13:20+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-red-plume-knight-guard-96.md",
     "title": "붉은 머리깃 기사 방어 자세 96px",
     "date": "2026-12-07T00:11:07+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-05-pixellab-translation-recovery.md",
     "title": "제작대 한글 프롬프트 변환 실패 복구",
     "date": "2026-12-05T02:20:15+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-05-pixellab-translate-after-submit.md",
-    "title": "제작대 제출 확인 후 상세 영문 프롬프트 준비",
-    "date": "2026-12-05T02:16:33+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-04-daily-journal-run.md",
