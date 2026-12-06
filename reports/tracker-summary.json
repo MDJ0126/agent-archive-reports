@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-06-daily-journal-run.md",
+    "title": "12월 4일과 5일 프로젝트 일지 세 편 발행",
+    "date": "2026-12-06T23:17:31+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-05-character-name-at-setting.md",
     "title": "캐릭터 설정 등록과 이름 반영",
     "date": "2026-12-05T03:01:13+09:00"
@@ -198,11 +203,6 @@
     "path": "projects/codex-config/posts/2026-12-01-archive-refresh-exact-time.md",
     "title": "중앙 아카이브 갱신 날짜와 시각 표시",
     "date": "2026-12-01T19:34:23+09:00"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-12-01-archive-refresh-progress-ring.md",
-    "title": "중앙 아카이브 10초 원형 갱신 진행 표시",
-    "date": "2026-12-01T19:30:57+09:00"
   },
   {
     "path": "projects/sampleprojectforunity/posts/2026-11-29-result-20261129070835734-v1.0.0.md",
