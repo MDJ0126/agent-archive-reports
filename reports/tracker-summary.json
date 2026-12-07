@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-08-valen-type-badge.md",
+    "title": "발렌 여성형 유형 배지 수정",
+    "date": "2026-12-08T01:03:24+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-08-erna-leather-jacket.md",
     "title": "에르나풍 가죽 재킷과 은색 철제 활등",
     "date": "2026-12-08T01:03:06+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-half-size-mouse-cursors.md",
     "title": "게임 마우스 커서 크기 절반으로 조정",
     "date": "2026-12-07T23:04:08+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-galmuri11-bold-preview.md",
-    "title": "갈무리11 Bold 폰트 테스트 등록",
-    "date": "2026-12-07T23:00:28+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
