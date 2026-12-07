@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-codex-chat-early-imagegen-preview.md",
+    "title": "Codex 채팅 ImageGen 미리보기 표시 시점",
+    "date": "2026-12-07T16:46:42+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-codex-chat-viewer-collapse.md",
     "title": "Codex 채팅과 이미지 뷰어 접기 동기화",
     "date": "2026-12-07T16:38:47+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-codex-dashboard-session-review.md",
     "title": "대시보드 Codex 대화 연동 검토",
     "date": "2026-12-07T13:27:30+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-motion-effect-prompt-rules.md",
-    "title": "제작대 모션 이펙트 프롬프트 자동 적용",
-    "date": "2026-12-07T12:00:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-06-daily-journal-run.md",
