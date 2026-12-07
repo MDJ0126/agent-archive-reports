@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-galmuri11-bold-preview.md",
+    "title": "갈무리11 Bold 폰트 테스트 등록",
+    "date": "2026-12-07T23:00:28+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-pixellab-ui-and-cursors.md",
     "title": "PixelLab UI 정리와 레트로 손 커서 적용",
     "date": "2026-12-07T22:58:20+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-report-publication-backlog.md",
     "title": "중앙 아카이브 누락 보고서 발행",
     "date": "2026-12-07T20:32:20+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-imagegen-ui-atlas.md",
-    "title": "ImageGen 공용 픽셀 UI 아틀라스",
-    "date": "2026-12-07T20:30:01+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
