@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-imagegen-ui-atlas.md",
+    "title": "ImageGen 공용 픽셀 UI 아틀라스",
+    "date": "2026-12-07T20:30:01+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-immediate-workbench-cancel.md",
     "title": "제작대 요청 즉시 취소",
     "date": "2026-12-07T20:25:22+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-codex-clean-file-result.md",
     "title": "Codex 채팅 파일 변경 카드 디자인",
     "date": "2026-12-07T19:03:55+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-codex-chat-scroll-follow.md",
-    "title": "Codex 채팅 스크롤 추적 수정",
-    "date": "2026-12-07T19:02:05+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
