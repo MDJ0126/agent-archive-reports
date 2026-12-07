@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-codex-chat-inline-image.md",
+    "title": "채팅 카드 내부 이미지 모달",
+    "date": "2026-12-07T16:19:12+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-codex-turn-results.md",
     "title": "Codex 채팅 결과 카드와 메시지 대기열",
     "date": "2026-12-07T16:15:00+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-git-merge-conflict.md",
     "title": "캠프 가디언 Git 병합 충돌 원인 확인",
     "date": "2026-12-07T11:42:36+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/animation-playback-hover.md",
-    "title": "스프라이트·GIF 재생 버튼 호버 표시",
-    "date": "2026-12-07T11:30:14+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-06-daily-journal-run.md",
