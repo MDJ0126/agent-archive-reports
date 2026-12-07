@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-08-meira-no-helmet.md",
+    "title": "메이라 대표 도트 투구 제거",
+    "date": "2026-12-08T01:25:06+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-08-down-start-registration.md",
     "title": "다운 시작 프레임 자동 등록 수정",
     "date": "2026-12-08T01:20:21+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-restore-war-room-splash.md",
     "title": "기존 길드 작전실 시작 화면 복원",
     "date": "2026-12-07T23:22:48+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-excel-light-table.md",
-    "title": "라이트 테마 데이터 시트 엑셀 스타일",
-    "date": "2026-12-07T23:20:47+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
