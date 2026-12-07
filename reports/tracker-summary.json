@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-restore-war-room-splash.md",
+    "title": "기존 길드 작전실 시작 화면 복원",
+    "date": "2026-12-07T23:22:48+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-excel-light-table.md",
     "title": "라이트 테마 데이터 시트 엑셀 스타일",
     "date": "2026-12-07T23:20:47+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-ui-slice-zoom-pixeloe.md",
     "title": "UI 슬라이스 모달 확대와 PixelOE 보정",
     "date": "2026-12-07T21:18:07+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-pixel-font-locale-candidates.md",
-    "title": "영문과 숫자 픽셀 폰트 및 13개 로케일 후보",
-    "date": "2026-12-07T21:15:35+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
