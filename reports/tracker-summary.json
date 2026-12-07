@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-codex-generation-after-reload.md",
+    "title": "Codex 채팅 새로고침 후 생성 상태 복원",
+    "date": "2026-12-07T19:06:57+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-codex-clean-file-result.md",
     "title": "Codex 채팅 파일 변경 카드 디자인",
     "date": "2026-12-07T19:03:55+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-commanders-draw-flat-pixel-logo.md",
     "title": "Commander's Draw 평면 도트 로고",
     "date": "2026-12-07T17:41:23+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-codex-chat-paste-and-dots.md",
-    "title": "PixelLab 이미지 붙여넣기와 ImageGen 개별 점",
-    "date": "2026-12-07T17:41:06+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
