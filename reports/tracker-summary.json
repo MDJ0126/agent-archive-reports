@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-motion-effect-rule-preview.md",
+    "title": "제작대 모션 이펙트 규칙 미리보기",
+    "date": "2026-12-07T14:36:37+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-codex-floating-card.md",
     "title": "우하단 Codex 카드와 독립 대화 목록",
     "date": "2026-12-07T14:30:36+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-rowan-foot-second-pass.md",
     "title": "로웬 발끝 잔여 픽셀 보정",
     "date": "2026-12-07T10:26:11+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-gray-outline-foot-fix.md",
-    "title": "로웬 발 외곽 회색 잡티 제거 보완",
-    "date": "2026-12-07T10:24:15+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-06-daily-journal-run.md",
