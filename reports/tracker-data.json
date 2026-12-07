@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-pixel-font-locale-candidates.md",
+    "title": "영문과 숫자 픽셀 폰트 및 13개 로케일 후보",
+    "date": "2026-12-07T21:15:35+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-pixel-font-localization-coverage.md",
     "title": "한글 픽셀 폰트 13개 로케일 지원 검사",
     "date": "2026-12-07T21:10:12+09:00"

@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-pixel-font-locale-candidates.md",
+    "title": "영문과 숫자 픽셀 폰트 및 13개 로케일 후보",
+    "date": "2026-12-07T21:15:35+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-pixel-font-localization-coverage.md",
     "title": "한글 픽셀 폰트 13개 로케일 지원 검사",
     "date": "2026-12-07T21:10:12+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/에르나-캐릭터-설정-5e71b0d2.md",
     "title": "에르나 캐릭터 설정 등록",
     "date": "2026-12-07T19:59:50+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-dashboard-toast-chat-clearance.md",
-    "title": "대시보드 토스트와 채팅 버튼 간격",
-    "date": "2026-12-07T19:58:31+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
