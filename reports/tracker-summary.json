@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-codex-card-composer.md",
+    "title": "Codex 카드 헤더·입력창과 전체 화면 이미지 드롭",
+    "date": "2026-12-07T14:39:15+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-motion-effect-rule-preview.md",
     "title": "제작대 모션 이펙트 규칙 미리보기",
     "date": "2026-12-07T14:36:37+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-rowan-196-clean-comparison.md",
     "title": "로웬 공격 1 196px 재생성과 잡티 보정 비교",
     "date": "2026-12-07T10:30:48+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-rowan-foot-second-pass.md",
-    "title": "로웬 발끝 잔여 픽셀 보정",
-    "date": "2026-12-07T10:26:11+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-06-daily-journal-run.md",
