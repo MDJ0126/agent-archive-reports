@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-git-merge-conflict.md",
+    "title": "캠프 가디언 Git 병합 충돌 원인 확인",
+    "date": "2026-12-07T11:42:36+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/animation-playback-hover.md",
     "title": "스프라이트·GIF 재생 버튼 호버 표시",
     "date": "2026-12-07T11:30:14+09:00"
