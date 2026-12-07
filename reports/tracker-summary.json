@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-08-meira-ponytail-expression.md",
+    "title": "메이라 대표 도트 포니테일과 표정",
+    "date": "2026-12-08T01:29:28+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-08-meira-no-helmet.md",
     "title": "메이라 대표 도트 투구 제거",
     "date": "2026-12-08T01:25:06+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-apply-locale-fonts-and-remove-unused.md",
     "title": "언어별 폰트 적용과 미사용 폰트 정리",
     "date": "2026-12-07T23:24:23+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-restore-war-room-splash.md",
-    "title": "기존 길드 작전실 시작 화면 복원",
-    "date": "2026-12-07T23:22:48+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
