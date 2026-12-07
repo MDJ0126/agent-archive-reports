@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-attack-2-confirmation.md",
+    "title": "공격 2 새로 요청 클릭 확인",
+    "date": "2026-12-07T09:49:37+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-pixellab-queue-before-translation.md",
     "title": "픽셀랩 번역 전 요청 접수와 공격 2 버튼 안내",
     "date": "2026-12-07T09:45:57+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-hooded-halberd-knight-96.md",
     "title": "로덴 구도의 후드 장병기 기사 시안",
     "date": "2026-12-07T01:18:12+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-rowan-shield-imagegen-fix.md",
-    "title": "로웬 방패 이동부 ImageGen 재수정",
-    "date": "2026-12-07T01:13:31+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-06-daily-journal-run.md",
