@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-commanders-draw-splash-war-room.md",
+    "title": "Commander's Draw 스플래시 길드 작전실 배경",
+    "date": "2026-12-07T18:09:06+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-commanders-draw-moon-silver-logo.md",
     "title": "Commander's Draw 은회색·남색 배색 시안",
     "date": "2026-12-07T18:04:23+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-codex-chat-viewer-collapse.md",
     "title": "Codex 채팅과 이미지 뷰어 접기 동기화",
     "date": "2026-12-07T16:38:47+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-codex-chat-region-edit.md",
-    "title": "Codex 채팅 이미지 확대와 영역 수정 요청",
-    "date": "2026-12-07T16:24:38+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
