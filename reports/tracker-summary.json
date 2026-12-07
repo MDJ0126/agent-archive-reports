@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-codex-pixellab-simple-form.md",
+    "title": "PixelLab 채팅 양식 간소화",
+    "date": "2026-12-07T17:12:28+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-codex-imagegen-dotted-preview.md",
     "title": "Codex 스피너 회전 경계와 ImageGen 점 애니메이션",
     "date": "2026-12-07T17:08:21+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-codex-floating-card.md",
     "title": "우하단 Codex 카드와 독립 대화 목록",
     "date": "2026-12-07T14:30:36+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-codex-chat-harness.md",
-    "title": "대시보드 Codex 작업·스트리밍·대화 기록",
-    "date": "2026-12-07T14:01:54+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-06-daily-journal-run.md",
