@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-commanders-draw-flat-pixel-logo.md",
+    "title": "Commander's Draw 평면 도트 로고",
+    "date": "2026-12-07T17:41:23+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-codex-chat-paste-and-dots.md",
     "title": "PixelLab 이미지 붙여넣기와 ImageGen 개별 점",
     "date": "2026-12-07T17:41:06+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-codex-session-status.md",
     "title": "Codex 세션 팝업 상태와 질문 양식",
     "date": "2026-12-07T14:51:58+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-attack-weapon-part-colors.md",
-    "title": "공격 프롬프트 무기 부위별 색상 정제",
-    "date": "2026-12-07T14:45:24+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-06-daily-journal-run.md",
