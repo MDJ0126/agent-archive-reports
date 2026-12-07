@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-commanders-draw-dark-fantasy-logo.md",
+    "title": "Commander's Draw 다크 판타지 로고 시안",
+    "date": "2026-12-07T17:37:51+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-commanders-draw-pixel-logo.md",
     "title": "Commander's Draw 영문 도트 로고 제작",
     "date": "2026-12-07T17:36:13+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-codex-chat-drop-cover.md",
     "title": "채팅 카드 안의 이미지 드롭 안내",
     "date": "2026-12-07T14:43:36+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-codex-card-composer.md",
-    "title": "Codex 카드 헤더·입력창과 전체 화면 이미지 드롭",
-    "date": "2026-12-07T14:39:15+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-06-daily-journal-run.md",
