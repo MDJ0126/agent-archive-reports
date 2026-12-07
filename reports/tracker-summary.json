@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-codex-pixellab-task-forms.md",
+    "title": "PixelLab 작업별 양식과 ImageGen 생성 카드",
+    "date": "2026-12-07T16:51:10+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-codex-chat-early-imagegen-preview.md",
     "title": "Codex 채팅 ImageGen 미리보기 표시 시점",
     "date": "2026-12-07T16:46:42+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-basic-attack-canvas.md",
     "title": "공격 1·2 애니메이션 기본 캔버스 변경",
     "date": "2026-12-07T13:28:48.598+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-codex-dashboard-session-review.md",
-    "title": "대시보드 Codex 대화 연동 검토",
-    "date": "2026-12-07T13:27:30+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-06-daily-journal-run.md",
