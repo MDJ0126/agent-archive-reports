@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-half-size-mouse-cursors.md",
+    "title": "게임 마우스 커서 크기 절반으로 조정",
+    "date": "2026-12-07T23:04:08+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-galmuri11-bold-preview.md",
     "title": "갈무리11 Bold 폰트 테스트 등록",
     "date": "2026-12-07T23:00:28+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-pixellab-ui-atlas-build.md",
     "title": "PixelLab 공용 UI 원본 분리와 빌드 아틀라스",
     "date": "2026-12-07T20:36:49+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-report-publication-backlog.md",
-    "title": "중앙 아카이브 누락 보고서 발행",
-    "date": "2026-12-07T20:32:20+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
