@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-guild-ui-in-game.md",
+    "title": "길드 작전실 UI 프레임 게임 적용",
+    "date": "2026-12-07T20:24:43+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-local-commit-policy.md",
     "title": "캠프 가디언 로컬 커밋 지침 정정",
     "date": "2026-12-07T20:21:34+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-codex-clean-add-menu.md",
     "title": "Codex 채팅 추가 메뉴 디자인 정리",
     "date": "2026-12-07T18:57:36+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-commanders-draw-forest-watcher-redesign.md",
-    "title": "Commander's Draw 숲의 위협과 일행 재디자인",
-    "date": "2026-12-07T18:50:49+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
