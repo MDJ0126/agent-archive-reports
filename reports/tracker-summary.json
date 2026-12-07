@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-roden-hit.md",
+    "title": "로덴 피격 애니메이션 재생성",
+    "date": "2026-12-07T11:17:20+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-hit-reaction-no-vfx.md",
     "title": "피격 기본 프롬프트에서 이펙트 제외",
     "date": "2026-12-07T11:10:39+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-pixellab-motion-reservations.md",
     "title": "픽셀랩 피격·다운·기상 예약 상태 갱신",
     "date": "2026-12-07T09:38:32+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-rowan-representative-rectangular-shield.md",
-    "title": "로웬 대표 도트에서 다시 뽑은 사각 방패 후보",
-    "date": "2026-12-07T02:20:02+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-06-daily-journal-run.md",

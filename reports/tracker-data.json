@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-roden-hit.md",
+    "title": "로덴 피격 애니메이션 재생성",
+    "date": "2026-12-07T11:17:20+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-hit-reaction-no-vfx.md",
     "title": "피격 기본 프롬프트에서 이펙트 제외",
     "date": "2026-12-07T11:10:39+09:00"
