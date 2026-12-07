@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-three-selected-pixel-fonts.md",
+    "title": "선택한 픽셀 폰트 3종 등록",
+    "date": "2026-12-07T22:36:52+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-dnf-bitbit-font.md",
     "title": "던파 비트비트체 v2 추가",
     "date": "2026-12-07T22:16:54+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-local-commit-policy.md",
     "title": "캠프 가디언 로컬 커밋 지침 정정",
     "date": "2026-12-07T20:21:34+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-all-motion-no-vfx.md",
-    "title": "모든 캐릭터 모션의 이펙트 금지 규칙",
-    "date": "2026-12-07T20:18:02+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
