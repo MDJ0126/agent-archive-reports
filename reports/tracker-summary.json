@@ -25,6 +25,11 @@
     "date": "2026-12-07T13:27:30+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-motion-effect-prompt-rules.md",
+    "title": "제작대 모션 이펙트 프롬프트 자동 적용",
+    "date": "2026-12-07T12:00:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-local-workbench-merge.md",
     "title": "로컬 제작대 파일로 병합 충돌 해결",
     "date": "2026-12-07T11:45:26+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-gray-outline-foot-fix.md",
     "title": "로웬 발 외곽 회색 잡티 제거 보완",
     "date": "2026-12-07T10:24:15+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-rowan-wide-foot-detail.md",
-    "title": "로웬 공격 1 148px 후보 발 주변 잡티 확인",
-    "date": "2026-12-07T10:22:02+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-06-daily-journal-run.md",
