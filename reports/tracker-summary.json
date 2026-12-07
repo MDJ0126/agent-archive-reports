@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-08-down-start-registration.md",
+    "title": "다운 시작 프레임 자동 등록 수정",
+    "date": "2026-12-08T01:20:21+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-08-down-start-audit.md",
     "title": "제작대 피격과 다운 사이 시작 프레임 점검",
     "date": "2026-12-08T01:17:03+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-excel-light-table.md",
     "title": "라이트 테마 데이터 시트 엑셀 스타일",
     "date": "2026-12-07T23:20:47+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-restore-font-preview-candidates.md",
-    "title": "폰트 미리보기 후보 복구",
-    "date": "2026-12-07T23:14:48+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
