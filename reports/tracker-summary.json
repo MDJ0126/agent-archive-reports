@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-08-meira-silver-armor.md",
+    "title": "메이라 은색 갑옷과 방패 제거",
+    "date": "2026-12-08T01:15:50+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-08-meira-silver-shield.md",
     "title": "메이라 대표 도트 은색 방패와 흰 망토",
     "date": "2026-12-08T01:07:42+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-main-history-reconciliation.md",
     "title": "캠프 가디언 main 전체 변경 커밋과 병합",
     "date": "2026-12-07T23:12:58.7861361+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-common-ui-font-only.md",
-    "title": "공용 UI 폰트 단일화와 후보 메모",
-    "date": "2026-12-07T23:10:17+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
