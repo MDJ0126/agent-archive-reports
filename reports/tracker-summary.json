@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-pixellab-queue-before-translation.md",
+    "title": "픽셀랩 번역 전 요청 접수와 공격 2 버튼 안내",
+    "date": "2026-12-07T09:45:57+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-rowan-attack-1-clipping.md",
     "title": "로웬 공격 1 스프라이트 잘림 확인",
     "date": "2026-12-07T09:45:32+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-rowan-shield-imagegen-fix.md",
     "title": "로웬 방패 이동부 ImageGen 재수정",
     "date": "2026-12-07T01:13:31+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-rowan-shield-3px.md",
-    "title": "로웬 방패 3픽셀 이동",
-    "date": "2026-12-07T01:10:16+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-06-daily-journal-run.md",
