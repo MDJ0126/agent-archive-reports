@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-rowan-gray-exterior-only.md",
+    "title": "로웬 회색 잡티 제거 범위를 바깥 윤곽으로 제한",
+    "date": "2026-12-07T10:37:22+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-rowan-196-removed-pixels.md",
     "title": "로웬 196px 공격 1 삭제 픽셀 대조",
     "date": "2026-12-07T10:34:10+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-rowan-pixen-shield-upward.md",
     "title": "로웬 방패를 위로 치켜드는 Pixen 시험",
     "date": "2026-12-07T01:52:27+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-rowan-pixen-shield-angle-retry.md",
-    "title": "로웬 방패 Pixen 재편집",
-    "date": "2026-12-07T01:49:40+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-06-daily-journal-run.md",
