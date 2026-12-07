@@ -45,6 +45,11 @@
     "date": "2026-12-07T20:04:45+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-erna-concept-sheet.md",
+    "title": "에르나 앞뒤 컬러 시안도 등록",
+    "date": "2026-12-07T20:03:51+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-guild-war-room-ui-sheet.md",
     "title": "길드 작전실 PixelLab UI 기본 시트",
     "date": "2026-12-07T20:02:00+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-codex-chat-scroll-follow.md",
     "title": "Codex 채팅 스크롤 추적 수정",
     "date": "2026-12-07T19:02:05+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-commanders-draw-painted-forest-silhouettes.md",
-    "title": "Commander's Draw 배경 원화에 녹인 숲속 실루엣",
-    "date": "2026-12-07T18:57:36+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
