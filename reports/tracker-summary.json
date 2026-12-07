@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-restore-font-preview-candidates.md",
+    "title": "폰트 미리보기 후보 복구",
+    "date": "2026-12-07T23:14:48+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-common-ui-font-only.md",
     "title": "공용 UI 폰트 단일화와 후보 메모",
     "date": "2026-12-07T23:10:17+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-korean-pixel-font-research.md",
     "title": "한글 게임 픽셀 폰트 조사",
     "date": "2026-12-07T21:04:11+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-guild-ui-management.md",
-    "title": "길드 픽셀 UI 아틀라스와 9-slice 관리",
-    "date": "2026-12-07T21:03:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
