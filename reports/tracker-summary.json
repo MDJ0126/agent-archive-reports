@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-codex-chat-white-text.md",
+    "title": "Codex 채팅 다크 테마 글자색",
+    "date": "2026-12-07T17:45:52+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-commanders-draw-gothic-pixel-logo.md",
     "title": "Commander's Draw 고딕 도트 레터링",
     "date": "2026-12-07T17:43:59+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-codex-chat-controls.md",
     "title": "Codex 중지 버튼·답변 입력란과 기본 모델명",
     "date": "2026-12-07T15:37:40+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-codex-notification-links.md",
-    "title": "Codex Windows 알림과 질문·결과 바로가기",
-    "date": "2026-12-07T15:02:33+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
