@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-splash-knight-pixeloe.md",
+    "title": "시작 화면 기사에 PixelOE 적용",
+    "date": "2026-12-07T23:51:14+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-game-settings-and-runtime-fonts.md",
     "title": "게임 UI 폰트 적용과 설정 화면",
     "date": "2026-12-07T23:37:00+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-rip-korean-price-fonts.md",
     "title": "RIP DEPOT 가격 숫자와 한글 픽셀 폰트 비교",
     "date": "2026-12-07T21:53:10+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-rip-english-pixel-fonts.md",
-    "title": "RIP DEPOT 영문 도트 폰트 추가 비교",
-    "date": "2026-12-07T21:47:39+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
