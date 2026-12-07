@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/animation-playback-hover.md",
+    "title": "스프라이트·GIF 재생 버튼 호버 표시",
+    "date": "2026-12-07T11:30:14+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-roden-hit.md",
     "title": "로덴 피격 애니메이션 재생성",
     "date": "2026-12-07T11:17:20+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-rowan-attack-1-clipping.md",
     "title": "로웬 공격 1 스프라이트 잘림 확인",
     "date": "2026-12-07T09:45:32+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-pixellab-motion-reservations.md",
-    "title": "픽셀랩 피격·다운·기상 예약 상태 갱신",
-    "date": "2026-12-07T09:38:32+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-06-daily-journal-run.md",
