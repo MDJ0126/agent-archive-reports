@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-game-settings-and-runtime-fonts.md",
+    "title": "게임 UI 폰트 적용과 설정 화면",
+    "date": "2026-12-07T23:37:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-splash-reference-knight.md",
     "title": "첨부한 기사 디자인을 시작 화면에 적용",
     "date": "2026-12-07T23:32:35+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-rip-english-pixel-fonts.md",
     "title": "RIP DEPOT 영문 도트 폰트 추가 비교",
     "date": "2026-12-07T21:47:39+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-rip-price-font-recheck.md",
-    "title": "RIP DEPOT 가격 숫자 폰트 재조사",
-    "date": "2026-12-07T21:34:31+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
