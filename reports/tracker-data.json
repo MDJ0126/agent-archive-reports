@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-pixel-font-localization-coverage.md",
+    "title": "한글 픽셀 폰트 13개 로케일 지원 검사",
+    "date": "2026-12-07T21:10:12+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-korean-pixel-font-research.md",
     "title": "한글 게임 픽셀 폰트 조사",
     "date": "2026-12-07T21:04:11+09:00"
