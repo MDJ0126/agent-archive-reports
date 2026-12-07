@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-codex-notification-links.md",
+    "title": "Codex Windows 알림과 질문·결과 바로가기",
+    "date": "2026-12-07T15:02:33+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
     "title": "12월 6일 프로젝트 일지 두 편 발행",
     "date": "2026-12-07T15:01:10+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-production-large-frame-cleanup.md",
     "title": "제작대 대형 애니메이션 프레임 잡티 제거",
     "date": "2026-12-07T10:52:47+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-rowan-outline-fill.md",
-    "title": "스프라이트 외곽선 메우기 도구",
-    "date": "2026-12-07T10:44:21+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-06-daily-journal-run.md",
