@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-codex-chat-image-viewer.md",
+    "title": "Codex 채팅 이미지 확대 모달",
+    "date": "2026-12-07T16:14:40+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-start-flow.md",
     "title": "캠프 가디언 시작 화면과 저장 기록 선택 구현",
     "date": "2026-12-07T16:11:48+09:00"

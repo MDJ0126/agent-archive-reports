@@ -5,6 +5,11 @@
     "date": "2026-12-07T16:15:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-codex-chat-image-viewer.md",
+    "title": "Codex 채팅 이미지 확대 모달",
+    "date": "2026-12-07T16:14:40+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-start-flow.md",
     "title": "캠프 가디언 시작 화면과 저장 기록 선택 구현",
     "date": "2026-12-07T16:11:48+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/animation-playback-hover.md",
     "title": "스프라이트·GIF 재생 버튼 호버 표시",
     "date": "2026-12-07T11:30:14+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-roden-hit.md",
-    "title": "로덴 피격 애니메이션 재생성",
-    "date": "2026-12-07T11:17:20+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-06-daily-journal-run.md",
