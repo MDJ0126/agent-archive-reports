@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-retro-pixel-cursors.md",
+    "title": "레트로 도트 게임 커서 에셋 조사",
+    "date": "2026-12-07T22:45:18+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-three-selected-pixel-fonts.md",
     "title": "선택한 픽셀 폰트 3종 등록",
     "date": "2026-12-07T22:36:52+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-guild-ui-in-game.md",
     "title": "길드 작전실 UI 프레임 게임 적용",
     "date": "2026-12-07T20:24:43+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-local-commit-policy.md",
-    "title": "캠프 가디언 로컬 커밋 지침 정정",
-    "date": "2026-12-07T20:21:34+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
