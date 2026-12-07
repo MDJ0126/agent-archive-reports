@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-codex-chat-scroll-follow.md",
+    "title": "Codex 채팅 스크롤 추적 수정",
+    "date": "2026-12-07T19:02:05+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-commanders-draw-painted-forest-silhouettes.md",
     "title": "Commander's Draw 배경 원화에 녹인 숲속 실루엣",
     "date": "2026-12-07T18:57:36+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-commanders-draw-dark-fantasy-logo.md",
     "title": "Commander's Draw 다크 판타지 로고 시안",
     "date": "2026-12-07T17:37:51+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-commanders-draw-pixel-logo.md",
-    "title": "Commander's Draw 영문 도트 로고 제작",
-    "date": "2026-12-07T17:36:13+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
