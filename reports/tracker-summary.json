@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-codex-clean-add-menu.md",
+    "title": "Codex 채팅 추가 메뉴 디자인 정리",
+    "date": "2026-12-07T18:57:36+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-commanders-draw-forest-watcher-redesign.md",
     "title": "Commander's Draw 숲의 위협과 일행 재디자인",
     "date": "2026-12-07T18:50:49+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-commanders-draw-name.md",
     "title": "Commander's Draw 이름을 FactorRef로 통합",
     "date": "2026-12-07T17:18:47+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-codex-pixellab-simple-form.md",
-    "title": "PixelLab 채팅 양식 간소화",
-    "date": "2026-12-07T17:12:28+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
