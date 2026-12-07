@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-codex-chat-harness.md",
+    "title": "대시보드 Codex 작업·스트리밍·대화 기록",
+    "date": "2026-12-07T14:01:54+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-dashboard-codex-chat.md",
     "title": "대시보드 오른쪽 Codex 채팅 패널",
     "date": "2026-12-07T13:42:52+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-rowan-wide-gray-outline-animation.md",
     "title": "로웬 공격 1 148px 후보 잡티 제거 애니메이션",
     "date": "2026-12-07T10:20:07+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-rowan-gray-outline-animation.md",
-    "title": "로웬 공격 1 회색 잡티 제거 애니메이션 비교",
-    "date": "2026-12-07T10:19:05+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-06-daily-journal-run.md",
