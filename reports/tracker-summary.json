@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/workbench-log-page-flow.md",
+    "title": "작업대 작업 로그 자동 고정 제거",
+    "date": "2026-12-07T20:06:47+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-erna-production-queue.md",
     "title": "에르나 모션 제작 예약 대기 원인",
     "date": "2026-12-07T20:04:45+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-commanders-draw-moon-silver-logo.md",
     "title": "Commander's Draw 은회색·남색 배색 시안",
     "date": "2026-12-07T18:04:23+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-commanders-draw-brass-verdigris-logo.md",
-    "title": "Commander's Draw 청동빛·청록 배색 시안",
-    "date": "2026-12-07T18:02:40+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
