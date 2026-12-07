@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-codex-dashboard-session-review.md",
+    "title": "대시보드 Codex 대화 연동 검토",
+    "date": "2026-12-07T13:27:30+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-local-workbench-merge.md",
     "title": "로컬 제작대 파일로 병합 충돌 해결",
     "date": "2026-12-07T11:45:26+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-rowan-attack-1-wide.md",
     "title": "로웬 공격 1 가로 148px 재생성",
     "date": "2026-12-07T09:50:55+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-attack-2-confirmation.md",
-    "title": "공격 2 새로 요청 클릭 확인",
-    "date": "2026-12-07T09:49:37+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-06-daily-journal-run.md",
