@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-apply-locale-fonts-and-remove-unused.md",
+    "title": "언어별 폰트 적용과 미사용 폰트 정리",
+    "date": "2026-12-07T23:24:23+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-restore-war-room-splash.md",
     "title": "기존 길드 작전실 시작 화면 복원",
     "date": "2026-12-07T23:22:48+09:00"

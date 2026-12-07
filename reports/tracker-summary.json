@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-apply-locale-fonts-and-remove-unused.md",
+    "title": "언어별 폰트 적용과 미사용 폰트 정리",
+    "date": "2026-12-07T23:24:23+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-restore-war-room-splash.md",
     "title": "기존 길드 작전실 시작 화면 복원",
     "date": "2026-12-07T23:22:48+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-ui-slice-dashed-guides.md",
     "title": "UI 슬라이스 배경 제거와 움직이는 경계선",
     "date": "2026-12-07T21:24:15+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-ui-slice-zoom-pixeloe.md",
-    "title": "UI 슬라이스 모달 확대와 PixelOE 보정",
-    "date": "2026-12-07T21:18:07+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
