@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-attack-weapon-part-colors.md",
+    "title": "공격 프롬프트 무기 부위별 색상 정제",
+    "date": "2026-12-07T14:45:24+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-codex-chat-drop-cover.md",
     "title": "채팅 카드 안의 이미지 드롭 안내",
     "date": "2026-12-07T14:43:36+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-rowan-gray-exterior-only.md",
     "title": "로웬 회색 잡티 제거 범위를 바깥 윤곽으로 제한",
     "date": "2026-12-07T10:37:22+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-rowan-196-removed-pixels.md",
-    "title": "로웬 196px 공격 1 삭제 픽셀 대조",
-    "date": "2026-12-07T10:34:10+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-06-daily-journal-run.md",
