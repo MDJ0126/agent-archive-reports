@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-rip-english-pixel-fonts.md",
+    "title": "RIP DEPOT 영문 도트 폰트 추가 비교",
+    "date": "2026-12-07T21:47:39+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-rip-price-font-recheck.md",
     "title": "RIP DEPOT 가격 숫자 폰트 재조사",
     "date": "2026-12-07T21:34:31+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-motion-reservation-after-registration.md",
     "title": "제작 결과 등록 후 모션 예약 대기 개선",
     "date": "2026-12-07T20:12:24+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/workbench-log-page-flow.md",
-    "title": "작업대 작업 로그 자동 고정 제거",
-    "date": "2026-12-07T20:06:47+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
