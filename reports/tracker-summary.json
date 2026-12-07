@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-codex-chat-viewer-collapse.md",
+    "title": "Codex 채팅과 이미지 뷰어 접기 동기화",
+    "date": "2026-12-07T16:38:47+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-codex-chat-region-edit.md",
     "title": "Codex 채팅 이미지 확대와 영역 수정 요청",
     "date": "2026-12-07T16:24:38+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-motion-effect-prompt-rules.md",
     "title": "제작대 모션 이펙트 프롬프트 자동 적용",
     "date": "2026-12-07T12:00:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-local-workbench-merge.md",
-    "title": "로컬 제작대 파일로 병합 충돌 해결",
-    "date": "2026-12-07T11:45:26+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-06-daily-journal-run.md",
