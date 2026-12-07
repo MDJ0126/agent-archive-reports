@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-commanders-draw-forest-watch-splash.md",
+    "title": "Commander's Draw 숲속의 눈빛 스플래시",
+    "date": "2026-12-07T18:43:56+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-commanders-draw-eight-frame-splash-cast.md",
     "title": "Commander's Draw 스플래시 캐릭터별 8프레임 대기 모션",
     "date": "2026-12-07T18:34:08+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-codex-imagegen-dotted-preview.md",
     "title": "Codex 스피너 회전 경계와 ImageGen 점 애니메이션",
     "date": "2026-12-07T17:08:21+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-codex-chat-stable-spinner.md",
-    "title": "Codex 스피너 연속 회전과 ImageGen 미리보기",
-    "date": "2026-12-07T17:02:35+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
