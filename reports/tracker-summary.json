@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-08-erna-black-suit.md",
+    "title": "에르나풍 검정 수트",
+    "date": "2026-12-08T01:05:46+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-08-valen-type-badge.md",
     "title": "발렌 여성형 유형 배지 수정",
     "date": "2026-12-08T01:03:24+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-dashboard-manual-git.md",
     "title": "대시보드 자동 Git 실행 제거",
     "date": "2026-12-07T23:04:47.5785996+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-half-size-mouse-cursors.md",
-    "title": "게임 마우스 커서 크기 절반으로 조정",
-    "date": "2026-12-07T23:04:08+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
