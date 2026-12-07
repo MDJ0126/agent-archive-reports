@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-dnf-bitbit-font.md",
+    "title": "던파 비트비트체 v2 추가",
+    "date": "2026-12-07T22:16:54+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-rip-korean-price-fonts.md",
     "title": "RIP DEPOT 가격 숫자와 한글 픽셀 폰트 비교",
     "date": "2026-12-07T21:53:10+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-all-motion-no-vfx.md",
     "title": "모든 캐릭터 모션의 이펙트 금지 규칙",
     "date": "2026-12-07T20:18:02+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-erna-hit-down-vfx.md",
-    "title": "에르나 피격·다운 이펙트 확인",
-    "date": "2026-12-07T20:13:22+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
