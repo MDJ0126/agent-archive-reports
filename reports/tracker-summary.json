@@ -5,6 +5,11 @@
     "date": "2026-12-07T23:14:48+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-main-history-reconciliation.md",
+    "title": "캠프 가디언 main 전체 변경 커밋과 병합",
+    "date": "2026-12-07T23:12:58.7861361+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-common-ui-font-only.md",
     "title": "공용 UI 폰트 단일화와 후보 메모",
     "date": "2026-12-07T23:10:17+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-pixel-font-localization-coverage.md",
     "title": "한글 픽셀 폰트 13개 로케일 지원 검사",
     "date": "2026-12-07T21:10:12+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-korean-pixel-font-research.md",
-    "title": "한글 게임 픽셀 폰트 조사",
-    "date": "2026-12-07T21:04:11+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
