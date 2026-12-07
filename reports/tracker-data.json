@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-local-workbench-merge.md",
+    "title": "로컬 제작대 파일로 병합 충돌 해결",
+    "date": "2026-12-07T11:45:26+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-git-merge-conflict.md",
     "title": "캠프 가디언 Git 병합 충돌 원인 확인",
     "date": "2026-12-07T11:42:36+09:00"
