@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-07-local-commit-policy.md",
+    "title": "캠프 가디언 로컬 커밋 지침 정정",
+    "date": "2026-12-07T20:21:34+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-07-all-motion-no-vfx.md",
     "title": "모든 캐릭터 모션의 이펙트 금지 규칙",
     "date": "2026-12-07T20:18:02+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-commanders-draw-forest-watcher-redesign.md",
     "title": "Commander's Draw 숲의 위협과 일행 재디자인",
     "date": "2026-12-07T18:50:49+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-commanders-draw-forest-watch-splash.md",
-    "title": "Commander's Draw 숲속의 눈빛 스플래시",
-    "date": "2026-12-07T18:43:56+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
