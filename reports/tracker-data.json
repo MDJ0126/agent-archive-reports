@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-08-visual-studio-solution.md",
+    "title": "Godot에서 Visual Studio로 C# 문서 열기 복구",
+    "date": "2026-12-08T15:54:57+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-08-dashboard-dotnet-restart.md",
     "title": "실행 중인 대시보드에 Godot .NET 경로 적용",
     "date": "2026-12-08T15:35:56+09:00"
