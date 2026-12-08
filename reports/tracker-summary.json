@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-09-character-names-and-aliases.md",
+    "title": "캐릭터 이름과 설정 이명 적용",
+    "date": "2026-12-09T02:39:04+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-outgame-planning-and-illustrations.md",
     "title": "아웃게임 기획 페이지와 섹션별 삽화 추가",
     "date": "2026-12-09T01:17:22+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-08-battle-motion-pursuit.md",
     "title": "전투 동작 종료 후 추적 재개",
     "date": "2026-12-08T19:00:18+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-08-battle-hit-and-defeat.md",
-    "title": "전투 피격 취소와 쓰러진 적 제거",
-    "date": "2026-12-08T18:57:38+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-08-daily-journal-run.md",
