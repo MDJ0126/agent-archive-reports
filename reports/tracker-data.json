@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-08-dashboard-motion-policy.md",
+    "title": "대시보드 동작 감소 분기 제거",
+    "date": "2026-12-08T18:45:31+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-08-svg-back-button.md",
     "title": "파일 목록 SVG 버튼과 호버 애니메이션",
     "date": "2026-12-08T18:37:59+09:00"

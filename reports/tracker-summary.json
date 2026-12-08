@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-08-dashboard-motion-policy.md",
+    "title": "대시보드 동작 감소 분기 제거",
+    "date": "2026-12-08T18:45:31+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-08-svg-back-button.md",
     "title": "파일 목록 SVG 버튼과 호버 애니메이션",
     "date": "2026-12-08T18:37:59+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/codex-config/posts/2026-12-08-daily-journal-run.md",
     "title": "12월 7일 프로젝트 일지 두 편 발행",
     "date": "2026-12-08T14:59:26+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-08-slotbound-reddit-posts.md",
-    "title": "Slotbound 개발자의 레딧 게시판 조사",
-    "date": "2026-12-08T14:50:56+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-08-report-last-opened.md",
