@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-08-sheet-history-back.md",
+    "title": "데이터 시트 뒤로 가기 동작 수정",
+    "date": "2026-12-08T18:51:23+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-08-reference-first-click.md",
     "title": "데이터 참조 셀 첫 클릭 이동",
     "date": "2026-12-08T18:49:22+09:00"
