@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-09-card-battle-image-click-area.md",
+    "title": "기획 페이지 이미지 클릭 영역 조정",
+    "date": "2026-12-09T00:00:17+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-08-battle-two-knights-five-goblins.md",
     "title": "기사 두 명과 고블린 다섯 마리 전투 편성",
     "date": "2026-12-08T23:58:00+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-08-dashboard-motion-policy.md",
     "title": "대시보드 동작 감소 분기 제거",
     "date": "2026-12-08T18:45:31+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-08-svg-back-button.md",
-    "title": "파일 목록 SVG 버튼과 호버 애니메이션",
-    "date": "2026-12-08T18:37:59+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-08-daily-journal-run.md",
