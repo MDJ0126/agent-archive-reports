@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-08-scene-prefab.md",
+    "title": "코드 다이어그램의 화면 씬과 프리팹 구분",
+    "date": "2026-12-08T13:48:05+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-08-village-cursor.md",
     "title": "마을에서 마우스 커서를 게임 창 안에 제한",
     "date": "2026-12-08T13:38:40+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-08-erna-black-suit.md",
     "title": "에르나풍 검정 수트",
     "date": "2026-12-08T01:05:46+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-08-valen-type-badge.md",
-    "title": "발렌 여성형 유형 배지 수정",
-    "date": "2026-12-08T01:03:24+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",

@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-08-scene-prefab.md",
+    "title": "코드 다이어그램의 화면 씬과 프리팹 구분",
+    "date": "2026-12-08T13:48:05+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-08-village-cursor.md",
     "title": "마을에서 마우스 커서를 게임 창 안에 제한",
     "date": "2026-12-08T13:38:40+09:00"
