@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-08-battle-first-frame-hold.md",
+    "title": "기본 공격 첫 자세 유지",
+    "date": "2026-12-08T19:11:07+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-08-battle-attack-variation.md",
     "title": "기본 공격 타이밍과 모션 무작위화",
     "date": "2026-12-08T19:07:58+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-08-shared-enum-gameconfig.md",
     "title": "공용 전투 진영과 충돌 디버그 설정 추가",
     "date": "2026-12-08T16:09:26+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-08-village-editor-background.md",
-    "title": "마을 씬의 배경을 Godot 편집기에서 표시",
-    "date": "2026-12-08T16:07:23+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-08-daily-journal-run.md",
