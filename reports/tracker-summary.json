@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-09-outgame-planning-and-illustrations.md",
+    "title": "아웃게임 기획 페이지와 섹션별 삽화 추가",
+    "date": "2026-12-09T01:17:22+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-battle-progression-design.md",
     "title": "실시간 카드 대전 기획에 부대 성장과 편성 반영",
     "date": "2026-12-09T01:07:21+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-08-battle-hit-and-defeat.md",
     "title": "전투 피격 취소와 쓰러진 적 제거",
     "date": "2026-12-08T18:57:38+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-08-sheet-history-back.md",
-    "title": "데이터 시트 뒤로 가기 동작 수정",
-    "date": "2026-12-08T18:51:23+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-08-daily-journal-run.md",
