@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-09-activity-today-dash-colors.md",
+    "title": "오늘 칸의 점선 색상을 게시물 수에 맞춰 변경",
+    "date": "2026-12-09T02:47:04+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-09-activity-today-dashes.md",
     "title": "게시물 활동 잔디의 오늘 칸에 점선 애니메이션 적용",
     "date": "2026-12-09T02:44:24+09:00"
@@ -198,11 +203,6 @@
     "path": "projects/codex-config/posts/2026-12-02-daily-journal-run.md",
     "title": "12월 1일 프로젝트 일지 두 편 보완",
     "date": "2026-12-02T15:03:26+09:00"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-12-02-dialog-heading-focus.md",
-    "title": "게시물 모달 제목의 자동 포커스 테두리 제거",
-    "date": "2026-12-02T00:40:40+09:00"
   },
   {
     "path": "projects/sampleprojectforunity/posts/2026-11-29-result-20261129070835734-v1.0.0.md",

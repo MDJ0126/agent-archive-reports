@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-09-activity-today-dash-colors.md",
+    "title": "오늘 칸의 점선 색상을 게시물 수에 맞춰 변경",
+    "date": "2026-12-09T02:47:04+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-09-activity-today-dashes.md",
     "title": "게시물 활동 잔디의 오늘 칸에 점선 애니메이션 적용",
     "date": "2026-12-09T02:44:24+09:00"
