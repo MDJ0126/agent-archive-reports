@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-08-data-table-sidebar.md",
+    "title": "데이터 테이블 사이드바 탭 정리",
+    "date": "2026-12-08T18:46:34+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-08-dashboard-motion-policy.md",
     "title": "대시보드 동작 감소 분기 제거",
     "date": "2026-12-08T18:45:31+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-08-godot-editor-button.md",
     "title": "대시보드에 Godot 프로젝트 열기 버튼 추가",
     "date": "2026-12-08T15:20:23+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-08-village-battle-entry.md",
-    "title": "마을 전투 입장과 시작 화면 전체 화면 적용",
-    "date": "2026-12-08T15:10:08+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-08-daily-journal-run.md",
