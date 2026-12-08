@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-08-battle-hit-and-defeat.md",
+    "title": "전투 피격 취소와 쓰러진 적 제거",
+    "date": "2026-12-08T18:57:38+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-08-sheet-history-back.md",
     "title": "데이터 시트 뒤로 가기 동작 수정",
     "date": "2026-12-08T18:51:23+09:00"
