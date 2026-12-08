@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-08-scene-tree.md",
+    "title": "코드 다이어그램의 씬 관계 트리와 도형 이동",
+    "date": "2026-12-08T13:59:42+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-08-scene-preview-click.md",
     "title": "씬 미리보기 이미지 클릭 범위 수정",
     "date": "2026-12-08T13:57:05+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-08-down-start-audit.md",
     "title": "제작대 피격과 다운 사이 시작 프레임 점검",
     "date": "2026-12-08T01:17:03+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-08-meira-silver-armor.md",
-    "title": "메이라 은색 갑옷과 방패 제거",
-    "date": "2026-12-08T01:15:50+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
