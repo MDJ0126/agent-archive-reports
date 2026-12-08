@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-08-workbench-remove-automatic-effect-rule.md",
+    "title": "제작대 프롬프트 자동 적용 규칙 제거",
+    "date": "2026-12-08T13:09:56+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-08-pixellab-enhancement-setting.md",
     "title": "제작대 PixelLab 보강 설정 저장",
     "date": "2026-12-08T13:01:55+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-07-bolan-concept-sheet.md",
     "title": "볼란 앞뒤 컬러 시안도 등록",
     "date": "2026-12-07T23:57:29+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-07-border-archers-7b446ba7.md",
-    "title": "국경 순찰기사 궁수 후보 4종",
-    "date": "2026-12-07T23:53:24+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
