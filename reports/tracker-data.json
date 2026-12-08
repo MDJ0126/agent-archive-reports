@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-08-shared-enum-gameconfig.md",
+    "title": "공용 전투 진영과 충돌 디버그 설정 추가",
+    "date": "2026-12-08T16:09:26+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-08-village-editor-background.md",
     "title": "마을 씬의 배경을 Godot 편집기에서 표시",
     "date": "2026-12-08T16:07:23+09:00"
