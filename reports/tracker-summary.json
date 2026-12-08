@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-08-scene-preview-click.md",
+    "title": "씬 미리보기 이미지 클릭 범위 수정",
+    "date": "2026-12-08T13:57:05+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-08-scene-previews.md",
     "title": "화면 씬·UI 씬·프리팹 씬 분류와 최신 실행 미리보기",
     "date": "2026-12-08T13:55:43+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-08-meira-silver-armor.md",
     "title": "메이라 은색 갑옷과 방패 제거",
     "date": "2026-12-08T01:15:50+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-08-meira-silver-shield.md",
-    "title": "메이라 대표 도트 은색 방패와 흰 망토",
-    "date": "2026-12-08T01:07:42+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
