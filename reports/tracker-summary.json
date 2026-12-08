@@ -25,6 +25,11 @@
     "date": "2026-12-08T16:27:21+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-08-tooltip-source.md",
+    "title": "데이터 미리보기의 출처 테이블 표시",
+    "date": "2026-12-08T16:25:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-08-data-preview-tooltip.md",
     "title": "대시보드 참조 셀과 데이터 미리보기",
     "date": "2026-12-08T16:24:00+09:00"
@@ -103,11 +108,6 @@
     "path": "projects/codex-config/posts/2026-12-08-report-last-opened.md",
     "title": "보고서 목록의 마지막으로 연 게시물 강조",
     "date": "2026-12-08T14:35:25+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-08-scene-layout.md",
-    "title": "씬 관계도와 우측 실행 미리보기 배치",
-    "date": "2026-12-08T14:23:21+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
