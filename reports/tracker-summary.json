@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-09-activity-today-outline.md",
+    "title": "게시물 활동 잔디에 오늘 날짜 강조",
+    "date": "2026-12-09T02:39:30+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-character-names-and-aliases.md",
     "title": "캐릭터 이름과 설정 이명 적용",
     "date": "2026-12-09T02:39:04+09:00"
@@ -198,11 +203,6 @@
     "path": "projects/codex-config/posts/2026-12-02-mobile-dialog-and-refresh.md",
     "title": "모바일 게시물 닫기 버튼과 자동 갱신",
     "date": "2026-12-02T00:36:47+09:00"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-12-01-future-report-timestamps.md",
-    "title": "보고서 목록에 미래 시각이 표시된 원인 확인",
-    "date": "2026-12-01T22:04:01+09:00"
   },
   {
     "path": "projects/sampleprojectforunity/posts/2026-11-29-result-20261129070835734-v1.0.0.md",
