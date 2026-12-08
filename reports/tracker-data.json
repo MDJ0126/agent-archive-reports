@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-08-data-preview-tooltip.md",
+    "title": "대시보드 참조 셀과 데이터 미리보기",
+    "date": "2026-12-08T16:24:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-08-dashboard-webview-agent.md",
     "title": "대시보드 백그라운드 WebView2 검증",
     "date": "2026-12-08T18:31:18+09:00"

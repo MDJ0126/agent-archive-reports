@@ -25,6 +25,11 @@
     "date": "2026-12-08T16:27:21+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-08-data-preview-tooltip.md",
+    "title": "대시보드 참조 셀과 데이터 미리보기",
+    "date": "2026-12-08T16:24:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-08-workbench-motion-assets.md",
     "title": "제작대 모션 슬롯에서 게임 에셋 갱신",
     "date": "2026-12-08T16:23:12+09:00"
@@ -103,11 +108,6 @@
     "path": "projects/camp-guardian/posts/2026-12-08-scene-layout.md",
     "title": "씬 관계도와 우측 실행 미리보기 배치",
     "date": "2026-12-08T14:23:21+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-08-scene-hover-previews.md",
-    "title": "씬 관계도의 게임 버튼·건물 호버 캡처",
-    "date": "2026-12-08T14:18:50+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
