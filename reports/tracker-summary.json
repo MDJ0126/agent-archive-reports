@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-08-scene-history.md",
+    "title": "씬 관계도 브라우저 기록과 새로고침 복원",
+    "date": "2026-12-08T14:13:18+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-08-village-prefabs.md",
     "title": "마을 건물 프리팹 분리와 관계도 스크롤 유지",
     "date": "2026-12-08T14:08:14+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-08-meira-no-helmet.md",
     "title": "메이라 대표 도트 투구 제거",
     "date": "2026-12-08T01:25:06+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-08-down-start-registration.md",
-    "title": "다운 시작 프레임 자동 등록 수정",
-    "date": "2026-12-08T01:20:21+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
