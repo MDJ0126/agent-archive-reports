@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-08-battle-diagram-hover.md",
+    "title": "전투 씬 코드 다이어그램의 호버 영역 수정",
+    "date": "2026-12-08T14:41:04+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-08-battle-scene.md",
     "title": "아군 3명과 고블린 5명의 자동 전투 씬",
     "date": "2026-12-08T14:35:45+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-08-workbench-remove-casting.md",
     "title": "제작대 캐스팅 모션 제거",
     "date": "2026-12-08T12:34:53+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-08-meira-closed-helmet.md",
-    "title": "메이라 얼굴 전체를 덮는 은색 투구",
-    "date": "2026-12-08T01:48:11+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
