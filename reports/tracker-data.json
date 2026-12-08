@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-08-godot-csharp-migration.md",
+    "title": "Godot 게임 프로젝트의 C# 전환",
+    "date": "2026-12-08T15:27:52+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-08-godot-editor-button.md",
     "title": "대시보드에 Godot 프로젝트 열기 버튼 추가",
     "date": "2026-12-08T15:20:23+09:00"
