@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-08-shared-character-motion-batch.md",
+    "title": "제작대 등록 모션 일괄 적용과 공통 캐릭터 이동",
+    "date": "2026-12-08T16:33:22+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-08-workbench-motion-card-layout.md",
     "title": "제작대 모션 카드의 갱신 버튼 배치 수정",
     "date": "2026-12-08T16:27:21+09:00"
@@ -103,11 +108,6 @@
     "path": "projects/camp-guardian/posts/2026-12-08-scene-tree.md",
     "title": "코드 다이어그램의 씬 관계 트리와 도형 이동",
     "date": "2026-12-08T13:59:42+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-08-scene-preview-click.md",
-    "title": "씬 미리보기 이미지 클릭 범위 수정",
-    "date": "2026-12-08T13:57:05+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
