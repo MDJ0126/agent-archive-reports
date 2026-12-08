@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-08-data-file-back-button.md",
+    "title": "데이터 테이블 파일 목록 버튼 디자인",
+    "date": "2026-12-08T18:35:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-08-dashboard-webview-agent.md",
     "title": "대시보드 백그라운드 WebView2 검증",
     "date": "2026-12-08T18:31:18+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-08-battle-diagram-hover.md",
     "title": "전투 씬 코드 다이어그램의 호버 영역 수정",
     "date": "2026-12-08T14:41:04+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-08-battle-scene.md",
-    "title": "아군 3명과 고블린 5명의 자동 전투 씬",
-    "date": "2026-12-08T14:35:45+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-08-report-last-opened.md",
