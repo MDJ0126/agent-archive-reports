@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/commanders-draw-illustrated-logo.md",
+    "title": "Commander's Draw 시작 화면 전용 로고",
+    "date": "2026-12-08T13:26:12+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/commanders-draw-title-redesign.md",
     "title": "Commander's Draw 시작 화면 재구성",
     "date": "2026-12-08T13:24:10+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-08-erna-red-ponytail.md",
     "title": "에르나풍 빨간 포니테일과 곡선 활",
     "date": "2026-12-08T00:59:14+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-08-border-archer-styles.md",
-    "title": "에르나풍과 여성 궁수 스타일 4종",
-    "date": "2026-12-08T00:00:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-07-daily-journal-run.md",
