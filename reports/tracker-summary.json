@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-village-outline-free-ui.md",
+    "title": "마을에 외곽선 없는 UI 시안 적용",
+    "date": "2026-12-10T00:58:37+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-10-report-backdrop-scroll.md",
     "title": "모달 바깥에서도 게시물 휠 스크롤",
     "date": "2026-12-10T00:36:45+09:00"
@@ -118,11 +123,6 @@
     "path": "projects/camp-guardian/posts/2026-12-09-game-ui-concepts.md",
     "title": "캠프 가디언 공용 UI 디자인 시안 3종",
     "date": "2026-12-09T22:27:09+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-09-commander-mana-hud.md",
-    "title": "지휘관 마나 구슬과 카드 일러스트 전투 HUD 시안",
-    "date": "2026-12-09T22:17:32+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-09-daily-journal-run.md",
