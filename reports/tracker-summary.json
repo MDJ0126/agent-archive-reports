@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-09-game-640x360-runtime.md",
+    "title": "게임 일반 실행에 640×360 내부 해상도 적용",
+    "date": "2026-12-09T16:03:52+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-battle-640x360-fullscreen.md",
     "title": "640×360 내부 렌더링과 1080p 전투 화면 확인",
     "date": "2026-12-09T15:55:12+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-09-doran-warm-pixen.md",
     "title": "도란 96 픽셀 원본의 Pixen 편집",
     "date": "2026-12-09T14:41:58+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-09-doran-filter-warm-64.md",
-    "title": "따뜻한 도란 64 픽셀 시안",
-    "date": "2026-12-09T14:37:08+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-09-activity-dash-colors-deployment.md",
