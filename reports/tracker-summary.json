@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-navy-canvas-sizes.md",
+    "title": "남색 천 팝업 크기 3종",
+    "date": "2026-12-10T01:02:26+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-village-outline-free-ui.md",
     "title": "마을에 외곽선 없는 UI 시안 적용",
     "date": "2026-12-10T00:58:37+09:00"
@@ -118,11 +123,6 @@
     "path": "projects/camp-guardian/posts/2026-12-09-live-battle-commander-hud.md",
     "title": "실제 전투 씬에 지휘관 마나 HUD 적용",
     "date": "2026-12-09T22:29:45+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-09-game-ui-concepts.md",
-    "title": "캠프 가디언 공용 UI 디자인 시안 3종",
-    "date": "2026-12-09T22:27:09+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-09-daily-journal-run.md",
