@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-09-ui-concept-pale-navy.md",
+    "title": "캠프 가디언 연한 남색 UI 시안",
+    "date": "2026-12-09T22:55:49+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-live-battle-commander-hud.md",
     "title": "실제 전투 씬에 지휘관 마나 HUD 적용",
     "date": "2026-12-09T22:29:45+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-09-rowen-skeleton-v3.md",
     "title": "로웬 Skeleton v3 제자리 달리기 비교",
     "date": "2026-12-09T20:35:35+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-09-production-animation-batch.md",
-    "title": "제작대 애니메이션 재신청과 구형 슬롯 제거",
-    "date": "2026-12-09T20:35:04+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-09-daily-journal-run.md",
