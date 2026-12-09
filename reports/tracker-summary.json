@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-09-orca-5oclock-no-outline.md",
+    "title": "외곽선 없는 오르카 5시 방향 일러스트",
+    "date": "2026-12-09T15:47:25+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-battle-backdrop-640x360.md",
     "title": "640×360 전투 배경 적용과 게임 캡처",
     "date": "2026-12-09T15:46:24+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-09-doran-simple-color-clusters.md",
     "title": "도란의 색 면을 단순화한 도트 시안",
     "date": "2026-12-09T14:23:06+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-09-doran-palette-16.md",
-    "title": "도란 16색 팔레트 비교",
-    "date": "2026-12-09T13:54:20+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-09-activity-dash-colors-deployment.md",
