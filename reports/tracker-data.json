@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/courtyard-card-targeting.md",
+    "title": "성벽 앞뜰 전투 화면과 카드 조준 UI",
+    "date": "2026-12-09T13:11:27+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-dialogue-and-pixel-standard.md",
     "title": "공용 대화 상자와 캐릭터 도트 규격 기획",
     "date": "2026-12-09T13:06:07+09:00"
