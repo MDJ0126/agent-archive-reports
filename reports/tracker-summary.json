@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-10-report-modal-history.md",
+    "title": "모달에서 관련 게시물 이동과 앞뒤 기록",
+    "date": "2026-12-10T01:15:43+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-four-ui-details.md",
     "title": "시안의 시설·캐릭터 카드, 음량, 상태 툴팁 구현",
     "date": "2026-12-10T01:14:23+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-12-03-reddit-journal-navigation.md",
     "title": "일지 사이드바의 reddit 메뉴 제거",
     "date": "2026-12-03T18:13:01+09:00"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-12-03-require-post-images.md",
-    "title": "보고서와 일지에 본문 이미지 필수 적용",
-    "date": "2026-12-03T18:11:25+09:00"
   },
   {
     "path": "projects/reddit/posts/2026-12-03-account-appeal-response.md",

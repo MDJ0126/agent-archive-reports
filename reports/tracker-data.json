@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-10-report-modal-history.md",
+    "title": "모달에서 관련 게시물 이동과 앞뒤 기록",
+    "date": "2026-12-10T01:15:43+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-four-ui-details.md",
     "title": "시안의 시설·캐릭터 카드, 음량, 상태 툴팁 구현",
     "date": "2026-12-10T01:14:23+09:00"
