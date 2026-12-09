@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-10-related-report-layout.md",
+    "title": "모달의 관련 보고서 목록 배치 개선",
+    "date": "2026-12-10T01:28:56+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-battle-card-frame-restore.md",
     "title": "전투 손패와 조준 카드 디자인 복원",
     "date": "2026-12-10T01:27:47+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-12-03-archive-changes-pushed.md",
     "title": "중앙 아카이브와 보고서 발행 도구의 원격 반영 확인",
     "date": "2026-12-03T18:23:05+09:00"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-12-03-remove-reddit-shared-sidebar.md",
-    "title": "보고서와 일지 사이드바의 reddit 메뉴 제거",
-    "date": "2026-12-03T18:18:00+09:00"
   },
   {
     "path": "projects/reddit/posts/2026-12-03-account-appeal-response.md",
