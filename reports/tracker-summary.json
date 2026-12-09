@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-09-orca-capeless-overlay.md",
+    "title": "오르카 대표 도트와 망토 없는 시안 겹침 비교",
+    "date": "2026-12-09T15:40:41+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-orca-capeless-tpose.md",
     "title": "오르카 정면 T포즈 기반 망토 없는 시안",
     "date": "2026-12-09T15:36:11+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-09-doran-palette-32.md",
     "title": "도란 32색 팔레트 적용",
     "date": "2026-12-09T13:33:56+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-09-doran-illustration-96.md",
-    "title": "도란 일러스트 96 픽셀 변환",
-    "date": "2026-12-09T13:31:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-09-activity-dash-colors-deployment.md",
