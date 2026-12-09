@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-09-inline-report.md",
+    "title": "게시물 본문을 목록에서 바로 펼치기",
+    "date": "2026-12-09T23:30:54+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-ui-file-actions.md",
     "title": "UI 관리 파일 작업과 탐색 화면 개선",
     "date": "2026-12-09T23:30:12+09:00"
@@ -198,11 +203,6 @@
     "path": "projects/reddit/posts/2026-12-03-account-appeal-response.md",
     "title": "Reddit 계정 이의제기 답신 확인",
     "date": "2026-12-03T11:40:17+09:00"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-12-02-report-standing-publication-and-backlog.md",
-    "title": "보고서 상시 발행 지침과 미발행 보고서 정리",
-    "date": "2026-12-02T16:36:19+09:00"
   },
   {
     "path": "projects/sampleprojectforunity/posts/2026-11-29-result-20261129070835734-v1.0.0.md",
