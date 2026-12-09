@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-09-outline-free-ui-dashboard.md",
+    "title": "UI 관리에 외곽선 없는 에셋 등록",
+    "date": "2026-12-09T23:48:36+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-file-browser-shared-focus.md",
     "title": "UI 관리와 파일 선택 모달의 선택 표시 통일",
     "date": "2026-12-09T23:47:42+09:00"
@@ -113,11 +118,6 @@
     "path": "projects/camp-guardian/posts/2026-12-09-village-escape-quit-popup.md",
     "title": "마을 Esc 종료 확인 팝업",
     "date": "2026-12-09T22:14:55+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-09-battle-hud-mossy-forest.md",
-    "title": "이끼 낀 숲길 전투 HUD 시안",
-    "date": "2026-12-09T22:12:06+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-09-daily-journal-run.md",
