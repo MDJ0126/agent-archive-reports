@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-09-pixellab-hit-no-vfx.md",
+    "title": "제작대 PixelLab 피격 이펙트 제한 강화",
+    "date": "2026-12-09T19:57:42+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-pixellab-english-motion-defaults.md",
     "title": "제작대 영문 모션 기본값과 보강 설정 변경",
     "date": "2026-12-09T19:51:10+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-09-cedric-outline-free-sizes.md",
     "title": "세드릭 외곽선 없는 도트 64와 96 픽셀 비교",
     "date": "2026-12-09T16:19:57+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-09-cedric-outline-free.md",
-    "title": "세드릭 대표 도트 외곽선 없는 시안",
-    "date": "2026-12-09T16:18:22+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-09-daily-journal-run.md",
