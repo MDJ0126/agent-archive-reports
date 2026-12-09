@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-09-ui-file-actions.md",
+    "title": "UI 관리 파일 작업과 탐색 화면 개선",
+    "date": "2026-12-09T23:30:12+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-ui-management-folder-picker.md",
     "title": "UI 관리에 프로젝트 파일 선택기의 폴더 탐색 적용",
     "date": "2026-12-09T23:23:13+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-09-battle-hud-concept.md",
     "title": "캠프 가디언 전투 HUD 시안",
     "date": "2026-12-09T21:56:47+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-09-village-building-shadows.md",
-    "title": "마을 건물 바닥 그림자 제거",
-    "date": "2026-12-09T21:54:54+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-09-daily-journal-run.md",
