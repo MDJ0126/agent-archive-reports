@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-09-production-animation-batch.md",
+    "title": "제작대 애니메이션 재신청과 구형 슬롯 제거",
+    "date": "2026-12-09T20:35:04+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-pixellab-run-cycle-investigation.md",
     "title": "제작대 반복 이동 모션 조사",
     "date": "2026-12-09T20:30:28+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-09-battlefield-godot-comparison.md",
     "title": "Godot 전투 화면에서 새 도트와 전장 비교",
     "date": "2026-12-09T17:37:52+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-09-battlefield-themes.md",
-    "title": "캐릭터 도트에 맞춘 전장 테마 다섯 종",
-    "date": "2026-12-09T16:41:31+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-09-daily-journal-run.md",
