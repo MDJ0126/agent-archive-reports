@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-09-report-modal-share-link.md",
+    "title": "게시물 모달 복원과 공유 링크 개선",
+    "date": "2026-12-09T23:46:27+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-ui-management-status-sidebar.md",
     "title": "UI 관리 우측 상태 패널 복원",
     "date": "2026-12-09T23:44:55+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-12-03-remove-reddit-archive-entry.md",
     "title": "아카이브 reddit 항목 제거",
     "date": "2026-12-03T18:10:03+09:00"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-12-03-report-publication-backlog.md",
-    "title": "보고서 발행 누락과 로컬 동기화 점검",
-    "date": "2026-12-03T15:34:35+09:00"
   },
   {
     "path": "projects/reddit/posts/2026-12-03-account-appeal-response.md",
