@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-09-cedric-outline-free.md",
+    "title": "세드릭 대표 도트 외곽선 없는 시안",
+    "date": "2026-12-09T16:18:22+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-original-pixels-1080p.md",
     "title": "원본 도트가 유지되도록 전투 화면 출력 수정",
     "date": "2026-12-09T16:06:49+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/codex-config/posts/2026-12-09-daily-journal-run.md",
     "title": "12월 8일 프로젝트 일지 두 편 발행",
     "date": "2026-12-09T15:01:30+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-09-courtyard-low-color.md",
-    "title": "전투 안뜰의 배경과 캐릭터 도트 격자 검증",
-    "date": "2026-12-09T15:01:21+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-09-activity-dash-colors-deployment.md",
