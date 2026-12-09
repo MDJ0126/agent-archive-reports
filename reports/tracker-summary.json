@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-09-orca-5oclock-redraw.md",
+    "title": "오르카 두상 구조를 다시 그린 5시 방향",
+    "date": "2026-12-09T15:51:27+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-orca-5oclock-hair-volume.md",
     "title": "오르카 5시 방향 뒤통수 볼륨 보정",
     "date": "2026-12-09T15:48:46+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-09-doran-filter-warm.md",
     "title": "도란 필터의 따뜻한 색감과 단색 방패",
     "date": "2026-12-09T14:28:55+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-09-doran-color-filter.md",
-    "title": "도란 원본 기반 도트 색 필터",
-    "date": "2026-12-09T14:25:40+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-09-activity-dash-colors-deployment.md",
