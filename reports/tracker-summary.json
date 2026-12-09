@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-09-tactical-ui-and-object-guide.md",
+    "title": "전술 UI 다섯 화면과 도트 제작 지침",
+    "date": "2026-12-09T18:27:52+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-village-rebuild.md",
     "title": "숲속 야영지 마을과 UI 재구성",
     "date": "2026-12-09T18:08:58+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-09-battle-character-pixel-scale.md",
     "title": "전투 캐릭터와 배경 표시 배율 확인",
     "date": "2026-12-09T15:42:16+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-09-orca-capeless-overlay.md",
-    "title": "오르카 대표 도트와 망토 없는 시안 겹침 비교",
-    "date": "2026-12-09T15:40:41+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-09-daily-journal-run.md",
