@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-09-doran-illustration-master.md",
+    "title": "도란 대표 도트 기반 풀컬러 일러스트",
+    "date": "2026-12-09T13:29:40+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-doran-pixel-art-direction.md",
     "title": "도란 픽셀 아트 방향 시안",
     "date": "2026-12-09T13:25:25+09:00"
@@ -118,11 +123,6 @@
     "path": "projects/camp-guardian/posts/2026-12-08-attack-preparation-and-font.md",
     "title": "공격 준비 두 프레임과 전투 게이지 기본 글꼴",
     "date": "2026-12-08T19:45:52+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-08-battle-duel.md",
-    "title": "기사와 고블린 1대1 전투 배치",
-    "date": "2026-12-08T19:32:01+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-08-daily-journal-run.md",
