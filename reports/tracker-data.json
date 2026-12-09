@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-09-smooth-report-expansion.md",
+    "title": "게시물 로딩 표시와 펼침 애니메이션",
+    "date": "2026-12-09T23:40:42+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-09-inline-report-deployment.md",
     "title": "게시물 펼치기 운영 배포",
     "date": "2026-12-09T23:37:23+09:00"

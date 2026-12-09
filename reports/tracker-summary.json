@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-09-smooth-report-expansion.md",
+    "title": "게시물 로딩 표시와 펼침 애니메이션",
+    "date": "2026-12-09T23:40:42+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-09-inline-report-deployment.md",
     "title": "게시물 펼치기 운영 배포",
     "date": "2026-12-09T23:37:23+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-12-03-report-publication-backlog.md",
     "title": "보고서 발행 누락과 로컬 동기화 점검",
     "date": "2026-12-03T15:34:35+09:00"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-12-03-report-publication-status.md",
-    "title": "보고서 저장소 커밋·푸시 상태 확인",
-    "date": "2026-12-03T15:21:10+09:00"
   },
   {
     "path": "projects/reddit/posts/2026-12-03-account-appeal-response.md",
