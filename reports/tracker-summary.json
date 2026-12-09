@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-09-village-building-shadows.md",
+    "title": "마을 건물 바닥 그림자 제거",
+    "date": "2026-12-09T21:54:54+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-village-mouse-controls.md",
     "title": "마을 마우스 드래그와 휠 확대·축소",
     "date": "2026-12-09T21:52:23+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-09-pixellab-run-loop-prompt.md",
     "title": "제작대 PixelLab 이동 슬롯 달리기 적용",
     "date": "2026-12-09T19:35:25+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-09-pixellab-brisk-walk-prompt.md",
-    "title": "제작대 PixelLab 빠른 걸음 적용",
-    "date": "2026-12-09T19:19:57+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-09-daily-journal-run.md",
