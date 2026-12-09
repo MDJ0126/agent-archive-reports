@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-09-dialogue-and-pixel-standard.md",
+    "title": "공용 대화 상자와 캐릭터 도트 규격 기획",
+    "date": "2026-12-09T13:06:07+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/realtime-card-battle-playtest.md",
     "title": "실시간 카드 대전 첫 플레이테스트",
     "date": "2026-12-09T12:53:39+09:00"
@@ -118,11 +123,6 @@
     "path": "projects/camp-guardian/posts/2026-12-08-battle-half-second-hitstun.md",
     "title": "피격 5프레임과 0.5초 경직",
     "date": "2026-12-08T19:20:35+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-08-battle-hit-pushback.md",
-    "title": "피격 5프레임과 밀림",
-    "date": "2026-12-08T19:15:39+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-08-daily-journal-run.md",
