@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/realtime-card-battle-playtest.md",
+    "title": "실시간 카드 대전 첫 플레이테스트",
+    "date": "2026-12-09T12:53:39+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-dashboard-game-monitor-implementation.md",
     "title": "대시보드 모니터에서 게임 시작",
     "date": "2026-12-09T12:36:19.8654314+09:00"
@@ -118,11 +123,6 @@
     "path": "projects/camp-guardian/posts/2026-12-08-battle-hit-pushback.md",
     "title": "피격 5프레임과 밀림",
     "date": "2026-12-08T19:15:39+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-08-battle-first-frame-hold.md",
-    "title": "기본 공격 첫 자세 유지",
-    "date": "2026-12-08T19:11:07+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-08-daily-journal-run.md",
