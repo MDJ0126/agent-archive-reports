@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-10-report-modal-history-alignment.md",
+    "title": "모달 이동 버튼 정렬과 구분선 수정",
+    "date": "2026-12-10T01:19:09+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-10-report-modal-history.md",
     "title": "모달에서 관련 게시물 이동과 앞뒤 기록",
     "date": "2026-12-10T01:15:43+09:00"
