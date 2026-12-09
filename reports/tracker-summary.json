@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-09-pixellab-walk-loop-prompt.md",
+    "title": "제작대 PixelLab 이동 루프 프롬프트 개선",
+    "date": "2026-12-09T19:06:21+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-tactical-ui-inherited-font.md",
     "title": "전술 UI에 게임의 한국어 픽셀 글꼴 적용",
     "date": "2026-12-09T18:48:08+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-09-orca-5oclock-hair-volume.md",
     "title": "오르카 5시 방향 뒤통수 볼륨 보정",
     "date": "2026-12-09T15:48:46+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-09-orca-5oclock-no-outline.md",
-    "title": "외곽선 없는 오르카 5시 방향 일러스트",
-    "date": "2026-12-09T15:47:25+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-09-daily-journal-run.md",
