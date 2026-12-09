@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-09-pixel-art-production-guide.md",
+    "title": "Camp Guardian 도트 아트 제작 가이드 추가",
+    "date": "2026-12-09T17:58:13+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-roster-outline-free-library.md",
     "title": "외곽선 없는 대표 도트 7장 라이브러리 보관",
     "date": "2026-12-09T17:51:44+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-09-orca-capeless-tpose.md",
     "title": "오르카 정면 T포즈 기반 망토 없는 시안",
     "date": "2026-12-09T15:36:11+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-09-pixellab-background.md",
-    "title": "PixelLab 배경 생성 기능 확인",
-    "date": "2026-12-09T15:35:34+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-09-daily-journal-run.md",
