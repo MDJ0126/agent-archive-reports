@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-09-orca-representative.md",
+    "title": "오르카 대표 도트 원본 확인",
+    "date": "2026-12-09T15:12:19+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-courtyard-pixeloe.md",
     "title": "PixelOE로 횃불 안뜰 배경 크기 맞춤",
     "date": "2026-12-09T15:07:20+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-09-dashboard-game-monitor-implementation.md",
     "title": "대시보드 모니터에서 게임 시작",
     "date": "2026-12-09T12:36:19.8654314+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-09-dashboard-game-monitor.md",
-    "title": "대시보드와 같은 모니터에서 게임 실행 가능 여부",
-    "date": "2026-12-09T12:28:34.5099340+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-09-activity-dash-colors-deployment.md",
