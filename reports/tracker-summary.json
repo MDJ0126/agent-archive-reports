@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-09-battle-backdrop-640x360.md",
+    "title": "640×360 전투 배경 적용과 게임 캡처",
+    "date": "2026-12-09T15:46:24+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-orca-tpose-only.md",
     "title": "오르카 정면 T포즈 단독 참조 시안",
     "date": "2026-12-09T15:42:17+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-09-doran-palette-16.md",
     "title": "도란 16색 팔레트 비교",
     "date": "2026-12-09T13:54:20+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-09-doran-idle-preview-background.md",
-    "title": "도란 대기 모션 미리보기 투명 배경 수정",
-    "date": "2026-12-09T13:46:28+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-09-activity-dash-colors-deployment.md",
