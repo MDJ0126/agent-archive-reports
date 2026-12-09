@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-battle-ui-tone.md",
+    "title": "전투 UI와 설정 팝업의 재질 통일",
+    "date": "2026-12-10T01:20:14+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-10-report-modal-history-alignment.md",
     "title": "모달 이동 버튼 정렬과 구분선 수정",
     "date": "2026-12-10T01:19:09+09:00"
@@ -128,11 +133,6 @@
     "path": "projects/camp-guardian/posts/2026-12-09-card-drag-stasis.md",
     "title": "전투 일시정지와 카드 드래그 조준",
     "date": "2026-12-09T22:57:50+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-09-ui-concept-pale-navy.md",
-    "title": "캠프 가디언 연한 남색 UI 시안",
-    "date": "2026-12-09T22:55:49+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-09-daily-journal-run.md",
