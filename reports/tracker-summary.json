@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-09-pixellab-run-cycle-investigation.md",
+    "title": "제작대 반복 이동 모션 조사",
+    "date": "2026-12-09T20:30:28+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-studio-name-and-icon.md",
     "title": "캠프 가디언 스튜디오 이름과 아이콘",
     "date": "2026-12-09T20:18:41+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-09-battlefield-themes.md",
     "title": "캐릭터 도트에 맞춘 전장 테마 다섯 종",
     "date": "2026-12-09T16:41:31+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-09-roster-outline-free.md",
-    "title": "전체 캐릭터 외곽선 없는 대표 도트 시안",
-    "date": "2026-12-09T16:33:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-09-daily-journal-run.md",
