@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-09-studio-taskbar-icon-size.md",
+    "title": "Windows 작업 표시줄 게임패드 아이콘 크기 조정",
+    "date": "2026-12-09T21:36:34+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-studio-icon-smooth-rendering.md",
     "title": "게임 프로젝트 스튜디오 로고 축소 렌더링 수정",
     "date": "2026-12-09T21:29:55+09:00"
@@ -92,11 +97,6 @@
   {
     "path": "projects/camp-guardian/posts/2026-12-09-tactical-ui-pixel-standard.md",
     "title": "전술 UI 다크 테마와 픽셀 규격 적용",
-    "date": "2026-12-09T18:44:07+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-09-tactical-ui-dark-theme.md",
-    "title": "대시보드 다크 테마 적용과 전술 UI 예시 교체",
     "date": "2026-12-09T18:44:07+09:00"
   },
   {
