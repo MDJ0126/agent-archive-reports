@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-09-battlefield-godot-native.md",
+    "title": "Godot 전장과 캐릭터 도트를 원본 픽셀 크기로 비교",
+    "date": "2026-12-09T17:45:56+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-battlefield-godot-comparison.md",
     "title": "Godot 전투 화면에서 새 도트와 전장 비교",
     "date": "2026-12-09T17:37:52+09:00"

@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-09-battlefield-godot-native.md",
+    "title": "Godot 전장과 캐릭터 도트를 원본 픽셀 크기로 비교",
+    "date": "2026-12-09T17:45:56+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-battlefield-godot-comparison.md",
     "title": "Godot 전투 화면에서 새 도트와 전장 비교",
     "date": "2026-12-09T17:37:52+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-09-orca-pixellab-style.md",
     "title": "오르카 대표 도트의 PixelLab Pro 스타일 변형 4종",
     "date": "2026-12-09T15:33:07+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-09-orca-solo-roster.md",
-    "title": "오르카 대표 도트만 참조한 캐릭터 4종",
-    "date": "2026-12-09T15:25:17+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-09-daily-journal-run.md",
