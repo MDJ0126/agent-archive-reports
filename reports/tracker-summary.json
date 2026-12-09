@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-09-doran-palette-idle.md",
+    "title": "도란 32색 팔레트 대기 모션",
+    "date": "2026-12-09T13:38:44+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-doran-palette-32.md",
     "title": "도란 32색 팔레트 적용",
     "date": "2026-12-09T13:33:56+09:00"
@@ -118,11 +123,6 @@
     "path": "projects/camp-guardian/posts/2026-12-08-environment-pixel-scale.md",
     "title": "전투 숲 배경과 마을 픽셀 배율 정렬",
     "date": "2026-12-08T20:46:07+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-08-unity-sample-comment-rules.md",
-    "title": "Unity 샘플 C# 작성 규칙과 주석 반영",
-    "date": "2026-12-08T20:34:24+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-08-daily-journal-run.md",
