@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-09-village-building-drag.md",
+    "title": "마을 건물 드래그와 경계 커서 고정",
+    "date": "2026-12-09T22:03:33+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-battle-hud-forest.md",
     "title": "캠프 가디언 숲길 전투 HUD 수정 시안",
     "date": "2026-12-09T21:59:59+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-09-pixellab-english-motion-defaults.md",
     "title": "제작대 영문 모션 기본값과 보강 설정 변경",
     "date": "2026-12-09T19:51:10+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-09-bran-pixellab-run-ko.md",
-    "title": "브란 달리기 한국어 프롬프트 비교",
-    "date": "2026-12-09T19:46:31+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-09-daily-journal-run.md",
