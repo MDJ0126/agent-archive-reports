@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-09-tactical-ui-inherited-font.md",
+    "title": "전술 UI에 게임의 한국어 픽셀 글꼴 적용",
+    "date": "2026-12-09T18:48:08+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-tactical-ui-pixel-standard.md",
     "title": "전술 UI 다크 테마와 픽셀 규격 적용",
     "date": "2026-12-09T18:44:07+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-09-orca-5oclock-no-outline.md",
     "title": "외곽선 없는 오르카 5시 방향 일러스트",
     "date": "2026-12-09T15:47:25+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-09-battle-backdrop-640x360.md",
-    "title": "640×360 전투 배경 적용과 게임 캡처",
-    "date": "2026-12-09T15:46:24+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-09-daily-journal-run.md",
