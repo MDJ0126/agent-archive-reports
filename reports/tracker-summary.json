@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-09-doran-simple-color-clusters.md",
+    "title": "도란의 색 면을 단순화한 도트 시안",
+    "date": "2026-12-09T14:23:06+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-doran-palette-16.md",
     "title": "도란 16색 팔레트 비교",
     "date": "2026-12-09T13:54:20+09:00"
@@ -118,11 +123,6 @@
     "path": "projects/camp-guardian/posts/2026-12-08-battle-two-knights-five-goblins.md",
     "title": "기사 두 명과 고블린 다섯 마리 전투 편성",
     "date": "2026-12-08T23:58:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-08-card-battle-design.md",
-    "title": "실시간 카드 대전 기획 페이지 추가",
-    "date": "2026-12-08T20:51:57+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-08-daily-journal-run.md",
