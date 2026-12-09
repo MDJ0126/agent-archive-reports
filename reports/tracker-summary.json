@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-09-studio-pixel-cube-icon.md",
+    "title": "게임 프로젝트 스튜디오 픽셀 큐브 아이콘 적용",
+    "date": "2026-12-09T23:17:13+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-ui-card-illustrations-folder.md",
     "title": "공용 UI 카드 삽화 폴더 분리",
     "date": "2026-12-09T23:14:28+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-09-attack-slots-and-retreat.md",
     "title": "교전 공격 슬롯과 후퇴 이동",
     "date": "2026-12-09T21:46:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-09-pixellab-capacity-queue.md",
-    "title": "제작대 PixelLab 동시 실행 한도 예약",
-    "date": "2026-12-09T21:42:45+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-09-daily-journal-run.md",
