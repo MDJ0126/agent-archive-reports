@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-09-original-pixels-1080p.md",
+    "title": "원본 도트가 유지되도록 전투 화면 출력 수정",
+    "date": "2026-12-09T16:06:49+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-game-640x360-runtime.md",
     "title": "게임 일반 실행에 640×360 내부 해상도 적용",
     "date": "2026-12-09T16:03:52+09:00"
