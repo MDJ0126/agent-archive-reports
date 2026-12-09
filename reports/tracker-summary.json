@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-09-dashboard-game-monitor.md",
+    "title": "대시보드와 같은 모니터에서 게임 실행 가능 여부",
+    "date": "2026-12-09T12:28:34.5099340+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-09-activity-dash-colors-deployment.md",
     "title": "오늘 칸의 게시물 수별 점선 색상 운영 배포",
     "date": "2026-12-09T02:48:37+09:00"
@@ -118,11 +123,6 @@
     "path": "projects/camp-guardian/posts/2026-12-08-battle-attack-variation.md",
     "title": "기본 공격 타이밍과 모션 무작위화",
     "date": "2026-12-08T19:07:58+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-08-battle-motion-pursuit.md",
-    "title": "전투 동작 종료 후 추적 재개",
-    "date": "2026-12-08T19:00:18+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-08-daily-journal-run.md",
