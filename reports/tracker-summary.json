@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-10-report-backdrop-scroll.md",
+    "title": "모달 바깥에서도 게시물 휠 스크롤",
+    "date": "2026-12-10T00:36:45+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-project-file-browser-component.md",
     "title": "프로젝트 파일 작업 공통화와 실제 UI 폴더명 표시",
     "date": "2026-12-09T23:51:28+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-12-03-require-post-images.md",
     "title": "보고서와 일지에 본문 이미지 필수 적용",
     "date": "2026-12-03T18:11:25+09:00"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-12-03-remove-reddit-archive-entry.md",
-    "title": "아카이브 reddit 항목 제거",
-    "date": "2026-12-03T18:10:03+09:00"
   },
   {
     "path": "projects/reddit/posts/2026-12-03-account-appeal-response.md",

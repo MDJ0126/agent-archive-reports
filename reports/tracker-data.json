@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-10-report-backdrop-scroll.md",
+    "title": "모달 바깥에서도 게시물 휠 스크롤",
+    "date": "2026-12-10T00:36:45+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-project-file-browser-component.md",
     "title": "프로젝트 파일 작업 공통화와 실제 UI 폴더명 표시",
     "date": "2026-12-09T23:51:28+09:00"
