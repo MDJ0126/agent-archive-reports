@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-four-ui-details.md",
+    "title": "시안의 시설·캐릭터 카드, 음량, 상태 툴팁 구현",
+    "date": "2026-12-10T01:14:23+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-navy-canvas-sizes.md",
     "title": "남색 천 팝업 크기 3종",
     "date": "2026-12-10T01:02:26+09:00"
@@ -118,11 +123,6 @@
     "path": "projects/camp-guardian/posts/2026-12-09-ui-concept-pale-navy.md",
     "title": "캠프 가디언 연한 남색 UI 시안",
     "date": "2026-12-09T22:55:49+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-09-live-battle-commander-hud.md",
-    "title": "실제 전투 씬에 지휘관 마나 HUD 적용",
-    "date": "2026-12-09T22:29:45+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-09-daily-journal-run.md",
