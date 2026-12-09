@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-09-dashboard-game-monitor-implementation.md",
+    "title": "대시보드 모니터에서 게임 시작",
+    "date": "2026-12-09T12:36:19.8654314+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-dashboard-game-monitor.md",
     "title": "대시보드와 같은 모니터에서 게임 실행 가능 여부",
     "date": "2026-12-09T12:28:34.5099340+09:00"
@@ -118,11 +123,6 @@
     "path": "projects/camp-guardian/posts/2026-12-08-battle-first-frame-hold.md",
     "title": "기본 공격 첫 자세 유지",
     "date": "2026-12-08T19:11:07+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-08-battle-attack-variation.md",
-    "title": "기본 공격 타이밍과 모션 무작위화",
-    "date": "2026-12-08T19:07:58+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-08-daily-journal-run.md",
