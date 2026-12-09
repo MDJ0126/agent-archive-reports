@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-09-roster-outline-free.md",
+    "title": "전체 캐릭터 외곽선 없는 대표 도트 시안",
+    "date": "2026-12-09T16:33:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-cedric-outline-free-dash.md",
     "title": "외곽선 없는 세드릭 대시 모션",
     "date": "2026-12-09T16:23:28+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-09-orca-locked.md",
     "title": "오르카 원본 비율을 고정한 제복 변형",
     "date": "2026-12-09T15:17:17+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-09-orca-representative.md",
-    "title": "오르카 대표 도트 원본 확인",
-    "date": "2026-12-09T15:12:19+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-09-daily-journal-run.md",
