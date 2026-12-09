@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-09-doran-color-filter.md",
+    "title": "도란 원본 기반 도트 색 필터",
+    "date": "2026-12-09T14:25:40+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-doran-simple-color-clusters.md",
     "title": "도란의 색 면을 단순화한 도트 시안",
     "date": "2026-12-09T14:23:06+09:00"
@@ -118,11 +123,6 @@
     "path": "projects/camp-guardian/posts/2026-12-09-card-battle-image-click-area.md",
     "title": "기획 페이지 이미지 클릭 영역 조정",
     "date": "2026-12-09T00:00:17+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-08-battle-two-knights-five-goblins.md",
-    "title": "기사 두 명과 고블린 다섯 마리 전투 편성",
-    "date": "2026-12-08T23:58:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-08-daily-journal-run.md",
