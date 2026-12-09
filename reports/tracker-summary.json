@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-09-orca-solo-roster.md",
+    "title": "오르카 대표 도트만 참조한 캐릭터 4종",
+    "date": "2026-12-09T15:25:17+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-09-orca-mannequin-roster.md",
     "title": "오르카 마네킹 위에 제작한 캐릭터 4종",
     "date": "2026-12-09T15:21:23+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/courtyard-card-targeting.md",
     "title": "성벽 앞뜰 전투 화면과 카드 조준 UI",
     "date": "2026-12-09T13:11:27+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-09-dialogue-and-pixel-standard.md",
-    "title": "공용 대화 상자와 캐릭터 도트 규격 기획",
-    "date": "2026-12-09T13:06:07+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-09-activity-dash-colors-deployment.md",
