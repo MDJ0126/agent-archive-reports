@@ -5,6 +5,11 @@
     "date": "2026-12-10T20:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-goblin-no-card-frame.md",
+    "title": "고블린 지휘관 카드 미사용 전투 캡처",
+    "date": "2026-12-10T16:00:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-skeleton-king-royal-attire.md",
     "title": "몰락한 스켈레톤 왕의 왕복 수정",
     "date": "2026-12-10T15:50:00+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-river-crossing-village.md",
     "title": "돌다리 마을 개편",
     "date": "2026-12-10T14:43:55+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-battle-inspection-card.md",
-    "title": "전투 정보 팝업 유닛 카드 시안",
-    "date": "2026-12-10T14:42:29+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-related-report-style.md",
