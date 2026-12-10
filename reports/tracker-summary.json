@@ -15,6 +15,11 @@
     "date": "2026-12-10T15:01:34+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-mossy-forest-scroll-backdrop.md",
+    "title": "위쪽 스크롤을 위한 2048×2048 이끼 숲 원경",
+    "date": "2026-12-10T15:00:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-battle-unit-camera-mockup.md",
     "title": "전투 유닛 카드 카메라 구도 시안",
     "date": "2026-12-10T14:51:28+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-enemy-commander-design-examples.md",
     "title": "적 지휘관 화풍 가이드와 디자인 예제 10종",
     "date": "2026-12-10T14:22:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-production-combat-units.md",
-    "title": "제작대 전투 유닛 분류와 표시 이름",
-    "date": "2026-12-10T05:21:25.993Z"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-related-report-style.md",
