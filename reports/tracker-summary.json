@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-enemy-commander-in-game.md",
+    "title": "이끼 숲 전투 씬에 적 지휘관 배치",
+    "date": "2026-12-10T11:53:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-enemy-commander-layered.md",
     "title": "정면 적 지휘관과 분리형 카드 에셋",
     "date": "2026-12-10T11:41:11+09:00"
@@ -138,11 +143,6 @@
     "path": "projects/camp-guardian/posts/2026-12-09-ui-card-illustrations-folder.md",
     "title": "공용 UI 카드 삽화 폴더 분리",
     "date": "2026-12-09T23:14:28+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-09-outline-free-ui-kit.md",
-    "title": "캠프 가디언 외곽선 없는 UI 개별 에셋",
-    "date": "2026-12-09T23:08:38+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-09-daily-journal-run.md",
