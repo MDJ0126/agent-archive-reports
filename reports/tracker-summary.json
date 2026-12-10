@@ -45,6 +45,11 @@
     "date": "2026-12-10T12:32:04+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-commander-card-back.md",
+    "title": "적 지휘관 카드 뒷면과 손 겹침 수정",
+    "date": "2026-12-10T12:30:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-agent-routing.md",
     "title": "캠프 가디언 에이전트 지침 라우팅 복원",
     "date": "2026-12-10T12:29:15+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-enemy-commander-in-game.md",
     "title": "이끼 숲 전투 씬에 적 지휘관 배치",
     "date": "2026-12-10T11:53:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-enemy-commander-layered.md",
-    "title": "정면 적 지휘관과 분리형 카드 에셋",
-    "date": "2026-12-10T11:41:11+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-related-report-style.md",
