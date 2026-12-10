@@ -50,6 +50,11 @@
     "date": "2026-12-10T21:41:44+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-battle-team-color.md",
+    "title": "전투 유닛 팀 색상 셰이더 연결",
+    "date": "2026-12-10T21:35:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-localized-character-names.md",
     "title": "전투 캐릭터 이름 텍스트 키 연결",
     "date": "2026-12-10T21:25:00+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-motion-pivot-editor.md",
     "title": "제작대 모션 피벗 편집 단계와 입력 스타일 수정",
     "date": "2026-12-10T20:06:52+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-pixeloe-rollback.md",
-    "title": "PixelOE 스플래시와 마을 보정 되돌리기",
-    "date": "2026-12-10T20:06:29+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
