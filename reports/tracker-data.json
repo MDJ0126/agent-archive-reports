@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-battle-background-layers.md",
+    "title": "전투맵 배경 5종의 앞뒤 레이어 분리",
+    "date": "2026-12-10T11:23:46+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-battle-background-assets.md",
     "title": "전투 배경 4종을 게임 에셋 폴더에 복사",
     "date": "2026-12-10T11:15:32+09:00"
