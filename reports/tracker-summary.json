@@ -5,6 +5,11 @@
     "date": "2026-12-10T20:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-agent-routing-deduplicated.md",
+    "title": "루트 작업 문서 목록 중복 제거",
+    "date": "2026-12-10T12:32:04+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-agent-routing.md",
     "title": "캠프 가디언 에이전트 지침 라우팅 복원",
     "date": "2026-12-10T12:29:15+09:00"
@@ -113,11 +118,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-navy-canvas-sizes.md",
     "title": "남색 천 팝업 크기 3종",
     "date": "2026-12-10T01:02:26+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-village-outline-free-ui.md",
-    "title": "마을에 외곽선 없는 UI 시안 적용",
-    "date": "2026-12-10T00:58:37+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-report-backdrop-scroll.md",
