@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-pixeloe-splash-and-village.md",
+    "title": "스플래시·로고·마을 PixelOE 적용",
+    "date": "2026-12-10T20:00:09+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-moon-village-ui-concepts.md",
     "title": "달빛 마을의 밝은 UI 시안 3종",
     "date": "2026-12-10T19:55:12+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-splash-rear-view-knight.md",
     "title": "기사 뒷모습과 게임 화풍을 적용한 스플래시",
     "date": "2026-12-10T19:00:15+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-splash-visored-knight.md",
-    "title": "사선 구도의 투구 기사 스플래시",
-    "date": "2026-12-10T18:58:48+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
