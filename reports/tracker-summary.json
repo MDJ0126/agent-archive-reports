@@ -5,6 +5,11 @@
     "date": "2026-12-10T20:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-hooded-halberd-shaft.md",
+    "title": "두건 창방패병 할버드 자루 정렬",
+    "date": "2026-12-10T18:05:05+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-hooded-polearm-representative.md",
     "title": "두건 창방패병 대표 도트 복원",
     "date": "2026-12-10T18:00:03+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-sword-shield-belt-color.md",
     "title": "검방병 허리 천 진영색 복원",
     "date": "2026-12-10T16:02:14+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-goblin-no-card-frame.md",
-    "title": "고블린 지휘관 카드 미사용 전투 캡처",
-    "date": "2026-12-10T16:00:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
