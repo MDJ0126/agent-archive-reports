@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-pivot-preset-panel.md",
+    "title": "제작대 피벗 프리셋 재배치",
+    "date": "2026-12-10T21:45:23+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-localization-coverage-check.md",
     "title": "언어 테이블 번역 누락과 작성 지침 확인",
     "date": "2026-12-10T21:41:44+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-splash-shadow-in-the-sky.md",
     "title": "밤하늘에 숨은 흑막 스플래시",
     "date": "2026-12-10T19:45:50+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-goblin-cyan-idle.md",
-    "title": "고블린 전사 대표 도트와 대기모션 시안 적용",
-    "date": "2026-12-10T19:43:56+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
