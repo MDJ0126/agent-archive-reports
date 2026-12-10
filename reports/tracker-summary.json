@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-visual-motion-pivot.md",
+    "title": "제작대 프레임 피벗 프리셋",
+    "date": "2026-12-10T20:13:40+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-compact-motion-request.md",
     "title": "제작대 다음 요청 양식 재배치",
     "date": "2026-12-10T20:10:03+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-splash-miniature-clash.md",
     "title": "스플래시 병사 교전 자세 수정",
     "date": "2026-12-10T19:23:11+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-splash-production-roster.md",
-    "title": "스플래시 전장에 제작대 병사 반영",
-    "date": "2026-12-10T19:13:41+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
