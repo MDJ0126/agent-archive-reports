@@ -20,6 +20,11 @@
     "date": "2026-12-10T16:20:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-mercenary-96-motion-sprites.md",
+    "title": "검방병과 은빛 장도끼병 96×96 모션용 도트",
+    "date": "2026-12-10T16:17:58+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-goblin-mid-combat-and-font.md",
     "title": "카드 미사용 교전 중간 캡처와 영어 HUD 폰트 확인",
     "date": "2026-12-10T16:10:00+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-english-default-language.md",
     "title": "게임 기본 언어를 영어로 변경",
     "date": "2026-12-10T15:38:59+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-commander-resting-reference-set.md",
-    "title": "적 지휘관 기준 일러스트 10종의 대기 자세 갱신",
-    "date": "2026-12-10T15:30:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
