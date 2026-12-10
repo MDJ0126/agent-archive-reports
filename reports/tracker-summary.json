@@ -15,6 +15,11 @@
     "date": "2026-12-10T13:50:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-fullbody-style-references.md",
+    "title": "봉화가 꺼진 밤 캐릭터 전신 원화 보관 기준",
+    "date": "2026-12-10T13:49:45+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-mercenary-captain-concept.md",
     "title": "용병단 대장 적 지휘관 시안",
     "date": "2026-12-10T13:40:00+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-agent-routing-deduplicated.md",
     "title": "루트 작업 문서 목록 중복 제거",
     "date": "2026-12-10T12:32:04+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-commander-card-back.md",
-    "title": "적 지휘관 카드 뒷면과 손 겹침 수정",
-    "date": "2026-12-10T12:30:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-related-report-style.md",
