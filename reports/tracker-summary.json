@@ -5,6 +5,11 @@
     "date": "2026-12-10T20:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-goblin-mid-combat-and-font.md",
+    "title": "카드 미사용 교전 중간 캡처와 영어 HUD 폰트 확인",
+    "date": "2026-12-10T16:10:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-goblin-no-card-frame.md",
     "title": "고블린 지휘관 카드 미사용 전투 캡처",
     "date": "2026-12-10T16:00:00+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-goblin-chief-proportions.md",
     "title": "고블린 지휘관 스프라이트 비율 복원",
     "date": "2026-12-10T14:50:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-goblin-chief-in-game.md",
-    "title": "고블린 습지 족장 인게임 버전",
-    "date": "2026-12-10T14:45:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-related-report-style.md",
