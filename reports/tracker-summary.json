@@ -10,6 +10,11 @@
     "date": "2026-12-10T16:10:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-awesome-9-english-ui.md",
+    "title": "캠프 가디언 영어 UI에 Awesome 9 적용",
+    "date": "2026-12-10T16:02:47+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-sword-shield-belt-color.md",
     "title": "검방병 허리 천 진영색 복원",
     "date": "2026-12-10T16:02:14+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-goblin-chief-card-grip.md",
     "title": "고블린 족장의 카드 쥔 오른손 수정",
     "date": "2026-12-10T15:10:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-battle-unit-card-palettes.md",
-    "title": "전투 유닛 카드 프레임 색상 비교",
-    "date": "2026-12-10T15:08:34+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
