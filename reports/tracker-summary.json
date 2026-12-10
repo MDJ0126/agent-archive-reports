@@ -5,6 +5,11 @@
     "date": "2026-12-10T20:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-village-redesign.md",
+    "title": "마을 공간 디자인 시안 3종",
+    "date": "2026-12-10T12:53:53+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-rien-elf-guide.md",
     "title": "엘프 길잡이 리엔 대표 도트",
     "date": "2026-12-10T12:49:50+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-enemy-commander-card-duel.md",
     "title": "카드를 든 적 지휘관 시안",
     "date": "2026-12-10T11:36:03+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-battle-background-layers.md",
-    "title": "전투맵 배경 5종의 앞뒤 레이어 분리",
-    "date": "2026-12-10T11:23:46+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-related-report-style.md",
