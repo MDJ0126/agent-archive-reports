@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-image-open-in-explorer.md",
+    "title": "제작대 이미지 메뉴에서 탐색기로 열기",
+    "date": "2026-12-10T22:11:03+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-horizontal-motion-placement.md",
     "title": "제작대 가로 시작 위치 간소화",
     "date": "2026-12-10T22:07:15+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-motion-start-pivot.md",
     "title": "제작대 모션 시작 위치와 피벗 설정",
     "date": "2026-12-10T20:02:22+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-pixeloe-splash-and-village.md",
-    "title": "스플래시·로고·마을 PixelOE 적용",
-    "date": "2026-12-10T20:00:09+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
