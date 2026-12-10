@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-splash-table-rebuild.md",
+    "title": "사선 구도 스플래시 테이블 재제작",
+    "date": "2026-12-10T19:34:58+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-knights-cyan.md",
     "title": "장도끼병·두건 창방패병·거대 망치병 시안 표식 전환",
     "date": "2026-12-10T19:32:24+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-hooded-halberd-eight-team-idle.md",
     "title": "두건 창방패병 대기모션 8팀 진영색 비교",
     "date": "2026-12-10T18:19:06+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-production-roster-baseline.md",
-    "title": "제작대 캐릭터 대표 도트 바닥 정렬",
-    "date": "2026-12-10T18:16:42+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
