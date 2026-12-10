@@ -5,6 +5,11 @@
     "date": "2026-12-10T20:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-mercenary-captain-concept.md",
+    "title": "용병단 대장 적 지휘관 시안",
+    "date": "2026-12-10T13:40:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-enemy-commander-proportions.md",
     "title": "중갑 지휘관 비율 수정 시안",
     "date": "2026-12-10T13:30:00+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-mossy-forest-diorama-concept.md",
     "title": "이끼 숲 테이블 입체 지형 시안",
     "date": "2026-12-10T12:15:09+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-style-reference-workflow.md",
-    "title": "캠프 가디언 시각 리소스 공통 화풍 고정",
-    "date": "2026-12-10T12:12:31+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-related-report-style.md",
