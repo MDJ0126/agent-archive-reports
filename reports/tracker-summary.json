@@ -5,6 +5,11 @@
     "date": "2026-12-10T20:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-goblin-captain-concept.md",
+    "title": "이끼 숲 고블린 대장 시안",
+    "date": "2026-12-10T14:00:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-mercenary-captain-pixel-concept.md",
     "title": "이끼 숲 전투 화풍에 맞춘 용병단 대장 시안",
     "date": "2026-12-10T13:50:00+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-commander-card-back.md",
     "title": "적 지휘관 카드 뒷면과 손 겹침 수정",
     "date": "2026-12-10T12:30:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-agent-routing.md",
-    "title": "캠프 가디언 에이전트 지침 라우팅 복원",
-    "date": "2026-12-10T12:29:15+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-related-report-style.md",
