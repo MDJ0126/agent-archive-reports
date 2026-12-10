@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-11-mounted-idle-source-pose.md",
+    "title": "첨부 원본을 사용한 기마병 대기 자세 편집",
+    "date": "2026-12-11T01:33:47+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-11-mounted-infantry-art-comparison.md",
     "title": "검방병·장도끼병과 기마 돌격병의 화풍 비교",
     "date": "2026-12-11T01:31:50+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-production-slot-package.md",
     "title": "제작대 PixelLab 기록을 슬롯 폴더에 보관",
     "date": "2026-12-10T22:18:15+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-image-open-in-explorer.md",
-    "title": "제작대 이미지 메뉴에서 탐색기로 열기",
-    "date": "2026-12-10T22:11:03+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
