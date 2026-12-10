@@ -5,6 +5,11 @@
     "date": "2026-12-10T20:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-giant-hammer-idle-lossless.md",
+    "title": "거대 망치병 대기모션 무손실 캡처",
+    "date": "2026-12-10T16:45:41+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-battle-camera-status.md",
     "title": "전투 화면 이동 구현 상태 확인",
     "date": "2026-12-10T16:40:00+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-fallen-skeleton-king.md",
     "title": "몰락한 스켈레톤 왕 기준 일러스트",
     "date": "2026-12-10T15:45:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-sword-and-axe-redesign.md",
-    "title": "진홍 검방병과 은빛 장도끼병 리디자인",
-    "date": "2026-12-10T15:41:15+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
