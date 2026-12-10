@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-motion-anchor-x-only.md",
+    "title": "Godot 모션 발밑 X축 보정",
+    "date": "2026-12-10T21:59:44+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-game-motion-foot-anchor.md",
     "title": "제작대 모션 발밑 기준점과 Godot 재생 연결",
     "date": "2026-12-10T21:56:04+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-goblin-get-up-cyan.md",
     "title": "고블린 기상 모션 시안 표식 점검",
     "date": "2026-12-10T19:54:28+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-production-team-preview.md",
-    "title": "제작대 진영색 미리보기 버튼",
-    "date": "2026-12-10T19:53:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
