@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-terrain-tables-original-maps.md",
+    "title": "전술 테이블 확대와 지형 추가, 원본 전투 배경 복원",
+    "date": "2026-12-10T12:07:44+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-themed-war-tables-and-commander.md",
     "title": "테마별 전술 테이블 5종과 적 지휘관 호흡",
     "date": "2026-12-10T12:01:37+09:00"
@@ -138,11 +143,6 @@
     "path": "projects/camp-guardian/posts/2026-12-09-folder-ui-atlases.md",
     "title": "공용 UI 원본 폴더별 아틀라스 생성",
     "date": "2026-12-09T23:19:16+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-09-studio-pixel-cube-icon.md",
-    "title": "게임 프로젝트 스튜디오 픽셀 큐브 아이콘 적용",
-    "date": "2026-12-09T23:17:13+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-09-daily-journal-run.md",
