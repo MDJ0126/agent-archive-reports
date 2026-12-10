@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-knights-cyan.md",
+    "title": "장도끼병·두건 창방패병·거대 망치병 시안 표식 전환",
+    "date": "2026-12-10T19:32:24+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-sword-shield-cyan.md",
     "title": "검방병의 시안 진영색 표식 적용",
     "date": "2026-12-10T19:28:42+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-production-roster-baseline.md",
     "title": "제작대 캐릭터 대표 도트 바닥 정렬",
     "date": "2026-12-10T18:16:42+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-studio-live-data-tables.md",
-    "title": "스튜디오 데이터 테이블 실시간 조회와 원본 편집",
-    "date": "2026-12-10T18:16:36+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
