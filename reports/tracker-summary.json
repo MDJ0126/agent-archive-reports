@@ -5,6 +5,11 @@
     "date": "2026-12-10T20:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-stylization-tags.md",
+    "title": "리소스 가이드 한영 스타일라이즈 태그",
+    "date": "2026-12-10T12:38:49+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-resource-guides.md",
     "title": "프로젝트 리소스 제작 가이드 분리",
     "date": "2026-12-10T12:37:10+09:00"
@@ -103,11 +108,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-battle-card-frame-restore.md",
     "title": "전투 손패와 조준 카드 디자인 복원",
     "date": "2026-12-10T01:27:47+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-battle-ui-tone.md",
-    "title": "전투 UI와 설정 팝업의 재질 통일",
-    "date": "2026-12-10T01:20:14+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-report-modal-history-alignment.md",
