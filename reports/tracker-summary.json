@@ -5,6 +5,11 @@
     "date": "2026-12-10T20:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-battle-camera-status.md",
+    "title": "전투 화면 이동 구현 상태 확인",
+    "date": "2026-12-10T16:40:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-goblin-resting-sprite.md",
     "title": "최신 고블린 족장 대기 일러스트 인게임 적용",
     "date": "2026-12-10T16:35:00+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-sword-and-axe-redesign.md",
     "title": "진홍 검방병과 은빛 장도끼병 리디자인",
     "date": "2026-12-10T15:41:15+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-english-default-language.md",
-    "title": "게임 기본 언어를 영어로 변경",
-    "date": "2026-12-10T15:38:59+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
