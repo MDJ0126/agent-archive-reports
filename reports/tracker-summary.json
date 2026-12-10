@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-opening-battle-sectors.md",
+    "title": "봉화가 꺼진 밤 초반 전투 시안",
+    "date": "2026-12-10T20:00:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-mossy-forest-diorama-concept.md",
     "title": "이끼 숲 테이블 입체 지형 시안",
     "date": "2026-12-10T12:15:09+09:00"
@@ -123,11 +128,6 @@
     "path": "projects/codex-config/posts/2026-12-09-report-modal-share-link.md",
     "title": "게시물 모달 복원과 공유 링크 개선",
     "date": "2026-12-09T23:46:27+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-09-ui-management-status-sidebar.md",
-    "title": "UI 관리 우측 상태 패널 복원",
-    "date": "2026-12-09T23:44:55+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-09-smooth-report-expansion.md",
