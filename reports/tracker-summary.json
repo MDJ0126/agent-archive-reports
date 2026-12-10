@@ -5,6 +5,11 @@
     "date": "2026-12-10T20:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-skeleton-king-royal-attire.md",
+    "title": "몰락한 스켈레톤 왕의 왕복 수정",
+    "date": "2026-12-10T15:50:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-matched-mercenary-magenta.md",
     "title": "검방병과 장도끼병 공통 화풍 및 마젠타 시안",
     "date": "2026-12-10T15:47:26+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-commander-asset-layout.md",
     "title": "적 지휘관 기본 디자인 확정과 게임 에셋 분류",
     "date": "2026-12-10T14:35:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-village-sprite-first-palette.md",
-    "title": "기존 시설 도트 기준 마을 팔레트 보정",
-    "date": "2026-12-10T14:33:10+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-related-report-style.md",
