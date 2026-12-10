@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-splash-shadow-in-the-sky.md",
+    "title": "밤하늘에 숨은 흑막 스플래시",
+    "date": "2026-12-10T19:45:50+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-goblin-cyan-idle.md",
     "title": "고블린 전사 대표 도트와 대기모션 시안 적용",
     "date": "2026-12-10T19:43:56+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-splash-commander-arm-correction.md",
     "title": "스플래시 플레이어 지휘관 팔 수정",
     "date": "2026-12-10T18:49:09+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-production-frame-dimensions.md",
-    "title": "제작대 가로·세로 지정",
-    "date": "2026-12-10T18:42:40+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
