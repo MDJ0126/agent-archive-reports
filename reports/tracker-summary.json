@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-splash-visored-knight.md",
+    "title": "사선 구도의 투구 기사 스플래시",
+    "date": "2026-12-10T18:58:48+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-production-frame-size-step.md",
     "title": "제작대 프레임 가로·세로 버튼 4px 증감",
     "date": "2026-12-10T18:56:23+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-giant-hammer-facing.md",
     "title": "거대 망치병 대표 도트와 대기 모션 방향 수정",
     "date": "2026-12-10T16:49:40+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-giant-hammer-idle-recapture.md",
-    "title": "거대 망치병 대기모션 예제 재캡처",
-    "date": "2026-12-10T16:46:58+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
