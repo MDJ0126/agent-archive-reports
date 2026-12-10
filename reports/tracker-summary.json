@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-mossy-forest-diorama-concept.md",
+    "title": "이끼 숲 테이블 입체 지형 시안",
+    "date": "2026-12-10T12:15:09+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-style-reference-workflow.md",
     "title": "캠프 가디언 시각 리소스 공통 화풍 고정",
     "date": "2026-12-10T12:12:31+09:00"
@@ -123,11 +128,6 @@
     "path": "projects/camp-guardian/posts/2026-12-09-ui-management-status-sidebar.md",
     "title": "UI 관리 우측 상태 패널 복원",
     "date": "2026-12-09T23:44:55+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-09-ui-explorer-status-marquee.md",
-    "title": "UI 관리 페이지형 탐색기와 공용 드래그 선택",
-    "date": "2026-12-09T23:41:24+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-09-smooth-report-expansion.md",
