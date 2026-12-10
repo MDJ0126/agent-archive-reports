@@ -5,6 +5,11 @@
     "date": "2026-12-10T21:41:44+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-localized-character-names.md",
+    "title": "전투 캐릭터 이름 텍스트 키 연결",
+    "date": "2026-12-10T21:25:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-battle-cloth.md",
     "title": "전투 UI 먹청색 직물 패널 적용",
     "date": "2026-12-10T21:10:00+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-goblin-cyan-idle.md",
     "title": "고블린 전사 대표 도트와 대기모션 시안 적용",
     "date": "2026-12-10T19:43:56+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-splash-ingame-battle.md",
-    "title": "인게임 전투 에셋으로 구성한 스플래시",
-    "date": "2026-12-10T19:41:55+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
