@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-save-blank-motion-prompt.md",
+    "title": "제작대 빈 프롬프트에서도 모션 설정 저장",
+    "date": "2026-12-10T22:43:41+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-production-arithmetic-input.md",
     "title": "제작대 모션 팝업 숫자 연산 입력",
     "date": "2026-12-10T22:39:08+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-walk-reference-layout.md",
     "title": "제작대 이동 모션 참조 이미지 표시 정리",
     "date": "2026-12-10T20:17:52+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-visual-motion-pivot.md",
-    "title": "제작대 프레임 피벗 프리셋",
-    "date": "2026-12-10T20:13:40+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
