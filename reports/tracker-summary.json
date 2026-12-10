@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-splash-four-production-sprites.md",
+    "title": "스플래시 제작대 전사 둘과 고블린 둘",
+    "date": "2026-12-10T19:28:25+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-splash-miniature-clash.md",
     "title": "스플래시 병사 교전 자세 수정",
     "date": "2026-12-10T19:23:11+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-factor-ref-team-colors.md",
     "title": "FactorRef 팀 색상 8개 등록",
     "date": "2026-12-10T18:07:56+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-hooded-halberd-shaft.md",
-    "title": "두건 창방패병 할버드 자루 정렬",
-    "date": "2026-12-10T18:05:05+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
