@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-splash-river-watch.md",
+    "title": "돌다리 마을을 내려다보는 새 스플래시",
+    "date": "2026-12-10T19:38:51+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-splash-table-rebuild.md",
     "title": "사선 구도 스플래시 테이블 재제작",
     "date": "2026-12-10T19:34:58+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-small-goblin-warrior.md",
     "title": "소형 고블린 전사 64×64 디자인",
     "date": "2026-12-10T18:31:03+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-hooded-halberd-eight-team-idle.md",
-    "title": "두건 창방패병 대기모션 8팀 진영색 비교",
-    "date": "2026-12-10T18:19:06+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
