@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-splash-commander-arm-correction.md",
+    "title": "스플래시 플레이어 지휘관 팔 수정",
+    "date": "2026-12-10T18:49:09+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-production-frame-dimensions.md",
     "title": "제작대 가로·세로 지정",
     "date": "2026-12-10T18:42:40+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-english-card-type.md",
     "title": "영문 전투 카드 글자 크기와 굵기 개선",
     "date": "2026-12-10T16:25:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-goblin-awesome9-capture.md",
-    "title": "Awesome 9 영어 폰트 적용 후 고블린 전투 캡처",
-    "date": "2026-12-10T16:20:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
