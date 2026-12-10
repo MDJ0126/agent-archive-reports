@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-pivot-grid-hit-targets.md",
+    "title": "제작대 피벗 격자 클릭 및 호버 영역 개선",
+    "date": "2026-12-10T20:20:16+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-moonlight-popup-ui.md",
     "title": "스플래시 기준 인게임 UI와 공용 설정 팝업 개편",
     "date": "2026-12-10T20:18:07+09:00"
