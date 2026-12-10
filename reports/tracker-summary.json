@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-small-goblin-warrior.md",
+    "title": "소형 고블린 전사 64×64 디자인",
+    "date": "2026-12-10T18:31:03+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-hooded-halberd-eight-team-idle.md",
     "title": "두건 창방패병 대기모션 8팀 진영색 비교",
     "date": "2026-12-10T18:19:06+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-goblin-mid-combat-and-font.md",
     "title": "카드 미사용 교전 중간 캡처와 영어 HUD 폰트 확인",
     "date": "2026-12-10T16:10:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-giant-hammer-idle-team-colors.md",
-    "title": "거대 망치병 대기모션 진영색 캡처",
-    "date": "2026-12-10T16:08:55+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
