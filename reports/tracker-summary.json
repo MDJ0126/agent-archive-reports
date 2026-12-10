@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-horizontal-motion-placement.md",
+    "title": "제작대 가로 시작 위치 간소화",
+    "date": "2026-12-10T22:07:15+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-live-motion-placement.md",
     "title": "제작대 모션 시작 위치 실시간 미리보기",
     "date": "2026-12-10T22:03:58+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-pixeloe-splash-and-village.md",
     "title": "스플래시·로고·마을 PixelOE 적용",
     "date": "2026-12-10T20:00:09+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-moon-village-ui-concepts.md",
-    "title": "달빛 마을의 밝은 UI 시안 3종",
-    "date": "2026-12-10T19:55:12+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
