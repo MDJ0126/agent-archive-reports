@@ -5,6 +5,11 @@
     "date": "2026-12-10T20:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-sword-and-axe-redesign.md",
+    "title": "진홍 검방병과 은빛 장도끼병 리디자인",
+    "date": "2026-12-10T15:41:15+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-english-default-language.md",
     "title": "게임 기본 언어를 영어로 변경",
     "date": "2026-12-10T15:38:59+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-enemy-commander-diverse-redesign.md",
     "title": "적 지휘관 10종 복식과 실루엣 재설계",
     "date": "2026-12-10T14:30:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-battle-inspection-hud-tone.md",
-    "title": "기존 HUD 톤에 맞춘 전투 팝업 수정 시안",
-    "date": "2026-12-10T14:29:29+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-related-report-style.md",
