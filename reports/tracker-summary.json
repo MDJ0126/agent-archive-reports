@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-representative-dot-vertical-preview.md",
+    "title": "대표 도트에 세로 중심선 미리보기",
+    "date": "2026-12-10T23:17:34+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-representative-dot-center.md",
     "title": "제작대 대표 도트 중심선 편집기",
     "date": "2026-12-10T23:15:10+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-pivot-checkmark.md",
     "title": "제작대 피벗 선택 체크 표시",
     "date": "2026-12-10T20:28:26+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-pivot-grid-hit-targets.md",
-    "title": "제작대 피벗 격자 클릭 및 호버 영역 개선",
-    "date": "2026-12-10T20:20:16+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
