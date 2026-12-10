@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-splash-rear-view-knight.md",
+    "title": "기사 뒷모습과 게임 화풍을 적용한 스플래시",
+    "date": "2026-12-10T19:00:15+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-splash-visored-knight.md",
     "title": "사선 구도의 투구 기사 스플래시",
     "date": "2026-12-10T18:58:48+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-mercenary-idle-team-colors.md",
     "title": "검방병과 장도끼병 대기모션 빨강·파랑 캡처",
     "date": "2026-12-10T16:53:24+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-giant-hammer-facing.md",
-    "title": "거대 망치병 대표 도트와 대기 모션 방향 수정",
-    "date": "2026-12-10T16:49:40+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
