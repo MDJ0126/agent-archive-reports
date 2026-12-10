@@ -10,6 +10,11 @@
     "date": "2026-12-10T16:10:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-embedded-team-animation.md",
+    "title": "애니메이션 스프라이트에 진영색 정보 포함",
+    "date": "2026-12-10T16:05:16+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-awesome-9-english-ui.md",
     "title": "캠프 가디언 영어 UI에 Awesome 9 적용",
     "date": "2026-12-10T16:02:47+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-giant-hammer-magenta.md",
     "title": "거대 망치병 마젠타 대표 도트 적용",
     "date": "2026-12-10T15:13:50+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-goblin-chief-card-grip.md",
-    "title": "고블린 족장의 카드 쥔 오른손 수정",
-    "date": "2026-12-10T15:10:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
