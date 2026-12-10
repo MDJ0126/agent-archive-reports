@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-agent-edit-approval.md",
+    "title": "루트 작업 지침 수정 승인 규칙",
+    "date": "2026-12-10T12:32:45+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-agent-routing-deduplicated.md",
     "title": "루트 작업 문서 목록 중복 제거",
     "date": "2026-12-10T12:32:04+09:00"
