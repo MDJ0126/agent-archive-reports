@@ -40,6 +40,11 @@
     "date": "2026-12-10T21:56:04+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-selection-ring-center.md",
+    "title": "선택 링을 캐릭터의 발 중심에 정렬",
+    "date": "2026-12-10T21:55:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-pivot-coordinate-disclosure.md",
     "title": "제작대 피벗 좌표 접기",
     "date": "2026-12-10T21:52:21+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-moonlight-popup-ui.md",
     "title": "스플래시 기준 인게임 UI와 공용 설정 팝업 개편",
     "date": "2026-12-10T20:18:07+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-walk-reference-layout.md",
-    "title": "제작대 이동 모션 참조 이미지 표시 정리",
-    "date": "2026-12-10T20:17:52+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
