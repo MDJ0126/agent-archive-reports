@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-commander-11-human-knight.md",
+    "title": "11번째 지휘관 기사 일러스트",
+    "date": "2026-12-10T19:02:39+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-splash-rear-view-knight.md",
     "title": "기사 뒷모습과 게임 화풍을 적용한 스플래시",
     "date": "2026-12-10T19:00:15+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-summon-entrances.md",
     "title": "증원 소환 카드와 등장 연출 세 가지",
     "date": "2026-12-10T16:55:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-mercenary-idle-team-colors.md",
-    "title": "검방병과 장도끼병 대기모션 빨강·파랑 캡처",
-    "date": "2026-12-10T16:53:24+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
