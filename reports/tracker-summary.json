@@ -5,6 +5,11 @@
     "date": "2026-12-10T20:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-giant-hammer-facing.md",
+    "title": "거대 망치병 대표 도트와 대기 모션 방향 수정",
+    "date": "2026-12-10T16:49:40+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-giant-hammer-idle-recapture.md",
     "title": "거대 망치병 대기모션 예제 재캡처",
     "date": "2026-12-10T16:46:58+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-mercenary-red-blue.md",
     "title": "진홍 검방병과 은빛 장도끼병 빨강·파랑 비교",
     "date": "2026-12-10T15:49:25+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-matched-mercenary-magenta.md",
-    "title": "검방병과 장도끼병 공통 화풍 및 마젠타 시안",
-    "date": "2026-12-10T15:47:26+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
