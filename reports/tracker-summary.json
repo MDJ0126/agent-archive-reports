@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-hooded-halberd-eight-team-idle.md",
+    "title": "두건 창방패병 대기모션 8팀 진영색 비교",
+    "date": "2026-12-10T18:19:06+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-production-roster-baseline.md",
     "title": "제작대 캐릭터 대표 도트 바닥 정렬",
     "date": "2026-12-10T18:16:42+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-giant-hammer-idle-team-colors.md",
     "title": "거대 망치병 대기모션 진영색 캡처",
     "date": "2026-12-10T16:08:55+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-embedded-team-animation.md",
-    "title": "애니메이션 스프라이트에 진영색 정보 포함",
-    "date": "2026-12-10T16:05:16+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
