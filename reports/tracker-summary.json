@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-moonlight-popup-ui.md",
+    "title": "스플래시 기준 인게임 UI와 공용 설정 팝업 개편",
+    "date": "2026-12-10T20:18:07+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-walk-reference-layout.md",
     "title": "제작대 이동 모션 참조 이미지 표시 정리",
     "date": "2026-12-10T20:17:52+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-sword-shield-cyan.md",
     "title": "검방병의 시안 진영색 표식 적용",
     "date": "2026-12-10T19:28:42+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-splash-four-production-sprites.md",
-    "title": "스플래시 제작대 전사 둘과 고블린 둘",
-    "date": "2026-12-10T19:28:25+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
