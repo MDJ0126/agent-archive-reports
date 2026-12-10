@@ -5,6 +5,11 @@
     "date": "2026-12-10T20:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-battle-unit-camera-mockup.md",
+    "title": "전투 유닛 카드 카메라 구도 시안",
+    "date": "2026-12-10T14:51:28+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-goblin-chief-proportions.md",
     "title": "고블린 지휘관 스프라이트 비율 복원",
     "date": "2026-12-10T14:50:00+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-goblin-chieftain-pixel-concept.md",
     "title": "고블린 족장 화풍 수정 시안",
     "date": "2026-12-10T14:20:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-walled-town-and-escape.md",
-    "title": "성벽 도시 마을과 Esc 첫 입력 수정",
-    "date": "2026-12-10T14:18:42+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-related-report-style.md",
