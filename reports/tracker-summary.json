@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-battle-background-assets.md",
+    "title": "전투 배경 4종을 게임 에셋 폴더에 복사",
+    "date": "2026-12-10T11:15:32+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-10-related-report-style.md",
     "title": "관련 보고서 디자인과 구분선 정리",
     "date": "2026-12-10T01:33:31+09:00"
@@ -138,11 +143,6 @@
     "path": "projects/camp-guardian/posts/2026-12-09-ui-management-battle-hud.md",
     "title": "UI 관리에 전투 HUD 등록",
     "date": "2026-12-09T23:01:09+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-09-ui-concept-outline-free.md",
-    "title": "캠프 가디언 외곽선 없는 UI 시안",
-    "date": "2026-12-09T23:00:17+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-09-daily-journal-run.md",
