@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-game-motion-foot-anchor.md",
+    "title": "제작대 모션 발밑 기준점과 Godot 재생 연결",
+    "date": "2026-12-10T21:56:04+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-pivot-coordinate-disclosure.md",
     "title": "제작대 피벗 좌표 접기",
     "date": "2026-12-10T21:52:21+09:00"
