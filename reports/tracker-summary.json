@@ -5,6 +5,11 @@
     "date": "2026-12-10T20:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-10-english-card-type.md",
+    "title": "영문 전투 카드 글자 크기와 굵기 개선",
+    "date": "2026-12-10T16:25:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-10-goblin-awesome9-capture.md",
     "title": "Awesome 9 영어 폰트 적용 후 고블린 전투 캡처",
     "date": "2026-12-10T16:20:00+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-character-team-color-guide.md",
     "title": "캐릭터 아트 진영색 제작 지침",
     "date": "2026-12-10T15:29:10+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-giant-hammer-soft-team-colors.md",
-    "title": "거대 망치병 원본 청회색 복원",
-    "date": "2026-12-10T15:25:29+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
