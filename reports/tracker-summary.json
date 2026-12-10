@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-11-style-reference-ranged-sprites.md",
+    "title": "채택 캐릭터 화풍 기준 추가와 원거리 도트 재제작",
+    "date": "2026-12-11T00:57:26+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-11-ranged-sprite-drafts.md",
     "title": "원거리 캐릭터 대표 도트 4종 시안",
     "date": "2026-12-11T00:22:12+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-pivot-preset-panel.md",
     "title": "제작대 피벗 프리셋 재배치",
     "date": "2026-12-10T21:45:23+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-battle-drag-deployment.md",
-    "title": "전투 선택 링과 직접 배치",
-    "date": "2026-12-10T21:45:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
