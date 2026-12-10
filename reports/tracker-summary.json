@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-11-roban-ring-height.md",
+    "title": "제작대 X축 보정과 전투 링 높이 분리",
+    "date": "2026-12-11T01:22:39+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-11-game-ui-scene-paths.md",
     "title": "게임 화면 씬과 설정 프리팹 경로 정리",
     "date": "2026-12-11T01:04:24+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-pivot-coordinate-disclosure.md",
     "title": "제작대 피벗 좌표 접기",
     "date": "2026-12-10T21:52:21+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-localization-completion.md",
-    "title": "지원 언어 번역 보완과 누락 검증",
-    "date": "2026-12-10T21:49:01+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
