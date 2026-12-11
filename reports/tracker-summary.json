@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-11-giant-goblin-hammer.md",
+    "title": "거대 고블린 망치병 96픽셀 시안",
+    "date": "2026-12-11T14:17:21+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-11-ground-effect-y-sort.md",
     "title": "사망 연기와 다운 먼지의 발밑 Y 정렬",
     "date": "2026-12-11T14:15:36+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-11-goblin-stone-thrower-registered.md",
     "title": "확대 고블린 투석병 제작대 등록",
     "date": "2026-12-11T13:19:14+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-11-ground-dust-occlusion.md",
-    "title": "뒤쪽 먼지·캐릭터·앞쪽 먼지 렌더링 순서",
-    "date": "2026-12-11T13:17:33+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
