@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-11-ironclad-cavalry-name-ground.md",
+    "title": "철갑 기병 이름과 바닥 정렬 수정",
+    "date": "2026-12-11T12:51:43+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-11-pixelfx-ground-dust.md",
     "title": "PixelFX 공용 다운 먼지 시안",
     "date": "2026-12-11T12:48:50+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-11-representative-dot-x-only.md",
     "title": "제작대 중심선의 Y 좌표 저장 제거",
     "date": "2026-12-11T01:24:50+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-11-mounted-shock-trooper.md",
-    "title": "기마 돌격병 128픽셀 대표 도트 시안",
-    "date": "2026-12-11T01:24:07+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
