@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-11-goblin-shaman-matched.md",
+    "title": "기존 고블린 디자인을 살린 주술사",
+    "date": "2026-12-11T12:38:56+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-11-goblin-shaman-64.md",
     "title": "고블린 주술사 64픽셀 대표 도트",
     "date": "2026-12-11T12:36:26+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-scene-list-cleanup.md",
     "title": "씬 관계도와 팀 색상 검수 씬 정리",
     "date": "2026-12-10T23:32:40+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-giant-hammer-center-preview.md",
-    "title": "거대 망치병 대표 도트에 추천 X값 표시",
-    "date": "2026-12-10T23:28:47+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
