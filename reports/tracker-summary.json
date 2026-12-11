@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-11-summon-imagegen.md",
+    "title": "ImageGen 공용 소환 이펙트",
+    "date": "2026-12-11T14:54:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-11-summon-light.md",
     "title": "지정 위치에서 나타나는 공용 소환 연출",
     "date": "2026-12-11T14:47:16+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-11-goblin-full-team-outfits.md",
     "title": "고블린 전사와 투석병 전신 진영색 재디자인",
     "date": "2026-12-11T13:45:41+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-11-ground-dust-64.md",
-    "title": "다운 먼지 가로 64픽셀과 캐릭터별 배율",
-    "date": "2026-12-11T13:42:12+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
