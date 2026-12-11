@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-11-release-roadmap-dday.md",
+    "title": "출시 로드맵 카드 D-day 표시",
+    "date": "2026-12-11T15:37:08+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-11-release-plan-auto-selection.md",
     "title": "출시 계획에서 다음 일정 자동 선택",
     "date": "2026-12-11T15:32:19+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-11-giant-goblin-hammer.md",
     "title": "거대 고블린 망치병 96픽셀 시안",
     "date": "2026-12-11T14:17:21+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-11-ground-effect-y-sort.md",
-    "title": "사망 연기와 다운 먼지의 발밑 Y 정렬",
-    "date": "2026-12-11T14:15:36+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
