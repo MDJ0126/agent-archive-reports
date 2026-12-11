@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-11-move-team-color-fixed.md",
+    "title": "Godot 및 제작대 이동 모션 진영색 수정",
+    "date": "2026-12-11T15:54:34+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-11-dashboard-ui-verification-guide.md",
     "title": "대시보드 UI 검증 지침 분리",
     "date": "2026-12-11T15:47:32+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-11-giant-goblin-hunched.md",
     "title": "거대 고블린 망치병 허리 자세 수정",
     "date": "2026-12-11T14:33:24+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-11-death-smoke-character-lineup.md",
-    "title": "전투 캐릭터 5종 사망 연출 비교",
-    "date": "2026-12-11T14:31:34+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
