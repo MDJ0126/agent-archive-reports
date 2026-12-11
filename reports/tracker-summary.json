@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-11-splash-pixeloe.md",
+    "title": "기존 스플래시 원화 PixelOE 변환",
+    "date": "2026-12-11T18:02:49+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-11-splash-production-pixel-art.md",
     "title": "스플래시 제작대 도트 화풍과 창 자세 수정",
     "date": "2026-12-11T17:59:59+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-11-studio-naming-and-footprint-verification.md",
     "title": "스튜디오 표기 변경과 캐릭터 몸통 폭 검증",
     "date": "2026-12-11T15:56:23+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-11-move-team-color-fixed.md",
-    "title": "Godot 및 제작대 이동 모션 진영색 수정",
-    "date": "2026-12-11T15:54:34+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-11-daily-journal-run.md",
