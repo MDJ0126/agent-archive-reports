@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-11-production-retry-failed-motions.md",
+    "title": "실패한 제작대 모션 재시도",
+    "date": "2026-12-11T17:51:28+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-11-splash-torchlight-standoff.md",
     "title": "스플래시 횃불 대치 일러스트",
     "date": "2026-12-11T17:50:00+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-11-git-commit-push-scope.md",
     "title": "캠프 가디언 커밋 범위와 푸시 지침 확인",
     "date": "2026-12-11T15:37:52+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-11-release-roadmap-dday.md",
-    "title": "출시 로드맵 카드 D-day 표시",
-    "date": "2026-12-11T15:37:08+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-11-daily-journal-run.md",
