@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-11-save-enhanced-pixellab-prompt.md",
+    "title": "PixelLab 강화 프롬프트를 다음 요청에 저장",
+    "date": "2026-12-11T14:09:17+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-11-goblin-non-attack-motions.md",
     "title": "고블린 비공격 모션 제작과 기본 프레임 크기 변경",
     "date": "2026-12-11T14:01:05+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-11-goblin-stone-bag.md",
     "title": "고블린 투석병 돌가방 확대",
     "date": "2026-12-11T13:13:47+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-11-goblin-stone-thrower.md",
-    "title": "고블린 투석병 대표 도트",
-    "date": "2026-12-11T13:12:22+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
