@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-11-death-smoke-imagegen.md",
+    "title": "ImageGen 사망 연기 교체",
+    "date": "2026-12-11T14:28:54+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-11-giant-goblin-lean.md",
     "title": "거대 고블린 망치병 체형 조정",
     "date": "2026-12-11T14:25:35+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-11-goblin-team-color-imagegen.md",
     "title": "고블린 전사·투석병 이미지젠 진영색 시안",
     "date": "2026-12-11T13:25:52+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-11-goblin-cloth-team-color.md",
-    "title": "고블린 전사와 투석병 복식 진영색",
-    "date": "2026-12-11T13:21:59+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
