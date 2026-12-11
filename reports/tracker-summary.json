@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-11-summon-lightning.md",
+    "title": "화면 상단에서 내리치는 소환 번개",
+    "date": "2026-12-11T15:04:24+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-11-summon-imagegen-tall.md",
     "title": "전장 톤에 맞춘 두 배 높이 소환 빛기둥",
     "date": "2026-12-11T15:00:01+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-11-ground-dust-team-color.md",
     "title": "다운 먼지 비교 캡처의 진영색 확인",
     "date": "2026-12-11T13:51:02+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-11-ground-dust-character-preview.md",
-    "title": "전투 캐릭터 5종 다운 먼지 비교",
-    "date": "2026-12-11T13:45:41+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
