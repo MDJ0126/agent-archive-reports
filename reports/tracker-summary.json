@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-11-goblin-shaman-hood.md",
+    "title": "고블린 주술사 후드와 수염 시안",
+    "date": "2026-12-11T12:41:28+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-11-goblin-shaman-matched.md",
     "title": "기존 고블린 디자인을 살린 주술사",
     "date": "2026-12-11T12:38:56+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-current-production-roster.md",
     "title": "제작대 기준 게임 캐릭터 로스터 갱신",
     "date": "2026-12-10T23:35:37+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-scene-list-cleanup.md",
-    "title": "씬 관계도와 팀 색상 검수 씬 정리",
-    "date": "2026-12-10T23:32:40+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
