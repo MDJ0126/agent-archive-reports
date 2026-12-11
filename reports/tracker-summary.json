@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-11-summon-ray-white.md",
+    "title": "화면 위에서 내려오는 흰 빛줄기 소환",
+    "date": "2026-12-11T15:21:44+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-11-summon-lightning-angular.md",
     "title": "굵은 주 줄기와 갈라지는 가지의 흰색 소환 번개",
     "date": "2026-12-11T15:16:17+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-11-save-enhanced-pixellab-prompt.md",
     "title": "PixelLab 강화 프롬프트를 다음 요청에 저장",
     "date": "2026-12-11T14:09:17+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-11-goblin-non-attack-motions.md",
-    "title": "고블린 비공격 모션 제작과 기본 프레임 크기 변경",
-    "date": "2026-12-11T14:01:05+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
