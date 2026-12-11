@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-11-ingame-character-team-colors.md",
+    "title": "Godot 전 캐릭터 모션 진영색 검수",
+    "date": "2026-12-11T15:44:33+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-11-git-commit-push-completed.md",
     "title": "캠프 가디언 커밋 및 푸시",
     "date": "2026-12-11T15:40:11+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-11-death-smoke-imagegen.md",
     "title": "ImageGen 사망 연기 교체",
     "date": "2026-12-11T14:28:54+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-11-giant-goblin-lean.md",
-    "title": "거대 고블린 망치병 체형 조정",
-    "date": "2026-12-11T14:25:35+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
