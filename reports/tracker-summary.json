@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-11-armored-cavalry-crest-applied.md",
+    "title": "철갑 기병 투구 갈퀴 적용",
+    "date": "2026-12-11T13:01:14+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-11-goblin-spearman.md",
     "title": "기존 고블린 전사의 창 장비 시안",
     "date": "2026-12-11T13:00:59+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-11-mounted-officer-helmet.md",
     "title": "기마 돌격병 상급 장교 투구",
     "date": "2026-12-11T12:19:32+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-11-mounted-right-redraw.md",
-    "title": "기마 돌격병 오른쪽 경계 자세 재작화",
-    "date": "2026-12-11T12:16:51+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
