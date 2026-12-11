@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-11-character-hitbox-height.md",
+    "title": "제작대 히트박스 높이 설정",
+    "date": "2026-12-11T16:01:51+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-11-unit-outline-preview-audit.md",
     "title": "고블린과 철갑 기병의 외곽 표현 확인",
     "date": "2026-12-11T15:58:28+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-11-summon-light.md",
     "title": "지정 위치에서 나타나는 공용 소환 연출",
     "date": "2026-12-11T14:47:16+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-11-giant-goblin-larger-face.md",
-    "title": "거대 고블린 망치병 얼굴 비율 수정",
-    "date": "2026-12-11T14:40:19+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
