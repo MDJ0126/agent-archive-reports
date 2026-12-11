@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-11-production-team-palette.md",
+    "title": "제작 진행 관계도에 진영색 팔레트 배치",
+    "date": "2026-12-11T16:35:48+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-11-knight-and-goblins-eight-teams.md",
     "title": "재작화 고블린 3종과 철갑 기병 8팀 비교",
     "date": "2026-12-11T16:35:28+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-11-summon-silhouette-one-second.md",
     "title": "소환 실루엣 색 복원 1초 조정",
     "date": "2026-12-11T15:27:14+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-11-summon-silhouette.md",
-    "title": "소환 시 검은 실루엣에서 원래 색으로 복원",
-    "date": "2026-12-11T15:25:52+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-11-daily-journal-run.md",
