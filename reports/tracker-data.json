@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-11-hitbox-near-corner-drag.md",
+    "title": "히트박스 모서리 주변 드래그 판정",
+    "date": "2026-12-11T16:17:51+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-11-hitbox-corner-drag-modal.md",
     "title": "히트박스 모서리 편집과 공통 모달 적용",
     "date": "2026-12-11T16:07:13+09:00"
