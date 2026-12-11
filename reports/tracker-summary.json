@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-11-ground-dust-occlusion.md",
+    "title": "뒤쪽 먼지·캐릭터·앞쪽 먼지 렌더링 순서",
+    "date": "2026-12-11T13:17:33+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-11-goblin-stone-thrower-size-adjusted.md",
     "title": "고블린 투석병 대표 도트 크기 조정",
     "date": "2026-12-11T13:17:20+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-11-goblin-shaman-no-outline.md",
     "title": "고블린 주술사 외곽선 수정",
     "date": "2026-12-11T12:53:37+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-11-ironclad-cavalry-name-ground.md",
-    "title": "철갑 기병 이름과 바닥 정렬 수정",
-    "date": "2026-12-11T12:51:43+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
