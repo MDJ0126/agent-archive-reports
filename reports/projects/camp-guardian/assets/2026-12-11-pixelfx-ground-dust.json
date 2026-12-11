@@ -1,0 +1,281 @@
+{
+  "frames": {
+    "ground-dust-00.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 24
+      },
+      "duration": 33
+    },
+    "ground-dust-01.png": {
+      "frame": {
+        "x": 80,
+        "y": 0,
+        "w": 80,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 24
+      },
+      "duration": 34
+    },
+    "ground-dust-02.png": {
+      "frame": {
+        "x": 160,
+        "y": 0,
+        "w": 80,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 24
+      },
+      "duration": 33
+    },
+    "ground-dust-03.png": {
+      "frame": {
+        "x": 240,
+        "y": 0,
+        "w": 80,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 24
+      },
+      "duration": 33
+    },
+    "ground-dust-04.png": {
+      "frame": {
+        "x": 0,
+        "y": 24,
+        "w": 80,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 24
+      },
+      "duration": 34
+    },
+    "ground-dust-05.png": {
+      "frame": {
+        "x": 80,
+        "y": 24,
+        "w": 80,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 24
+      },
+      "duration": 33
+    },
+    "ground-dust-06.png": {
+      "frame": {
+        "x": 160,
+        "y": 24,
+        "w": 80,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 24
+      },
+      "duration": 33
+    },
+    "ground-dust-07.png": {
+      "frame": {
+        "x": 240,
+        "y": 24,
+        "w": 80,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 24
+      },
+      "duration": 34
+    },
+    "ground-dust-08.png": {
+      "frame": {
+        "x": 0,
+        "y": 48,
+        "w": 80,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 24
+      },
+      "duration": 33
+    },
+    "ground-dust-09.png": {
+      "frame": {
+        "x": 80,
+        "y": 48,
+        "w": 80,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 24
+      },
+      "duration": 33
+    },
+    "ground-dust-10.png": {
+      "frame": {
+        "x": 160,
+        "y": 48,
+        "w": 80,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 24
+      },
+      "duration": 34
+    },
+    "ground-dust-11.png": {
+      "frame": {
+        "x": 240,
+        "y": 48,
+        "w": 80,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 24
+      },
+      "duration": 33
+    }
+  },
+  "meta": {
+    "app": "pixelfx (custom dustRing render)",
+    "image": "2026-12-11-pixelfx-ground-dust.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 320,
+      "h": 72
+    },
+    "scale": "1",
+    "fps": 30,
+    "loop": false,
+    "pivot": {
+      "x": 40,
+      "y": 16
+    },
+    "frameTags": [
+      {
+        "name": "ground-dust",
+        "from": 0,
+        "to": 11,
+        "direction": "forward",
+        "repeat": "1"
+      }
+    ]
+  }
+}
