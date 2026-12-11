@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-11-mounted-right-redraw.md",
+    "title": "기마 돌격병 오른쪽 경계 자세 재작화",
+    "date": "2026-12-11T12:16:51+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-11-mounted-right-facing.md",
     "title": "기마 돌격병 우향 경계 대기 도트",
     "date": "2026-12-11T12:12:30+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-10-save-blank-motion-prompt.md",
     "title": "제작대 빈 프롬프트에서도 모션 설정 저장",
     "date": "2026-12-10T22:43:41+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-10-production-arithmetic-input.md",
-    "title": "제작대 모션 팝업 숫자 연산 입력",
-    "date": "2026-12-10T22:39:08+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
