@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-11-goblin-non-attack-motions.md",
+    "title": "고블린 비공격 모션 제작과 기본 프레임 크기 변경",
+    "date": "2026-12-11T14:01:05+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-11-death-smoke.md",
     "title": "사망 시 검은 연기와 시체 제거",
     "date": "2026-12-11T13:54:43+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-11-goblin-stone-thrower.md",
     "title": "고블린 투석병 대표 도트",
     "date": "2026-12-11T13:12:22+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-11-ground-dust-independent.md",
-    "title": "다운 먼지 앞뒤 이펙트 독립 제작",
-    "date": "2026-12-11T13:12:12+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
