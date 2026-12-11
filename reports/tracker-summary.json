@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-11-ground-effect-y-sort.md",
+    "title": "사망 연기와 다운 먼지의 발밑 Y 정렬",
+    "date": "2026-12-11T14:15:36+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-11-death-smoke-plus32.md",
     "title": "사망 연기 폭을 캐릭터 원본보다 32픽셀 확대",
     "date": "2026-12-11T14:12:20+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-11-ground-dust-occlusion.md",
     "title": "뒤쪽 먼지·캐릭터·앞쪽 먼지 렌더링 순서",
     "date": "2026-12-11T13:17:33+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-11-goblin-stone-thrower-size-adjusted.md",
-    "title": "고블린 투석병 대표 도트 크기 조정",
-    "date": "2026-12-11T13:17:20+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
