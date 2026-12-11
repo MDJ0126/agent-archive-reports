@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-11-ground-dust-pixelfx-blend.md",
+    "title": "공용 다운 먼지에 PixelFX 보강",
+    "date": "2026-12-11T12:54:39+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-11-goblin-shaman-no-outline.md",
     "title": "고블린 주술사 외곽선 수정",
     "date": "2026-12-11T12:53:37+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-11-battle-selection-ring-tone.md",
     "title": "전투 바닥의 선택 링 톤 조정",
     "date": "2026-12-11T01:27:34+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-11-mounted-sentry-idle.md",
-    "title": "기마 돌격병 경계 대기 대표 도트",
-    "date": "2026-12-11T01:27:02+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
