@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-11-ground-dust-isolated.md",
+    "title": "캐릭터 없이 다운 먼지 앞뒤 비교",
+    "date": "2026-12-11T13:09:09+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-11-goblin-hooded-archer.md",
     "title": "후드를 쓴 고블린 궁수 대표 도트",
     "date": "2026-12-11T13:07:56+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-11-goblin-shaman-hood.md",
     "title": "고블린 주술사 후드와 수염 시안",
     "date": "2026-12-11T12:41:28+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-11-ground-dust.md",
-    "title": "공용 다운 먼지 이펙트",
-    "date": "2026-12-11T12:41:24+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
