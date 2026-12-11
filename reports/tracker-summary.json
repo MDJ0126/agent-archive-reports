@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-11-death-smoke-plus32.md",
+    "title": "사망 연기 폭을 캐릭터 원본보다 32픽셀 확대",
+    "date": "2026-12-11T14:12:20+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-11-production-roster-idle-clips.md",
     "title": "제작대 캐릭터 목록에서 대기 모션 반복 재생",
     "date": "2026-12-11T14:11:00+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-11-goblin-stone-thrower-size-adjusted.md",
     "title": "고블린 투석병 대표 도트 크기 조정",
     "date": "2026-12-11T13:17:20+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-11-goblin-stone-thrower-scale.md",
-    "title": "고블린 전사와 투석병 크기 비교",
-    "date": "2026-12-11T13:16:24+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
