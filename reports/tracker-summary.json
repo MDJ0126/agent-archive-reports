@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-11-release-plan-auto-selection.md",
+    "title": "출시 계획에서 다음 일정 자동 선택",
+    "date": "2026-12-11T15:32:19+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-11-summon-silhouette-one-second.md",
     "title": "소환 실루엣 색 복원 1초 조정",
     "date": "2026-12-11T15:27:14+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-11-ground-effect-y-sort.md",
     "title": "사망 연기와 다운 먼지의 발밑 Y 정렬",
     "date": "2026-12-11T14:15:36+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-11-death-smoke-plus32.md",
-    "title": "사망 연기 폭을 캐릭터 원본보다 32픽셀 확대",
-    "date": "2026-12-11T14:12:20+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
