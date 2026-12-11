@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-11-studio-character-creation-fields.md",
+    "title": "스튜디오 캐릭터 생성 항목 정리",
+    "date": "2026-12-11T12:44:54+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-11-retire-character-concept-sheet.md",
     "title": "캐릭터 시안도 제작 단계 제거",
     "date": "2026-12-11T12:42:29+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-11-game-ui-scene-paths.md",
     "title": "게임 화면 씬과 설정 프리팹 경로 정리",
     "date": "2026-12-11T01:04:24+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-11-style-reference-ranged-sprites.md",
-    "title": "채택 캐릭터 화풍 기준 추가와 원거리 도트 재제작",
-    "date": "2026-12-11T00:57:26+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
