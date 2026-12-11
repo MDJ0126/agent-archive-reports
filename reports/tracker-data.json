@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-11-dashboard-ui-verification-guide.md",
+    "title": "대시보드 UI 검증 지침 분리",
+    "date": "2026-12-11T15:47:32+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-11-ingame-character-team-colors.md",
     "title": "Godot 전 캐릭터 모션 진영색 검수",
     "date": "2026-12-11T15:44:33+09:00"
