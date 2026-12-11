@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-11-reworked-cavalry-and-thrower.md",
+    "title": "철갑 기병 갑옷과 투석병 진영색 재검수",
+    "date": "2026-12-11T16:21:26+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-11-hitbox-near-corner-drag.md",
     "title": "히트박스 모서리 주변 드래그 판정",
     "date": "2026-12-11T16:17:51+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-11-summon-lightning-white.md",
     "title": "외곽선 없는 가는 흰색 소환 번개",
     "date": "2026-12-11T15:12:49+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-11-summon-lightning-blue.md",
-    "title": "흰색과 파란색 소환 번개 16프레임",
-    "date": "2026-12-11T15:08:29+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-11-daily-journal-run.md",
