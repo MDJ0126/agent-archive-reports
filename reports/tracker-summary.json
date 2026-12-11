@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-11-production-board-render-fix.md",
+    "title": "캐릭터 제작대 상세 로딩 복구",
+    "date": "2026-12-11T12:47:38+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-11-studio-character-creation-fields.md",
     "title": "스튜디오 캐릭터 생성 항목 정리",
     "date": "2026-12-11T12:44:54+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-11-roban-ring-height.md",
     "title": "제작대 X축 보정과 전투 링 높이 분리",
     "date": "2026-12-11T01:22:39+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-11-game-ui-scene-paths.md",
-    "title": "게임 화면 씬과 설정 프리팹 경로 정리",
-    "date": "2026-12-11T01:04:24+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-10-daily-journal-run.md",
