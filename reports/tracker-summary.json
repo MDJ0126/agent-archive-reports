@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-12-report-image-vertical-actions.md",
+    "title": "이미지 형식에 관계없이 세로 작업 버튼 적용",
+    "date": "2026-12-12T16:10:40+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-12-tabletop-hud-augment-redesign.md",
     "title": "테이블형 자원 HUD와 프리즘 증강 디자인",
     "date": "2026-12-12T16:06:00+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-12-12-report-attachment-buttons.md",
     "title": "보고서 첨부 파일을 아이콘 버튼으로 표시",
     "date": "2026-12-12T09:00:00+09:00"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-12-11-daily-journal-run.md",
-    "title": "12월 10일 프로젝트 일지 두 편 발행",
-    "date": "2026-12-11T14:58:02+09:00"
   },
   {
     "path": "projects/reddit/posts/2026-12-03-account-appeal-response.md",
