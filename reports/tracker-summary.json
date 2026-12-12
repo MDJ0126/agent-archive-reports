@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-12-thunder-card-motion-revision.md",
+    "title": "번개 줄기의 낙하와 재점멸 애니메이션",
+    "date": "2026-12-12T18:59:20+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-12-thunder-card-ground-revision.md",
     "title": "화면 상단에서 떨어지는 번개와 넓은 지면 효과",
     "date": "2026-12-12T18:57:15+09:00"
@@ -103,11 +108,6 @@
     "path": "projects/camp-guardian/posts/2026-12-12-ground-card-previews.md",
     "title": "소환과 천둥 강타의 바닥 조준 미리보기",
     "date": "2026-12-12T17:17:30+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-12-prism-contour-laser.md",
-    "title": "프리즘 카드 윤곽을 타는 레이저",
-    "date": "2026-12-12T17:11:44+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-12-report-mobile-gif-pause.md",
