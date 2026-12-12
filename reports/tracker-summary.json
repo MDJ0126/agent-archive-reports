@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-12-report-gif-player.md",
+    "title": "보고서 GIF 재생기와 이미지 확대 모달",
+    "date": "2026-12-12T15:30:34+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-12-stylized-combat-hud.md",
     "title": "전투 HUD 재디자인과 스타일라이즈 지침 보강",
     "date": "2026-12-12T15:28:52+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-12-09-daily-journal-run.md",
     "title": "12월 8일 프로젝트 일지 두 편 발행",
     "date": "2026-12-09T15:01:30+09:00"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-12-09-activity-dash-colors-deployment.md",
-    "title": "오늘 칸의 게시물 수별 점선 색상 운영 배포",
-    "date": "2026-12-09T02:48:37+09:00"
   },
   {
     "path": "projects/reddit/posts/2026-12-03-account-appeal-response.md",
