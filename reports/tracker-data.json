@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-12-report-mobile-gif-pause.md",
+    "title": "모바일 GIF 일시정지와 프레임 이동 지원",
+    "date": "2026-12-12T16:36:22+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-12-prism-edge-fire-shader.md",
     "title": "프리즘 카드 테두리 불꽃 셰이더",
     "date": "2026-12-12T16:36:03+09:00"
