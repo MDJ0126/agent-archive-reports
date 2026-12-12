@@ -5,6 +5,11 @@
     "date": "2026-12-12T15:51:41+09:00"
   },
   {
+    "path": "projects/codex-config/posts/2026-12-12-report-gif-hit-zones.md",
+    "title": "GIF 재생 조작 영역과 별도 이미지 확대 버튼",
+    "date": "2026-12-12T15:50:55+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-12-masked-card-prism-rim.md",
     "title": "카드 삽화 마스크와 프리즘 외곽 반사",
     "date": "2026-12-12T15:48:31+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-12-10-related-report-layout.md",
     "title": "모달의 관련 보고서 목록 배치 개선",
     "date": "2026-12-10T01:28:56+09:00"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-12-10-report-modal-history-alignment.md",
-    "title": "모달 이동 버튼 정렬과 구분선 수정",
-    "date": "2026-12-10T01:19:09+09:00"
   },
   {
     "path": "projects/reddit/posts/2026-12-03-account-appeal-response.md",
