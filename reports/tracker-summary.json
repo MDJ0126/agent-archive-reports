@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-12-production-auto-refresh.md",
+    "title": "제작대 자동 갱신 복구",
+    "date": "2026-12-12T18:23:25+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-12-card-eligible-preview.md",
     "title": "카드 적용 가능 대상과 효과 범위 강조 분리",
     "date": "2026-12-12T18:18:10+09:00"
@@ -103,11 +108,6 @@
     "path": "projects/camp-guardian/posts/2026-12-12-prism-edge-fire-shader.md",
     "title": "프리즘 카드 테두리 불꽃 셰이더",
     "date": "2026-12-12T16:36:03+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-12-prism-fire-phases-and-battle-tables.md",
-    "title": "프리즘 카드 불꽃과 전투 데이터 테이블",
-    "date": "2026-12-12T16:30:32+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-12-report-image-loading-animation.md",

@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-12-production-auto-refresh.md",
+    "title": "제작대 자동 갱신 복구",
+    "date": "2026-12-12T18:23:25+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-12-card-eligible-preview.md",
     "title": "카드 적용 가능 대상과 효과 범위 강조 분리",
     "date": "2026-12-12T18:18:10+09:00"
