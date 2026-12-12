@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-12-report-attachment-direct-download.md",
+    "title": "보고서 첨부 버튼을 바로 다운로드로 변경",
+    "date": "2026-12-12T17:47:04+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-12-card-list-korean-memos.md",
     "title": "전투 카드 미사용 행 삭제와 한글 설명 열",
     "date": "2026-12-12T17:45:29+09:00"
