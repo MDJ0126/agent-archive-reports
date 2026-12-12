@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-12-studio-development-guide-refresh.md",
+    "title": "스튜디오 개발 지침 정리",
+    "date": "2026-12-12T18:27:04+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-12-production-auto-refresh.md",
     "title": "제작대 자동 갱신 복구",
     "date": "2026-12-12T18:23:25+09:00"
