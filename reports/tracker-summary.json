@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-12-prism-refined.md",
+    "title": "프리즘 카드 프레임과 은은한 반사",
+    "date": "2026-12-12T15:43:46+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-12-report-gif-studio-overlay.md",
     "title": "GIF 자동 반복 재생과 스튜디오식 조작부",
     "date": "2026-12-12T15:41:19+09:00"
@@ -163,11 +168,6 @@
     "path": "projects/camp-guardian/posts/2026-12-11-splash-shield-occlusion.md",
     "title": "스플래시 창방패병 방패 위치 수정",
     "date": "2026-12-11T18:12:21+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-11-splash-spear-grip.md",
-    "title": "스플래시 횃불 위치와 창방패병 자세 수정",
-    "date": "2026-12-11T18:08:39+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-11-daily-journal-run.md",
