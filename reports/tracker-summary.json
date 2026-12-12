@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-12-studio-sprite-sheet-original.md",
+    "title": "스튜디오 스프라이트 시트 원본 보기",
+    "date": "2026-12-12T15:24:04+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-12-gif-copy-actions.md",
     "title": "GIF 현재 프레임과 원본 복사 분리",
     "date": "2026-12-12T15:23:54+09:00"
@@ -128,11 +133,6 @@
     "path": "projects/camp-guardian/posts/2026-12-11-splash-white-card.md",
     "title": "스플래시 병사 팔과 창 길이 수정",
     "date": "2026-12-11T17:58:17+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-11-splash-summon-guard.md",
-    "title": "스플래시 카드 앞면과 달빛 톤 수정",
-    "date": "2026-12-11T17:56:39+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-11-daily-journal-run.md",
