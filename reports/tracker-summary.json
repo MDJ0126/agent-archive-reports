@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-12-thunder-card-ground-revision.md",
+    "title": "화면 상단에서 떨어지는 번개와 넓은 지면 효과",
+    "date": "2026-12-12T18:57:15+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-12-thunder-card-tone-revision.md",
     "title": "번개 카드 효과의 썸네일 화풍 수정",
     "date": "2026-12-12T18:47:30+09:00"
@@ -103,11 +108,6 @@
     "path": "projects/camp-guardian/posts/2026-12-12-prism-contour-laser.md",
     "title": "프리즘 카드 윤곽을 타는 레이저",
     "date": "2026-12-12T17:11:44+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-12-prism-two-dot-orbit.md",
-    "title": "프리즘 카드 테두리를 도는 두 점",
-    "date": "2026-12-12T17:08:32+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-12-report-mobile-gif-pause.md",
