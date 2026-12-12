@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-12-augment-draw-gifs.md",
+    "title": "지휘 마나 드로우와 세 증강의 실전 GIF",
+    "date": "2026-12-12T15:15:16+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-12-prism-reward-equipment.md",
     "title": "중앙 보상 프리즘 연출과 장비 15종",
     "date": "2026-12-12T15:09:55+09:00"
@@ -113,11 +118,6 @@
     "path": "projects/camp-guardian/posts/2026-12-11-splash-card-duel.md",
     "title": "스플래시 카드 대치 연출 수정",
     "date": "2026-12-11T17:53:17+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-11-production-retry-failed-motions.md",
-    "title": "실패한 제작대 모션 재시도",
-    "date": "2026-12-11T17:51:28+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-11-daily-journal-run.md",
