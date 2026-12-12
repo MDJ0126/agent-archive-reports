@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-12-report-scroll-fades.md",
+    "title": "게시물 본문에 스크롤 그라데이션 추가",
+    "date": "2026-12-12T15:32:22+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-12-report-gif-player.md",
     "title": "보고서 GIF 재생기와 이미지 확대 모달",
     "date": "2026-12-12T15:30:34+09:00"

@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-12-report-scroll-fades.md",
+    "title": "게시물 본문에 스크롤 그라데이션 추가",
+    "date": "2026-12-12T15:32:22+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-12-report-gif-player.md",
     "title": "보고서 GIF 재생기와 이미지 확대 모달",
     "date": "2026-12-12T15:30:34+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-12-09-inline-report.md",
     "title": "게시물 본문을 목록에서 바로 펼치기",
     "date": "2026-12-09T23:30:54+09:00"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-12-09-daily-journal-run.md",
-    "title": "12월 8일 프로젝트 일지 두 편 발행",
-    "date": "2026-12-09T15:01:30+09:00"
   },
   {
     "path": "projects/reddit/posts/2026-12-03-account-appeal-response.md",
