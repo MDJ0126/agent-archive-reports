@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-12-card-target-only-brightness.md",
+    "title": "카드 조준 시 효과 대상만 밝게 표시",
+    "date": "2026-12-12T17:56:54+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-12-enemy-hand-flight.md",
     "title": "적 지휘관 손패와 카드 비행",
     "date": "2026-12-12T17:55:50+09:00"
@@ -118,11 +123,6 @@
     "path": "projects/codex-config/posts/2026-12-12-report-image-vertical-actions.md",
     "title": "이미지 형식에 관계없이 세로 작업 버튼 적용",
     "date": "2026-12-12T16:10:40+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-12-tabletop-hud-augment-redesign.md",
-    "title": "테이블형 자원 HUD와 프리즘 증강 디자인",
-    "date": "2026-12-12T16:06:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-12-report-image-action-tooltip.md",
