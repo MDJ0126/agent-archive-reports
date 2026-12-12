@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-12-report-scroll-fades-deployment.md",
+    "title": "게시물 스크롤 그라데이션 배포",
+    "date": "2026-12-12T15:35:04+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-12-hand-tier-station.md",
     "title": "실버·골드·프리즘 카드와 통합 전투 HUD",
     "date": "2026-12-12T15:34:27+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-12-09-inline-report-deployment.md",
     "title": "게시물 펼치기 운영 배포",
     "date": "2026-12-09T23:37:23+09:00"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-12-09-inline-report.md",
-    "title": "게시물 본문을 목록에서 바로 펼치기",
-    "date": "2026-12-09T23:30:54+09:00"
   },
   {
     "path": "projects/reddit/posts/2026-12-03-account-appeal-response.md",
