@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-12-tabletop-hud-augment-redesign.md",
+    "title": "테이블형 자원 HUD와 프리즘 증강 디자인",
+    "date": "2026-12-12T16:06:00+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-12-report-image-action-tooltip.md",
     "title": "이미지 작업 버튼에 즉시 표시되는 툴팁",
     "date": "2026-12-12T16:02:20+09:00"
@@ -188,11 +193,6 @@
     "path": "projects/codex-config/posts/2026-12-12-report-attachment-buttons.md",
     "title": "보고서 첨부 파일을 아이콘 버튼으로 표시",
     "date": "2026-12-12T09:00:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-11-production-roster-team-motions.md",
-    "title": "제작대 캐릭터 모션별 8진영 비교",
-    "date": "2026-12-11T18:41:46+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-11-daily-journal-run.md",
