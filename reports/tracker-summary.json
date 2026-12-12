@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-12-card-list-korean-memos.md",
+    "title": "전투 카드 미사용 행 삭제와 한글 설명 열",
+    "date": "2026-12-12T17:45:29+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-12-live-table-refresh.md",
     "title": "스튜디오 데이터 테이블 실시간 갱신과 첫 셀 선택",
     "date": "2026-12-12T17:42:13+09:00"
@@ -133,11 +138,6 @@
     "path": "projects/codex-config/posts/2026-12-12-report-gif-hit-zones.md",
     "title": "GIF 재생 조작 영역과 별도 이미지 확대 버튼",
     "date": "2026-12-12T15:50:55+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-12-masked-card-prism-rim.md",
-    "title": "카드 삽화 마스크와 프리즘 외곽 반사",
-    "date": "2026-12-12T15:48:31+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-12-report-gif-clipboard-paste.md",
