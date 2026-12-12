@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-12-report-gif-clipboard-paste.md",
+    "title": "GIF 복사의 일반 이미지 붙여넣기 호환",
+    "date": "2026-12-12T15:44:05+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-12-prism-refined.md",
     "title": "프리즘 카드 프레임과 은은한 반사",
     "date": "2026-12-12T15:43:46+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-12-10-report-modal-history-alignment.md",
     "title": "모달 이동 버튼 정렬과 구분선 수정",
     "date": "2026-12-10T01:19:09+09:00"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-12-10-report-modal-history.md",
-    "title": "모달에서 관련 게시물 이동과 앞뒤 기록",
-    "date": "2026-12-10T01:15:43+09:00"
   },
   {
     "path": "projects/reddit/posts/2026-12-03-account-appeal-response.md",
