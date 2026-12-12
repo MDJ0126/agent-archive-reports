@@ -5,6 +5,11 @@
     "date": "2026-12-12T15:35:04+09:00"
   },
   {
+    "path": "projects/codex-config/posts/2026-12-12-report-image-frameless-viewer.md",
+    "title": "이미지 형식 배지와 테두리 없는 확대 화면",
+    "date": "2026-12-12T15:35:03+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-12-hand-tier-station.md",
     "title": "실버·골드·프리즘 카드와 통합 전투 HUD",
     "date": "2026-12-12T15:34:27+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-12-09-smooth-report-expansion.md",
     "title": "게시물 로딩 표시와 펼침 애니메이션",
     "date": "2026-12-09T23:40:42+09:00"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-12-09-inline-report-deployment.md",
-    "title": "게시물 펼치기 운영 배포",
-    "date": "2026-12-09T23:37:23+09:00"
   },
   {
     "path": "projects/reddit/posts/2026-12-03-account-appeal-response.md",
