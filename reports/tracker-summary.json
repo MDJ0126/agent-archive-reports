@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-12-prism-sheen-mana-slosh.md",
+    "title": "프리즘 결정 반사와 마나 구슬 물결",
+    "date": "2026-12-12T15:40:08+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-12-report-scroll-fades-stronger.md",
     "title": "게시물 스크롤 그라데이션을 더 선명하게 조정",
     "date": "2026-12-12T15:37:12+09:00"
@@ -158,11 +163,6 @@
     "path": "projects/camp-guardian/posts/2026-12-11-splash-spear-grip.md",
     "title": "스플래시 횃불 위치와 창방패병 자세 수정",
     "date": "2026-12-11T18:08:39+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-11-production-motion-error.md",
-    "title": "제작대 모션 슬롯의 실패 표시",
-    "date": "2026-12-11T18:08:14+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-11-daily-journal-run.md",
