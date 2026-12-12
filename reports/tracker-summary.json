@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-12-prism-fire-phases-and-battle-tables.md",
+    "title": "프리즘 카드 불꽃과 전투 데이터 테이블",
+    "date": "2026-12-12T16:30:32+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-12-report-image-loading-animation.md",
     "title": "이미지 로딩 중 확보된 영역에 애니메이션 표시",
     "date": "2026-12-12T16:26:28+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/camp-guardian/posts/2026-12-12-fusion-outline.md",
     "title": "합성 캐릭터 외곽선 표시",
     "date": "2026-12-12T14:56:24+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-12-unit-fusion.md",
-    "title": "동료 합성 가능 표시와 별 등급",
-    "date": "2026-12-12T14:44:38+09:00"
   },
   {
     "path": "projects/reddit/posts/2026-12-03-account-appeal-response.md",
