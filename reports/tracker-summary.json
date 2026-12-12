@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-12-prism-quiet-embers.md",
+    "title": "프리즘 카드의 잔잔한 불꽃 스프라이트",
+    "date": "2026-12-12T16:54:17+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-12-report-mobile-gif-pause.md",
     "title": "모바일 GIF 일시정지와 프레임 이동 지원",
     "date": "2026-12-12T16:36:22+09:00"
@@ -188,11 +193,6 @@
     "path": "projects/camp-guardian/posts/2026-12-12-prism-reward-equipment.md",
     "title": "중앙 보상 프리즘 연출과 장비 15종",
     "date": "2026-12-12T15:09:55+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-12-reward-tier-concept.md",
-    "title": "중앙 보상 선택 UI의 실버·골드·프리즘 시안",
-    "date": "2026-12-12T15:04:41+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-12-daily-journal-run.md",
