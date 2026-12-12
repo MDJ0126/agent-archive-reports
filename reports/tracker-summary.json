@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-12-hand-tier-station.md",
+    "title": "실버·골드·프리즘 카드와 통합 전투 HUD",
+    "date": "2026-12-12T15:34:27+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-12-report-scroll-fades.md",
     "title": "게시물 본문에 스크롤 그라데이션 추가",
     "date": "2026-12-12T15:32:22+09:00"
@@ -138,11 +143,6 @@
     "path": "projects/camp-guardian/posts/2026-12-11-production-motion-error.md",
     "title": "제작대 모션 슬롯의 실패 표시",
     "date": "2026-12-11T18:08:14+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-11-splash-pixeloe.md",
-    "title": "기존 스플래시 원화 PixelOE 변환",
-    "date": "2026-12-11T18:02:49+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-11-daily-journal-run.md",
