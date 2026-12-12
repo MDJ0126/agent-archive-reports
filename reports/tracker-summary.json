@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-12-thunder-card-tone-revision.md",
+    "title": "번개 카드 효과의 썸네일 화풍 수정",
+    "date": "2026-12-12T18:47:30+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-12-thunder-card-sprite-preview.md",
     "title": "번개 카드 스프라이트 애니메이션 시안",
     "date": "2026-12-12T18:42:35+09:00"
@@ -103,11 +108,6 @@
     "path": "projects/camp-guardian/posts/2026-12-12-prism-two-dot-orbit.md",
     "title": "프리즘 카드 테두리를 도는 두 점",
     "date": "2026-12-12T17:08:32+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-12-prism-pixel-arc-shader.md",
-    "title": "프리즘 카드 픽셀 방전 셰이더",
-    "date": "2026-12-12T17:04:36+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-12-report-mobile-gif-pause.md",
