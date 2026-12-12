@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-12-roban-outline-frame-check.md",
+    "title": "창방패병 외곽선 시안의 이동 프레임 확인",
+    "date": "2026-12-12T22:43:38+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-12-unit-black-outline-preview.md",
     "title": "전투 유닛 검정 외곽선 시안",
     "date": "2026-12-12T22:31:44+09:00"
@@ -103,11 +108,6 @@
     "path": "projects/camp-guardian/posts/2026-12-12-card-list-korean-memos.md",
     "title": "전투 카드 미사용 행 삭제와 한글 설명 열",
     "date": "2026-12-12T17:45:29+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-12-live-table-refresh.md",
-    "title": "스튜디오 데이터 테이블 실시간 갱신과 첫 셀 선택",
-    "date": "2026-12-12T17:42:13+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-12-report-mobile-gif-pause.md",
