@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-12-report-attachment-ui-deployment.md",
+    "title": "파일 유형별 첨부 버튼 공개 사이트 배포",
+    "date": "2026-12-12T14:56:32+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-12-fusion-outline.md",
     "title": "합성 캐릭터 외곽선 표시",
     "date": "2026-12-12T14:56:24+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-12-09-activity-today-outline.md",
     "title": "게시물 활동 잔디에 오늘 날짜 강조",
     "date": "2026-12-09T02:39:30+09:00"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-12-08-daily-journal-run.md",
-    "title": "12월 7일 프로젝트 일지 두 편 발행",
-    "date": "2026-12-08T14:59:26+09:00"
   },
   {
     "path": "projects/reddit/posts/2026-12-03-account-appeal-response.md",
