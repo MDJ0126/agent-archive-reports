@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-12-report-image-format-deployment.md",
+    "title": "이미지 형식 배지와 확대 화면 배포",
+    "date": "2026-12-12T15:36:43+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-12-report-scroll-fades-deployment.md",
     "title": "게시물 스크롤 그라데이션 배포",
     "date": "2026-12-12T15:35:04+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-12-09-report-modal-share-link.md",
     "title": "게시물 모달 복원과 공유 링크 개선",
     "date": "2026-12-09T23:46:27+09:00"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-12-09-smooth-report-expansion.md",
-    "title": "게시물 로딩 표시와 펼침 애니메이션",
-    "date": "2026-12-09T23:40:42+09:00"
   },
   {
     "path": "projects/reddit/posts/2026-12-03-account-appeal-response.md",
