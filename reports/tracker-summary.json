@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-12-archive-auto-refresh.md",
+    "title": "중앙 아카이브 자동 갱신 복구",
+    "date": "2026-12-12T18:28:51+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-12-studio-development-guide-refresh.md",
     "title": "스튜디오 개발 지침 정리",
     "date": "2026-12-12T18:27:04+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-12-12-report-image-action-colors.md",
     "title": "이미지 작업 버튼 색상 분리와 저장소 링크 배포",
     "date": "2026-12-12T15:19:27+09:00"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-12-12-report-image-actions.md",
-    "title": "보고서 모달의 저장소 링크와 이미지 작업 버튼",
-    "date": "2026-12-12T15:16:53+09:00"
   },
   {
     "path": "projects/reddit/posts/2026-12-03-account-appeal-response.md",
