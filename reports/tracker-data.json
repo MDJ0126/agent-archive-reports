@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-12-prism-fire-animation.md",
+    "title": "프리즘 카드 뒤 불꽃의 형태 애니메이션",
+    "date": "2026-12-12T16:16:12+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-12-prism-imagegen-fire.md",
     "title": "ImageGen 흰 불꽃을 프리즘 카드 뒤에 합성",
     "date": "2026-12-12T16:12:05+09:00"

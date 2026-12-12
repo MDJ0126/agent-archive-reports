@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-12-prism-fire-animation.md",
+    "title": "프리즘 카드 뒤 불꽃의 형태 애니메이션",
+    "date": "2026-12-12T16:16:12+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-12-prism-imagegen-fire.md",
     "title": "ImageGen 흰 불꽃을 프리즘 카드 뒤에 합성",
     "date": "2026-12-12T16:12:05+09:00"
@@ -188,11 +193,6 @@
     "path": "projects/codex-config/posts/2026-12-12-report-attachment-file-icons.md",
     "title": "보고서 첨부 파일 유형별 아이콘과 버튼 간격 조정",
     "date": "2026-12-12T14:36:57+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-12-parchment-rewards.md",
-    "title": "전투 보물 상자와 양피지 보상",
-    "date": "2026-12-12T14:36:51+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-12-report-attachment-buttons.md",
