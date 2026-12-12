@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-12-card-aim-palette.md",
+    "title": "카드 조준 바닥 가이드와 대상 색상",
+    "date": "2026-12-12T17:52:41+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-12-deployment-nearest-placement.md",
     "title": "전투 배치의 가까운 빈자리와 손 커서",
     "date": "2026-12-12T17:49:34+09:00"
@@ -128,11 +133,6 @@
     "path": "projects/codex-config/posts/2026-12-12-report-image-action-group.md",
     "title": "보고서 이미지 버튼을 작은 그룹으로 정리",
     "date": "2026-12-12T15:57:41+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-12-prism-rising-flame.md",
-    "title": "프리즘 결정 패턴 다섯 가지와 상승 불꽃",
-    "date": "2026-12-12T15:55:24+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-12-report-browser-tab-refresh.md",
