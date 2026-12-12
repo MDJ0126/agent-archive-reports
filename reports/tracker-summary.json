@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-12-live-table-refresh.md",
+    "title": "스튜디오 데이터 테이블 실시간 갱신과 첫 셀 선택",
+    "date": "2026-12-12T17:42:13+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-12-studio-battle-tables.md",
     "title": "스튜디오 카드·증강·캐릭터 성장 데이터 테이블 표시",
     "date": "2026-12-12T17:36:56+09:00"
@@ -138,11 +143,6 @@
     "path": "projects/codex-config/posts/2026-12-12-report-gif-clipboard-paste.md",
     "title": "GIF 복사의 일반 이미지 붙여넣기 호환",
     "date": "2026-12-12T15:44:05+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-12-prism-refined.md",
-    "title": "프리즘 카드 프레임과 은은한 반사",
-    "date": "2026-12-12T15:43:46+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-12-report-gif-studio-overlay.md",
