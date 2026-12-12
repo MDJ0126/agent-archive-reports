@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-12-report-image-loading-animation.md",
+    "title": "이미지 로딩 중 확보된 영역에 애니메이션 표시",
+    "date": "2026-12-12T16:26:28+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-12-report-image-reservation.md",
     "title": "게시물 이미지 로딩 전 본문 영역 확보",
     "date": "2026-12-12T16:20:11+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/camp-guardian/posts/2026-12-12-unit-fusion.md",
     "title": "동료 합성 가능 표시와 별 등급",
     "date": "2026-12-12T14:44:38+09:00"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-12-12-report-attachment-file-icons.md",
-    "title": "보고서 첨부 파일 유형별 아이콘과 버튼 간격 조정",
-    "date": "2026-12-12T14:36:57+09:00"
   },
   {
     "path": "projects/reddit/posts/2026-12-03-account-appeal-response.md",
