@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-12-prism-sprite-animation.md",
+    "title": "프리즘 불꽃 6프레임 스프라이트 애니메이션",
+    "date": "2026-12-12T16:20:10+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-12-prism-fire-animation.md",
     "title": "프리즘 카드 뒤 불꽃의 형태 애니메이션",
     "date": "2026-12-12T16:16:12+09:00"
@@ -183,11 +188,6 @@
     "path": "projects/camp-guardian/posts/2026-12-12-unit-fusion.md",
     "title": "동료 합성 가능 표시와 별 등급",
     "date": "2026-12-12T14:44:38+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-12-reward-display-tray.md",
-    "title": "전리품 상자 재디자인과 보상 진열대 시안",
-    "date": "2026-12-12T14:42:31+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-12-report-attachment-file-icons.md",
