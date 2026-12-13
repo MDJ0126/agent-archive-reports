@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-13-talisman-shop.md",
+    "title": "마을 부적 상점과 지휘관 장비",
+    "date": "2026-12-13T12:48:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-13-battle-card-loadout.md",
     "title": "전투 카드 편성과 Q·W·E·R 고정 슬롯",
     "date": "2026-12-13T12:47:00+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-12-thunder-card-sprite-preview.md",
     "title": "번개 카드 스프라이트 애니메이션 시안",
     "date": "2026-12-12T18:42:35+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-12-enum-selected-background.md",
-    "title": "스튜디오 드롭다운 선택 배경",
-    "date": "2026-12-12T18:42:14+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-12-archive-auto-refresh.md",
