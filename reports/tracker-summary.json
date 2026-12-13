@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-13-opening-choices.md",
+    "title": "전투 시작 전 병사와 일반 증강 선택",
+    "date": "2026-12-13T12:40:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-13-studio-table-runtime.md",
     "title": "스튜디오 테이블 저장과 게임 적용 시점",
     "date": "2026-12-13T12:37:48+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-12-grade-option-sheets.md",
     "title": "스튜디오 등급 드롭다운과 선택지 시트",
     "date": "2026-12-12T18:16:29+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-12-battle-card-augment-grades.md",
-    "title": "카드와 증강의 실버·골드·프리즘 등급 열",
-    "date": "2026-12-12T18:08:54+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-12-report-attachment-direct-download.md",
