@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-13-unit-enhancement-star-rank.md",
+    "title": "전투 강화에 별 등급과 캐릭터 크기 적용",
+    "date": "2026-12-13T13:50:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-13-unit-enhancement-recapture.md",
     "title": "아군 우클릭부터 강화 성공까지 재촬영",
     "date": "2026-12-13T13:44:00+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-12-screen-pixel-outline.md",
     "title": "화면 1픽셀 검정 외곽선 시안",
     "date": "2026-12-12T22:56:54+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-12-pixelcore-research.md",
-    "title": "Pixelcore 스킬 조사",
-    "date": "2026-12-12T22:55:04+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-12-archive-auto-refresh.md",
