@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-13-motion-overlay-toggle.md",
+    "title": "대표 도트 겹쳐 보기 토글의 위치와 체크 표시",
+    "date": "2026-12-13T14:26:40+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-13-motion-alignment-overlay.md",
     "title": "제작대 모션과 대표 도트 겹쳐 보기",
     "date": "2026-12-13T14:07:44+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-13-lol-augment-study.md",
     "title": "롤 26.24 증강 520행 조사와 신규 증강 제안",
     "date": "2026-12-13T12:41:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-13-opening-choices.md",
-    "title": "전투 시작 전 병사와 일반 증강 선택",
-    "date": "2026-12-13T12:40:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-12-archive-auto-refresh.md",
