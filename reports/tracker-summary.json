@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-13-workbench-retention.md",
+    "title": "캐릭터 제작대 이전 버전 제거와 저장 방식 수정",
+    "date": "2026-12-13T13:58:47+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-13-unit-enhancement-five-stars.md",
     "title": "같은 아군의 0성부터 5성까지 강화 촬영",
     "date": "2026-12-13T13:53:10+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-12-pixelcore-autumn-render.md",
     "title": "Pixelcore 가을 카페 장면 렌더링",
     "date": "2026-12-12T23:16:41+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-12-pixelcore-wallpaper-test.md",
-    "title": "Pixelcore 프로젝트 설치와 배경화면 참조 테스트",
-    "date": "2026-12-12T22:58:56+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-12-archive-auto-refresh.md",
