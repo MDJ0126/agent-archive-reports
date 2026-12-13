@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-13-goblin-endless-defense.md",
+    "title": "고블린 무한 디펜스 전투",
+    "date": "2026-12-13T12:46:29+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-13-lol-augment-study.md",
     "title": "롤 26.24 증강 520행 조사와 신규 증강 제안",
     "date": "2026-12-13T12:41:00+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-12-production-auto-refresh.md",
     "title": "제작대 자동 갱신 복구",
     "date": "2026-12-12T18:23:25+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-12-card-eligible-preview.md",
-    "title": "카드 적용 가능 대상과 효과 범위 강조 분리",
-    "date": "2026-12-12T18:18:10+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-12-report-attachment-direct-download.md",
