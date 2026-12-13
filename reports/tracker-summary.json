@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-13-goblin-defense-play.md",
+    "title": "고블린 디펜스 실제 플레이 캡처",
+    "date": "2026-12-13T12:54:20+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-13-empty-opening-roster.md",
     "title": "최초 아군 편성을 빈 상태로 시작",
     "date": "2026-12-13T12:52:00+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-12-thunder-card-motion-revision.md",
     "title": "번개 줄기의 낙하와 재점멸 애니메이션",
     "date": "2026-12-12T18:59:20+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-12-thunder-card-ground-revision.md",
-    "title": "화면 상단에서 떨어지는 번개와 넓은 지면 효과",
-    "date": "2026-12-12T18:57:15+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-12-archive-auto-refresh.md",
