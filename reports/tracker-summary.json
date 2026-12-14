@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-runekra-violet-boot.md",
+    "title": "루네크라 보라색 RA 영상과 검정 스플래시 적용",
+    "date": "2026-12-14T16:40:53.5360163+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-runekra-nek-pair.md",
     "title": "루네크라 블랙과 크림 인트로 배색 통일",
     "date": "2026-12-14T16:35:23.9391327+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-magical-3-augment-audio.md",
     "title": "증강 공개에 magical_3 효과음 연결",
     "date": "2026-12-14T13:59:55+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-remove-game-audio.md",
-    "title": "기존 게임 사운드 전체 삭제",
-    "date": "2026-12-14T13:56:26+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-daily-journal-run.md",
