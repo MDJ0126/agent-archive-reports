@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-hammer-directions.md",
+    "title": "거대 망치병 8방향 정지 시트",
+    "date": "2026-12-14T17:59:45+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-augment-reroll-prism-circle.md",
     "title": "증강 개별 리롤과 프리즘 원형진",
     "date": "2026-12-14T17:54:49+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-runekra-flat.md",
     "title": "루네크라 로고 색상 얼룩 점검과 벡터 원본 제작",
     "date": "2026-12-14T16:48:33.7201040+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-runekra-violet-boot.md",
-    "title": "루네크라 보라색 RA 영상과 검정 스플래시 적용",
-    "date": "2026-12-14T16:40:53.5360163+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
