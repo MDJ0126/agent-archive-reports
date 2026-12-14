@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-elemental-mages96.md",
+    "title": "제작대 기준 속성 마법사와 고블린 주술사 6종",
+    "date": "2026-12-14T21:41:30.8131504+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-gdc-removed.md",
     "title": "GDC 로컬 ZIP 두 개 삭제 및 원격 재생 검증",
     "date": "2026-12-14T21:38:17.0277196+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-wind96-v4.md",
     "title": "바람검사 장갑 색조 통일",
     "date": "2026-12-14T19:51:05.5941322+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-wind96-v3.md",
-    "title": "바람검사 양손 방향 수정",
-    "date": "2026-12-14T19:48:13.6828835+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
