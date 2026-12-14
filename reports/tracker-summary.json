@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/character-ab608f1e.md",
+    "title": "뼈장식 주술사 설정 등록",
+    "date": "2026-12-14T21:58:44.5566881+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-mercenary-15.md",
     "title": "쌍뿔 불술사 캐릭터 설정 등록",
     "date": "2026-12-14T21:58:21.4665540+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-mercenary8-character.md",
     "title": "철갑 장검병 설정 등록 확인",
     "date": "2026-12-14T20:55:41+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-archer-worker.md",
-    "title": "철갑 궁수 제작 완료 후 남은 진행 중 표시 수정",
-    "date": "2026-12-14T20:53:21+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
