@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-sonniss-size.md",
+    "title": "Sonniss 효과음 전체 설치 용량",
+    "date": "2026-12-14T21:19:30.3644695+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-greatsword-cape.md",
     "title": "양손검 기사 망토 추가와 검날 수정",
     "date": "2026-12-14T21:18:36.1327137+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-unit-overlap-low-health-ai.md",
     "title": "캐릭터 중첩 허용과 저체력 도주 제거",
     "date": "2026-12-14T19:15:28+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-reward-hover-scale.md",
-    "title": "보상 마우스 호버 확대",
-    "date": "2026-12-14T19:11:18+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
