@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-caster-motion-requests.md",
+    "title": "마법사와 고블린 주술사 모션 제작 요청",
+    "date": "2026-12-14T22:18:05+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-unit-profile.md",
     "title": "제작대 캐릭터 정보와 게임 테이블 연동",
     "date": "2026-12-14T22:15:36.2463804+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-sonniss-size.md",
     "title": "Sonniss 효과음 전체 설치 용량",
     "date": "2026-12-14T21:19:30.3644695+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-greatsword-cape.md",
-    "title": "양손검 기사 망토 추가와 검날 수정",
-    "date": "2026-12-14T21:18:36.1327137+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
