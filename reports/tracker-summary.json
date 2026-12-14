@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-take-room-auto.md",
+    "title": "Take Room 배경음에 따른 자동 분리 감도 조정",
+    "date": "2026-12-14T14:20:10.7278852+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-take-room.md",
     "title": "Take Room 효과음 자동 분리와 WAV 추출",
     "date": "2026-12-14T14:14:55.9827901+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-13-knight-base-health.md",
     "title": "기사 캐릭터 기본 최대 체력 500 적용",
     "date": "2026-12-13T12:55:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-13-goblin-defense-play.md",
-    "title": "고블린 디펜스 실제 플레이 캡처",
-    "date": "2026-12-13T12:54:20+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-12-archive-auto-refresh.md",
