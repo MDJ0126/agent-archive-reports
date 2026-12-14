@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-sonniss-list.md",
+    "title": "Sonniss GDC 아카이브 등록과 다운로드 오류 처리",
+    "date": "2026-12-14T14:50:56.5157619+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-studio-footer.md",
     "title": "스튜디오 공통 하단 문서 이동 카드와 링크 제거",
     "date": "2026-12-14T14:44:42.7195269+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-13-goblin-grounded.md",
     "title": "고블린 걷기 모션의 발 위치 수정",
     "date": "2026-12-13T13:42:45+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-13-rts-command-feedback.md",
-    "title": "전투 이동과 집중 공격 명령의 시각 효과",
-    "date": "2026-12-13T12:58:02+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-12-archive-auto-refresh.md",
