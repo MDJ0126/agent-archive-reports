@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-runekra-search.md",
+    "title": "루네크라 활동명 중복 조사",
+    "date": "2026-12-14T15:04:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-studio-sound-internal.md",
     "title": "효과음 다운로드를 스튜디오 내부로 통합",
     "date": "2026-12-14T15:02:14.4053634+09:00"
@@ -103,11 +108,6 @@
     "path": "projects/camp-guardian/posts/2026-12-13-unit-enhancement-five-stars.md",
     "title": "같은 아군의 0성부터 5성까지 강화 촬영",
     "date": "2026-12-13T13:53:10+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-13-unit-enhancement-star-rank.md",
-    "title": "전투 강화에 별 등급과 캐릭터 크기 적용",
-    "date": "2026-12-13T13:50:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-12-archive-auto-refresh.md",
