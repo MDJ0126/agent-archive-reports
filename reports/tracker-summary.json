@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-opening-card-audio.md",
+    "title": "전투 진입 첫 카드 화면 효과음",
+    "date": "2026-12-14T16:58:17+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-runekra-clean-boot.md",
     "title": "검정 스플래시 색상 개선 영상 적용",
     "date": "2026-12-14T16:53:05.1683892+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-take-room-auto.md",
     "title": "Take Room 배경음에 따른 자동 분리 감도 조정",
     "date": "2026-12-14T14:20:10.7278852+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-take-room.md",
-    "title": "Take Room 효과음 자동 분리와 WAV 추출",
-    "date": "2026-12-14T14:14:55.9827901+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-daily-journal-run.md",
