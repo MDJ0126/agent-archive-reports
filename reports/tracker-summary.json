@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-element-battle-effects.md",
+    "title": "전투 속성 효과와 상태 셰이더",
+    "date": "2026-12-14T22:22:15.6940329+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-caster-motion-requests.md",
     "title": "마법사와 고블린 주술사 모션 제작 요청",
     "date": "2026-12-14T22:18:05+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-heavy-greatsword96.md",
     "title": "어깨에 대검을 걸친 중갑 대검병",
     "date": "2026-12-14T21:29:31.3212838+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-sonniss-size.md",
-    "title": "Sonniss 효과음 전체 설치 용량",
-    "date": "2026-12-14T21:19:30.3644695+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
