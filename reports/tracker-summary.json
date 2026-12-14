@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-knight-library-check.md",
+    "title": "기사 궁병 도트 라이브러리 표시 확인",
+    "date": "2026-12-14T20:10:44.2715629+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-knight-cyan.md",
     "title": "아군 기사 궁병 시안색 키 적용",
     "date": "2026-12-14T20:05:27.1986473+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-elf-low.md",
     "title": "장궁수와 흰사슴 궁기병의 낮은 전투 대기 자세",
     "date": "2026-12-14T18:28:55.1925363+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-prism-remove-circle-outline.md",
-    "title": "프리즘 원형진과 무지개 외곽선 제거",
-    "date": "2026-12-14T18:24:37+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
