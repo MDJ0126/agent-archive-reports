@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-ranged-objects.md",
+    "title": "원거리 유닛 10종 공격 오브젝트 등록",
+    "date": "2026-12-14T23:06:16.1689793+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-commander-contact-sheet.md",
     "title": "지휘관 10명과 테이블 접점 비교",
     "date": "2026-12-14T23:05:33.6474614+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/character-ab608f1e.md",
     "title": "뼈장식 주술사 설정 등록",
     "date": "2026-12-14T21:58:44.5566881+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-mercenary-15.md",
-    "title": "쌍뿔 불술사 캐릭터 설정 등록",
-    "date": "2026-12-14T21:58:21.4665540+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
