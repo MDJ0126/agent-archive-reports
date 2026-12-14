@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-studio-footer.md",
+    "title": "스튜디오 공통 하단 문서 이동 카드와 링크 제거",
+    "date": "2026-12-14T14:44:42.7195269+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-studio-library.md",
     "title": "스튜디오 영문 대분류와 효과음 공유 링크 및 게임 저장",
     "date": "2026-12-14T14:40:35.7860067+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-13-rts-command-feedback.md",
     "title": "전투 이동과 집중 공격 명령의 시각 효과",
     "date": "2026-12-13T12:58:02+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-13-card-archive.md",
-    "title": "마을 카드 보관소와 보관관 에른",
-    "date": "2026-12-13T12:58:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-12-archive-auto-refresh.md",
