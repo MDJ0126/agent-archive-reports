@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-mercenary13.md",
+    "title": "갈기 주술사 설정 등록 확인",
+    "date": "2026-12-14T21:58:05+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-fire-robe.md",
     "title": "화염 마법사 로브 디자인 수정",
     "date": "2026-12-14T21:57:37.3251468+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-crossbow-match.md",
     "title": "철갑 궁수 원본을 유지한 석궁병 수정",
     "date": "2026-12-14T20:43:28.0250729+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-crossbow-clean.md",
-    "title": "철갑 석궁병 외곽선 수정",
-    "date": "2026-12-14T20:40:41.3220768+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
