@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-reward-reveal-sound-component.md",
+    "title": "보상 카드 등장음 공용 컴포넌트",
+    "date": "2026-12-14T17:02:03+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-opening-card-audio.md",
     "title": "전투 진입 첫 카드 화면 효과음",
     "date": "2026-12-14T16:58:17+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-studio-tool.md",
     "title": "스튜디오 Tool에 효과음 추출기와 TTS 테스트 추가",
     "date": "2026-12-14T14:33:16.0136607+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-take-room-auto.md",
-    "title": "Take Room 배경음에 따른 자동 분리 감도 조정",
-    "date": "2026-12-14T14:20:10.7278852+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-daily-journal-run.md",
