@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-hammer-ase-eight.md",
+    "title": "Aseprite Lua로 그린 거대 망치병 8방향",
+    "date": "2026-12-14T18:03:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-elf-idle.md",
     "title": "엘프 5종 대기 자세 원화",
     "date": "2026-12-14T18:00:35+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-reward-reveal-sound-component.md",
     "title": "보상 카드 등장음 공용 컴포넌트",
     "date": "2026-12-14T17:02:03+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-opening-card-audio.md",
-    "title": "전투 진입 첫 카드 화면 효과음",
-    "date": "2026-12-14T16:58:17+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
