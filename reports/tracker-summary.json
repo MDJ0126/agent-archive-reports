@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-sonniss-browser.md",
+    "title": "Sonniss 2015 분할 ZIP 브라우저 다운로드 연결",
+    "date": "2026-12-14T14:54:06.4385109+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-sonniss-list.md",
     "title": "Sonniss GDC 아카이브 등록과 다운로드 오류 처리",
     "date": "2026-12-14T14:50:56.5157619+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-13-unit-enhancement-recapture.md",
     "title": "아군 우클릭부터 강화 성공까지 재촬영",
     "date": "2026-12-13T13:44:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-13-goblin-grounded.md",
-    "title": "고블린 걷기 모션의 발 위치 수정",
-    "date": "2026-12-13T13:42:45+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-12-archive-auto-refresh.md",
