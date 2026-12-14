@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-projectile-launch.md",
+    "title": "제작대 발사 설정과 원거리 전투 연동",
+    "date": "2026-12-14T23:20:13.6508259+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-death-eye-five.md",
     "title": "데스 아이 5회 명중음과 투사체 제거 영상",
     "date": "2026-12-14T23:06:35.5899689+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-element-names.md",
     "title": "마법사와 고블린 주술사 속성별 이름 정리",
     "date": "2026-12-14T22:02:47.5568488+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/20261214-mercenary16.md",
-    "title": "불꽃 지팡이술사 설정 등록",
-    "date": "2026-12-14T22:02:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
