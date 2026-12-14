@@ -5,6 +5,11 @@
     "date": "2026-12-15T18:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-ogg.md",
+    "title": "게임 적용 효과음 Ogg Vorbis 전환",
+    "date": "2026-12-15T00:53:15.8509343+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-element-gold-curse.md",
     "title": "감전 스파크와 부패 셰이더 조정",
     "date": "2026-12-14T23:59:48.1553148+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-death-eye-name.md",
     "title": "저격 카드 이름을 데스 아이로 변경",
     "date": "2026-12-14T22:32:40.9756275+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-character-cyan-reference-guidance.md",
-    "title": "캐릭터 생성 시안과 제작대 참조 기준",
-    "date": "2026-12-14T22:31:53+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
