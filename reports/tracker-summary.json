@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-goblin-pixel-alignment.md",
+    "title": "고블린 제작대 애니메이션의 픽셀 행 어긋남 수정",
+    "date": "2026-12-14T13:43:23.2671208+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-slot-size.md",
     "title": "제작대 애니메이션의 실제 프레임 크기 적용",
     "date": "2026-12-14T13:32:44.4821918+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-13-battle-card-loadout.md",
     "title": "전투 카드 편성과 Q·W·E·R 고정 슬롯",
     "date": "2026-12-13T12:47:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-13-rts-battle-controls.md",
-    "title": "전투 중 RTS 부대 조작",
-    "date": "2026-12-13T12:46:49+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-12-archive-auto-refresh.md",
