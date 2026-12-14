@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-runekra-boot-red.md",
+    "title": "게임 최초 실행에 루네크라 레드 인트로 적용",
+    "date": "2026-12-14T16:32:22.4643037+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-runekra-palette.md",
     "title": "루네크라 블랙과 레드 크림 비교",
     "date": "2026-12-14T16:13:32.5604422+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-slot-size.md",
     "title": "제작대 애니메이션의 실제 프레임 크기 적용",
     "date": "2026-12-14T13:32:44.4821918+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-augment-reveal-audio.md",
-    "title": "증강 카드 공개 효과음",
-    "date": "2026-12-14T13:10:54+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-daily-journal-run.md",
