@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-runekra-clean-boot.md",
+    "title": "검정 스플래시 색상 개선 영상 적용",
+    "date": "2026-12-14T16:53:05.1683892+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-runekra-flat.md",
     "title": "루네크라 로고 색상 얼룩 점검과 벡터 원본 제작",
     "date": "2026-12-14T16:48:33.7201040+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-take-room.md",
     "title": "Take Room 효과음 자동 분리와 WAV 추출",
     "date": "2026-12-14T14:14:55.9827901+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-sonniss-gdc.md",
-    "title": "Sonniss의 GDC 효과음 무료 배포 목적과 게임 사용 조건",
-    "date": "2026-12-14T14:01:07.3689046+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-daily-journal-run.md",
