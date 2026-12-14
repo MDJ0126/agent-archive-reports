@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-14-daily-journal-run.md",
+    "title": "12월 12일과 13일 프로젝트 일지 세 편 발행",
+    "date": "2026-12-14T12:56:20+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-13-motion-overlay-toggle.md",
     "title": "대표 도트 겹쳐 보기 토글의 위치와 체크 표시",
     "date": "2026-12-13T14:26:40+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-12-12-gif-copy-actions.md",
     "title": "GIF 현재 프레임과 원본 복사 분리",
     "date": "2026-12-12T15:23:54+09:00"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-12-12-report-image-action-colors.md",
-    "title": "이미지 작업 버튼 색상 분리와 저장소 링크 배포",
-    "date": "2026-12-12T15:19:27+09:00"
   },
   {
     "path": "projects/reddit/posts/2026-12-03-account-appeal-response.md",
