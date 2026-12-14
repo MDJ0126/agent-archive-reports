@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-agent-play.md",
+    "title": "에이전트 플레이 언어와 전용 세이브 지침",
+    "date": "2026-12-14T23:55:31+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-element-revised.md",
     "title": "감전과 냉기 표현 개선 및 빙결 프레임 고정",
     "date": "2026-12-14T23:54:25.7731871+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-commander-picker.md",
     "title": "제작대 스탯 직접 편집과 지휘관 테이블",
     "date": "2026-12-14T22:27:07.1938751+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-caster-selection-centers.md",
-    "title": "마법사와 주술사 중심점 및 콜라이더 설정",
-    "date": "2026-12-14T22:26:52+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
