@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-mercenary8-character.md",
+    "title": "철갑 장검병 설정 등록 확인",
+    "date": "2026-12-14T20:55:41+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-archer-worker.md",
     "title": "철갑 궁수 제작 완료 후 남은 진행 중 표시 수정",
     "date": "2026-12-14T20:53:21+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-runekra-snap.md",
     "title": "RR 스플래시 반동과 보라색 R 윤곽 수정",
     "date": "2026-12-14T18:57:34.4257716+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-augment-reroll-icon-visibility.md",
-    "title": "증강 리롤 아이콘 기본 가시성 개선",
-    "date": "2026-12-14T18:57:12+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
