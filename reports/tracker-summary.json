@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-enemy-offscreen-entry.md",
+    "title": "적 고블린 화면 밖 진입",
+    "date": "2026-12-14T19:18:32+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-unit-overlap-low-health-ai.md",
     "title": "캐릭터 중첩 허용과 저체력 도주 제거",
     "date": "2026-12-14T19:15:28+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-elf-idle.md",
     "title": "엘프 5종 대기 자세 원화",
     "date": "2026-12-14T18:00:35+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-prism-rainbow-shield-alignment.md",
-    "title": "방패 받침대 정렬과 프리즘 무지개 조명",
-    "date": "2026-12-14T17:59:49+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",

@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-enemy-offscreen-entry.md",
+    "title": "적 고블린 화면 밖 진입",
+    "date": "2026-12-14T19:18:32+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-unit-overlap-low-health-ai.md",
     "title": "캐릭터 중첩 허용과 저체력 도주 제거",
     "date": "2026-12-14T19:15:28+09:00"
