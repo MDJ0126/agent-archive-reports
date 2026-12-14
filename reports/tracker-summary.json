@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-commander-assignment.md",
+    "title": "인간과 고블린 지휘관 배정",
+    "date": "2026-12-14T22:30:32.7282907+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-commander-picker.md",
     "title": "제작대 스탯 직접 편집과 지휘관 테이블",
     "date": "2026-12-14T22:27:07.1938751+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-elemental-mages96.md",
     "title": "제작대 기준 속성 마법사와 고블린 주술사 6종",
     "date": "2026-12-14T21:41:30.8131504+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-gdc-removed.md",
-    "title": "GDC 로컬 ZIP 두 개 삭제 및 원격 재생 검증",
-    "date": "2026-12-14T21:38:17.0277196+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
