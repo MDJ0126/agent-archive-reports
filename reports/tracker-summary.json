@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-remove-game-audio.md",
+    "title": "기존 게임 사운드 전체 삭제",
+    "date": "2026-12-14T13:56:26+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-goblin-pixel-alignment.md",
     "title": "고블린 제작대 애니메이션의 픽셀 행 어긋남 수정",
     "date": "2026-12-14T13:43:23.2671208+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-13-talisman-shop.md",
     "title": "마을 부적 상점과 지휘관 장비",
     "date": "2026-12-13T12:48:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-13-battle-card-loadout.md",
-    "title": "전투 카드 편성과 Q·W·E·R 고정 슬롯",
-    "date": "2026-12-13T12:47:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-12-archive-auto-refresh.md",
