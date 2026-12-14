@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-knight-cyan.md",
+    "title": "아군 기사 궁병 시안색 키 적용",
+    "date": "2026-12-14T20:05:27.1986473+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-knight-archer96.md",
     "title": "아군 기사 궁병 96 도트 시안",
     "date": "2026-12-14T20:01:02.3683689+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-prism-remove-circle-outline.md",
     "title": "프리즘 원형진과 무지개 외곽선 제거",
     "date": "2026-12-14T18:24:37+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-prism-reward-rainbow-outline.md",
-    "title": "프리즘 보상 무지개 외곽선",
-    "date": "2026-12-14T18:18:27+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
