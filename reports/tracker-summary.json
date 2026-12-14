@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-studio-library.md",
+    "title": "스튜디오 영문 대분류와 효과음 공유 링크 및 게임 저장",
+    "date": "2026-12-14T14:40:35.7860067+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-studio-tool.md",
     "title": "스튜디오 Tool에 효과음 추출기와 TTS 테스트 추가",
     "date": "2026-12-14T14:33:16.0136607+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-13-card-archive.md",
     "title": "마을 카드 보관소와 보관관 에른",
     "date": "2026-12-13T12:58:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-13-unit-enhancement.md",
-    "title": "전투 재화와 아군 강화",
-    "date": "2026-12-13T12:56:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-12-archive-auto-refresh.md",
