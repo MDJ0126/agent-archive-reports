@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-game-buttons-mouse-hover-only.md",
+    "title": "게임 버튼 키보드 포커스 제거",
+    "date": "2026-12-14T19:09:43+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-runekra-snap-check.md",
     "title": "최신 RR 스플래시 적용 상태 재확인",
     "date": "2026-12-14T19:05:18.1402305+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-augment-reroll-prism-circle.md",
     "title": "증강 개별 리롤과 프리즘 원형진",
     "date": "2026-12-14T17:54:49+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-hammer-run-stride.md",
-    "title": "거대 망치병 달리기 보폭과 옷 주름 조정",
-    "date": "2026-12-14T17:54:40+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
