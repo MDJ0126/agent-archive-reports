@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-shadow-casters.md",
+    "title": "암흑 마법사와 고블린 주술사 도트",
+    "date": "2026-12-14T21:52:51.2823237+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-elemental-skin.md",
     "title": "피부색으로 구분하는 고블린 주술사 3종",
     "date": "2026-12-14T21:49:43.7768291+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-mercenary7-setting.md",
     "title": "철갑 궁수 캐릭터 설정 등록",
     "date": "2026-12-14T20:18:04.3881198+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-knight-library-check.md",
-    "title": "기사 궁병 도트 라이브러리 표시 확인",
-    "date": "2026-12-14T20:10:44.2715629+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
