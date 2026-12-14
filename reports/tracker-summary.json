@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-commander-depth.md",
+    "title": "전투 지휘관의 하단 고정과 테이블 경계 정렬",
+    "date": "2026-12-14T23:00:04.9451008+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-attack-objects.md",
     "title": "제작대 공격별 오브젝트 편집과 이미지 축소",
     "date": "2026-12-14T22:59:51.9572537+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-mercenary13.md",
     "title": "갈기 주술사 설정 등록 확인",
     "date": "2026-12-14T21:58:05+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-fire-robe.md",
-    "title": "화염 마법사 로브 디자인 수정",
-    "date": "2026-12-14T21:57:37.3251468+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
