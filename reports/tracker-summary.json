@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-take-room.md",
+    "title": "Take Room 효과음 자동 분리와 WAV 추출",
+    "date": "2026-12-14T14:14:55.9827901+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-sonniss-gdc.md",
     "title": "Sonniss의 GDC 효과음 무료 배포 목적과 게임 사용 조건",
     "date": "2026-12-14T14:01:07.3689046+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-13-goblin-defense-play.md",
     "title": "고블린 디펜스 실제 플레이 캡처",
     "date": "2026-12-13T12:54:20+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-13-empty-opening-roster.md",
-    "title": "최초 아군 편성을 빈 상태로 시작",
-    "date": "2026-12-13T12:52:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-12-archive-auto-refresh.md",
