@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-elf-idle.md",
+    "title": "엘프 5종 대기 자세 원화",
+    "date": "2026-12-14T18:00:35+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-prism-rainbow-shield-alignment.md",
     "title": "방패 받침대 정렬과 프리즘 무지개 조명",
     "date": "2026-12-14T17:59:49+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-opening-card-audio.md",
     "title": "전투 진입 첫 카드 화면 효과음",
     "date": "2026-12-14T16:58:17+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-runekra-clean-boot.md",
-    "title": "검정 스플래시 색상 개선 영상 적용",
-    "date": "2026-12-14T16:53:05.1683892+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
