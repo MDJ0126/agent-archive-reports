@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-caster-selection-centers.md",
+    "title": "마법사와 주술사 중심점 및 콜라이더 설정",
+    "date": "2026-12-14T22:26:52+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-element-battle-effects.md",
     "title": "전투 속성 효과와 상태 셰이더",
     "date": "2026-12-14T22:22:15.6940329+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-gdc-sound-library.md",
     "title": "GDC 사운드 라이브러리 7145개 검색 및 개별 미리듣기",
     "date": "2026-12-14T21:30:50.4333545+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-heavy-greatsword96.md",
-    "title": "어깨에 대검을 걸친 중갑 대검병",
-    "date": "2026-12-14T21:29:31.3212838+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
