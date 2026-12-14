@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-commander-contact-sheet.md",
+    "title": "지휘관 10명과 테이블 접점 비교",
+    "date": "2026-12-14T23:05:33.6474614+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-death-eye-audio.md",
     "title": "데스 아이 조준과 발사 효과음 적용",
     "date": "2026-12-14T23:02:33.3282616+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-mercenary-15.md",
     "title": "쌍뿔 불술사 캐릭터 설정 등록",
     "date": "2026-12-14T21:58:21.4665540+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-mercenary14-character.md",
-    "title": "뾰족귀 주술사 설정 등록 확인",
-    "date": "2026-12-14T21:58:19.1871447+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
