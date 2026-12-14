@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/20261214-mercenary16.md",
+    "title": "불꽃 지팡이술사 설정 등록",
+    "date": "2026-12-14T22:02:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/character-ab608f1e.md",
     "title": "뼈장식 주술사 설정 등록",
     "date": "2026-12-14T21:58:44.5566881+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-greatsword-repixel.md",
     "title": "양손검 기사 원본 기반 도트 재작업",
     "date": "2026-12-14T21:10:32.7475391+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-mercenary8-character.md",
-    "title": "철갑 장검병 설정 등록 확인",
-    "date": "2026-12-14T20:55:41+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
