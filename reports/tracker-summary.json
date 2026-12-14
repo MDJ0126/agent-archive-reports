@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-reward-plinth-concept.md",
+    "title": "전리품 받침대 보상 선택 시안",
+    "date": "2026-12-14T17:32:21+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-reward-card-animation.md",
     "title": "보상 카드 등장과 선택 연출",
     "date": "2026-12-14T17:25:02+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-sonniss-list.md",
     "title": "Sonniss GDC 아카이브 등록과 다운로드 오류 처리",
     "date": "2026-12-14T14:50:56.5157619+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-studio-footer.md",
-    "title": "스튜디오 공통 하단 문서 이동 카드와 링크 제거",
-    "date": "2026-12-14T14:44:42.7195269+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-daily-journal-run.md",
