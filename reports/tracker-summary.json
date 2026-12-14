@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-runekra-palette.md",
+    "title": "루네크라 블랙과 레드 크림 비교",
+    "date": "2026-12-14T16:13:32.5604422+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-runekra-mp4.md",
     "title": "검정 배경 루네크라 인트로 MP4",
     "date": "2026-12-14T16:11:09.1692612+09:00"
@@ -103,11 +108,6 @@
     "path": "projects/codex-config/posts/2026-12-14-daily-journal-run.md",
     "title": "12월 12일과 13일 프로젝트 일지 세 편 발행",
     "date": "2026-12-14T12:56:20+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-13-motion-overlay-toggle.md",
-    "title": "대표 도트 겹쳐 보기 토글의 위치와 체크 표시",
-    "date": "2026-12-13T14:26:40+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-12-archive-auto-refresh.md",
