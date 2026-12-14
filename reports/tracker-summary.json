@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-runekra-nek-pair.md",
+    "title": "루네크라 블랙과 크림 인트로 배색 통일",
+    "date": "2026-12-14T16:35:23.9391327+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-runekra-nek.md",
     "title": "루네크라 인트로 NE와 K 배색 변경",
     "date": "2026-12-14T16:34:12.4072406+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-remove-game-audio.md",
     "title": "기존 게임 사운드 전체 삭제",
     "date": "2026-12-14T13:56:26+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-goblin-pixel-alignment.md",
-    "title": "고블린 제작대 애니메이션의 픽셀 행 어긋남 수정",
-    "date": "2026-12-14T13:43:23.2671208+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-daily-journal-run.md",
