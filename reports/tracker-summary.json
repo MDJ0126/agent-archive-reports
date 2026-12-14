@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-elf-five.md",
+    "title": "기존 용병과 함께 쓰는 엘프 5종 제안",
+    "date": "2026-12-14T17:43:48+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-reward-pixel-scale.md",
     "title": "보상 연출 도트 단위 조정",
     "date": "2026-12-14T17:42:30+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-runekra-alpha.md",
     "title": "루네크라 RR 투명 배경 버전",
     "date": "2026-12-14T15:59:09.0928524+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-runekra-reveal.md",
-    "title": "루네크라 RR 스플래시 애니메이션 시안",
-    "date": "2026-12-14T15:55:54.0846809+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
