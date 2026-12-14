@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-knight-crossbow96.md",
+    "title": "수정된 철갑 궁수 기반 석궁병 도트",
+    "date": "2026-12-14T20:36:51.7479312+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-mercenary7-setting.md",
     "title": "철갑 궁수 캐릭터 설정 등록",
     "date": "2026-12-14T20:18:04.3881198+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-reward-shield-supply-redesign.md",
     "title": "서플라이와 방패 소품 재디자인",
     "date": "2026-12-14T18:43:23+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-elf96.md",
-    "title": "엘프 보병 4종 96×96 도트 시안",
-    "date": "2026-12-14T18:38:59.7652559+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
