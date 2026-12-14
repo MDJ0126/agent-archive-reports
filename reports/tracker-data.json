@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-large-melee-attack-range.md",
+    "title": "거대망치병과 고등급 고블린 공격 수정",
+    "date": "2026-12-14T17:07:54+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-reward-reveal-sound-component.md",
     "title": "보상 카드 등장음 공용 컴포넌트",
     "date": "2026-12-14T17:02:03+09:00"
