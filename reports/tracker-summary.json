@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-shared-prism-refresh-icon.md",
+    "title": "프리즘 보상 공용 반사와 리롤 아이콘",
+    "date": "2026-12-14T18:03:30+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-hammer-ase-eight.md",
     "title": "Aseprite Lua로 그린 거대 망치병 8방향",
     "date": "2026-12-14T18:03:00+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-large-melee-attack-range.md",
     "title": "거대망치병과 고등급 고블린 공격 수정",
     "date": "2026-12-14T17:07:54+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-reward-reveal-sound-component.md",
-    "title": "보상 카드 등장음 공용 컴포넌트",
-    "date": "2026-12-14T17:02:03+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
