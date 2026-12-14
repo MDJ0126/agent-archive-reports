@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-14-elf-combat.md",
+    "title": "엘프 5종 전투 대기 원화",
+    "date": "2026-12-14T18:09:55+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-14-prism-reward-crystal-patterns.md",
     "title": "프리즘 보상에 기존 결정 패턴 적용",
     "date": "2026-12-14T18:07:16+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-reward-plinth-concept.md",
     "title": "전리품 받침대 보상 선택 시안",
     "date": "2026-12-14T17:32:21+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-reward-card-animation.md",
-    "title": "보상 카드 등장과 선택 연출",
-    "date": "2026-12-14T17:25:02+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
