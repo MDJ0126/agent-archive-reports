@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-combat-behavior-workbench-mockup.md",
+    "title": "제작대 전투 행동 편집 화면 시안",
+    "date": "2026-12-15T21:41:31+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-attack-regions.md",
     "title": "제작대 공격별 판정 영역과 사출 충돌 박스",
     "date": "2026-12-15T21:33:14+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-soft-button-sfx.md",
     "title": "버튼 효과음 조용한 GDC 후보",
     "date": "2026-12-15T19:37:07+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-rank-aura-preview.md",
-    "title": "승급 외곽선 제거 및 발밑 오오라 시안",
-    "date": "2026-12-15T19:35:53+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
