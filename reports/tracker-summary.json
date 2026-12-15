@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-production-hammer-knockback.md",
+    "title": "거대 망치병 에어본과 허수아비 다운 그림 수정",
+    "date": "2026-12-16T03:48:27+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-production-weighted-knockdown.md",
     "title": "캐릭터 무게와 공격 밀림 및 허수아비 착지",
     "date": "2026-12-16T03:44:25+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-production-accent-add-skill.md",
     "title": "제작대 스킬 추가 버튼 강조",
     "date": "2026-12-16T02:25:08+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-studio-easing-button-motion.md",
-    "title": "스튜디오 이징 버튼의 세로 애니메이션",
-    "date": "2026-12-16T02:24:57+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
