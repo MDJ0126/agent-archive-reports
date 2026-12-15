@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-production-authored-effect-nodes.md",
+    "title": "사출·버프 이펙트의 독립 생성 노드",
+    "date": "2026-12-16T03:32:54+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-production-release-buff-effects.md",
     "title": "사출 섬광과 버프 발동 이펙트 설정",
     "date": "2026-12-16T03:25:18+09:00"
