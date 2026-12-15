@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-production-roster-live-sync.md",
+    "title": "스튜디오 제작대 새 캐릭터 표시 수정",
+    "date": "2026-12-15T17:14:07+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-attack-rules-integration.md",
     "title": "제작대 공격 설정과 Godot 전투 연결",
     "date": "2026-12-15T16:13:32+09:00"

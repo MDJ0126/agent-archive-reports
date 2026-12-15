@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-production-roster-live-sync.md",
+    "title": "스튜디오 제작대 새 캐릭터 표시 수정",
+    "date": "2026-12-15T17:14:07+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-attack-rules-integration.md",
     "title": "제작대 공격 설정과 Godot 전투 연결",
     "date": "2026-12-15T16:13:32+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-runekra-publisher-batch-apply.md",
     "title": "Camp Guardian 기존 에셋 배포사 일괄 적용",
     "date": "2026-12-15T14:04:22+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-commander-natural-material-style.md",
-    "title": "첨부 화풍으로 지휘관별 유닛 재작화",
-    "date": "2026-12-15T14:03:25+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
