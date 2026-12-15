@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-production-volume-transform-gizmo.md",
+    "title": "제작대 판정 영역의 축과 면 기즈모",
+    "date": "2026-12-16T03:02:26+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-production-attack-modal-style.md",
     "title": "제작대 공격 모달 통합과 노드 스타일 정리",
     "date": "2026-12-16T02:57:23+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-production-attack-example-debug.md",
     "title": "예시 플레이 충돌 디버그 토글",
     "date": "2026-12-16T01:25:13+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-production-easing-curve-grid.md",
-    "title": "이징 곡선 버튼과 상시 노출 이동 설정",
-    "date": "2026-12-16T01:22:55+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
