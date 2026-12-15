@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-combat-behavior-workbench-proposal.md",
+    "title": "제작대 전투 행동 트리 설계 검토",
+    "date": "2026-12-15T21:32:46+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-launch-thumbnails.md",
     "title": "제작대 사출 위치 슬롯에 프레임 이미지 표시",
     "date": "2026-12-15T21:25:40+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-all-unit-foot-margins.md",
     "title": "전체 유닛의 발밑 중심선과 충돌 여유 재설정",
     "date": "2026-12-15T19:32:10+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-button-sfx.md",
-    "title": "버튼 호버와 클릭 GDC 후보",
-    "date": "2026-12-15T19:31:39+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",

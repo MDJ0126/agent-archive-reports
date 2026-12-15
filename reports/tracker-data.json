@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-combat-behavior-workbench-proposal.md",
+    "title": "제작대 전투 행동 트리 설계 검토",
+    "date": "2026-12-15T21:32:46+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-launch-thumbnails.md",
     "title": "제작대 사출 위치 슬롯에 프레임 이미지 표시",
     "date": "2026-12-15T21:25:40+09:00"
