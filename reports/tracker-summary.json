@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-racial-units-96.md",
+    "title": "종족과 병과를 구분한 96픽셀 유닛 시안",
+    "date": "2026-12-15T18:00:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-shield-rally-card-art.md",
     "title": "수호의 장막과 전투 격려 카드 삽화",
     "date": "2026-12-15T18:00:00+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-gdc-session-preview.md",
     "title": "GDC 후보를 채팅에서 비교하는 절차",
     "date": "2026-12-14T22:56:53.2033478+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-missing-attacks.md",
-    "title": "제작대 5종의 누락 공격 모션 8건 등록",
-    "date": "2026-12-14T22:39:25.5205635+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
