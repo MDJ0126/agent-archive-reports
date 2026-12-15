@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-attack-volume.md",
+    "title": "공격 범위 입체 표시와 높이 판정",
+    "date": "2026-12-15T21:51:19+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-ground-attack-shapes.md",
     "title": "벨트스크롤 전장에 맞춘 지면 공격 판정",
     "date": "2026-12-15T21:45:50+09:00"
