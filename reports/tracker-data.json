@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-production-frame-speed-preview.md",
+    "title": "제작대 프레임 속도 미리보기",
+    "date": "2026-12-16T04:06:59+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-production-frame-speed-node.md",
     "title": "콜라이더 빈 공간 입력 차단과 공격 프레임 속도 노드",
     "date": "2026-12-16T04:02:54+09:00"
