@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-attack-phase-production-cards.md",
+    "title": "공격 3단계를 독립 제작 슬롯으로 개편",
+    "date": "2026-12-16T00:27:54+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-combat-behavior-pointer-drag.md",
     "title": "전투 행동 가지 드래그의 포인터 추적 개선",
     "date": "2026-12-16T00:25:52+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-training-scarecrow-matched-poses.md",
     "title": "5시 방향 허수아비 기본·피격·에어본 자세 통일",
     "date": "2026-12-15T22:46:03+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-training-scarecrow-level-t.md",
-    "title": "훈련 허수아비의 수평 T자 자세와 5시 시선 보정",
-    "date": "2026-12-15T22:42:16+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
