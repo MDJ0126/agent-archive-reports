@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-combat-behavior-controls-placement.md",
+    "title": "전투 행동 카드와 편집 도구 배치 조정",
+    "date": "2026-12-15T23:14:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-combat-behavior-icons.md",
     "title": "전투 행동 편집기 아이콘 디자인",
     "date": "2026-12-15T23:03:18+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-combat-behavior-workbench-mockup.md",
     "title": "제작대 전투 행동 편집 화면 시안",
     "date": "2026-12-15T21:41:31+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-attack-regions.md",
-    "title": "제작대 공격별 판정 영역과 사출 충돌 박스",
-    "date": "2026-12-15T21:33:14+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
