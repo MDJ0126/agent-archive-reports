@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-combat-behavior-port-spacing.md",
+    "title": "행동 트리 입력 포트와 아이콘 간격 조정",
+    "date": "2026-12-15T23:37:22+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-attack-slot-numbers.md",
     "title": "제작대 공격 슬롯에 피해와 적용 수치 표시",
     "date": "2026-12-15T23:31:04+09:00"
