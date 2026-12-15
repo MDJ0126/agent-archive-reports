@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-rank-embers-gradient-preview.md",
+    "title": "첫 승급 잔불 오오라 그라데이션 시안",
+    "date": "2026-12-15T19:48:24+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-talisman-merchant-concepts.md",
     "title": "부적 상인 캐릭터 시안",
     "date": "2026-12-15T19:42:01+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-beastfolk-shadow-hood.md",
     "title": "밀수단장 암흑 유닛 후드 수정",
     "date": "2026-12-15T15:41:13+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-knight-application-icon.md",
-    "title": "기사 지휘관 애플리케이션 아이콘 적용",
-    "date": "2026-12-15T15:38:11+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
