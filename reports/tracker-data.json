@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-combat-behavior-pointer-drag.md",
+    "title": "전투 행동 가지 드래그의 포인터 추적 개선",
+    "date": "2026-12-16T00:25:52+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-attack-phases-and-effects.md",
     "title": "공격 모션 3단계 연결과 오브젝트 모달 개선",
     "date": "2026-12-16T00:18:09+09:00"
