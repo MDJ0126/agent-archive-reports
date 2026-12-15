@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-combat-behavior-node-canvas.md",
+    "title": "제작대 비헤이비어 트리 노드 캔버스",
+    "date": "2026-12-15T22:23:11+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-training-dummy-airborne.md",
     "title": "전 공격 슬롯 예시와 허수아비 피격 및 에어본",
     "date": "2026-12-15T22:21:52+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-head-height-hitboxes.md",
     "title": "제작대 전체 유닛의 피격 박스 머리 높이 맞춤",
     "date": "2026-12-15T20:22:03+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-game-rank-highlight-colors.md",
-    "title": "게임 등급별 승급 하이라이트 적용",
-    "date": "2026-12-15T20:11:27+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
