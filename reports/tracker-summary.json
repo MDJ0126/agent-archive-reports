@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-training-scarecrow-matched-poses.md",
+    "title": "5시 방향 허수아비 기본·피격·에어본 자세 통일",
+    "date": "2026-12-15T22:46:03+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-training-scarecrow-level-t.md",
     "title": "훈련 허수아비의 수평 T자 자세와 5시 시선 보정",
     "date": "2026-12-15T22:42:16+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-launch-thumbnails.md",
     "title": "제작대 사출 위치 슬롯에 프레임 이미지 표시",
     "date": "2026-12-15T21:25:40+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-launch-picker.md",
-    "title": "이미지 생성 전 사출 위치 편집과 수평 직선 발사",
-    "date": "2026-12-15T21:22:31+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
