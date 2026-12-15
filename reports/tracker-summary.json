@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-attack-shapes.md",
+    "title": "공격 범위에 원형과 부채꼴 등 다섯 가지 모양 지원",
+    "date": "2026-12-15T21:42:25+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-combat-behavior-workbench-mockup.md",
     "title": "제작대 전투 행동 편집 화면 시안",
     "date": "2026-12-15T21:41:31+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-talisman-counter.md",
     "title": "부적 상점 전체 화면과 상인 미라 재디자인",
     "date": "2026-12-15T19:37:31+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-soft-button-sfx.md",
-    "title": "버튼 효과음 조용한 GDC 후보",
-    "date": "2026-12-15T19:37:07+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
