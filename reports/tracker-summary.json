@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-training-scarecrow-poses.md",
+    "title": "T자 훈련 허수아비와 피격·에어본 자세",
+    "date": "2026-12-15T22:37:46+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-training-scarecrow-facing.md",
     "title": "훈련 허수아비 5시 방향 스프라이트 적용",
     "date": "2026-12-15T22:34:36+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-fast-line.md",
     "title": "직선 투사체 속도와 비행 거리 조정",
     "date": "2026-12-15T21:13:51+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-attack-aim.md",
-    "title": "제작대 공격별 조준 방식과 전투 판정",
-    "date": "2026-12-15T21:10:53+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
