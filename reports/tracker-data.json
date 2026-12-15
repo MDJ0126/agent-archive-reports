@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-attack-missing-button.md",
+    "title": "제작대에서 빈 공격 판정을 추천하고 적용하는 기능",
+    "date": "2026-12-15T22:09:39+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-attack-roster.md",
     "title": "전체 캐릭터 공격 판정 설정과 게임 반영",
     "date": "2026-12-15T22:07:08+09:00"
