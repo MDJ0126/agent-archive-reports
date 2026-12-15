@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-combat-behavior-branch-drag-preview.md",
+    "title": "전투 행동 트리에서 가지 이동과 배치 미리보기",
+    "date": "2026-12-16T00:02:04+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-projectile-wakes.md",
     "title": "화살 바람과 투석 돌가루 비행 이펙트",
     "date": "2026-12-15T23:45:38+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-attack-training-dummy.md",
     "title": "제작대 사출 예시 슬롯과 연습용 허수아비",
     "date": "2026-12-15T22:14:45+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-attack-missing-button.md",
-    "title": "제작대에서 빈 공격 판정을 추천하고 적용하는 기능",
-    "date": "2026-12-15T22:09:39+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
