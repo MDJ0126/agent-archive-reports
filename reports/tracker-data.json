@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-camp-guardian-main-sync.md",
+    "title": "캠프 가디언 누적 변경 main 반영",
+    "date": "2026-12-15T19:17:44+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-production-unit-resource-cleanup.md",
     "title": "제작대 캐릭터 삭제 시 전용 게임 리소스 정리",
     "date": "2026-12-15T19:12:10+09:00"
