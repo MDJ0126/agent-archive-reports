@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-base-damage-label.md",
+    "title": "공격 슬롯의 기본 피해량 표기 개선",
+    "date": "2026-12-16T00:40:01+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-selectable-attack-layouts.md",
     "title": "공격과 궁극기의 선택형 모션 구성",
     "date": "2026-12-16T00:37:03+09:00"
