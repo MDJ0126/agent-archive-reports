@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-new-commander-units-pixellab.md",
+    "title": "신규 지휘관 진영 유닛의 PixelLab 제작",
+    "date": "2026-12-15T17:29:06+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-production-roster-live-sync.md",
     "title": "스튜디오 제작대 새 캐릭터 표시 수정",
     "date": "2026-12-15T17:14:07+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-sprite-detail-calibration.md",
     "title": "캐릭터 도트 디테일 밀도 조정",
     "date": "2026-12-15T14:05:10+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-runekra-publisher-batch-apply.md",
-    "title": "Camp Guardian 기존 에셋 배포사 일괄 적용",
-    "date": "2026-12-15T14:04:22+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
