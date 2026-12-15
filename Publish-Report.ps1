@@ -6,6 +6,7 @@ param(
     [string] $Report,
     [string[]] $Attachment = @(),
     [switch] $ArchiveMainOnly,
+    [switch] $RepairPublicationDate,
     [switch] $Preview,
     [ValidateRange(1, 10)]
     [int] $MaxAttempts = 4
@@ -116,7 +117,11 @@ try {
     } else {
         throw 'Markdown path must be under reports/projects/<project>/posts/ or journals/entries/.'
     }
-    $markdown = Get-Content -LiteralPath (Join-Path $repo $reportPath) -Raw -Encoding utf8
+    if ($RepairPublicationDate -and $kind -ne 'report') {
+        throw 'Publication date repair is available only for project reports.'
+    }
+    $reportBytes = [IO.File]::ReadAllBytes((Join-Path $repo $reportPath))
+    $markdown = [Text.Encoding]::UTF8.GetString($reportBytes).TrimStart([char]0xFEFF)
     $imageLinks = [regex]::Matches($markdown, '(?m)^ {0,3}!\[[^\]\r\n]+\]\(<?\.\./assets/([^<>\r\n]+?\.(?:png|jpe?g|gif|webp|avif|svg))>?\)[ \t]*\r?$')
     if ($imageLinks.Count -eq 0) {
         throw 'Add at least one local image or GIF to the post body using ![description](../assets/file.png). For video, also embed a still image.'
@@ -193,16 +198,21 @@ try {
     }
 
     $base = Get-RemoteMain
+    $publicationDate = [DateTimeOffset]::Now.ToString('yyyy-MM-ddTHH:mm:sszzz', [Globalization.CultureInfo]::InvariantCulture)
     for ($attempt = 1; $attempt -le $MaxAttempts; $attempt++) {
         if ($project -and !(Invoke-Git $tempRepo @('ls-tree', $base, '--', "reports/projects/$project"))) {
             throw "Project '$project' is not registered on origin/main. Use an existing project directory under reports/projects/."
         }
         Invoke-Git $tempRepo @('read-tree', $base)
+        [IO.File]::WriteAllBytes((Join-Path $tempRepo $reportPath), $reportBytes)
+        $dateMode = if ($RepairPublicationDate) { 'repair' } else { $publicationDate }
+        & node (Join-Path $repo 'tools/update-report-indexes.mjs') $tempRepo $base $reportPath $dateMode
+        if ($LASTEXITCODE -ne 0) { throw 'Report index generation failed.' }
         Invoke-Git $tempRepo (@('--literal-pathspecs', 'add', '--') + $files)
         foreach ($file in $files) {
             $previousFile = Invoke-Git $tempRepo @('--literal-pathspecs', 'ls-tree', $localHead, '--', $file)
             $remoteFile = Invoke-Git $tempRepo @('--literal-pathspecs', 'ls-tree', $base, '--', $file)
-            if ($remoteFile -ne $previousFile) {
+            if ($remoteFile -ne $previousFile -and !($RepairPublicationDate -and $file -ceq $reportPath)) {
                 $fileDiff = Invoke-Git $tempRepo @('--literal-pathspecs', 'diff', '--cached', '--name-only', $base, '--', $file)
                 if ($fileDiff) {
                     throw "Remote report or attachment changed independently: $file"
@@ -210,8 +220,6 @@ try {
             }
         }
 
-        & node (Join-Path $repo 'tools/update-report-indexes.mjs') $tempRepo $base $reportPath
-        if ($LASTEXITCODE -ne 0) { throw 'Report index generation failed.' }
         Invoke-Git $tempRepo (@('add', '--') + $indexes)
         if ($ArchiveMainOnly) {
             $stagedCount = @(Invoke-Git $tempRepo @('diff', '--cached', '--name-only', $base)).Count
@@ -222,18 +230,26 @@ try {
         }
         $tree = Invoke-Git $tempRepo @('write-tree')
         $baseTree = Invoke-Git $tempRepo @('rev-parse', "${base}^{tree}")
-        if ($tree -eq $baseTree) {
-            Write-Output "Already published on origin/main: $base"
-            Sync-LocalMain -PublishedCommit $base -Files $files
-            return
+        $commit = $base
+        if ($tree -ne $baseTree) {
+            $commit = Invoke-Git $tempRepo @(
+                '-c', "user.name=$authorName", '-c', "user.email=$authorEmail",
+                'commit-tree', $tree, '-p', $base, '-m', "Publish ${kind}: $([IO.Path]::GetFileName($reportPath))"
+            )
+            & git -C $tempRepo push origin "${commit}:refs/heads/main"
         }
-        $commit = Invoke-Git $tempRepo @(
-            '-c', "user.name=$authorName", '-c', "user.email=$authorEmail",
-            'commit-tree', $tree, '-p', $base, '-m', "Publish ${kind}: $([IO.Path]::GetFileName($reportPath))"
-        )
-        & git -C $tempRepo push origin "${commit}:refs/heads/main"
-        if ($LASTEXITCODE -eq 0) {
-            Write-Output "Published to origin/main: $commit"
+        if ($commit -eq $base -or $LASTEXITCODE -eq 0) {
+            $published = if ($commit -eq $base) { 'Already published on' } else { 'Published to' }
+            Write-Output "$published origin/main: $commit"
+            $sourceReport = Join-Path $repo $reportPath
+            $publishedReport = Join-Path $tempRepo $reportPath
+            $publishedMarkdown = Get-Content -LiteralPath $publishedReport -Raw -Encoding utf8
+            if ($publishedMarkdown -cne $markdown) {
+                if ((Get-Content -LiteralPath $sourceReport -Raw -Encoding utf8) -cne $markdown) {
+                    throw "The local report changed during publication: $reportPath"
+                }
+                Copy-Item -LiteralPath $publishedReport -Destination $sourceReport
+            }
             Sync-LocalMain -PublishedCommit $commit -Files $files
             return
         }
