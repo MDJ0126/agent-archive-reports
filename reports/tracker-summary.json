@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-production-collider-wireframe.md",
+    "title": "제작대 녹색 충돌체 와이어프레임",
+    "date": "2026-12-16T03:05:40+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-production-volume-transform-gizmo.md",
     "title": "제작대 판정 영역의 축과 면 기즈모",
     "date": "2026-12-16T03:02:26+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-production-easing-motion-fix.md",
     "title": "이징 그래프 애니메이션 정지 수정",
     "date": "2026-12-16T01:27:22+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-production-attack-example-debug.md",
-    "title": "예시 플레이 충돌 디버그 토글",
-    "date": "2026-12-16T01:25:13+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
