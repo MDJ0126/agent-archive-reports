@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-fast-line.md",
+    "title": "직선 투사체 속도와 비행 거리 조정",
+    "date": "2026-12-15T21:13:51+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-attack-aim.md",
     "title": "제작대 공격별 조준 방식과 전투 판정",
     "date": "2026-12-15T21:10:53+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-runekra-static-logo-splash.md",
     "title": "RUNEKRA 정지 로고 스플래시 적용",
     "date": "2026-12-15T19:23:59+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-camp-guardian-main-sync.md",
-    "title": "캠프 가디언 누적 변경 main 반영",
-    "date": "2026-12-15T19:17:44+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
