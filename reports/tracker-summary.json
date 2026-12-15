@@ -10,6 +10,11 @@
     "date": "2026-12-15T18:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-racial-sprite-medium-values.md",
+    "title": "수인 도트의 완만한 명암과 최종 크기 기준",
+    "date": "2026-12-15T13:50:54+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-runekra-metadata-tool.md",
     "title": "RUNEKRA 이미지 메타데이터 갱신 도구",
     "date": "2026-12-15T13:49:04.4199173+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-projectile-launch.md",
     "title": "제작대 발사 설정과 원거리 전투 연동",
     "date": "2026-12-14T23:20:13.6508259+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-death-eye-five.md",
-    "title": "데스 아이 5회 명중음과 투사체 제거 영상",
-    "date": "2026-12-14T23:06:35.5899689+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
