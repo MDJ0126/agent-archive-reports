@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-production-graph-input-port.md",
+    "title": "스킬 그래프 입력 핀 연결과 발동 가능 상태 위치 복원",
+    "date": "2026-12-16T04:39:11+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-production-collider-reaction-settings.md",
     "title": "제작대 콜라이더의 타격 반응과 발동 가능 상태",
     "date": "2026-12-16T04:35:39+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-production-volume-transform-gizmo.md",
     "title": "제작대 판정 영역의 축과 면 기즈모",
     "date": "2026-12-16T03:02:26+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-production-attack-modal-style.md",
-    "title": "제작대 공격 모달 통합과 노드 스타일 정리",
-    "date": "2026-12-16T02:57:23+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
