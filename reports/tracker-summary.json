@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-production-easing-curve-grid.md",
+    "title": "이징 곡선 버튼과 상시 노출 이동 설정",
+    "date": "2026-12-16T01:22:55+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-production-tween-picker.md",
     "title": "공용 트윈 선택기와 공격 시작·끝 좌표",
     "date": "2026-12-16T01:17:50+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-projectile-wakes.md",
     "title": "화살 바람과 투석 돌가루 비행 이펙트",
     "date": "2026-12-15T23:45:38+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-combat-behavior-palette-categories.md",
-    "title": "전투 행동 팔레트에 분류·색·도형 적용",
-    "date": "2026-12-15T23:42:07+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
