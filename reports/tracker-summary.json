@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-production-motion-movement-apply.md",
+    "title": "공격 모션별 이동과 통합 적용",
+    "date": "2026-12-16T01:10:50+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-combat-behavior-undo-disabled-apply.md",
     "title": "전투 행동 되돌리기 뒤 적용 버튼 표시 수정",
     "date": "2026-12-16T01:03:55+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-combat-behavior-port-spacing.md",
     "title": "행동 트리 입력 포트와 아이콘 간격 조정",
     "date": "2026-12-15T23:37:22+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-attack-slot-numbers.md",
-    "title": "제작대 공격 슬롯에 피해와 적용 수치 표시",
-    "date": "2026-12-15T23:31:04+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
