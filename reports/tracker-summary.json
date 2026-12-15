@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-production-full-width-add-skill.md",
+    "title": "제작대 스킬 추가 버튼 크기 조정",
+    "date": "2026-12-16T02:22:04+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-studio-easing-picker.md",
     "title": "스튜디오 이징 곡선 선택 모달 개편",
     "date": "2026-12-16T02:21:01+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-attack-phase-production-cards.md",
     "title": "공격 3단계를 독립 제작 슬롯으로 개편",
     "date": "2026-12-16T00:27:54+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-combat-behavior-pointer-drag.md",
-    "title": "전투 행동 가지 드래그의 포인터 추적 개선",
-    "date": "2026-12-16T00:25:52+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
