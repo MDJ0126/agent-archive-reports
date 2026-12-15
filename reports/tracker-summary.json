@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-sprite-detail-calibration.md",
+    "title": "캐릭터 도트 디테일 밀도 조정",
+    "date": "2026-12-15T14:05:10+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-runekra-publisher-batch-apply.md",
     "title": "Camp Guardian 기존 에셋 배포사 일괄 적용",
     "date": "2026-12-15T14:04:22+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-agent-play.md",
     "title": "에이전트 플레이 언어와 전용 세이브 지침",
     "date": "2026-12-14T23:55:31+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-element-revised.md",
-    "title": "감전과 냉기 표현 개선 및 빙결 프레임 고정",
-    "date": "2026-12-14T23:54:25.7731871+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
