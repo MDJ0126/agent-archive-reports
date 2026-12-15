@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-production-horizontal-motion.md",
+    "title": "제작대 가로 모션 슬롯과 게임 에셋 자동 반영",
+    "date": "2026-12-16T00:51:02+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-base-damage-label.md",
     "title": "공격 슬롯의 기본 피해량 표기 개선",
     "date": "2026-12-16T00:40:01+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-combat-behavior-controls-placement.md",
     "title": "전투 행동 카드와 편집 도구 배치 조정",
     "date": "2026-12-15T23:14:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-combat-behavior-icons.md",
-    "title": "전투 행동 편집기 아이콘 디자인",
-    "date": "2026-12-15T23:03:18+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
