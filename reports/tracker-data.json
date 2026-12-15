@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-attack-object-request-flow.md",
+    "title": "공격 오브젝트 자동 예약 동작 확인",
+    "date": "2026-12-15T15:04:44+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-pixellab-character-slot-cost.md",
     "title": "캐릭터 한 종의 PixelLab 전체 모션 차감",
     "date": "2026-12-15T15:02:18+09:00"
