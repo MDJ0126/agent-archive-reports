@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-soft-button-sfx.md",
+    "title": "버튼 효과음 조용한 GDC 후보",
+    "date": "2026-12-15T19:37:07+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-rank-aura-preview.md",
     "title": "승급 외곽선 제거 및 발밑 오오라 시안",
     "date": "2026-12-15T19:35:53+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-elemental-units-neutral-idle.md",
     "title": "속성 유닛 기본 전투 대기 자세",
     "date": "2026-12-15T15:29:56+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-elemental-unit-variety.md",
-    "title": "속성 유닛 자세와 종족별 개성 재작화",
-    "date": "2026-12-15T15:18:44+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
