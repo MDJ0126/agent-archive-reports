@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-wandering-commander-comic.md",
+    "title": "떠돌이 지휘관 프롤로그 6컷 시안",
+    "date": "2026-12-15T23:20:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-pixel-attack-frames.md",
     "title": "공격 이펙트 도트 프레임과 판정 범위 정렬",
     "date": "2026-12-15T23:16:57+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-attack-volume.md",
     "title": "공격 범위 입체 표시와 높이 판정",
     "date": "2026-12-15T21:51:19+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-ground-attack-shapes.md",
-    "title": "벨트스크롤 전장에 맞춘 지면 공격 판정",
-    "date": "2026-12-15T21:45:50+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
