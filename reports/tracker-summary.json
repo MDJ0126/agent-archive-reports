@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-production-attack-graph-controls.md",
+    "title": "모션 노드 메뉴와 공격 그래프 실행 취소 개선",
+    "date": "2026-12-16T02:05:16+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-production-attack-graph-editing.md",
     "title": "공격 노드 그래프 편집과 추가 전투 세트",
     "date": "2026-12-16T01:59:12+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-combat-behavior-fill-only-drop-zones.md",
     "title": "전투 행동 드롭 영역의 높이와 배경색 조정",
     "date": "2026-12-16T00:17:47+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-combat-behavior-wider-drop-zones.md",
-    "title": "전투 행동 트리의 드롭 영역 확대",
-    "date": "2026-12-16T00:13:25+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
