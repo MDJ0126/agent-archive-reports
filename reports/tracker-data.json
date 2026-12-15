@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-production-skill-scheduling.md",
+    "title": "제작대 스킬 추가 및 전투 실행 조건",
+    "date": "2026-12-16T02:20:35+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-production-attack-graph-controls.md",
     "title": "모션 노드 메뉴와 공격 그래프 실행 취소 개선",
     "date": "2026-12-16T02:05:16+09:00"
