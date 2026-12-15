@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-production-attack-modal-style.md",
+    "title": "제작대 공격 모달 통합과 노드 스타일 정리",
+    "date": "2026-12-16T02:57:23+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-production-volume-gizmo.md",
     "title": "제작대 입체 판정 기즈모와 미리보기 잘림 수정",
     "date": "2026-12-16T02:52:23+09:00"

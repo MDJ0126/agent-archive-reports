@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-production-attack-modal-style.md",
+    "title": "제작대 공격 모달 통합과 노드 스타일 정리",
+    "date": "2026-12-16T02:57:23+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-production-volume-gizmo.md",
     "title": "제작대 입체 판정 기즈모와 미리보기 잘림 수정",
     "date": "2026-12-16T02:52:23+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-production-easing-curve-grid.md",
     "title": "이징 곡선 버튼과 상시 노출 이동 설정",
     "date": "2026-12-16T01:22:55+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-production-tween-picker.md",
-    "title": "공용 트윈 선택기와 공격 시작·끝 좌표",
-    "date": "2026-12-16T01:17:50+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
