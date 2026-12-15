@@ -10,6 +10,11 @@
     "date": "2026-12-15T18:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-runekra-moon-intro.md",
+    "title": "루네크라 도트 달 인트로와 로고 이미지 제작",
+    "date": "2026-12-15T13:33:54.4541713+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-unit-shading-dwarf-bruiser.md",
     "title": "유닛 명암과 드워프 강타병 재작화",
     "date": "2026-12-15T13:28:04+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-death-eye-audio.md",
     "title": "데스 아이 조준과 발사 효과음 적용",
     "date": "2026-12-14T23:02:33.3282616+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-commander-depth.md",
-    "title": "전투 지휘관의 하단 고정과 테이블 경계 정렬",
-    "date": "2026-12-14T23:00:04.9451008+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
