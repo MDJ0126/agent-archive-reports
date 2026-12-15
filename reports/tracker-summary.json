@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-runekra-svg-publisher.md",
+    "title": "SVG 내부 RUNEKRA 배포사 메타데이터 자동화",
+    "date": "2026-12-15T14:08:11+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-sprite-detail-calibration.md",
     "title": "캐릭터 도트 디테일 밀도 조정",
     "date": "2026-12-15T14:05:10+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-element-gold-curse.md",
     "title": "감전 스파크와 부패 셰이더 조정",
     "date": "2026-12-14T23:59:48.1553148+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-agent-play.md",
-    "title": "에이전트 플레이 언어와 전용 세이브 지침",
-    "date": "2026-12-14T23:55:31+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
