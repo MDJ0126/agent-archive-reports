@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-production-collider-face-toolbar.md",
+    "title": "제작대 충돌체 면 선택 표시와 아이콘 도구",
+    "date": "2026-12-16T03:09:50+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-production-collider-wireframe.md",
     "title": "제작대 녹색 충돌체 와이어프레임",
     "date": "2026-12-16T03:05:40+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-production-attack-node-graph.md",
     "title": "제작대 공격 슬롯 노드 그래프",
     "date": "2026-12-16T01:30:03+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-production-easing-motion-fix.md",
-    "title": "이징 그래프 애니메이션 정지 수정",
-    "date": "2026-12-16T01:27:22+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
