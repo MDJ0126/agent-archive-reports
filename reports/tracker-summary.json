@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-knight-application-icon.md",
+    "title": "기사 지휘관 애플리케이션 아이콘 적용",
+    "date": "2026-12-15T15:38:11+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-elemental-idle-actual-size.md",
     "title": "속성 유닛 44종 실제 크기 대기 자세 비교",
     "date": "2026-12-15T15:32:04+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-runekra-metadata-tool.md",
     "title": "RUNEKRA 이미지 메타데이터 갱신 도구",
     "date": "2026-12-15T13:49:04.4199173+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-runekra-resource-metadata.md",
-    "title": "프로젝트 리소스 메타데이터 정리와 소속 표기",
-    "date": "2026-12-15T13:45:00.9581426+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
