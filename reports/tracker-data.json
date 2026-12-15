@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-attack-object-reservation.md",
+    "title": "공격 모션과 오브젝트 동시 예약",
+    "date": "2026-12-15T15:09:57+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-attack-object-request-flow.md",
     "title": "공격 오브젝트 자동 예약 동작 확인",
     "date": "2026-12-15T15:04:44+09:00"

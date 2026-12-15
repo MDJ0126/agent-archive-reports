@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-attack-object-reservation.md",
+    "title": "공격 모션과 오브젝트 동시 예약",
+    "date": "2026-12-15T15:09:57+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-attack-object-request-flow.md",
     "title": "공격 오브젝트 자동 예약 동작 확인",
     "date": "2026-12-15T15:04:44+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-unit-shading-dwarf-bruiser.md",
     "title": "유닛 명암과 드워프 강타병 재작화",
     "date": "2026-12-15T13:28:04+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-racial-dot-library.md",
-    "title": "도트 라이브러리 종족별 정리와 수인 재제작",
-    "date": "2026-12-15T13:14:15+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
