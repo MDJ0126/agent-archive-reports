@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-elemental-unit-variety.md",
+    "title": "속성 유닛 자세와 종족별 개성 재작화",
+    "date": "2026-12-15T15:18:44+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-attack-object-reservation.md",
     "title": "공격 모션과 오브젝트 동시 예약",
     "date": "2026-12-15T15:09:57+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-runekra-moon-intro.md",
     "title": "루네크라 도트 달 인트로와 로고 이미지 제작",
     "date": "2026-12-15T13:33:54.4541713+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-unit-shading-dwarf-bruiser.md",
-    "title": "유닛 명암과 드워프 강타병 재작화",
-    "date": "2026-12-15T13:28:04+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
