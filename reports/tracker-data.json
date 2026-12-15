@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-typed-attack-object-reservation.md",
+    "title": "공격 타입 설정과 ImageGen 자동 예약 규칙",
+    "date": "2026-12-15T15:52:06+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-pixellab-motion-canvas-clearance.md",
     "title": "PixelLab 모션 요청의 프레임 여백 지침",
     "date": "2026-12-15T15:45:14+09:00"
