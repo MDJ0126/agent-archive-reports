@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-pixellab-motion-canvas-clearance.md",
+    "title": "PixelLab 모션 요청의 프레임 여백 지침",
+    "date": "2026-12-15T15:45:14+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-beastfolk-shadow-hood.md",
     "title": "밀수단장 암흑 유닛 후드 수정",
     "date": "2026-12-15T15:41:13+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-runekra-multiformat-agent-skill.md",
     "title": "RUNEKRA 리소스 메타데이터 스킬과 형식 확장",
     "date": "2026-12-15T13:54:57+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-racial-sprite-medium-values.md",
-    "title": "수인 도트의 완만한 명암과 최종 크기 기준",
-    "date": "2026-12-15T13:50:54+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
