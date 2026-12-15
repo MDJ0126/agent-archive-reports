@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-talisman-counter.md",
+    "title": "부적 상점 전체 화면과 상인 미라 재디자인",
+    "date": "2026-12-15T19:37:31+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-soft-button-sfx.md",
     "title": "버튼 효과음 조용한 GDC 후보",
     "date": "2026-12-15T19:37:07+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-elemental-idle-actual-size.md",
     "title": "속성 유닛 44종 실제 크기 대기 자세 비교",
     "date": "2026-12-15T15:32:04+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-elemental-units-neutral-idle.md",
-    "title": "속성 유닛 기본 전투 대기 자세",
-    "date": "2026-12-15T15:29:56+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
