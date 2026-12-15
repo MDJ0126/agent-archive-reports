@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-approved-unit-style-library.md",
+    "title": "승인 화풍 기준 도트 라이브러리 갱신",
+    "date": "2026-12-15T14:12:56+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-runekra-svg-publisher.md",
     "title": "SVG 내부 RUNEKRA 배포사 메타데이터 자동화",
     "date": "2026-12-15T14:08:11+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-shield-rally-card-art.md",
     "title": "수호의 장막과 전투 격려 카드 삽화",
     "date": "2026-12-15T00:26:31+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-element-gold-curse.md",
-    "title": "감전 스파크와 부패 셰이더 조정",
-    "date": "2026-12-14T23:59:48.1553148+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
