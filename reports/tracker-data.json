@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-production-unit-resource-cleanup.md",
+    "title": "제작대 캐릭터 삭제 시 전용 게임 리소스 정리",
+    "date": "2026-12-15T19:12:10+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-production-unit-delete.md",
     "title": "지휘관 제작 유닛의 제작대 삭제 오류 수정",
     "date": "2026-12-15T18:54:44+09:00"
