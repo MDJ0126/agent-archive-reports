@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-wide-attack-patterns.md",
+    "title": "넓어진 공격 예시와 화염 분출·천둥 고리 적용",
+    "date": "2026-12-15T23:03:08+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-training-scarecrow-matched-poses.md",
     "title": "5시 방향 허수아비 기본·피격·에어본 자세 통일",
     "date": "2026-12-15T22:46:03+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-combat-behavior-workbench-proposal.md",
     "title": "제작대 전투 행동 트리 설계 검토",
     "date": "2026-12-15T21:32:46+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-launch-thumbnails.md",
-    "title": "제작대 사출 위치 슬롯에 프레임 이미지 표시",
-    "date": "2026-12-15T21:25:40+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
