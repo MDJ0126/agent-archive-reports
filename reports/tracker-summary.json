@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-elemental-units-neutral-idle.md",
+    "title": "속성 유닛 기본 전투 대기 자세",
+    "date": "2026-12-15T15:29:56+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-elemental-unit-variety.md",
     "title": "속성 유닛 자세와 종족별 개성 재작화",
     "date": "2026-12-15T15:18:44+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-new-unit-shading-pass.md",
     "title": "신규 유닛 명암 개선",
     "date": "2026-12-15T13:43:59+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-runekra-moon-intro.md",
-    "title": "루네크라 도트 달 인트로와 로고 이미지 제작",
-    "date": "2026-12-15T13:33:54.4541713+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
