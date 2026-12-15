@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-attack-phases-and-effects.md",
+    "title": "공격 모션 3단계 연결과 오브젝트 모달 개선",
+    "date": "2026-12-16T00:18:09+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-combat-behavior-fill-only-drop-zones.md",
     "title": "전투 행동 드롭 영역의 높이와 배경색 조정",
     "date": "2026-12-16T00:17:47+09:00"
