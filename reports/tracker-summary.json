@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-outpost-lobby-concepts.md",
+    "title": "출정 전초기지 로비 시안",
+    "date": "2026-12-15T19:59:13+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-rank-halo-color-stages.md",
     "title": "승급 등급별 실루엣 하이라이트 시안",
     "date": "2026-12-15T19:58:26+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-new-commander-units-pixellab.md",
     "title": "신규 지휘관 진영 유닛의 PixelLab 제작",
     "date": "2026-12-15T17:29:06+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-production-roster-live-sync.md",
-    "title": "스튜디오 제작대 새 캐릭터 표시 수정",
-    "date": "2026-12-15T17:14:07+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
