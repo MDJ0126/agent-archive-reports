@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-production-projectile-buff-preview.md",
+    "title": "투사체 입체 미리보기와 버프 판정 노드 보완",
+    "date": "2026-12-16T02:47:05+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-production-projectile-volume-node.md",
     "title": "제작대 투사체와 마법의 입체 판정 및 미리보기",
     "date": "2026-12-16T02:41:35+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-production-motion-movement-apply.md",
     "title": "공격 모션별 이동과 통합 적용",
     "date": "2026-12-16T01:10:50+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-combat-behavior-undo-disabled-apply.md",
-    "title": "전투 행동 되돌리기 뒤 적용 버튼 표시 수정",
-    "date": "2026-12-16T01:03:55+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
