@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-attack-regions.md",
+    "title": "제작대 공격별 판정 영역과 사출 충돌 박스",
+    "date": "2026-12-15T21:33:14+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-combat-behavior-workbench-proposal.md",
     "title": "제작대 전투 행동 트리 설계 검토",
     "date": "2026-12-15T21:32:46+09:00"
