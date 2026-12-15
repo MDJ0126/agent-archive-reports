@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-pixel-attack-frames.md",
+    "title": "공격 이펙트 도트 프레임과 판정 범위 정렬",
+    "date": "2026-12-15T23:16:57+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-combat-behavior-apply-enabled.md",
     "title": "전투 행동 수정 시 게임 적용 버튼 활성화",
     "date": "2026-12-15T23:16:45+09:00"
