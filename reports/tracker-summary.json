@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-attack-slot-numbers.md",
+    "title": "제작대 공격 슬롯에 피해와 적용 수치 표시",
+    "date": "2026-12-15T23:31:04+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-ultimate-attack-slots.md",
     "title": "제작대 궁극기 공격 슬롯 단계 연결",
     "date": "2026-12-15T23:22:43+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-attack-lab.md",
     "title": "제작대 공격 판정 추천과 모의 판정 및 전체 검사",
     "date": "2026-12-15T22:01:46+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-combat-behavior-workbench-implemented.md",
-    "title": "제작대 전투 행동 트리와 공용 원본 상속 구현",
-    "date": "2026-12-15T22:00:42+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
