@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-button-sfx-applied.md",
+    "title": "승인된 버튼 호버와 클릭 효과음 적용",
+    "date": "2026-12-15T19:55:13+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-rank-silhouette-halo-preview.md",
     "title": "승급 캐릭터 실루엣 하이라이트 시안",
     "date": "2026-12-15T19:54:04+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-attack-rules-integration.md",
     "title": "제작대 공격 설정과 Godot 전투 연결",
     "date": "2026-12-15T16:13:32+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-typed-attack-object-reservation.md",
-    "title": "공격 타입 설정과 ImageGen 자동 예약 규칙",
-    "date": "2026-12-15T15:52:06+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
