@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-production-tween-picker.md",
+    "title": "공용 트윈 선택기와 공격 시작·끝 좌표",
+    "date": "2026-12-16T01:17:50+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-production-motion-movement-apply.md",
     "title": "공격 모션별 이동과 통합 적용",
     "date": "2026-12-16T01:10:50+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-combat-behavior-palette-categories.md",
     "title": "전투 행동 팔레트에 분류·색·도형 적용",
     "date": "2026-12-15T23:42:07+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-combat-behavior-port-spacing.md",
-    "title": "행동 트리 입력 포트와 아이콘 간격 조정",
-    "date": "2026-12-15T23:37:22+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",

@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-production-tween-picker.md",
+    "title": "공용 트윈 선택기와 공격 시작·끝 좌표",
+    "date": "2026-12-16T01:17:50+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-production-motion-movement-apply.md",
     "title": "공격 모션별 이동과 통합 적용",
     "date": "2026-12-16T01:10:50+09:00"
