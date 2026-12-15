@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-combat-behavior-wider-drop-zones.md",
+    "title": "전투 행동 트리의 드롭 영역 확대",
+    "date": "2026-12-16T00:13:25+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-combat-behavior-direct-branch-drag.md",
     "title": "전투 행동 트리의 가지를 직접 드래그",
     "date": "2026-12-16T00:08:26+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-combat-behavior-node-canvas.md",
     "title": "제작대 비헤이비어 트리 노드 캔버스",
     "date": "2026-12-15T22:23:11+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-training-dummy-airborne.md",
-    "title": "전 공격 슬롯 예시와 허수아비 피격 및 에어본",
-    "date": "2026-12-15T22:21:52+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
