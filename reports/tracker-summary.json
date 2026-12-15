@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-attack-lab.md",
+    "title": "제작대 공격 판정 추천과 모의 판정 및 전체 검사",
+    "date": "2026-12-15T22:01:46+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-combat-behavior-workbench-implemented.md",
     "title": "제작대 전투 행동 트리와 공용 원본 상속 구현",
     "date": "2026-12-15T22:00:42+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-rank-silhouette-halo-preview.md",
     "title": "승급 캐릭터 실루엣 하이라이트 시안",
     "date": "2026-12-15T19:54:04+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-hooded-talisman-merchant.md",
-    "title": "후드를 쓴 부적 상인 시안",
-    "date": "2026-12-15T19:48:55+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
