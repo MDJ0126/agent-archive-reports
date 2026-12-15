@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-training-scarecrow-level-t.md",
+    "title": "훈련 허수아비의 수평 T자 자세와 5시 시선 보정",
+    "date": "2026-12-15T22:42:16+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-training-scarecrow-poses.md",
     "title": "T자 훈련 허수아비와 피격·에어본 자세",
     "date": "2026-12-15T22:37:46+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-launch-picker.md",
     "title": "이미지 생성 전 사출 위치 편집과 수평 직선 발사",
     "date": "2026-12-15T21:22:31+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-fast-line.md",
-    "title": "직선 투사체 속도와 비행 거리 조정",
-    "date": "2026-12-15T21:13:51+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
