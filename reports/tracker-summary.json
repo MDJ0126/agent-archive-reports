@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-production-attack-example-debug.md",
+    "title": "예시 플레이 충돌 디버그 토글",
+    "date": "2026-12-16T01:25:13+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-production-easing-curve-grid.md",
     "title": "이징 곡선 버튼과 상시 노출 이동 설정",
     "date": "2026-12-16T01:22:55+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-combat-behavior-branch-drag-preview.md",
     "title": "전투 행동 트리에서 가지 이동과 배치 미리보기",
     "date": "2026-12-16T00:02:04+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-projectile-wakes.md",
-    "title": "화살 바람과 투석 돌가루 비행 이펙트",
-    "date": "2026-12-15T23:45:38+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
