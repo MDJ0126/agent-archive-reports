@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-production-single-motion-row.md",
+    "title": "제작대 단일 모션 가로 배치",
+    "date": "2026-12-16T00:55:07+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-production-horizontal-motion.md",
     "title": "제작대 가로 모션 슬롯과 게임 에셋 자동 반영",
     "date": "2026-12-16T00:51:02+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-combat-behavior-apply-enabled.md",
     "title": "전투 행동 수정 시 게임 적용 버튼 활성화",
     "date": "2026-12-15T23:16:45+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-combat-behavior-controls-placement.md",
-    "title": "전투 행동 카드와 편집 도구 배치 조정",
-    "date": "2026-12-15T23:14:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
