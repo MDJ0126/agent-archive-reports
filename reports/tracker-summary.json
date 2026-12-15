@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-lobby-alternate-concepts.md",
+    "title": "로비 구조를 바꾼 시안 세 가지",
+    "date": "2026-12-15T20:03:17+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-outpost-lobby-concepts.md",
     "title": "출정 전초기지 로비 시안",
     "date": "2026-12-15T19:59:13+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-production-board-loading.md",
     "title": "제작대 상세 로딩 오류와 스튜디오 응답 지연 수정",
     "date": "2026-12-15T18:07:41+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-new-commander-units-pixellab.md",
-    "title": "신규 지휘관 진영 유닛의 PixelLab 제작",
-    "date": "2026-12-15T17:29:06+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
