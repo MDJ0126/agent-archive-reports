@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-rank-aura-preview.md",
+    "title": "승급 외곽선 제거 및 발밑 오오라 시안",
+    "date": "2026-12-15T19:35:53+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-all-unit-foot-margins.md",
     "title": "전체 유닛의 발밑 중심선과 충돌 여유 재설정",
     "date": "2026-12-15T19:32:10+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-elemental-unit-variety.md",
     "title": "속성 유닛 자세와 종족별 개성 재작화",
     "date": "2026-12-15T15:18:44+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-attack-object-reservation.md",
-    "title": "공격 모션과 오브젝트 동시 예약",
-    "date": "2026-12-15T15:09:57+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
