@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-launch-picker.md",
+    "title": "이미지 생성 전 사출 위치 편집과 수평 직선 발사",
+    "date": "2026-12-15T21:22:31+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-fast-line.md",
     "title": "직선 투사체 속도와 비행 거리 조정",
     "date": "2026-12-15T21:13:51+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-new-unit-footprints.md",
     "title": "신규 전투 유닛 10종 중심선과 콜라이더 설정",
     "date": "2026-12-15T19:27:17+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-runekra-static-logo-splash.md",
-    "title": "RUNEKRA 정지 로고 스플래시 적용",
-    "date": "2026-12-15T19:23:59+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
