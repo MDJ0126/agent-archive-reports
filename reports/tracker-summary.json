@@ -5,6 +5,11 @@
     "date": "2026-12-15T18:00:00+09:00"
   },
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-commander-unit-concept-sheets.md",
+    "title": "지휘관별 전투 유닛 시안",
+    "date": "2026-12-15T12:20:22+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-expedition-facility-ui-renewal.md",
     "title": "카드 보관소와 스킬 지도 및 부적 상점 리뉴얼",
     "date": "2026-12-15T01:00:00+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-14-missing-attacks.md",
     "title": "제작대 5종의 누락 공격 모션 8건 등록",
     "date": "2026-12-14T22:39:25.5205635+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-14-death-eye-art-sound.md",
-    "title": "데스 아이 조준경 썸네일과 GDC 사운드 후보 검토",
-    "date": "2026-12-14T22:38:39.5154132+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-14-journal-followup.md",
