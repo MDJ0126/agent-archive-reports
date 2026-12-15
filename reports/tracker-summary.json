@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-new-unit-footprints.md",
+    "title": "신규 전투 유닛 10종 중심선과 콜라이더 설정",
+    "date": "2026-12-15T19:27:17+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-runekra-static-logo-splash.md",
     "title": "RUNEKRA 정지 로고 스플래시 적용",
     "date": "2026-12-15T19:23:59+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-pixellab-character-slot-cost.md",
     "title": "캐릭터 한 종의 PixelLab 전체 모션 차감",
     "date": "2026-12-15T15:02:18+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-dot-library-resource-metadata.md",
-    "title": "도트 라이브러리 PNG 배포 메타데이터 갱신",
-    "date": "2026-12-15T14:59:02+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
