@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-production-easing-motion-fix.md",
+    "title": "이징 그래프 애니메이션 정지 수정",
+    "date": "2026-12-16T01:27:22+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-production-attack-example-debug.md",
     "title": "예시 플레이 충돌 디버그 토글",
     "date": "2026-12-16T01:25:13+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-attack-power-overrides.md",
     "title": "공격과 궁극기의 슬롯별 깡뎀 및 공격력 계수",
     "date": "2026-12-16T00:02:14+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-combat-behavior-branch-drag-preview.md",
-    "title": "전투 행동 트리에서 가지 이동과 배치 미리보기",
-    "date": "2026-12-16T00:02:04+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",

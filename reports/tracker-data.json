@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-production-easing-motion-fix.md",
+    "title": "이징 그래프 애니메이션 정지 수정",
+    "date": "2026-12-16T01:27:22+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-production-attack-example-debug.md",
     "title": "예시 플레이 충돌 디버그 토글",
     "date": "2026-12-16T01:25:13+09:00"
