@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-attack-rules-integration.md",
+    "title": "제작대 공격 설정과 Godot 전투 연결",
+    "date": "2026-12-15T16:13:32+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-typed-attack-object-reservation.md",
     "title": "공격 타입 설정과 ImageGen 자동 예약 규칙",
     "date": "2026-12-15T15:52:06+09:00"
