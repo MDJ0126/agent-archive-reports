@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-combat-behavior-direct-branch-drag.md",
+    "title": "전투 행동 트리의 가지를 직접 드래그",
+    "date": "2026-12-16T00:08:26+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-attack-power-overrides.md",
     "title": "공격과 궁극기의 슬롯별 깡뎀 및 공격력 계수",
     "date": "2026-12-16T00:02:14+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-training-dummy-airborne.md",
     "title": "전 공격 슬롯 예시와 허수아비 피격 및 에어본",
     "date": "2026-12-15T22:21:52+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-combat-behavior-inline-default-tree.md",
-    "title": "제작대 인라인 전투 행동 트리와 자동 원본 참조",
-    "date": "2026-12-15T22:15:55+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
