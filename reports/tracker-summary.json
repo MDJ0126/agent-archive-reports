@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-15-training-dummy-airborne.md",
+    "title": "전 공격 슬롯 예시와 허수아비 피격 및 에어본",
+    "date": "2026-12-15T22:21:52+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-15-combat-behavior-inline-default-tree.md",
     "title": "제작대 인라인 전투 행동 트리와 자동 원본 참조",
     "date": "2026-12-15T22:15:55+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-15-game-rank-highlight-colors.md",
     "title": "게임 등급별 승급 하이라이트 적용",
     "date": "2026-12-15T20:11:27+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-15-village-free-lobbies.md",
-    "title": "마을 없는 로비 시안 네 가지",
-    "date": "2026-12-15T20:06:47+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
