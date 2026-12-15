@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-studio-easing-button-motion.md",
+    "title": "스튜디오 이징 버튼의 세로 애니메이션",
+    "date": "2026-12-16T02:24:57+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-production-skill-node-arrange.md",
     "title": "제작대 스킬 그래프 노드 정리",
     "date": "2026-12-16T02:23:25+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-base-damage-label.md",
     "title": "공격 슬롯의 기본 피해량 표기 개선",
     "date": "2026-12-16T00:40:01+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-selectable-attack-layouts.md",
-    "title": "공격과 궁극기의 선택형 모션 구성",
-    "date": "2026-12-16T00:37:03+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
