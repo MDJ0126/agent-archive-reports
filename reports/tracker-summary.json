@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-skill-preview-before-copy.md",
+    "title": "기존 스킬 미리 보기와 그래프 진입 복구",
+    "date": "2026-12-16T18:24:36+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-skill-graph-independent-motion-copies.md",
     "title": "공격 모션 독립 복제와 포트 연결선 정리",
     "date": "2026-12-16T18:22:07+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-skill-note-hover-shortcut.md",
     "title": "노드와 그룹의 메모 바로가기",
     "date": "2026-12-16T16:41:47+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-skill-comments-edges.md",
-    "title": "그룹의 변과 모서리 크기 조절 및 그래프 메모",
-    "date": "2026-12-16T16:33:15+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
