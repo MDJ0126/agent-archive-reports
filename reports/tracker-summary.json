@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-motion-inspector-component.md",
+    "title": "모션 노드 프리뷰와 인스펙터 분리",
+    "date": "2026-12-16T13:54:04+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-skill-outcome-graph-navigation.md",
     "title": "스킬 결과 분기와 그래프 탐색",
     "date": "2026-12-16T13:50:11+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-production-graph-input-port.md",
     "title": "스킬 그래프 입력 핀 연결과 발동 가능 상태 위치 복원",
     "date": "2026-12-16T04:39:11+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-production-collider-reaction-settings.md",
-    "title": "제작대 콜라이더의 타격 반응과 발동 가능 상태",
-    "date": "2026-12-16T04:35:39+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",

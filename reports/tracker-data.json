@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-motion-inspector-component.md",
+    "title": "모션 노드 프리뷰와 인스펙터 분리",
+    "date": "2026-12-16T13:54:04+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-skill-outcome-graph-navigation.md",
     "title": "스킬 결과 분기와 그래프 탐색",
     "date": "2026-12-16T13:50:11+09:00"
