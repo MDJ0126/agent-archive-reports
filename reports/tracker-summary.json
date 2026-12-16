@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-stage-check.md",
+    "title": "철갑 궁수 스킬 결과 입력 세 구성 재생 검증",
+    "date": "2026-12-16T19:31:27+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-result-pin.md",
     "title": "결과 노드의 액션 입력 핀 정리",
     "date": "2026-12-16T19:27:05+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-skill-inspector-imagegen-buttons.md",
     "title": "스킬 인스펙터 ImageGen 버튼 아이콘",
     "date": "2026-12-16T18:02:38+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-skill-graph-quiet-controls.md",
-    "title": "스킬 그래프 인스펙터 버튼과 디버그 위치 조정",
-    "date": "2026-12-16T17:56:16+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
