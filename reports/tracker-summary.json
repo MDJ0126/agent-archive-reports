@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-skill-layout-apply.md",
+    "title": "노드 정리 결과를 적용 전에 임시 편집으로 유지",
+    "date": "2026-12-16T17:04:10+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-skill-fixed-reroute-drag.md",
     "title": "일반 노드 이동 시 경유점 위치 고정",
     "date": "2026-12-16T17:00:03+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-skill-wire-hover-width.md",
     "title": "스킬 그래프 선 두께와 선택 영역 개선",
     "date": "2026-12-16T15:40:44+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-skill-route-redo.md",
-    "title": "스킬 편집 모달 경유 노드 실행 취소와 다시 실행",
-    "date": "2026-12-16T15:36:42+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
