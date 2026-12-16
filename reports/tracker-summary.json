@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-skill-effect-colors.md",
+    "title": "공용 이펙트 노드와 타입별 연결선 색상",
+    "date": "2026-12-17T02:03:54+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-skill-motion-flip.md",
     "title": "모션 가져오기 노드의 좌우·상하 반전",
     "date": "2026-12-17T01:56:28+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-step-dust.md",
     "title": "이동 모션의 발 접지점과 속도에 맞춘 먼지",
     "date": "2026-12-16T22:17:03+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-shot-clock.md",
-    "title": "연사 미리보기의 발사 간격 수정",
-    "date": "2026-12-16T22:14:20+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-16-focus-deploy.md",
