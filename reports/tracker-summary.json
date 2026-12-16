@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-skill-inspector-loading.md",
+    "title": "스킬 노드 전환 중 인스펙터 로딩 표시",
+    "date": "2026-12-16T18:44:44+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-inspector-inline.md",
     "title": "스킬 인스펙터 내부 창 제거와 스크롤 정리",
     "date": "2026-12-16T18:41:03+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-skill-launch-motion-copy-group.md",
     "title": "사출 묶음 내부에 공격 모션 복제 연결",
     "date": "2026-12-16T17:13:15+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-skill-launch-missing-input.md",
-    "title": "원거리 스킬 사출 작업 순서와 필수 입력 검증",
-    "date": "2026-12-16T17:10:38+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
