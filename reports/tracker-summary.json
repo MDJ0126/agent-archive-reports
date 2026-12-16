@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-action-inside-skill-editor.md",
+    "title": "액션 전용 편집을 스킬 그래프 안으로 이동",
+    "date": "2026-12-16T14:25:44+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-graph-product-rows.md",
     "title": "결과물별 가로 배치와 액션 생성 위치",
     "date": "2026-12-16T14:22:59+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-combat-hit-stop.md",
     "title": "유닛 공격의 타격 순간 히트 스톱",
     "date": "2026-12-16T12:34:04+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-airborne-death.md",
-    "title": "에어본 중 사망 처리 지연",
-    "date": "2026-12-16T12:31:58+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
