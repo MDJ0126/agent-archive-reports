@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-inspector-inline.md",
+    "title": "스킬 인스펙터 내부 창 제거와 스크롤 정리",
+    "date": "2026-12-16T18:41:03+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-skill-inspector-fixed-size.md",
     "title": "스킬 그래프 인스펙터 크기 고정",
     "date": "2026-12-16T18:34:18+09:00"
