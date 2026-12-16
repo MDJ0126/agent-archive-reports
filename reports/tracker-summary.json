@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-mana-spend-pin.md",
+    "title": "For 반복과 마나 소모 노드 분리",
+    "date": "2026-12-16T20:10:30+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-execution-pins.md",
     "title": "스킬 그래프 실행 핀 갱신과 For 반복 연결",
     "date": "2026-12-16T20:06:03+09:00"
@@ -103,11 +108,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-skill-graph-hover-selection.md",
     "title": "스킬 그래프의 호버 중 선택 외곽선 복구",
     "date": "2026-12-16T18:31:29+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-skill-graph-matching-motion-nodes.md",
-    "title": "사출과 프레임 속도에 일반 모션 노드 표시",
-    "date": "2026-12-16T18:27:03+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",

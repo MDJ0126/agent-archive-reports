@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-mana-spend-pin.md",
+    "title": "For 반복과 마나 소모 노드 분리",
+    "date": "2026-12-16T20:10:30+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-execution-pins.md",
     "title": "스킬 그래프 실행 핀 갱신과 For 반복 연결",
     "date": "2026-12-16T20:06:03+09:00"
