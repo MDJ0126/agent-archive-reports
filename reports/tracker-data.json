@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-16-focus-deploy.md",
+    "title": "중앙 아카이브 탭 복귀 갱신 배포 확인",
+    "date": "2026-12-16T19:37:38+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-16-focus-return.md",
     "title": "중앙 아카이브 복귀 시 갱신 지연 수정",
     "date": "2026-12-16T19:34:16+09:00"
