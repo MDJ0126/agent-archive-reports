@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-skill-existing-group-fit.md",
+    "title": "기존 수동 그룹 포함 범위 정리",
+    "date": "2026-12-16T17:20:37+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-skill-group-final-padding.md",
     "title": "노드 정리 마지막 단계에서 그룹 여백 계산",
     "date": "2026-12-16T17:18:03+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-skill-graph-pan.md",
     "title": "스킬 그래프 휠과 드래그 이동",
     "date": "2026-12-16T15:54:50+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-skill-action-cluster.md",
-    "title": "액션별 입력 묶음과 실행 순서에 맞춘 노드 정리",
-    "date": "2026-12-16T15:52:01+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
