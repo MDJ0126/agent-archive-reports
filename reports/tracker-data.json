@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-flat-node-preview.md",
+    "title": "그래프 이미지 배경과 원형 포트 정리",
+    "date": "2026-12-16T14:53:25+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-graph-duplicate-drag-focus.md",
     "title": "복제 노드 드래그와 그래프 단축키 포커스",
     "date": "2026-12-16T14:51:29+09:00"
