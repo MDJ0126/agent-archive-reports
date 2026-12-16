@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-skill-right-pan.md",
+    "title": "스킬 그래프 우클릭 이동",
+    "date": "2026-12-17T02:46:39+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-blueprint-wheel.md",
     "title": "스킬 그래프의 블루프린트 줌 단계",
     "date": "2026-12-17T02:42:49+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-run-dust-pool.md",
     "title": "발걸음 먼지 풀링과 달리기용 흙먼지 미리보기",
     "date": "2026-12-16T22:51:25+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-node-add-viewport.md",
-    "title": "노드 추가 메뉴와 편집 화면 위치 유지",
-    "date": "2026-12-16T22:47:34+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-16-focus-deploy.md",
