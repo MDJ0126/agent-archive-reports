@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-unbounded-skill-node-drag.md",
+    "title": "스킬 그래프 노드 드래그 제한 제거",
+    "date": "2026-12-16T14:27:29+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-action-inside-skill-editor.md",
     "title": "액션 전용 편집을 스킬 그래프 안으로 이동",
     "date": "2026-12-16T14:25:44+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-magic-preview-modal-copy.md",
     "title": "마법 판정 미리보기와 모달 복사 버튼 수정",
     "date": "2026-12-16T12:36:22+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-combat-hit-stop.md",
-    "title": "유닛 공격의 타격 순간 히트 스톱",
-    "date": "2026-12-16T12:34:04+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",

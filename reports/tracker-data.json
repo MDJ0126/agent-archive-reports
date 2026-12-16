@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-unbounded-skill-node-drag.md",
+    "title": "스킬 그래프 노드 드래그 제한 제거",
+    "date": "2026-12-16T14:27:29+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-action-inside-skill-editor.md",
     "title": "액션 전용 편집을 스킬 그래프 안으로 이동",
     "date": "2026-12-16T14:25:44+09:00"
