@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-execution-pins.md",
+    "title": "스킬 그래프 실행 핀 갱신과 For 반복 연결",
+    "date": "2026-12-16T20:06:03+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-action-graph-full.md",
     "title": "액션별 판정 연결과 반복 실행 검증",
     "date": "2026-12-16T19:49:25+09:00"
@@ -103,11 +108,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-skill-graph-matching-motion-nodes.md",
     "title": "사출과 프레임 속도에 일반 모션 노드 표시",
     "date": "2026-12-16T18:27:03+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-skill-preview-before-copy.md",
-    "title": "기존 스킬 미리 보기와 그래프 진입 복구",
-    "date": "2026-12-16T18:24:36+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
