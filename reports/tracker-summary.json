@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-skill-all-parameter-group-names.md",
+    "title": "기존 스킬 그룹 이름을 입력 핀 기준으로 일괄 갱신",
+    "date": "2026-12-16T17:38:45+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-skill-group-parameter-labels.md",
     "title": "자동 그룹에 연결 대상 입력 이름 표시",
     "date": "2026-12-16T17:36:48+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-skill-empty-group-settings.md",
     "title": "빈 그룹 생성과 스킬 설정 카드 통합",
     "date": "2026-12-16T16:07:26+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-skill-manual-group.md",
-    "title": "스킬 그래프 수동 그룹",
-    "date": "2026-12-16T16:05:06+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
