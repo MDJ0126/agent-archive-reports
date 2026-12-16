@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-effect-catalog.md",
+    "title": "캐릭터와 별도로 보관하는 이펙트 관리 탭",
+    "date": "2026-12-17T03:04:46+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-skill-input-labels.md",
     "title": "스킬 그래프 입력에 연결 이름 표시",
     "date": "2026-12-17T02:58:27+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-skill-node-instances.md",
     "title": "스킬 그래프의 독립 노드 저장과 그룹 이동 검증",
     "date": "2026-12-16T23:08:03+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-walk-run-slots.md",
-    "title": "제작대 걷기와 달리기 모션 슬롯 분리",
-    "date": "2026-12-16T23:06:02+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-16-focus-deploy.md",
