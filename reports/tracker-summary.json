@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-archer-volley-split.md",
+    "title": "철갑 궁수 스킬 3 준비와 곡사 연사 분리",
+    "date": "2026-12-16T21:35:06+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-studio-label.md",
     "title": "로봇 말풍선 위 모델과 추론 수준 표시",
     "date": "2026-12-16T21:29:41+09:00"
@@ -103,11 +108,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-stage-check.md",
     "title": "철갑 궁수 스킬 결과 입력 세 구성 재생 검증",
     "date": "2026-12-16T19:31:27+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-result-pin.md",
-    "title": "결과 노드의 액션 입력 핀 정리",
-    "date": "2026-12-16T19:27:05+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
