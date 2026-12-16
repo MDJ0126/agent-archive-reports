@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-skill-node-pairs.md",
+    "title": "같은 종류의 스킬 노드 연결과 경유 노드 다중 선택",
+    "date": "2026-12-17T01:28:59+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-skill-roundtrip-delete.md",
     "title": "스킬 노드의 독립 저장과 Delete 삭제 검증",
     "date": "2026-12-17T01:00:34+09:00"
