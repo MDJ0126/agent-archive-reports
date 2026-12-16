@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-graph-save-audit.md",
+    "title": "스킬 그래프 저장 시점 점검",
+    "date": "2026-12-17T02:15:49+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-skill-knot-turn.md",
     "title": "스킬 그래프 경유점의 연결 방향과 곡률 조정",
     "date": "2026-12-17T02:14:28+09:00"

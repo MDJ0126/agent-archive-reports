@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-graph-save-audit.md",
+    "title": "스킬 그래프 저장 시점 점검",
+    "date": "2026-12-17T02:15:49+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-skill-knot-turn.md",
     "title": "스킬 그래프 경유점의 연결 방향과 곡률 조정",
     "date": "2026-12-17T02:14:28+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-steps-contact.md",
     "title": "실제 전투 씬에서 두 캐릭터의 이동 먼지 확인",
     "date": "2026-12-16T22:29:40+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-shared-step-analysis.md",
-    "title": "캐릭터별 접지 좌표를 공용 이동 모션 분석으로 교체",
-    "date": "2026-12-16T22:24:22+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-16-focus-deploy.md",
