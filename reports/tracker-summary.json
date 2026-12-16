@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-md-links.md",
+    "title": "Markdown 관계도에 상위·하위 문서 바로가기 추가",
+    "date": "2026-12-16T19:45:27+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-16-focus-deploy.md",
     "title": "중앙 아카이브 탭 복귀 갱신 배포 확인",
     "date": "2026-12-16T19:37:38+09:00"
@@ -103,11 +108,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-skill-graph-node-help.md",
     "title": "스킬 그래프 노드 설명과 툴팁",
     "date": "2026-12-16T18:06:13+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-skill-inspector-imagegen-buttons.md",
-    "title": "스킬 인스펙터 ImageGen 버튼 아이콘",
-    "date": "2026-12-16T18:02:38+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
