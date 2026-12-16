@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-production-node-team-preview.md",
+    "title": "제작대 애니메이션 노드 진영색 적용",
+    "date": "2026-12-16T12:51:31+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-magic-collider-merged.md",
     "title": "마법 판정 카드와 이미지 편집 통합 복원",
     "date": "2026-12-16T12:48:47+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-production-rebound-dust-debug.md",
     "title": "에어본 반동과 바닥 먼지 및 디버그 판정 추적",
     "date": "2026-12-16T03:54:02+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-production-hammer-knockback.md",
-    "title": "거대 망치병 에어본과 허수아비 다운 그림 수정",
-    "date": "2026-12-16T03:48:27+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
