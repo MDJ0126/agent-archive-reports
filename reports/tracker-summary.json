@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-shared-step-analysis.md",
+    "title": "캐릭터별 접지 좌표를 공용 이동 모션 분석으로 교체",
+    "date": "2026-12-16T22:24:22+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-burst-push.md",
     "title": "연사 미리보기의 누적 밀림과 위치 고정",
     "date": "2026-12-16T22:21:15+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-motion-library.md",
     "title": "캐릭터 모션 목록과 스킬별 프레임 구간",
     "date": "2026-12-16T20:43:37+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-skill-local-vars.md",
-    "title": "스킬 로컬 정수 변수와 Get·Set·증감 노드",
-    "date": "2026-12-16T20:27:04+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-16-focus-deploy.md",

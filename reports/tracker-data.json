@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-shared-step-analysis.md",
+    "title": "캐릭터별 접지 좌표를 공용 이동 모션 분석으로 교체",
+    "date": "2026-12-16T22:24:22+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-burst-push.md",
     "title": "연사 미리보기의 누적 밀림과 위치 고정",
     "date": "2026-12-16T22:21:15+09:00"
