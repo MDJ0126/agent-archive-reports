@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-studio-reload-cache.md",
+    "title": "스튜디오 새로고침 캐시 재검사",
+    "date": "2026-12-16T12:45:45+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-magic-effect-nodes-and-hit-dust.md",
     "title": "마법 판정과 이펙트 노드 분리 및 일반 피격 먼지 제거",
     "date": "2026-12-16T12:44:36+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-production-weighted-knockdown.md",
     "title": "캐릭터 무게와 공격 밀림 및 허수아비 착지",
     "date": "2026-12-16T03:44:25+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-production-skill-activation-states.md",
-    "title": "스킬 발동 가능 상태와 에어본 다운 모션",
-    "date": "2026-12-16T03:38:12+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
