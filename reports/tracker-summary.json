@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-skill-bulk-layout-saved.md",
+    "title": "전체 스킬 그래프 78개 정리 및 저장",
+    "date": "2026-12-16T17:30:01+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-skill-existing-group-fit.md",
     "title": "기존 수동 그룹 포함 범위 정리",
     "date": "2026-12-16T17:20:37+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-skill-shot-branch-layout.md",
     "title": "사출 입력 묶음과 스프라이트 분기 정리",
     "date": "2026-12-16T15:58:12+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-skill-graph-pan.md",
-    "title": "스킬 그래프 휠과 드래그 이동",
-    "date": "2026-12-16T15:54:50+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
