@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-skill-node-plans.md",
+    "title": "캐릭터 스킬 생성 가이드와 네 가지 노드 설계도",
+    "date": "2026-12-16T18:56:41+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-skill-handoff.md",
     "title": "스킬 제작 인수인계와 자동 점검 범위",
     "date": "2026-12-16T18:51:22+09:00"

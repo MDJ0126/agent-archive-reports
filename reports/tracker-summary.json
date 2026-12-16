@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-skill-node-plans.md",
+    "title": "캐릭터 스킬 생성 가이드와 네 가지 노드 설계도",
+    "date": "2026-12-16T18:56:41+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-skill-handoff.md",
     "title": "스킬 제작 인수인계와 자동 점검 범위",
     "date": "2026-12-16T18:51:22+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-skill-bulk-layout-saved.md",
     "title": "전체 스킬 그래프 78개 정리 및 저장",
     "date": "2026-12-16T17:30:01+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-skill-existing-group-fit.md",
-    "title": "기존 수동 그룹 포함 범위 정리",
-    "date": "2026-12-16T17:20:37+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
