@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-knight-commander.md",
+    "title": "떠돌이 기사 지휘관 전신 시안",
+    "date": "2026-12-16T20:21:06+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-mana-spend-pin.md",
     "title": "For 반복과 마나 소모 노드 분리",
     "date": "2026-12-16T20:10:30+09:00"
@@ -103,11 +108,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-skill-inspector-fixed-size.md",
     "title": "스킬 그래프 인스펙터 크기 고정",
     "date": "2026-12-16T18:34:18+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-skill-graph-hover-selection.md",
-    "title": "스킬 그래프의 호버 중 선택 외곽선 복구",
-    "date": "2026-12-16T18:31:29+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
