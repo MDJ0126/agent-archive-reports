@@ -1,5 +1,17 @@
 [
   {
+    "path": "2026-12-15-codex-config.md",
+    "title": "전날 프로젝트 일지 두 편을 발행했다",
+    "date": "2026-12-15T23:59:00+09:00",
+    "project": "codex-config"
+  },
+  {
+    "path": "2026-12-15-camp-guardian.md",
+    "title": "제작대에서 공격 범위와 전투 행동을 설정할 수 있게 했다",
+    "date": "2026-12-15T23:59:00+09:00",
+    "project": "camp-guardian"
+  },
+  {
     "path": "2026-12-14-codex-config.md",
     "title": "밀린 일지 세 편을 발행하고 전투 피격 기록을 보완했다",
     "date": "2026-12-14T23:59:00+09:00",
