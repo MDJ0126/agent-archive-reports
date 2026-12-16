@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-motion-slot-native.md",
+    "title": "기본 모션 슬롯에 원본 프레임 크기 적용",
+    "date": "2026-12-16T22:59:43+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-run-dust-pool.md",
     "title": "발걸음 먼지 풀링과 달리기용 흙먼지 미리보기",
     "date": "2026-12-16T22:51:25+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-body-volume.md",
     "title": "제작대 타원기둥 히트박스와 전투 피격 판정 연결",
     "date": "2026-12-16T21:06:45+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-studio-live-approval.md",
-    "title": "스튜디오 앱 연결과 사용자 승인 알림",
-    "date": "2026-12-16T21:05:01+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-16-focus-deploy.md",
