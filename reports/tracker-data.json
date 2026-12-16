@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-separated-preview-panel.md",
+    "title": "그래프 이미지 영역과 본문 배경 구분",
+    "date": "2026-12-16T14:59:43+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-preview-hover-invariant.md",
     "title": "노드 이미지 영역의 호버 스타일 제거",
     "date": "2026-12-16T14:57:28+09:00"

@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-separated-preview-panel.md",
+    "title": "그래프 이미지 영역과 본문 배경 구분",
+    "date": "2026-12-16T14:59:43+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-preview-hover-invariant.md",
     "title": "노드 이미지 영역의 호버 스타일 제거",
     "date": "2026-12-16T14:57:28+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-motion-inspector-component.md",
     "title": "모션 노드 프리뷰와 인스펙터 분리",
     "date": "2026-12-16T13:54:04+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-skill-outcome-graph-navigation.md",
-    "title": "스킬 결과 분기와 그래프 탐색",
-    "date": "2026-12-16T13:50:11+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
