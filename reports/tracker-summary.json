@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-action-stages.md",
+    "title": "스킬 결과 노드에 단계별 판정과 반복 설정 추가",
+    "date": "2026-12-16T19:17:56+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-routing-guideline-checks.md",
     "title": "Markdown 관리 지침에 작업 범위와 완료 검사 추가",
     "date": "2026-12-16T19:08:25+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-skill-result-inspector-design.md",
     "title": "결과 분기 인스펙터와 액션 편집 버튼 개선",
     "date": "2026-12-16T17:47:08+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-skill-all-parameter-group-names.md",
-    "title": "기존 스킬 그룹 이름을 입력 핀 기준으로 일괄 갱신",
-    "date": "2026-12-16T17:38:45+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
