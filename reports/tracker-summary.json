@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-studio-live-modal.md",
+    "title": "스튜디오 연결 승인과 로봇 작업 안내",
+    "date": "2026-12-16T21:23:38+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-body-volume.md",
     "title": "제작대 타원기둥 히트박스와 전투 피격 판정 연결",
     "date": "2026-12-16T21:06:45+09:00"
@@ -103,11 +108,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-action-stages.md",
     "title": "스킬 결과 노드에 단계별 판정과 반복 설정 추가",
     "date": "2026-12-16T19:17:56+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-routing-guideline-checks.md",
-    "title": "Markdown 관리 지침에 작업 범위와 완료 검사 추가",
-    "date": "2026-12-16T19:08:25+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
