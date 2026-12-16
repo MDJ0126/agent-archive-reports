@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-result-pin.md",
+    "title": "결과 노드의 액션 입력 핀 정리",
+    "date": "2026-12-16T19:27:05+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-skill-open-result.md",
     "title": "스킬 편집기 첫 화면에 결과와 액션 표시",
     "date": "2026-12-16T19:20:43+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-skill-graph-quiet-controls.md",
     "title": "스킬 그래프 인스펙터 버튼과 디버그 위치 조정",
     "date": "2026-12-16T17:56:16+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-skill-graph-imagegen-icons.md",
-    "title": "스킬 그래프 편집기 아이콘 교체",
-    "date": "2026-12-16T17:52:31+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
