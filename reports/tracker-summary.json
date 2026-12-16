@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-markdown-route-audit.md",
+    "title": "프로젝트 Markdown 전체 경로와 중복 링크 점검",
+    "date": "2026-12-16T19:03:52+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-character-skill-route.md",
     "title": "캐릭터 제작하기의 스킬 가이드 직속 연결",
     "date": "2026-12-16T18:59:25+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-skill-group-parameter-labels.md",
     "title": "자동 그룹에 연결 대상 입력 이름 표시",
     "date": "2026-12-16T17:36:48+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-skill-graph-extended-pan.md",
-    "title": "스킬 그래프 드래그 경계 확장",
-    "date": "2026-12-16T17:35:32+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
