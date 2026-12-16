@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-skill-refresh-references.md",
+    "title": "스킬 목록 초기 연결 검증 순서 수정",
+    "date": "2026-12-16T22:06:41+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-training-body.md",
     "title": "제작대 허수아비 피격 범위 확대와 입체 판정",
     "date": "2026-12-16T22:03:49+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-action-graph-full.md",
     "title": "액션별 판정 연결과 반복 실행 검증",
     "date": "2026-12-16T19:49:25+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-compact-routing.md",
-    "title": "문서 관계도 항목 사이 빈 줄 제거",
-    "date": "2026-12-16T19:49:17+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-16-focus-deploy.md",
