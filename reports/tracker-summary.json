@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-skill-graph-auto-layout.md",
+    "title": "기존 스킬 그래프 자동 배치와 화면 맞춤",
+    "date": "2026-12-16T14:20:15+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-skill-action-composition.md",
     "title": "실행 액션 조립과 결과 노드의 순차 입력",
     "date": "2026-12-16T14:14:11+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-production-attack-displacement.md",
     "title": "판정 중심 기준 타격 이동 방향",
     "date": "2026-12-16T05:20:39+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-production-skill-settings-context-scroll.md",
-    "title": "스킬 설정 순서와 사이트 우클릭 메뉴 스크롤",
-    "date": "2026-12-16T04:55:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
