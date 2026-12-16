@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-skill-wire-hover-width.md",
+    "title": "스킬 그래프 선 두께와 선택 영역 개선",
+    "date": "2026-12-16T15:40:44+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-skill-route-redo.md",
     "title": "스킬 편집 모달 경유 노드 실행 취소와 다시 실행",
     "date": "2026-12-16T15:36:42+09:00"
