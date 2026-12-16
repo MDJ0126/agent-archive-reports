@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-airborne-death.md",
+    "title": "에어본 중 사망 처리 지연",
+    "date": "2026-12-16T12:31:58+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-production-attack-displacement.md",
     "title": "판정 중심 기준 타격 이동 방향",
     "date": "2026-12-16T05:20:39+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-production-sector-buff-preview.md",
     "title": "부채꼴 핸들과 버프 미리보기 수정",
     "date": "2026-12-16T03:14:18+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-production-collider-handle-only.md",
-    "title": "판정 크기 조절의 면 화살표 제거",
-    "date": "2026-12-16T03:11:28+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
