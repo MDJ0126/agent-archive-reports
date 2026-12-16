@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-preview-hover-invariant.md",
+    "title": "노드 이미지 영역의 호버 스타일 제거",
+    "date": "2026-12-16T14:57:28+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-graph-node-hover.md",
     "title": "스킬 그래프 노드 전체의 마우스 강조",
     "date": "2026-12-16T14:55:06+09:00"
