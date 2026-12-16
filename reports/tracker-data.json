@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-steps-contact.md",
+    "title": "실제 전투 씬에서 두 캐릭터의 이동 먼지 확인",
+    "date": "2026-12-16T22:29:40+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-shared-step-analysis.md",
     "title": "캐릭터별 접지 좌표를 공용 이동 모션 분석으로 교체",
     "date": "2026-12-16T22:24:22+09:00"
