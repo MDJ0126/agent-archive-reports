@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-skill-apply-layout.md",
+    "title": "스킬 편집의 적용 전 임시 상태와 입력 순서 정리",
+    "date": "2026-12-17T02:31:06+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-graph-save-audit.md",
     "title": "스킬 그래프 저장 시점 점검",
     "date": "2026-12-17T02:15:49+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-inline-action-groups.md",
     "title": "액션 레이어 제거와 일반 그룹 편집",
     "date": "2026-12-16T22:32:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-steps-contact.md",
-    "title": "실제 전투 씬에서 두 캐릭터의 이동 먼지 확인",
-    "date": "2026-12-16T22:29:40+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-16-focus-deploy.md",
