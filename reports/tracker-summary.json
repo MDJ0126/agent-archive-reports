@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-character-skill-route.md",
+    "title": "캐릭터 제작하기의 스킬 가이드 직속 연결",
+    "date": "2026-12-16T18:59:25+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-skill-node-plans.md",
     "title": "캐릭터 스킬 생성 가이드와 네 가지 노드 설계도",
     "date": "2026-12-16T18:56:41+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-skill-graph-extended-pan.md",
     "title": "스킬 그래프 드래그 경계 확장",
     "date": "2026-12-16T17:35:32+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-skill-bulk-layout-saved.md",
-    "title": "전체 스킬 그래프 78개 정리 및 저장",
-    "date": "2026-12-16T17:30:01+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
