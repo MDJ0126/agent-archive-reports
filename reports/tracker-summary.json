@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-studio-motion-refresh.md",
+    "title": "모션 부분 갱신과 연사 피격 및 백그라운드 작업 표시",
+    "date": "2026-12-16T21:58:39+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-studio-ai-session-end.md",
     "title": "스튜디오 제어 종료와 연사 미리보기 안정화",
     "date": "2026-12-16T21:42:17+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-inline-routing.md",
     "title": "관계도 경로 자체에 링크 적용 및 작성 지침 수정",
     "date": "2026-12-16T19:48:05+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-md-links.md",
-    "title": "Markdown 관계도에 상위·하위 문서 바로가기 추가",
-    "date": "2026-12-16T19:45:27+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-16-focus-deploy.md",
