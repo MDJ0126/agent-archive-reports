@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-run-dust-pool.md",
+    "title": "발걸음 먼지 풀링과 달리기용 흙먼지 미리보기",
+    "date": "2026-12-16T22:51:25+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-node-add-viewport.md",
     "title": "노드 추가 메뉴와 편집 화면 위치 유지",
     "date": "2026-12-16T22:47:34+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-studio-live-approval.md",
     "title": "스튜디오 앱 연결과 사용자 승인 알림",
     "date": "2026-12-16T21:05:01+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-archer-volley.md",
-    "title": "철갑 궁수 스킬 3 곡사 10연발",
-    "date": "2026-12-16T20:57:36+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-16-focus-deploy.md",
