@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-motion-library.md",
+    "title": "캐릭터 모션 목록과 스킬별 프레임 구간",
+    "date": "2026-12-16T20:43:37+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-skill-local-vars.md",
     "title": "스킬 로컬 정수 변수와 Get·Set·증감 노드",
     "date": "2026-12-16T20:27:04+09:00"
@@ -103,11 +108,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-skill-inspector-loading.md",
     "title": "스킬 노드 전환 중 인스펙터 로딩 표시",
     "date": "2026-12-16T18:44:44+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-inspector-inline.md",
-    "title": "스킬 인스펙터 내부 창 제거와 스크롤 정리",
-    "date": "2026-12-16T18:41:03+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",

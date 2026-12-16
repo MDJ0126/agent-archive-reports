@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-motion-library.md",
+    "title": "캐릭터 모션 목록과 스킬별 프레임 구간",
+    "date": "2026-12-16T20:43:37+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-skill-local-vars.md",
     "title": "스킬 로컬 정수 변수와 Get·Set·증감 노드",
     "date": "2026-12-16T20:27:04+09:00"
