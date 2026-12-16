@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-training-body.md",
+    "title": "제작대 허수아비 피격 범위 확대와 입체 판정",
+    "date": "2026-12-16T22:03:49+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-studio-motion-refresh.md",
     "title": "모션 부분 갱신과 연사 피격 및 백그라운드 작업 표시",
     "date": "2026-12-16T21:58:39+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-compact-routing.md",
     "title": "문서 관계도 항목 사이 빈 줄 제거",
     "date": "2026-12-16T19:49:17+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-inline-routing.md",
-    "title": "관계도 경로 자체에 링크 적용 및 작성 지침 수정",
-    "date": "2026-12-16T19:48:05+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-16-focus-deploy.md",
