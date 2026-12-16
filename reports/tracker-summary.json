@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-skill-motion-ports.md",
+    "title": "모션 노드별 원본 참조와 반전 설정",
+    "date": "2026-12-17T02:54:21+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-skill-library.md",
     "title": "이펙트 이미지 선택 팝업",
     "date": "2026-12-17T02:50:31+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-run-pose-check.md",
     "title": "걷기와 달리기 생성 요청 비교",
     "date": "2026-12-16T23:02:38+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-motion-slot-native.md",
-    "title": "기본 모션 슬롯에 원본 프레임 크기 적용",
-    "date": "2026-12-16T22:59:43+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-16-focus-deploy.md",
