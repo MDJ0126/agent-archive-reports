@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-skill-route-redo.md",
+    "title": "스킬 편집 모달 경유 노드 실행 취소와 다시 실행",
+    "date": "2026-12-16T15:36:42+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-skill-graph-cursor.md",
     "title": "스킬 그래프 기본 커서와 연결 핀 구분",
     "date": "2026-12-16T15:33:18+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-graph-duplicate-shortcut.md",
     "title": "스킬 그래프 Ctrl+D 노드 복제",
     "date": "2026-12-16T14:35:23+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-projectile-sprite-ports.md",
-    "title": "투사체 판정의 선택 스프라이트 입력과 그래프 포트",
-    "date": "2026-12-16T14:33:15+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
