@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-studio-live-approval.md",
+    "title": "스튜디오 앱 연결과 사용자 승인 알림",
+    "date": "2026-12-16T21:05:01+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-archer-volley.md",
     "title": "철갑 궁수 스킬 3 곡사 10연발",
     "date": "2026-12-16T20:57:36+09:00"
@@ -103,11 +108,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-markdown-route-audit.md",
     "title": "프로젝트 Markdown 전체 경로와 중복 링크 점검",
     "date": "2026-12-16T19:03:52+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-character-skill-route.md",
-    "title": "캐릭터 제작하기의 스킬 가이드 직속 연결",
-    "date": "2026-12-16T18:59:25+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
