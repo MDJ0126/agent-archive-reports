@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-skill-graph-independent-motion-copies.md",
+    "title": "공격 모션 독립 복제와 포트 연결선 정리",
+    "date": "2026-12-16T18:22:07+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-skill-graph-live-inspector.md",
     "title": "스킬 그래프 인스펙터 편집과 연결 표시 수정",
     "date": "2026-12-16T18:13:20+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-skill-comments-edges.md",
     "title": "그룹의 변과 모서리 크기 조절 및 그래프 메모",
     "date": "2026-12-16T16:33:15+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-skill-group-resize-live.md",
-    "title": "스킬 그래프 그룹 크기 조절 촬영",
-    "date": "2026-12-16T16:27:38+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
