@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-walk-run-slots.md",
+    "title": "제작대 걷기와 달리기 모션 슬롯 분리",
+    "date": "2026-12-16T23:06:02+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-run-pose-check.md",
     "title": "걷기와 달리기 생성 요청 비교",
     "date": "2026-12-16T23:02:38+09:00"
