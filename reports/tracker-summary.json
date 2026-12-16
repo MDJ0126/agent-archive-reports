@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-run-ground-guide.md",
+    "title": "검방병 달리기 높이 조정과 후드 창방패병 바닥선 실험",
+    "date": "2026-12-16T23:17:26+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-roden-ground.md",
     "title": "검방병 걷기와 달리기 접지 높이 확인",
     "date": "2026-12-16T23:08:14+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-studio-ai-session-end.md",
     "title": "스튜디오 제어 종료와 연사 미리보기 안정화",
     "date": "2026-12-16T21:42:17+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-archer-volley-split.md",
-    "title": "철갑 궁수 스킬 3 준비와 곡사 연사 분리",
-    "date": "2026-12-16T21:35:06+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-16-focus-deploy.md",
