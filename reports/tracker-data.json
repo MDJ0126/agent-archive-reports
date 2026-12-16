@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-graph-duplicate-drag-focus.md",
+    "title": "복제 노드 드래그와 그래프 단축키 포커스",
+    "date": "2026-12-16T14:51:29+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-inline-node-duplicate.md",
     "title": "그래프에서 바로 보이는 노드 복제",
     "date": "2026-12-16T14:47:01+09:00"
