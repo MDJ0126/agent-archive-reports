@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-duplicate-node-alignment.md",
+    "title": "스킬 그래프 복제본 배치와 장식 핀 수정",
+    "date": "2026-12-16T15:09:03+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-duplicate-node-ports.md",
     "title": "스킬 그래프 복제 위치와 포트 수정",
     "date": "2026-12-16T15:07:07+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-skill-graph-auto-layout.md",
     "title": "기존 스킬 그래프 자동 배치와 화면 맞춤",
     "date": "2026-12-16T14:20:15+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-skill-action-composition.md",
-    "title": "실행 액션 조립과 결과 노드의 순차 입력",
-    "date": "2026-12-16T14:14:11+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
