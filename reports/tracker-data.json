@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-port-anchor-hover.md",
+    "title": "스킬 그래프 핀 연결점과 호버 배경 수정",
+    "date": "2026-12-16T15:15:22+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-sprite-port-drag.md",
     "title": "스프라이트 출력 핀 드래그와 그래프 헤더 정리",
     "date": "2026-12-16T15:12:51+09:00"

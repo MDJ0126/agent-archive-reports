@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-port-anchor-hover.md",
+    "title": "스킬 그래프 핀 연결점과 호버 배경 수정",
+    "date": "2026-12-16T15:15:22+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-sprite-port-drag.md",
     "title": "스프라이트 출력 핀 드래그와 그래프 헤더 정리",
     "date": "2026-12-16T15:12:51+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-action-inside-skill-editor.md",
     "title": "액션 전용 편집을 스킬 그래프 안으로 이동",
     "date": "2026-12-16T14:25:44+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-graph-product-rows.md",
-    "title": "결과물별 가로 배치와 액션 생성 위치",
-    "date": "2026-12-16T14:22:59+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
