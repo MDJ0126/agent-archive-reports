@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-inline-node-duplicate.md",
+    "title": "그래프에서 바로 보이는 노드 복제",
+    "date": "2026-12-16T14:47:01+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-skill-preview-edit-hint.md",
     "title": "스킬 카드의 그래프 편집 안내",
     "date": "2026-12-16T14:45:19+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-production-advanced-skill-settings.md",
     "title": "제작대 다단 타격과 스킬별 전투 수치",
     "date": "2026-12-16T13:10:10+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-production-live-draft-preview.md",
-    "title": "제작대 노드 점검과 미적용 설정 실시간 미리보기",
-    "date": "2026-12-16T13:01:02+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
