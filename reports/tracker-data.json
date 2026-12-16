@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-skill-action-composition.md",
+    "title": "실행 액션 조립과 결과 노드의 순차 입력",
+    "date": "2026-12-16T14:14:11+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-result-node-outputs.md",
     "title": "결과 노드의 명중·빗나감·중단 출력",
     "date": "2026-12-16T13:56:51+09:00"

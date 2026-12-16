@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-skill-action-composition.md",
+    "title": "실행 액션 조립과 결과 노드의 순차 입력",
+    "date": "2026-12-16T14:14:11+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-result-node-outputs.md",
     "title": "결과 노드의 명중·빗나감·중단 출력",
     "date": "2026-12-16T13:56:51+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-production-skill-settings-context-scroll.md",
     "title": "스킬 설정 순서와 사이트 우클릭 메뉴 스크롤",
     "date": "2026-12-16T04:55:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-production-skill-control-and-hit-guard.md",
-    "title": "스킬 분기·반복과 프레임별 슈퍼아머 노드",
-    "date": "2026-12-16T04:51:35+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
