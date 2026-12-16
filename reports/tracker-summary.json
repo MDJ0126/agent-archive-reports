@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-skill-shot-branch-layout.md",
+    "title": "사출 입력 묶음과 스프라이트 분기 정리",
+    "date": "2026-12-16T15:58:12+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-skill-graph-pan.md",
     "title": "스킬 그래프 휠과 드래그 이동",
     "date": "2026-12-16T15:54:50+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-graph-duplicate-drag-focus.md",
     "title": "복제 노드 드래그와 그래프 단축키 포커스",
     "date": "2026-12-16T14:51:29+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-inline-node-duplicate.md",
-    "title": "그래프에서 바로 보이는 노드 복제",
-    "date": "2026-12-16T14:47:01+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
