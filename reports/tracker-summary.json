@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-skill-group-zoom-resize.md",
+    "title": "축소 화면 그룹 크기와 연결선 표시 수정",
+    "date": "2026-12-16T16:21:02+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-skill-group-edit-selection.md",
     "title": "그룹 제목과 크기 편집 및 노드 선택 표시",
     "date": "2026-12-16T16:17:26+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-duplicate-node-alignment.md",
     "title": "스킬 그래프 복제본 배치와 장식 핀 수정",
     "date": "2026-12-16T15:09:03+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-duplicate-node-ports.md",
-    "title": "스킬 그래프 복제 위치와 포트 수정",
-    "date": "2026-12-16T15:07:07+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
