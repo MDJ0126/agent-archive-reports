@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-skill-reroute-shortcuts.md",
+    "title": "스킬 그래프 연결 단축키와 경유 노드",
+    "date": "2026-12-16T15:30:47+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-skill-pin-menu-audit.md",
     "title": "스킬 그래프 연결선과 빈 공간 연결 메뉴 정리",
     "date": "2026-12-16T15:21:55+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-skill-node-drag-performance.md",
     "title": "스킬 그래프 드래그 갱신 최적화",
     "date": "2026-12-16T14:30:02+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-unbounded-skill-node-drag.md",
-    "title": "스킬 그래프 노드 드래그 제한 제거",
-    "date": "2026-12-16T14:27:29+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
