@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-graph-duplicate-shortcut.md",
+    "title": "스킬 그래프 Ctrl+D 노드 복제",
+    "date": "2026-12-16T14:35:23+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-projectile-sprite-ports.md",
     "title": "투사체 판정의 선택 스프라이트 입력과 그래프 포트",
     "date": "2026-12-16T14:33:15+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-studio-reload-cache.md",
     "title": "스튜디오 새로고침 캐시 재검사",
     "date": "2026-12-16T12:45:45+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-magic-effect-nodes-and-hit-dust.md",
-    "title": "마법 판정과 이펙트 노드 분리 및 일반 피격 먼지 제거",
-    "date": "2026-12-16T12:44:36+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
