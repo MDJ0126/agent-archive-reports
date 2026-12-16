@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-skill-graph-paste-delete.md",
+    "title": "스킬 그래프 붙여넣기와 삭제",
+    "date": "2026-12-16T13:13:14+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-production-advanced-skill-settings.md",
     "title": "제작대 다단 타격과 스킬별 전투 수치",
     "date": "2026-12-16T13:10:10+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-production-skill-effect-nodes.md",
     "title": "제작대 스킬 이펙트 노드와 연결 메뉴",
     "date": "2026-12-16T04:17:13+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-production-modal-close-target.md",
-    "title": "스튜디오 모달 닫기 버튼 정렬과 클릭 영역",
-    "date": "2026-12-16T04:10:32+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
