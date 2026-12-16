@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-skill-arranged-groups-reroutes.md",
+    "title": "노드 정리 그룹과 스프라이트 자동 경유점",
+    "date": "2026-12-16T16:10:05+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-skill-empty-group-settings.md",
     "title": "빈 그룹 생성과 스킬 설정 카드 통합",
     "date": "2026-12-16T16:07:26+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-separated-preview-panel.md",
     "title": "그래프 이미지 영역과 본문 배경 구분",
     "date": "2026-12-16T14:59:43+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-preview-hover-invariant.md",
-    "title": "노드 이미지 영역의 호버 스타일 제거",
-    "date": "2026-12-16T14:57:28+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
