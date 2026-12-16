@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-studio-instance-verification-guide.md",
+    "title": "스튜디오 화면 검증 지침 정리",
+    "date": "2026-12-16T14:42:20+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-transparent-graph-ports.md",
     "title": "스킬 그래프 포트 배경 제거",
     "date": "2026-12-16T14:38:29+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-attack-sequential-placement.md",
     "title": "제작대 마법 연속 배치 노드와 불기둥 이전",
     "date": "2026-12-16T12:58:16+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-production-node-team-preview.md",
-    "title": "제작대 애니메이션 노드 진영색 적용",
-    "date": "2026-12-16T12:51:31+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
