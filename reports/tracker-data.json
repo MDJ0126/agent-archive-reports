@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-skill-roundtrip-delete.md",
+    "title": "스킬 노드의 독립 저장과 Delete 삭제 검증",
+    "date": "2026-12-17T01:00:34+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-skill-menu-performance.md",
     "title": "제작대 스킬 노드 추가 오류와 화면 갱신 비용 개선",
     "date": "2026-12-17T00:45:01+09:00"
