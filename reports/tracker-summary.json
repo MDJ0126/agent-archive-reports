@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-skill-arrange-curves.md",
+    "title": "스킬 그래프 기본 곡선과 노드 정리 경유점",
+    "date": "2026-12-16T15:45:57+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-skill-wire-default-cursor.md",
     "title": "스킬 그래프 연결선 기본 커서 유지",
     "date": "2026-12-16T15:42:08+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-studio-instance-verification-guide.md",
     "title": "스튜디오 화면 검증 지침 정리",
     "date": "2026-12-16T14:42:20+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-transparent-graph-ports.md",
-    "title": "스킬 그래프 포트 배경 제거",
-    "date": "2026-12-16T14:38:29+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
