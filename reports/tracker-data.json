@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-projectile-sprite-ports.md",
+    "title": "투사체 판정의 선택 스프라이트 입력과 그래프 포트",
+    "date": "2026-12-16T14:33:15+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-skill-node-drag-performance.md",
     "title": "스킬 그래프 드래그 갱신 최적화",
     "date": "2026-12-16T14:30:02+09:00"
