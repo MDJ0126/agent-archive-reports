@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-magic-preview-modal-copy.md",
+    "title": "마법 판정 미리보기와 모달 복사 버튼 수정",
+    "date": "2026-12-16T12:36:22+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-combat-hit-stop.md",
     "title": "유닛 공격의 타격 순간 히트 스톱",
     "date": "2026-12-16T12:34:04+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-production-release-buff-effects.md",
     "title": "사출 섬광과 버프 발동 이펙트 설정",
     "date": "2026-12-16T03:25:18+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-production-attack-frame-window.md",
-    "title": "공격 판정의 활성 프레임 구간",
-    "date": "2026-12-16T03:18:11+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
