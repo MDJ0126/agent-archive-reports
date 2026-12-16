@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-node-add-viewport.md",
+    "title": "노드 추가 메뉴와 편집 화면 위치 유지",
+    "date": "2026-12-16T22:47:34+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-walk-gallery.md",
     "title": "전진 발걸음 먼지 41개 모션 개별 GIF",
     "date": "2026-12-16T22:40:51+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-archer-volley.md",
     "title": "철갑 궁수 스킬 3 곡사 10연발",
     "date": "2026-12-16T20:57:36+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-body-volume-review.md",
-    "title": "제작대 히트박스의 깊이와 높이 검토",
-    "date": "2026-12-16T20:54:47+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-16-focus-deploy.md",
