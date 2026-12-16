@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-walk-gallery.md",
+    "title": "전진 발걸음 먼지 41개 모션 개별 GIF",
+    "date": "2026-12-16T22:40:51+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-inline-action-groups.md",
     "title": "액션 레이어 제거와 일반 그룹 편집",
     "date": "2026-12-16T22:32:00+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-body-volume-review.md",
     "title": "제작대 히트박스의 깊이와 높이 검토",
     "date": "2026-12-16T20:54:47+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-library-delete.md",
-    "title": "모션 목록의 삭제 버튼과 스킬 사용처 확인",
-    "date": "2026-12-16T20:54:09+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-16-focus-deploy.md",
