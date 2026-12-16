@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-skill-graph-extended-pan.md",
+    "title": "스킬 그래프 드래그 경계 확장",
+    "date": "2026-12-16T17:35:32+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-skill-bulk-layout-saved.md",
     "title": "전체 스킬 그래프 78개 정리 및 저장",
     "date": "2026-12-16T17:30:01+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-skill-middle-release.md",
     "title": "휠 버튼을 놓으면 그래프 이동 종료",
     "date": "2026-12-16T16:00:13+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-skill-shot-branch-layout.md",
-    "title": "사출 입력 묶음과 스프라이트 분기 정리",
-    "date": "2026-12-16T15:58:12+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-15-daily-journal-run.md",
