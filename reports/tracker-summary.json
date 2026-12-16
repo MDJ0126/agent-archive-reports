@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-skill-input-labels.md",
+    "title": "스킬 그래프 입력에 연결 이름 표시",
+    "date": "2026-12-17T02:58:27+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-skill-motion-ports.md",
     "title": "모션 노드별 원본 참조와 반전 설정",
     "date": "2026-12-17T02:54:21+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-walk-run-slots.md",
     "title": "제작대 걷기와 달리기 모션 슬롯 분리",
     "date": "2026-12-16T23:06:02+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-run-pose-check.md",
-    "title": "걷기와 달리기 생성 요청 비교",
-    "date": "2026-12-16T23:02:38+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-16-focus-deploy.md",
