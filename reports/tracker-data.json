@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-16-compact-routing.md",
+    "title": "문서 관계도 항목 사이 빈 줄 제거",
+    "date": "2026-12-16T19:49:17+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-16-inline-routing.md",
     "title": "관계도 경로 자체에 링크 적용 및 작성 지침 수정",
     "date": "2026-12-16T19:48:05+09:00"
