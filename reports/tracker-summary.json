@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-skill-zoom-layout.md",
+    "title": "스킬 그래프 1배 기준 정리와 전체 캐릭터 배치 갱신",
+    "date": "2026-12-17T02:37:57+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-skill-apply-layout.md",
     "title": "스킬 편집의 적용 전 임시 상태와 입력 순서 정리",
     "date": "2026-12-17T02:31:06+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-16-walk-gallery.md",
     "title": "전진 발걸음 먼지 41개 모션 개별 GIF",
     "date": "2026-12-16T22:40:51+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-16-inline-action-groups.md",
-    "title": "액션 레이어 제거와 일반 그룹 편집",
-    "date": "2026-12-16T22:32:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-16-focus-deploy.md",
