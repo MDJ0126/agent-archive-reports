@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-unit-info-table.md",
+    "title": "캐릭터 제작대 정보 표 편집",
+    "date": "2026-12-17T18:00:02+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-skill-combat-settings.md",
     "title": "캐릭터 기본 능력치와 스킬별 전투 설정 분리",
     "date": "2026-12-17T17:08:59+09:00"

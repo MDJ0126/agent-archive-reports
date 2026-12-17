@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-unit-info-table.md",
+    "title": "캐릭터 제작대 정보 표 편집",
+    "date": "2026-12-17T18:00:02+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-skill-combat-settings.md",
     "title": "캐릭터 기본 능력치와 스킬별 전투 설정 분리",
     "date": "2026-12-17T17:08:59+09:00"
@@ -108,11 +113,6 @@
     "path": "projects/codex-config/posts/2026-12-17-journal-validation.md",
     "title": "일지 발행 전 관련 보고서 주소와 파일 존재 여부 검사",
     "date": "2026-12-17T13:55:05+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-17-node-glyphs.md",
-    "title": "스킬 노드 제목 아이콘",
-    "date": "2026-12-17T13:48:43+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-17-related-touch.md",
