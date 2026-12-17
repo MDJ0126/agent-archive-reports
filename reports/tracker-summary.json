@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-node-flow.md",
+    "title": "공용 분기와 반복 노드",
+    "date": "2026-12-17T23:59:03+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-four-heroes.md",
     "title": "제작대에 주인공 후보 네 명 등록",
     "date": "2026-12-17T23:54:56+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-17-editor-themes.md",
     "title": "스킬과 아이템 편집기 공통 테마",
     "date": "2026-12-17T22:09:51+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-17-graph-constants.md",
-    "title": "공통 노드 편집기의 변수와 정수 상수",
-    "date": "2026-12-17T22:01:01+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-17-media-first.md",
