@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-studio-live-refresh.md",
+    "title": "스튜디오 자동 갱신과 편집 상태 보호",
+    "date": "2026-12-17T20:27:02+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-map-editor.md",
     "title": "전장을 보면서 지형과 프랍을 편집하는 맵 관리 탭",
     "date": "2026-12-17T20:18:56+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-17-workbench-cards.md",
     "title": "검방병 점프 구간 검수와 캐릭터 제작 자료 카드",
     "date": "2026-12-17T15:42:12+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-17-workbench-agents.md",
-    "title": "캐릭터 제작대 담당 통합과 모션 검수",
-    "date": "2026-12-17T15:32:18+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-17-media-first.md",
