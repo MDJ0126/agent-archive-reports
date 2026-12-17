@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-pixel-shadows.md",
+    "title": "돌격 배너 도트 그림자와 전장 배경 4종",
+    "date": "2026-12-18T03:11:45+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-hammer-impact.md",
     "title": "거대 망치병 내려찍기와 휘두르기 타격 피드백",
     "date": "2026-12-18T03:11:31+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-18-node-arrange.md",
     "title": "분기와 반복 노드 정리",
     "date": "2026-12-18T00:04:27+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-17-node-flow.md",
-    "title": "공용 분기와 반복 노드",
-    "date": "2026-12-17T23:59:03+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-17-media-first.md",
