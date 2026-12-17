@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-damage-node.md",
+    "title": "피해 적용 노드 분리와 직접 입력 실패 피드백",
+    "date": "2026-12-18T03:47:50+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-blueprint-panel.md",
     "title": "그래프 도구 검색과 분류별 추가 메뉴",
     "date": "2026-12-18T03:47:03+09:00"
