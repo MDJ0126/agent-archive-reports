@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-skill-audio-audit.md",
+    "title": "스킬 노드의 효과음 연결 시점 점검",
+    "date": "2026-12-17T18:50:18+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-archer-game-parity.md",
     "title": "철갑 궁수 연사와 타격 이펙트의 실제 전투 검증",
     "date": "2026-12-17T18:43:15+09:00"
