@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-node-palette.md",
+    "title": "스킬 그래프 아이콘 기준 색상 통일",
+    "date": "2026-12-17T13:56:53+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-17-journal-validation.md",
     "title": "일지 발행 전 관련 보고서 주소와 파일 존재 여부 검사",
     "date": "2026-12-17T13:55:05+09:00"
