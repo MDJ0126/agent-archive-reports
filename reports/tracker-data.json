@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-skill-node-context-menu.md",
+    "title": "스킬 노드 우클릭 메뉴와 외부 삭제 버튼",
+    "date": "2026-12-17T19:41:15+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-skill-event-sound.md",
     "title": "스킬 사출·적중 효과음과 시점별 이펙트 연결",
     "date": "2026-12-17T19:10:52+09:00"
