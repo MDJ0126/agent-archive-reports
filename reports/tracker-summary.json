@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-hero-sprites.md",
+    "title": "주인공 후보 4종 전투 대기 도트",
+    "date": "2026-12-17T21:51:50+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-item-presets.md",
     "title": "아이템 프리셋과 수량별 골드 이미지",
     "date": "2026-12-17T21:46:16+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-17-archer-game-parity.md",
     "title": "철갑 궁수 연사와 타격 이펙트의 실제 전투 검증",
     "date": "2026-12-17T18:43:15+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-17-studio-choice-modal.md",
-    "title": "스튜디오 공통 선택 모달과 저장·폐기 동작 통일",
-    "date": "2026-12-17T18:35:13+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-17-media-first.md",
