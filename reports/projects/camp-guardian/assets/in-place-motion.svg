@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="262" viewBox="0 0 880 262">
+<rect width="880" height="262" fill="#17212f" rx="12"/>
+<g font-family="Malgun Gothic,sans-serif" fill="#eef5ff">
+<text x="28" y="38" font-size="21" font-weight="bold">전방 급강하 · 모션과 스킬의 역할</text>
+<g font-size="16" fill="#a5c8ff"><text x="30" y="87">제자리 모션</text><text x="206" y="87">웅크림</text><text x="376" y="87">다리 펴기</text><text x="534" y="87">아래로 기울이기</text><text x="740" y="87">충격 흡수</text></g>
+<path d="M30 110H850" stroke="#405166"/>
+<g font-size="16" fill="#8be2c8"><text x="30" y="146">게임 이동</text><text x="206" y="146">정지</text><text x="376" y="146">상승</text><text x="534" y="146">전방 대각선 하강</text><text x="740" y="146">착지</text></g>
+<g font-size="16" fill="#d0bafa"><text x="30" y="195">별도 연출</text><text x="534" y="195">궤적</text><text x="740" y="195">충돌과 타격</text></g>
+<text x="30" y="236" font-size="14" fill="#9daec1">모션과 프롬프트 관련 테스트 40건 통과 · 신규 생성 요청 없음</text></g></svg>
