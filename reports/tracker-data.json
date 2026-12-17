@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-jump-verification.md",
+    "title": "제작대 점프 후처리 자동 검증",
+    "date": "2026-12-17T15:53:57+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-grounded-jumps.md",
     "title": "검방병과 철갑 궁수의 제자리 점프 바닥선 보정",
     "date": "2026-12-17T15:51:46+09:00"
