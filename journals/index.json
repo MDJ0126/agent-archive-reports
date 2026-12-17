@@ -1,5 +1,17 @@
 [
   {
+    "path": "2026-12-16-codex-config.md",
+    "title": "탭에 돌아왔을 때 목록이 늦게 갱신되는 문제를 고쳤다",
+    "date": "2026-12-16T23:59:00+09:00",
+    "project": "codex-config"
+  },
+  {
+    "path": "2026-12-16-camp-guardian.md",
+    "title": "스킬 제작대에서 준비 동작과 연사를 따로 조립할 수 있게 했다",
+    "date": "2026-12-16T23:59:00+09:00",
+    "project": "camp-guardian"
+  },
+  {
     "path": "2026-12-15-codex-config.md",
     "title": "전날 프로젝트 일지 두 편을 발행했다",
     "date": "2026-12-15T23:59:00+09:00",
