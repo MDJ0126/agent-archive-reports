@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-preview-actions.md",
+    "title": "스킬 미리보기 아이콘과 우클릭 GIF 다운로드",
+    "date": "2026-12-17T15:07:32+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-fixed-jump.md",
     "title": "제작대 점프 기본 슬롯 고정",
     "date": "2026-12-17T15:04:15+09:00"
@@ -113,11 +118,6 @@
     "path": "projects/camp-guardian/posts/2026-12-17-skill-sound.md",
     "title": "효과음 관리와 스킬 프레임별 재생",
     "date": "2026-12-17T12:29:18+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-17-skill-preview-refresh.md",
-    "title": "캐릭터 제작대 예시 플레이 복구와 GIF 저장",
-    "date": "2026-12-17T12:19:16+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-16-focus-deploy.md",
