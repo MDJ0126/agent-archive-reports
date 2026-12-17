@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-axe-costumes.md",
+    "title": "장도끼 캐릭터 복장과 머리 시안 네 가지",
+    "date": "2026-12-17T23:12:25+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-axe-six.md",
     "title": "장도끼 주인공 여섯 가지 시안",
     "date": "2026-12-17T23:07:41+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-17-item-hud.md",
     "title": "드롭 아이템 HUD 노드",
     "date": "2026-12-17T21:29:45+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-17-item-workbench.md",
-    "title": "공통 노드 편집기와 골드 아이템 제작대",
-    "date": "2026-12-17T21:25:52+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-17-media-first.md",
