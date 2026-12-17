@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-gold-no-beam.md",
+    "title": "골드 반투명 빛기둥 제거",
+    "date": "2026-12-17T21:38:42+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-item-vanish.md",
     "title": "아이템 소멸 연출과 바닥 고정 HUD",
     "date": "2026-12-17T21:36:41+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-17-archer-burst-impacts.md",
     "title": "철갑 궁수 10연사 타격 이펙트 독립 재생",
     "date": "2026-12-17T18:27:13+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-17-skill-live-inspector.md",
-    "title": "스킬 노드 즉시 반영과 그래프 단위 저장",
-    "date": "2026-12-17T18:23:50+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-17-media-first.md",
