@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-compact-menu.md",
+    "title": "스킬 그래프 우클릭 메뉴 간격과 아이콘 개선",
+    "date": "2026-12-17T13:40:33+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-studio-focus-audio.md",
     "title": "스튜디오 포커스에 맞춘 사운드 제어",
     "date": "2026-12-17T13:38:30+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-17-graph-save-audit.md",
     "title": "스킬 그래프 저장 시점 점검",
     "date": "2026-12-17T02:15:49+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-17-skill-knot-turn.md",
-    "title": "스킬 그래프 경유점의 연결 방향과 곡률 조정",
-    "date": "2026-12-17T02:14:28+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-16-focus-deploy.md",
