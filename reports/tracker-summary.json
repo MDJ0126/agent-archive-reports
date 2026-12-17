@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-node-arrays.md",
+    "title": "골드 드롭에 적용한 공용 배열 노드",
+    "date": "2026-12-18T01:23:36+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-common-conditions.md",
     "title": "기본 랜덤 노드와 공용 조건 노드",
     "date": "2026-12-18T00:31:53+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-17-resource-skill-routing.md",
     "title": "제작 지침의 스킬 이관과 라우팅 정리",
     "date": "2026-12-17T22:43:29+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-17-axe-hero.md",
-    "title": "장도끼를 든 여행자 주인공 시안",
-    "date": "2026-12-17T22:42:07+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-17-media-first.md",
