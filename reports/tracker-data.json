@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-workbench-sections.md",
+    "title": "제작대 섹션 재배치와 모션 슬롯 분리",
+    "date": "2026-12-17T16:03:56+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-jump-verification.md",
     "title": "제작대 점프 후처리 자동 검증",
     "date": "2026-12-17T15:53:57+09:00"
