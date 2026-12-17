@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-blueprint-types.md",
+    "title": "그래프 변수 타입 아이콘 정렬과 전체 목록 확인",
+    "date": "2026-12-18T04:11:34+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-variable-type-picker.md",
     "title": "변수 타입 표시에서 직접 변경",
     "date": "2026-12-18T04:07:55+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-18-hammer-impact.md",
     "title": "거대 망치병 내려찍기와 휘두르기 타격 피드백",
     "date": "2026-12-18T03:11:31+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-18-guardian-trio.md",
-    "title": "세 캐릭터 돌격 배너와 시안 잔여 픽셀 정리",
-    "date": "2026-12-18T03:10:40+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
