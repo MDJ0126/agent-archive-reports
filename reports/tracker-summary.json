@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-graph-constants.md",
+    "title": "공통 노드 편집기의 변수와 정수 상수",
+    "date": "2026-12-17T22:01:01+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-hero-compare.md",
     "title": "제작대 원본과 주인공 후보 비율 비교",
     "date": "2026-12-17T21:54:01+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-17-skill-node-context-menu.md",
     "title": "스킬 노드 우클릭 메뉴와 외부 삭제 버튼",
     "date": "2026-12-17T19:41:15+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-17-skill-event-sound.md",
-    "title": "스킬 사출·적중 효과음과 시점별 이펙트 연결",
-    "date": "2026-12-17T19:10:52+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-17-media-first.md",
