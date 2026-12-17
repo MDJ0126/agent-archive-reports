@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-guard-jump-pose.md",
+    "title": "검방병 점프의 무릎과 장비 동작 수정",
+    "date": "2026-12-17T14:47:40+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-guard-knee-jump.md",
     "title": "검방병 무릎 반동 점프와 제작대 휠 이동",
     "date": "2026-12-17T14:43:34+09:00"
@@ -113,11 +118,6 @@
     "path": "projects/camp-guardian/posts/2026-12-17-skill-result-order.md",
     "title": "결과 노드 실행 순서 표시",
     "date": "2026-12-17T03:06:04+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-17-effect-catalog.md",
-    "title": "캐릭터와 별도로 보관하는 이펙트 관리 탭",
-    "date": "2026-12-17T03:04:46+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-16-focus-deploy.md",
