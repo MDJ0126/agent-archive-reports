@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-item-hud.md",
+    "title": "드롭 아이템 HUD 노드",
+    "date": "2026-12-17T21:29:45+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-item-workbench.md",
     "title": "공통 노드 편집기와 골드 아이템 제작대",
     "date": "2026-12-17T21:25:52+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-17-skill-inspector-refresh.md",
     "title": "판정 인스펙터 열기와 이펙트 저장 시 그래프 유지",
     "date": "2026-12-17T18:13:57+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-17-unit-info-table.md",
-    "title": "캐릭터 제작대 정보 표 편집",
-    "date": "2026-12-17T18:00:02+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-17-media-first.md",
