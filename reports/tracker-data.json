@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-skill-feedback.md",
+    "title": "공통 스킬로 통합하고 타격 피드백 노드 7종 추가",
+    "date": "2026-12-18T03:03:43+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-typed-events.md",
     "title": "스킬 액션 연결과 이벤트 인자",
     "date": "2026-12-18T03:01:27+09:00"

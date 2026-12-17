@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-skill-feedback.md",
+    "title": "공통 스킬로 통합하고 타격 피드백 노드 7종 추가",
+    "date": "2026-12-18T03:03:43+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-typed-events.md",
     "title": "스킬 액션 연결과 이벤트 인자",
     "date": "2026-12-18T03:01:27+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-17-silver-axe.md",
     "title": "은발 장도끼 전사 비율 조정",
     "date": "2026-12-17T23:18:34+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-17-blue-cube.md",
-    "title": "스튜디오 파란 큐브 아이콘 적용",
-    "date": "2026-12-17T23:17:27+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-17-media-first.md",
