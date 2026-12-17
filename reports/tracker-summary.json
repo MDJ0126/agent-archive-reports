@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-blade.md",
+    "title": "양손 대검 단독 정면 시안",
+    "date": "2026-12-17T22:39:20+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-greatsword.md",
     "title": "은발 대검 검사 전투 대기 시안",
     "date": "2026-12-17T22:38:09+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-17-studio-live-refresh.md",
     "title": "스튜디오 자동 갱신과 편집 상태 보호",
     "date": "2026-12-17T20:27:02+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-17-map-editor.md",
-    "title": "전장을 보면서 지형과 프랍을 편집하는 맵 관리 탭",
-    "date": "2026-12-17T20:18:56+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-17-media-first.md",
