@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-studio-command-skill-parity.md",
+    "title": "제작대 전투 대조와 공용 버튼",
+    "date": "2026-12-18T02:22:47+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-common-blueprint-flow.md",
     "title": "스킬과 아이템 공용 문법 및 실행 검증",
     "date": "2026-12-18T02:05:18+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-17-soft-gray.md",
     "title": "스튜디오 라이트 모드에 소프트 그레이 적용",
     "date": "2026-12-17T22:46:41+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-17-stark-lineup.md",
-    "title": "장도끼 캐릭터 두 시안과 제작대 원본 비교",
-    "date": "2026-12-17T22:46:31+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-17-media-first.md",
