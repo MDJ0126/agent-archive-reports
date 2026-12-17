@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-studio-focus-audio.md",
+    "title": "스튜디오 포커스에 맞춘 사운드 제어",
+    "date": "2026-12-17T13:38:30+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-sound-node-controls.md",
     "title": "독립 노드 생성과 효과음 편집 개선",
     "date": "2026-12-17T13:36:44+09:00"
