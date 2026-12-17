@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-hammer-impact.md",
+    "title": "거대 망치병 내려찍기와 휘두르기 타격 피드백",
+    "date": "2026-12-18T03:11:31+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-guardian-trio.md",
     "title": "세 캐릭터 돌격 배너와 시안 잔여 픽셀 정리",
     "date": "2026-12-18T03:10:40+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-17-node-flow.md",
     "title": "공용 분기와 반복 노드",
     "date": "2026-12-17T23:59:03+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-17-four-heroes.md",
-    "title": "제작대에 주인공 후보 네 명 등록",
-    "date": "2026-12-17T23:54:56+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-17-media-first.md",
