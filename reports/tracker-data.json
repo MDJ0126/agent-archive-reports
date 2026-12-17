@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-typed-variables.md",
+    "title": "스킬과 아이템의 변수 타입 및 형변환 검증",
+    "date": "2026-12-18T04:27:58+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-blueprint-types.md",
     "title": "그래프 변수 타입 아이콘 정렬과 전체 목록 확인",
     "date": "2026-12-18T04:11:34+09:00"
