@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-node-colors.md",
+    "title": "스킬 편집기 타격 피드백 노드 색상 통일",
+    "date": "2026-12-18T03:53:27+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-damage-node.md",
     "title": "피해 적용 노드 분리와 직접 입력 실패 피드백",
     "date": "2026-12-18T03:47:50+09:00"
