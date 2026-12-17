@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-studio-choice-modal.md",
+    "title": "스튜디오 공통 선택 모달과 저장·폐기 동작 통일",
+    "date": "2026-12-17T18:35:13+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-archer-burst-impacts.md",
     "title": "철갑 궁수 10연사 타격 이펙트 독립 재생",
     "date": "2026-12-17T18:27:13+09:00"
