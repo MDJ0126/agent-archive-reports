@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-fixed-jump.md",
+    "title": "제작대 점프 기본 슬롯 고정",
+    "date": "2026-12-17T15:04:15+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-archer-pixellab-raw.md",
     "title": "철갑 궁수 PixelLab 점프 원본",
     "date": "2026-12-17T14:56:04+09:00"
@@ -113,11 +118,6 @@
     "path": "projects/camp-guardian/posts/2026-12-17-skill-preview-refresh.md",
     "title": "캐릭터 제작대 예시 플레이 복구와 GIF 저장",
     "date": "2026-12-17T12:19:16+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-17-action-types.md",
-    "title": "액션 유형별 추가와 결과 표시",
-    "date": "2026-12-17T03:22:02+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-16-focus-deploy.md",
