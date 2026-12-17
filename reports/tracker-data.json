@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-event-pin-drag.md",
+    "title": "이벤트와 디스패처 목록 드래그 및 실행 검증",
+    "date": "2026-12-18T03:59:33+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-node-colors.md",
     "title": "스킬 편집기 타격 피드백 노드 색상 통일",
     "date": "2026-12-18T03:53:27+09:00"

@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-event-pin-drag.md",
+    "title": "이벤트와 디스패처 목록 드래그 및 실행 검증",
+    "date": "2026-12-18T03:59:33+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-node-colors.md",
     "title": "스킬 편집기 타격 피드백 노드 색상 통일",
     "date": "2026-12-18T03:53:27+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-18-guardian-charge.md",
     "title": "원본 질주와 공격 프레임으로 조합한 배너 두 종",
     "date": "2026-12-18T03:07:29+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-18-linkedin-desk.md",
-    "title": "비 오는 밤의 게임 개발자 작업실 배너",
-    "date": "2026-12-18T03:04:33+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
