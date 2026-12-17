@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-ui-gallery.md",
+    "title": "UI 관리 기본 화면을 이미지 카드로 변경",
+    "date": "2026-12-17T13:00:50+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-library-ux.md",
     "title": "스튜디오 리소스 관리 화면 통일과 효과음 노드 미리듣기",
     "date": "2026-12-17T12:46:45+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-17-skill-motion-flip.md",
     "title": "모션 가져오기 노드의 좌우·상하 반전",
     "date": "2026-12-17T01:56:28+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-17-skill-grid.md",
-    "title": "스킬 그래프 이동과 확대율에 맞춘 배경 그리드",
-    "date": "2026-12-17T01:31:41+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-16-focus-deploy.md",
