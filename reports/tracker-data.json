@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-local-drag.md",
+    "title": "그래프 도구의 변수 드래그와 패널 배경 정리",
+    "date": "2026-12-18T03:39:59+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-shockwave-check.md",
     "title": "피해 없는 충격파의 현재 구현 가능 여부",
     "date": "2026-12-18T03:38:10+09:00"
