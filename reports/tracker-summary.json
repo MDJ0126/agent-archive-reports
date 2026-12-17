@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-axe-hero.md",
+    "title": "장도끼를 든 여행자 주인공 시안",
+    "date": "2026-12-17T22:42:07+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-blade.md",
     "title": "양손 대검 단독 정면 시안",
     "date": "2026-12-17T22:39:20+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-17-production-skills.md",
     "title": "제작 스킬 7개 관리와 번개 이펙트 재생성",
     "date": "2026-12-17T20:41:36+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-17-studio-live-refresh.md",
-    "title": "스튜디오 자동 갱신과 편집 상태 보호",
-    "date": "2026-12-17T20:27:02+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-17-media-first.md",
