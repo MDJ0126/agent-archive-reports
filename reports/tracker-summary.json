@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-resource-skill-routing.md",
+    "title": "제작 지침의 스킬 이관과 라우팅 정리",
+    "date": "2026-12-17T22:43:29+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-axe-hero.md",
     "title": "장도끼를 든 여행자 주인공 시안",
     "date": "2026-12-17T22:42:07+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-17-skill-selection.md",
     "title": "제작 스킬 목록 선택 표시 정리",
     "date": "2026-12-17T20:48:10+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-17-production-skills.md",
-    "title": "제작 스킬 7개 관리와 번개 이펙트 재생성",
-    "date": "2026-12-17T20:41:36+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-17-media-first.md",
