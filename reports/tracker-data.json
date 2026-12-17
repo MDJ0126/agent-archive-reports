@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-skill-live-inspector.md",
+    "title": "스킬 노드 즉시 반영과 그래프 단위 저장",
+    "date": "2026-12-17T18:23:50+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-skill-inspector-refresh.md",
     "title": "판정 인스펙터 열기와 이펙트 저장 시 그래프 유지",
     "date": "2026-12-17T18:13:57+09:00"

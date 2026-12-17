@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-skill-live-inspector.md",
+    "title": "스킬 노드 즉시 반영과 그래프 단위 저장",
+    "date": "2026-12-17T18:23:50+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-skill-inspector-refresh.md",
     "title": "판정 인스펙터 열기와 이펙트 저장 시 그래프 유지",
     "date": "2026-12-17T18:13:57+09:00"
@@ -103,11 +108,6 @@
     "path": "projects/codex-config/posts/2026-12-17-live-related.md",
     "title": "일지 링크 검증 원격 반영과 아카이브 모바일 화면 배포",
     "date": "2026-12-17T14:07:32+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-17-node-spacing.md",
-    "title": "스킬 노드 제목 아래 간격 통일",
-    "date": "2026-12-17T14:00:11+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-17-journal-validation.md",
