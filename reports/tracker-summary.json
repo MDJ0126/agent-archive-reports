@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-skill-menu-search.md",
+    "title": "스킬 그래프 메뉴 검색과 목록 스크롤",
+    "date": "2026-12-17T13:24:34+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-ui-gallery.md",
     "title": "UI 관리 기본 화면을 이미지 카드로 변경",
     "date": "2026-12-17T13:00:50+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-17-skill-effect-colors.md",
     "title": "공용 이펙트 노드와 타입별 연결선 색상",
     "date": "2026-12-17T02:03:54+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-17-skill-motion-flip.md",
-    "title": "모션 가져오기 노드의 좌우·상하 반전",
-    "date": "2026-12-17T01:56:28+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-16-focus-deploy.md",
