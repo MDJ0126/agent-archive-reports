@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-variable-inline.md",
+    "title": "그래프 변수 한 줄 편집",
+    "date": "2026-12-18T04:03:36+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-event-pin-drag.md",
     "title": "이벤트와 디스패처 목록 드래그 및 실행 검증",
     "date": "2026-12-18T03:59:33+09:00"

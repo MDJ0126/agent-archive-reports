@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-variable-inline.md",
+    "title": "그래프 변수 한 줄 편집",
+    "date": "2026-12-18T04:03:36+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-event-pin-drag.md",
     "title": "이벤트와 디스패처 목록 드래그 및 실행 검증",
     "date": "2026-12-18T03:59:33+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-18-guardian-team.md",
     "title": "배너 캐릭터 배율 통일과 진영색 적용",
     "date": "2026-12-18T03:09:40+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-18-guardian-charge.md",
-    "title": "원본 질주와 공격 프레임으로 조합한 배너 두 종",
-    "date": "2026-12-18T03:07:29+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
