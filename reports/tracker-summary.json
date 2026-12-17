@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-hero-lineup.md",
+    "title": "횡스크롤 주인공 후보 네 가지",
+    "date": "2026-12-17T20:55:34+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-knight-town-battle.md",
     "title": "떠돌이 기사의 마을과 숲길 전투 시안",
     "date": "2026-12-17T20:51:24+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-17-skill-combat-settings.md",
     "title": "캐릭터 기본 능력치와 스킬별 전투 설정 분리",
     "date": "2026-12-17T17:08:59+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-17-jump-only-slot.md",
-    "title": "점프 구간 편집을 고정 점프 슬롯으로 제한",
-    "date": "2026-12-17T16:46:55+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-17-media-first.md",
