@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-blueprint-audit.md",
+    "title": "블루프린트 기준으로 살펴본 실행 순서와 배열",
+    "date": "2026-12-18T01:25:37+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-node-arrays.md",
     "title": "골드 드롭에 적용한 공용 배열 노드",
     "date": "2026-12-18T01:23:36+09:00"
