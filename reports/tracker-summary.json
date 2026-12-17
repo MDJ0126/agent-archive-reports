@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-guardian-charge.md",
+    "title": "원본 질주와 공격 프레임으로 조합한 배너 두 종",
+    "date": "2026-12-18T03:07:29+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-linkedin-desk.md",
     "title": "비 오는 밤의 게임 개발자 작업실 배너",
     "date": "2026-12-18T03:04:33+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-17-axe-boy.md",
     "title": "3번 시안의 은발 소년과 양날 장도끼 복원",
     "date": "2026-12-17T23:23:01+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-17-light-preview.md",
-    "title": "라이트 모드 스킬 미리보기와 노드 가독성",
-    "date": "2026-12-17T23:20:41+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-17-media-first.md",
