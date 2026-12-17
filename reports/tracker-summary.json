@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/codex-config/posts/2026-12-17-related-touch.md",
+    "title": "일지 관련 보고서 카드 복원과 모바일 이미지 메뉴 수정",
+    "date": "2026-12-17T13:48:12+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-wave-playhead.md",
     "title": "효과음 듣기 파형 재생 위치 표시",
     "date": "2026-12-17T13:46:05+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/codex-config/posts/2026-12-12-report-image-format-deployment.md",
     "title": "이미지 형식 배지와 확대 화면 배포",
     "date": "2026-12-12T15:36:43+09:00"
-  },
-  {
-    "path": "projects/codex-config/posts/2026-12-12-report-scroll-fades-deployment.md",
-    "title": "게시물 스크롤 그라데이션 배포",
-    "date": "2026-12-12T15:35:04+09:00"
   },
   {
     "path": "projects/reddit/posts/2026-12-03-account-appeal-response.md",
