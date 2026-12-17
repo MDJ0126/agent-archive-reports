@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-skill-node-hover-strip.md",
+    "title": "노드 상단 삭제 버튼 호버 유지",
+    "date": "2026-12-17T19:48:01+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-skill-node-context-menu.md",
     "title": "스킬 노드 우클릭 메뉴와 외부 삭제 버튼",
     "date": "2026-12-17T19:41:15+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-17-fixed-jump.md",
     "title": "제작대 점프 기본 슬롯 고정",
     "date": "2026-12-17T15:04:15+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-17-archer-pixellab-raw.md",
-    "title": "철갑 궁수 PixelLab 점프 원본",
-    "date": "2026-12-17T14:56:04+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-17-media-first.md",
