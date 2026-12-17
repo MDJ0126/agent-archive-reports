@@ -1,6 +1,7 @@
 import {execFileSync} from 'node:child_process';
 import {readFileSync, writeFileSync} from 'node:fs';
 import path from 'node:path';
+import {validateJournalLinks} from './validate-journal-links.mjs';
 
 const [directory, base, reportPath, dateMode] = process.argv.slice(2);
 const journal = reportPath.startsWith('journals/');
@@ -25,6 +26,11 @@ function withDate(markdown, date) {
     const updated = dateField.test(fields) ? fields.replace(dateField, line) : fields + newline + line;
     return '---' + newline + updated + newline + '---';
   });
+}
+
+if (journal) {
+  validateJournalLinks(report, reportPath, files =>
+    git(['--literal-pathspecs', 'ls-tree', '-z', base, '--', ...files]));
 }
 
 let date = readDate(header);
