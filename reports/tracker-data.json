@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-common-blueprint-flow.md",
+    "title": "스킬과 아이템 공용 문법 및 실행 검증",
+    "date": "2026-12-18T02:05:18+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-blueprint-audit.md",
     "title": "블루프린트 기준으로 살펴본 실행 순서와 배열",
     "date": "2026-12-18T01:25:37+09:00"
