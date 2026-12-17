@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-accuracy.md",
+    "title": "캐릭터 명중률과 회피율 및 MISS 판정",
+    "date": "2026-12-18T02:43:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-studio-command-skill-parity.md",
     "title": "제작대 전투 대조와 공용 버튼",
     "date": "2026-12-18T02:22:47+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-17-axe-six.md",
     "title": "장도끼 주인공 여섯 가지 시안",
     "date": "2026-12-17T23:07:41+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-17-soft-gray.md",
-    "title": "스튜디오 라이트 모드에 소프트 그레이 적용",
-    "date": "2026-12-17T22:46:41+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-17-media-first.md",
