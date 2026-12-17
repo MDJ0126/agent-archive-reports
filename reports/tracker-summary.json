@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-wave-playhead.md",
+    "title": "효과음 듣기 파형 재생 위치 표시",
+    "date": "2026-12-17T13:46:05+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-compact-menu.md",
     "title": "스킬 그래프 우클릭 메뉴 간격과 아이콘 개선",
     "date": "2026-12-17T13:40:33+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-17-skill-apply-layout.md",
     "title": "스킬 편집의 적용 전 임시 상태와 입력 순서 정리",
     "date": "2026-12-17T02:31:06+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-17-graph-save-audit.md",
-    "title": "스킬 그래프 저장 시점 점검",
-    "date": "2026-12-17T02:15:49+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-16-focus-deploy.md",
