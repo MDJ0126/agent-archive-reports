@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-sound-node-controls.md",
+    "title": "독립 노드 생성과 효과음 편집 개선",
+    "date": "2026-12-17T13:36:44+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-skill-menu-search.md",
     "title": "스킬 그래프 메뉴 검색과 목록 스크롤",
     "date": "2026-12-17T13:24:34+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-17-skill-port-menu.md",
     "title": "스킬 그래프 핀 방향과 자료형에 따른 연결 메뉴",
     "date": "2026-12-17T02:10:09+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-17-skill-effect-colors.md",
-    "title": "공용 이펙트 노드와 타입별 연결선 색상",
-    "date": "2026-12-17T02:03:54+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-16-focus-deploy.md",
