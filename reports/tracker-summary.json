@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-hero-compare.md",
+    "title": "제작대 원본과 주인공 후보 비율 비교",
+    "date": "2026-12-17T21:54:01+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-item-list.md",
     "title": "아이템 제작대 선택 목록",
     "date": "2026-12-17T21:52:05+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-17-skill-event-sound.md",
     "title": "스킬 사출·적중 효과음과 시점별 이펙트 연결",
     "date": "2026-12-17T19:10:52+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-17-skill-audio-audit.md",
-    "title": "스킬 노드의 효과음 연결 시점 점검",
-    "date": "2026-12-17T18:50:18+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-17-media-first.md",
