@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-skill-explorer.md",
+    "title": "제작 스킬 원본을 탐색기에서 열기",
+    "date": "2026-12-17T20:51:10+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-skill-selection.md",
     "title": "제작 스킬 목록 선택 표시 정리",
     "date": "2026-12-17T20:48:10+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-17-workbench-sections.md",
     "title": "제작대 섹션 재배치와 모션 슬롯 분리",
     "date": "2026-12-17T16:03:56+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-17-jump-verification.md",
-    "title": "제작대 점프 후처리 자동 검증",
-    "date": "2026-12-17T15:53:57+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-17-media-first.md",
