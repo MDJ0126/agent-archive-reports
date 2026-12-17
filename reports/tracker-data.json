@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-node-grid-snap.md",
+    "title": "노드 격자 이동과 예시 플레이 고정",
+    "date": "2026-12-18T03:27:08+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-action-bands.md",
     "title": "스킬 노드 정리 시 액션별 입력 배치",
     "date": "2026-12-18T03:19:23+09:00"
