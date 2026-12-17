@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-knight-town-battle.md",
+    "title": "떠돌이 기사의 마을과 숲길 전투 시안",
+    "date": "2026-12-17T20:51:24+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-skill-explorer.md",
     "title": "제작 스킬 원본을 탐색기에서 열기",
     "date": "2026-12-17T20:51:10+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-17-jump-only-slot.md",
     "title": "점프 구간 편집을 고정 점프 슬롯으로 제한",
     "date": "2026-12-17T16:46:55+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-17-workbench-sections.md",
-    "title": "제작대 섹션 재배치와 모션 슬롯 분리",
-    "date": "2026-12-17T16:03:56+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-17-media-first.md",
