@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-item-vanish.md",
+    "title": "아이템 소멸 연출과 바닥 고정 HUD",
+    "date": "2026-12-17T21:36:41+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-item-hud.md",
     "title": "드롭 아이템 HUD 노드",
     "date": "2026-12-17T21:29:45+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-17-skill-live-inspector.md",
     "title": "스킬 노드 즉시 반영과 그래프 단위 저장",
     "date": "2026-12-17T18:23:50+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-17-skill-inspector-refresh.md",
-    "title": "판정 인스펙터 열기와 이펙트 저장 시 그래프 유지",
-    "date": "2026-12-17T18:13:57+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-17-media-first.md",

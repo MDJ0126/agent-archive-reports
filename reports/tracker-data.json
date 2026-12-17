@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-item-vanish.md",
+    "title": "아이템 소멸 연출과 바닥 고정 HUD",
+    "date": "2026-12-17T21:36:41+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-item-hud.md",
     "title": "드롭 아이템 HUD 노드",
     "date": "2026-12-17T21:29:45+09:00"
