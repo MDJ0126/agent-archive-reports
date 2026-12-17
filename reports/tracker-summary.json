@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-17-gold-animation.md",
+    "title": "골드 수량 분기와 스프라이트 재생",
+    "date": "2026-12-17T22:21:47+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-17-editor-themes.md",
     "title": "스킬과 아이템 편집기 공통 테마",
     "date": "2026-12-17T22:09:51+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-17-skill-node-common-tools.md",
     "title": "스킬 노드 공통 상단 도구",
     "date": "2026-12-17T19:53:37+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-17-skill-node-hover-strip.md",
-    "title": "노드 상단 삭제 버튼 호버 유지",
-    "date": "2026-12-17T19:48:01+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-17-media-first.md",
