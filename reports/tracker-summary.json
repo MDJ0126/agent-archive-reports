@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-weapons.md",
+    "title": "장도끼 길이와 장창 각도 수정",
+    "date": "2026-12-18T12:32:16+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-arrange-all.md",
     "title": "전체 스킬과 아이템 그래프 일괄 정리",
     "date": "2026-12-18T12:20:02+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-18-preview-top.md",
     "title": "예시 플레이 상단 고정과 인스펙터 확장",
     "date": "2026-12-18T03:29:37+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-18-node-grid-snap.md",
-    "title": "노드 격자 이동과 예시 플레이 고정",
-    "date": "2026-12-18T03:27:08+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
