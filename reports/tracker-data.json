@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-variable-picker.md",
+    "title": "블루프린트 변수의 타입과 컨테이너 선택 분리",
+    "date": "2026-12-18T11:25:17+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-typed-variables.md",
     "title": "스킬과 아이템의 변수 타입 및 형변환 검증",
     "date": "2026-12-18T04:27:58+09:00"
