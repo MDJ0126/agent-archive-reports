@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-roster-only.md",
+    "title": "전체 제작대에서 두 지휘관 소속만 유지",
+    "date": "2026-12-18T15:44:37+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-kg.md",
     "title": "일식 마법사와 습지 고블린 영웅 4종",
     "date": "2026-12-18T15:44:04+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-18-remove-four.md",
     "title": "제작대 주인공 후보 네 명 삭제",
     "date": "2026-12-18T13:44:16+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-18-linked-graph-events.md",
-    "title": "제작대 그래프 간 이벤트 호출과 인자 전달",
-    "date": "2026-12-18T13:43:16+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
