@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-movement-trail.md",
+    "title": "점프 슬롯 제거와 스킬 이동 구간별 잔상 설정",
+    "date": "2026-12-18T19:08:23+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-studio-relaunch.md",
     "title": "스튜디오 재시작 확인",
     "date": "2026-12-18T18:54:10+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-18-gait-prompt.md",
     "title": "걷기와 달리기 생성 시 다리 비율 유지 지침 추가",
     "date": "2026-12-18T17:17:44+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-18-bench-stout.md",
-    "title": "일반 전사와 키가 같은 고블린 시안",
-    "date": "2026-12-18T17:16:52+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
