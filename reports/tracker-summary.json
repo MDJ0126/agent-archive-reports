@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-bench-boulder.md",
+    "title": "거대한 바위를 든 고블린 시안",
+    "date": "2026-12-18T17:11:08+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-bench-unarmed.md",
     "title": "제작대 고블린 망치병의 맨손 시안",
     "date": "2026-12-18T17:08:52+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-18-roster-trim.md",
     "title": "신규 등록 병사 중 두 지휘관 소속만 유지",
     "date": "2026-12-18T15:40:03+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-18-commander-roster.md",
-    "title": "지휘관 11명의 미등록 병사 74명 사전 등록",
-    "date": "2026-12-18T15:37:22+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
