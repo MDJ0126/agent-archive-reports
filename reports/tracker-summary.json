@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-editor-components.md",
+    "title": "스킬과 아이템 노드 편집기 공통화 및 동작 검증",
+    "date": "2026-12-18T12:12:26+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-editor-component-audit.md",
     "title": "스킬과 아이템 편집기 공통 컴포넌트 점검",
     "date": "2026-12-18T11:53:48+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-18-action-bands.md",
     "title": "스킬 노드 정리 시 액션별 입력 배치",
     "date": "2026-12-18T03:19:23+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-18-hammer-contact-only.md",
-    "title": "숨긴 보상 화면의 착지 진동 차단",
-    "date": "2026-12-18T03:18:04+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
