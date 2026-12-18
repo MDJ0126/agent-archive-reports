@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-catalog-events.md",
+    "title": "신규 카드와 부적의 발동 조건과 연출",
+    "date": "2026-12-18T12:58:47+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-catalog-workbenches.md",
     "title": "부적과 카드 노드 제작대",
     "date": "2026-12-18T12:43:53+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-18-shockwave-check.md",
     "title": "피해 없는 충격파의 현재 구현 가능 여부",
     "date": "2026-12-18T03:38:10+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-18-preview-fill.md",
-    "title": "스킬 미리보기 여백과 중복 아이콘 정리",
-    "date": "2026-12-18T03:33:13+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
