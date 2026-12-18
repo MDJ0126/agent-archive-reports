@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-grid-snap.md",
+    "title": "노드 윗변과 실행 핀의 격자 정렬",
+    "date": "2026-12-18T11:52:11+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-graph-pin-alignment.md",
     "title": "공통 노드 툴바와 핀 중심 정렬",
     "date": "2026-12-18T11:44:10+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-18-banner-metadata.md",
     "title": "링크드인 최종 배너 5종 RUNEKRA 발행자 등록",
     "date": "2026-12-18T03:16:49+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-18-skill-entry.md",
-    "title": "고정 스킬 시작 이벤트와 액션별 실행 분기",
-    "date": "2026-12-18T03:16:10+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",

@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-grid-snap.md",
+    "title": "노드 윗변과 실행 핀의 격자 정렬",
+    "date": "2026-12-18T11:52:11+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-graph-pin-alignment.md",
     "title": "공통 노드 툴바와 핀 중심 정렬",
     "date": "2026-12-18T11:44:10+09:00"
