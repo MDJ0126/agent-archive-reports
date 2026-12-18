@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-roster-trim.md",
+    "title": "신규 등록 병사 중 두 지휘관 소속만 유지",
+    "date": "2026-12-18T15:40:03+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-commander-roster.md",
     "title": "지휘관 11명의 미등록 병사 74명 사전 등록",
     "date": "2026-12-18T15:37:22+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-18-graph-event-runtime.md",
     "title": "그래프 이벤트 실행과 구독 통합",
     "date": "2026-12-18T13:29:34+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-18-shared-graph-sidebar.md",
-    "title": "아이템 제작대 기준으로 노드 편집기 좌측 패널 통합",
-    "date": "2026-12-18T13:14:58+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
