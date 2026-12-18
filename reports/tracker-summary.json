@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-graph-description-node.md",
+    "title": "네 제작대의 공통 설명 노드와 툴팁 미리보기",
+    "date": "2026-12-18T13:54:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-adventurers.md",
     "title": "모험가 16종과 전투 자세 비교",
     "date": "2026-12-18T13:47:48+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-18-variable-picker.md",
     "title": "블루프린트 변수의 타입과 컨테이너 선택 분리",
     "date": "2026-12-18T11:25:17+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-18-typed-variables.md",
-    "title": "스킬과 아이템의 변수 타입 및 형변환 검증",
-    "date": "2026-12-18T04:27:58+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
