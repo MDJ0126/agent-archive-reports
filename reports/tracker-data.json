@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-warrior-round.md",
+    "title": "고블린 전사의 얼굴을 유지한 체형 변형",
+    "date": "2026-12-18T17:19:15+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-gait-prompt.md",
     "title": "걷기와 달리기 생성 시 다리 비율 유지 지침 추가",
     "date": "2026-12-18T17:17:44+09:00"
