@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-fresh-eight.md",
+    "title": "일반 고블린 세 유닛의 얼굴 비율과 장비 재구성",
+    "date": "2026-12-18T17:05:28+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-kin-246.md",
     "title": "고블린 투석병과 돌갑옷 둔기병 및 번개 주술사 수정",
     "date": "2026-12-18T16:59:19+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-18-hero-bases.md",
     "title": "지휘관별 고유 영웅의 디자인 방향",
     "date": "2026-12-18T15:32:45+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-18-hit-variants.md",
-    "title": "기본 피격 연출에 베기와 타격 각 2종 추가",
-    "date": "2026-12-18T15:29:11+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
