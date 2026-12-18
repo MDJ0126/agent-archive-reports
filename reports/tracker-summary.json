@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-redesign-goblins.md",
+    "title": "석궁기사와 일반 고블린 9종 비교 시안",
+    "date": "2026-12-18T16:36:46+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-original21.md",
     "title": "이미지젠 원안으로 일반 유닛 21명 교체 및 석궁기사 무광 채색",
     "date": "2026-12-18T16:26:51+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-18-basic-hits.md",
     "title": "근접 기본 피격 효과 베기와 둔기",
     "date": "2026-12-18T15:20:02+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-18-menu-scroll.md",
-    "title": "노드 추가 메뉴 스크롤 위치 수정",
-    "date": "2026-12-18T15:16:41+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
