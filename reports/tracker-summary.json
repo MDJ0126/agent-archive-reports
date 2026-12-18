@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-skill-labels.md",
+    "title": "숨겨진 액션 때문에 건너뛴 스킬 표시 번호 수정",
+    "date": "2026-12-18T19:11:29+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-movement-trail.md",
     "title": "점프 슬롯 제거와 스킬 이동 구간별 잔상 설정",
     "date": "2026-12-18T19:08:23+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-18-warrior-round.md",
     "title": "고블린 전사의 얼굴을 유지한 체형 변형",
     "date": "2026-12-18T17:19:15+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-18-gait-prompt.md",
-    "title": "걷기와 달리기 생성 시 다리 비율 유지 지침 추가",
-    "date": "2026-12-18T17:17:44+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",

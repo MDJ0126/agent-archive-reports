@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-skill-labels.md",
+    "title": "숨겨진 액션 때문에 건너뛴 스킬 표시 번호 수정",
+    "date": "2026-12-18T19:11:29+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-movement-trail.md",
     "title": "점프 슬롯 제거와 스킬 이동 구간별 잔상 설정",
     "date": "2026-12-18T19:08:23+09:00"
