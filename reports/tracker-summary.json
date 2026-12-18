@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-record.md",
+    "title": "RUNEKRA 개발 상태 녹화등과 섹션 제목 변경",
+    "date": "2026-12-18T15:58:11+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-hit-cleanup.md",
     "title": "기본 피격을 베기와 흰색 타격선 두 종으로 정리",
     "date": "2026-12-18T15:53:04+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-18-personality-idle.md",
     "title": "모험가 성격별 전투 대기 자세 16종",
     "date": "2026-12-18T14:09:47+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-18-adventurer-idle.md",
-    "title": "모험가 16명 전투 대기 자세",
-    "date": "2026-12-18T14:06:32+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
