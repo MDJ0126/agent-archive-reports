@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-map-key-value.md",
+    "title": "스킬과 아이템 편집기의 Map 키와 값 분리",
+    "date": "2026-12-18T11:40:12+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-variable-picker.md",
     "title": "블루프린트 변수의 타입과 컨테이너 선택 분리",
     "date": "2026-12-18T11:25:17+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-18-hammer-airborne-fix.md",
     "title": "왼쪽을 보는 캐릭터의 공중 피격 위치 수정",
     "date": "2026-12-18T03:14:49+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-18-run-banner.md",
-    "title": "달리기 연기를 반영한 3인 배너",
-    "date": "2026-12-18T03:13:36+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
