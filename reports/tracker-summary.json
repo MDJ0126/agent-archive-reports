@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-gait-prompt.md",
+    "title": "걷기와 달리기 생성 시 다리 비율 유지 지침 추가",
+    "date": "2026-12-18T17:17:44+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-bench-stout.md",
     "title": "일반 전사와 키가 같은 고블린 시안",
     "date": "2026-12-18T17:16:52+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-18-teamrev.md",
     "title": "수호기사의 철권과 석궁기사의 청색 갑옷",
     "date": "2026-12-18T15:52:35+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-18-team8.md",
-    "title": "기사단과 습지 영웅의 진영색 및 룬 마법사 개편",
-    "date": "2026-12-18T15:48:32+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
