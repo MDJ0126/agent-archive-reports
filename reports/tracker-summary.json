@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-catalog-frames.md",
+    "title": "부적 받침대 분리와 카드 미리보기 정렬",
+    "date": "2026-12-18T15:23:44+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-white-hit.md",
     "title": "기본 둔기 피격을 흰색으로 변경",
     "date": "2026-12-18T15:21:57+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-18-catalog-events.md",
     "title": "신규 카드와 부적의 발동 조건과 연출",
     "date": "2026-12-18T12:58:47+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-18-catalog-workbenches.md",
-    "title": "부적과 카드 노드 제작대",
-    "date": "2026-12-18T12:43:53+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
