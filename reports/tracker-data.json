@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-19-skill-entry.md",
+    "title": "스킬 시작 이벤트와 액션 설정 배치",
+    "date": "2026-12-19T00:58:20+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-19-action-revert.md",
     "title": "액션 설정 분리 작업 원복",
     "date": "2026-12-19T00:42:38+09:00"
