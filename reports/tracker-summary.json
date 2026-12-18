@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-static-roster-dot.md",
+    "title": "캐릭터 제작대 목록에 정적 대표 도트 표시",
+    "date": "2026-12-18T18:16:28+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-goblin-charge-delete.md",
     "title": "고블린 바위 돌격병 삭제 및 고정 편성 판정 수정",
     "date": "2026-12-18T18:13:40+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-18-fresh-eight.md",
     "title": "일반 고블린 세 유닛의 얼굴 비율과 장비 재구성",
     "date": "2026-12-18T17:05:28+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-18-kin-246.md",
-    "title": "고블린 투석병과 돌갑옷 둔기병 및 번개 주술사 수정",
-    "date": "2026-12-18T16:59:19+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
