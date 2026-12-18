@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-dnf-guide.md",
+    "title": "스튜디오 메모장에 던전앤파이터 공식 가이드 기록",
+    "date": "2026-12-18T19:52:35+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-unified-action.md",
     "title": "제작대 액션 노드 통합과 선택 입력 정리",
     "date": "2026-12-18T19:39:00+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-18-knights-now.md",
     "title": "기사 지휘관 소속 유닛 16종",
     "date": "2026-12-18T17:36:05+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-18-lift-registered.md",
-    "title": "외곽선 없는 고블린 8종 제작대 반영",
-    "date": "2026-12-18T17:34:59+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
