@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-hit-cleanup.md",
+    "title": "기본 피격을 베기와 흰색 타격선 두 종으로 정리",
+    "date": "2026-12-18T15:53:04+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-teamrev.md",
     "title": "수호기사의 철권과 석궁기사의 청색 갑옷",
     "date": "2026-12-18T15:52:35+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-18-adventurer-idle.md",
     "title": "모험가 16명 전투 대기 자세",
     "date": "2026-12-18T14:06:32+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-18-graph-description-node.md",
-    "title": "네 제작대의 공통 설명 노드와 툴팁 미리보기",
-    "date": "2026-12-18T13:54:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
