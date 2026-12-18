@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-goblin-kin.md",
+    "title": "영웅 고블린 얼굴을 참고한 일반 유닛 8종",
+    "date": "2026-12-18T16:50:44+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-goblin-field.md",
     "title": "후드 지원병을 유지한 일반 고블린 8종 시안",
     "date": "2026-12-18T16:44:20+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-18-catalog-frames.md",
     "title": "부적 받침대 분리와 카드 미리보기 정렬",
     "date": "2026-12-18T15:23:44+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-18-white-hit.md",
-    "title": "기본 둔기 피격을 흰색으로 변경",
-    "date": "2026-12-18T15:21:57+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
