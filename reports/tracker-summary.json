@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-19-motion-layout.md",
+    "title": "회피 스킬 노드 정리 시 이동 연결선 우회 수정",
+    "date": "2026-12-19T01:29:01+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-19-motion-inputs.md",
     "title": "모션 노드에 프레임 설정 입력 통합",
     "date": "2026-12-19T01:15:04+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-18-armor-silver.md",
     "title": "기사 지휘관 일반 유닛 6종 은회색 판금 통일",
     "date": "2026-12-18T18:21:33+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-18-static-roster-dot.md",
-    "title": "캐릭터 제작대 목록에 정적 대표 도트 표시",
-    "date": "2026-12-18T18:16:28+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
