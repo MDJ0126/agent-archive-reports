@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-party.md",
+    "title": "모험가 네 가지 화풍 비교",
+    "date": "2026-12-18T15:21:42+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-basic-hits.md",
     "title": "근접 기본 피격 효과 베기와 둔기",
     "date": "2026-12-18T15:20:02+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-18-weapons.md",
     "title": "장도끼 길이와 장창 각도 수정",
     "date": "2026-12-18T12:32:16+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-18-arrange-all.md",
-    "title": "전체 스킬과 아이템 그래프 일괄 정리",
-    "date": "2026-12-18T12:20:02+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
