@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-editor-component-audit.md",
+    "title": "스킬과 아이템 편집기 공통 컴포넌트 점검",
+    "date": "2026-12-18T11:53:48+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-grid-snap.md",
     "title": "노드 윗변과 실행 핀의 격자 정렬",
     "date": "2026-12-18T11:52:11+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-18-hammer-contact-only.md",
     "title": "숨긴 보상 화면의 착지 진동 차단",
     "date": "2026-12-18T03:18:04+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-18-banner-metadata.md",
-    "title": "링크드인 최종 배너 5종 RUNEKRA 발행자 등록",
-    "date": "2026-12-18T03:16:49+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",

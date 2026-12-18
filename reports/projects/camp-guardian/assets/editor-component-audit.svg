@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="344" viewBox="0 0 960 344">
+<rect width="960" height="344" fill="#18202d"/>
+<g font-family="Malgun Gothic,sans-serif" font-size="20" fill="#edf2fa">
+<text x="32" y="46" font-size="26">스킬 · 아이템 편집기 공통화 점검</text>
+<text x="32" y="96" fill="#73decc">공통 사용</text><text x="210" y="96">툴바 · 격자 배경 · 휠 배율 · 변수 패널 · 노드 생성기</text>
+<text x="32" y="148" fill="#ffd48d">부분 공통화</text><text x="210" y="148">드래그 · 정리 · 연결선 · 선택 메뉴 · 인스펙터</text>
+<text x="32" y="200" fill="#ffd48d">별도 처리</text><text x="210" y="200">그룹 · 경유점 · 메모 · 복제 위치</text>
+<path d="M32 231H928" stroke="#52647b"/>
+<text x="32" y="277">아이템 복제</text><text x="210" y="277">원본 X = 0 → 복제 X = 260 → 격자 X = 256과 4 차이</text>
+<text x="210" y="316" font-size="16" fill="#afbdd1">node-canvas.mjs 229행 · 코드 기준 계산</text></g></svg>
