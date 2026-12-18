@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-18-graph-event-runtime.md",
+    "title": "그래프 이벤트 실행과 구독 통합",
+    "date": "2026-12-18T13:29:34+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-18-shared-graph-sidebar.md",
     "title": "아이템 제작대 기준으로 노드 편집기 좌측 패널 통합",
     "date": "2026-12-18T13:14:58+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-18-variable-inline.md",
     "title": "그래프 변수 한 줄 편집",
     "date": "2026-12-18T04:03:36+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-18-event-pin-drag.md",
-    "title": "이벤트와 디스패처 목록 드래그 및 실행 검증",
-    "date": "2026-12-18T03:59:33+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
