@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-19-hit-array-foreach.md",
+    "title": "광역과 연쇄 공격의 실제 명중 배열을 ForEachLoop와 Apply Damage로 연결",
+    "date": "2026-12-19T22:15:59+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-19-ranged-hit-damage.md",
     "title": "철갑 궁수와 고블린 투석병의 명중 피해와 피격 경직 연결",
     "date": "2026-12-19T22:09:23+09:00"
