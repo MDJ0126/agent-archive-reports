@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/team-visual-dec19.md",
+    "title": "빨강과 파랑 진영색 전투 및 제작대 검증",
+    "date": "2026-12-19T21:16:24+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/archer-cast-1219.md",
     "title": "독립 Cast To Character 노드와 철갑 궁수 공격 연결",
     "date": "2026-12-19T21:04:53+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-19-comment-group.md",
     "title": "스킬 편집기 그룹 이동과 삭제 수정",
     "date": "2026-12-19T16:31:58+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-19-inline-field.md",
-    "title": "노드 변수명 옆에 입력란을 배치하는 공통 컴포넌트",
-    "date": "2026-12-19T16:01:05+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
