@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-19-choice-play.md",
+    "title": "모션 선택 메뉴 재생 제한 제거",
+    "date": "2026-12-19T17:11:29+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-19-choice-flat.md",
     "title": "공통 선택 메뉴의 괄호 모양 강조선 제거",
     "date": "2026-12-19T17:08:55+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-19-inline-time.md",
     "title": "프레임 시간 편집기를 모션 노드에 통합",
     "date": "2026-12-19T12:23:40+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-19-motion-layout.md",
-    "title": "회피 스킬 노드 정리 시 이동 연결선 우회 수정",
-    "date": "2026-12-19T01:29:01+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
