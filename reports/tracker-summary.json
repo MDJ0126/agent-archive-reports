@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-19-inline-field.md",
+    "title": "노드 변수명 옆에 입력란을 배치하는 공통 컴포넌트",
+    "date": "2026-12-19T16:01:05+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-19-motion-events.md",
     "title": "모션 노드의 프레임 이벤트 편집과 발사 시점 이전",
     "date": "2026-12-19T15:44:25+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-18-dnf-guide.md",
     "title": "스튜디오 메모장에 던전앤파이터 공식 가이드 기록",
     "date": "2026-12-18T19:52:35+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-18-unified-action.md",
-    "title": "제작대 액션 노드 통합과 선택 입력 정리",
-    "date": "2026-12-18T19:39:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
