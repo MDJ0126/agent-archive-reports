@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-19-delete-audit.md",
+    "title": "액션 노드 삭제 경로와 삭제 불가 노드 조사",
+    "date": "2026-12-19T12:30:49+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-19-reroute.md",
     "title": "경유 노드 이동 시 스킬 저장 활성화",
     "date": "2026-12-19T12:28:53+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-18-hero-type.md",
     "title": "제작대 영웅 분류 변경과 왕관 슬롯",
     "date": "2026-12-18T18:44:51+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-18-character-tone-guide.md",
-    "title": "캐릭터 진영색과 재질별 톤 검수 기준",
-    "date": "2026-12-18T18:34:20+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
