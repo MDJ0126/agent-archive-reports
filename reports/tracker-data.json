@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-19-skill-operations.md",
+    "title": "스킬 실행 노드 분리와 명중·빗나감·중단 경로",
+    "date": "2026-12-19T13:33:15+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-19-motion-policy.md",
     "title": "모션 노드에서 피격 판정과 프레임 구간 편집",
     "date": "2026-12-19T13:03:10+09:00"
