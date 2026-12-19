@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/team-palette-sc-8.md",
+    "title": "전투 진영색 8종 변경",
+    "date": "2026-12-19T20:55:27+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/wire-reference-1219.md",
     "title": "연결선 드래그 스크롤과 캐릭터 참조 입력",
     "date": "2026-12-19T20:53:17+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-19-motion-events.md",
     "title": "모션 노드의 프레임 이벤트 편집과 발사 시점 이전",
     "date": "2026-12-19T15:44:25+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-19-pin-column.md",
-    "title": "반복 출력 핀 정렬과 모션 프레임 핀 표시",
-    "date": "2026-12-19T15:16:42+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
