@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-19-shared-collision-traces.md",
+    "title": "충돌 감지와 투사체 발사에 직접 명중 출력 및 단일·다중 트레이스 추가",
+    "date": "2026-12-19T23:17:22+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-19-melee-overlap-editor.md",
     "title": "근접 공격 범위 검색과 충돌 감지 모양 편집 개선",
     "date": "2026-12-19T22:44:48+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/shot-label-1219.md",
     "title": "사출 설정으로 이름 변경 및 검색 대상 전달 확인",
     "date": "2026-12-19T20:36:01+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-19-pin-type.md",
-    "title": "공통 노드 편집기 입출력 핀 타입 툴팁",
-    "date": "2026-12-19T18:45:37+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
