@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/skill-object-nodes-1219.md",
+    "title": "전투 오브젝트 캐스트와 공통 조회 노드 14종",
+    "date": "2026-12-19T21:22:29+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/team-soft19.md",
     "title": "진영색 세 단계 비교와 채도 조정",
     "date": "2026-12-19T21:18:56+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-19-launch-reference.md",
     "title": "사출 위치 노드와 언리얼 소켓 비교",
     "date": "2026-12-19T16:43:29+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-19-group-reroute.md",
-    "title": "스킬 그룹의 경유점 포함 기준 수정",
-    "date": "2026-12-19T16:36:43+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
