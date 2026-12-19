@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-19-inline-time.md",
+    "title": "프레임 시간 편집기를 모션 노드에 통합",
+    "date": "2026-12-19T12:23:40+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-19-motion-layout.md",
     "title": "회피 스킬 노드 정리 시 이동 연결선 우회 수정",
     "date": "2026-12-19T01:29:01+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-18-hero-review.md",
     "title": "기사와 고블린 영웅 7종 진영색 조정 및 청강 석궁기사 개편",
     "date": "2026-12-18T18:32:14+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-18-armor-silver.md",
-    "title": "기사 지휘관 일반 유닛 6종 은회색 판금 통일",
-    "date": "2026-12-18T18:21:33+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
