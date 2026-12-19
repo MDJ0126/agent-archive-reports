@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-19-group-reroute.md",
+    "title": "스킬 그룹의 경유점 포함 기준 수정",
+    "date": "2026-12-19T16:36:43+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-19-comment-group.md",
     "title": "스킬 편집기 그룹 이동과 삭제 수정",
     "date": "2026-12-19T16:31:58+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-19-action-outputs.md",
     "title": "액션 노드 실행 출력 정렬",
     "date": "2026-12-19T00:22:59+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-18-action-inputs.md",
-    "title": "액션 노드 입력 30개 펼쳐 보기",
-    "date": "2026-12-18T20:01:55+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
