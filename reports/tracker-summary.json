@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-19-motion-policy.md",
+    "title": "모션 노드에서 피격 판정과 프레임 구간 편집",
+    "date": "2026-12-19T13:03:10+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-19-skill-controls.md",
     "title": "액션 피격 판정 통합과 사출 오브젝트 설정 이동",
     "date": "2026-12-19T12:48:53+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-18-movement-trail.md",
     "title": "점프 슬롯 제거와 스킬 이동 구간별 잔상 설정",
     "date": "2026-12-18T19:08:23+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-18-studio-relaunch.md",
-    "title": "스튜디오 재시작 확인",
-    "date": "2026-12-18T18:54:10+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
