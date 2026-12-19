@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-19-launch-node.md",
+    "title": "사출 위치 노드에 참고 모션과 프레임 통합",
+    "date": "2026-12-19T16:59:01+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-19-launch-reference.md",
     "title": "사출 위치 노드와 언리얼 소켓 비교",
     "date": "2026-12-19T16:43:29+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-19-skill-entry.md",
     "title": "스킬 시작 이벤트와 액션 설정 배치",
     "date": "2026-12-19T00:58:20+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-19-action-revert.md",
-    "title": "액션 설정 분리 작업 원복",
-    "date": "2026-12-19T00:42:38+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
