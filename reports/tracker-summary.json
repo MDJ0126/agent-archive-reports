@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/archer-cast-1219.md",
+    "title": "독립 Cast To Character 노드와 철갑 궁수 공격 연결",
+    "date": "2026-12-19T21:04:53+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/team-palette-sc-8.md",
     "title": "전투 진영색 8종 변경",
     "date": "2026-12-19T20:55:27+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-19-inline-field.md",
     "title": "노드 변수명 옆에 입력란을 배치하는 공통 컴포넌트",
     "date": "2026-12-19T16:01:05+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-19-motion-events.md",
-    "title": "모션 노드의 프레임 이벤트 편집과 발사 시점 이전",
-    "date": "2026-12-19T15:44:25+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
