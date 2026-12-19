@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/archer-armor-34.md",
+    "title": "철갑 궁수 3번과 4번 슈퍼아머 적용",
+    "date": "2026-12-19T21:36:14+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/archer-laser-5.md",
     "title": "철갑 궁수 5번 전방 레이저 5연사",
     "date": "2026-12-19T21:30:39+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-19-choice-flat.md",
     "title": "공통 선택 메뉴의 괄호 모양 강조선 제거",
     "date": "2026-12-19T17:08:55+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-19-choice-menu.md",
-    "title": "노드 편집기 검색 메뉴와 모션 미리보기",
-    "date": "2026-12-19T17:07:07+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
