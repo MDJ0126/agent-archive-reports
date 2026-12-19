@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-19-shot-node-cleanup.md",
+    "title": "사출 설정 삭제 시 구형 타격 카드가 다시 나타나는 문제 수정",
+    "date": "2026-12-19T22:04:04+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/archer-guard-studio45.md",
     "title": "철갑 궁수 스튜디오 4번 슈퍼아머와 5번 무적",
     "date": "2026-12-19T21:53:38+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-19-pan-close.md",
     "title": "캔버스 드래그 시작 시 팝업 닫기",
     "date": "2026-12-19T17:17:43+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-19-choice-parallel.md",
-    "title": "모션 선택 목록 동시 재생",
-    "date": "2026-12-19T17:14:55+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
