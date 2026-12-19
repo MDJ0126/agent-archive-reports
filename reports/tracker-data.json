@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/required-fire-1219.md",
+    "title": "투사체 발사 대상 필수 입력 적용",
+    "date": "2026-12-19T20:47:09+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/fire-target-1219.md",
     "title": "검색한 대상과 투사체 발사 연결",
     "date": "2026-12-19T20:41:52+09:00"
