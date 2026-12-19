@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-19-explicit-frame.md",
+    "title": "스킬 실행선과 투사체 발사 연결",
+    "date": "2026-12-19T14:56:05+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-19-skill-operations.md",
     "title": "스킬 실행 노드 분리와 명중·빗나감·중단 경로",
     "date": "2026-12-19T13:33:15+09:00"
