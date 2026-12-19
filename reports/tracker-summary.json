@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/archer-laser-5.md",
+    "title": "철갑 궁수 5번 전방 레이저 5연사",
+    "date": "2026-12-19T21:30:39+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/hood-eight-teams.md",
     "title": "후드 창방패병 진영색 8종 비교",
     "date": "2026-12-19T21:28:43+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-19-choice-menu.md",
     "title": "노드 편집기 검색 메뉴와 모션 미리보기",
     "date": "2026-12-19T17:07:07+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-19-launch-node.md",
-    "title": "사출 위치 노드에 참고 모션과 프레임 통합",
-    "date": "2026-12-19T16:59:01+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
