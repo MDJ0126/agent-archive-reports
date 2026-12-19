@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-19-melee-overlap-editor.md",
+    "title": "근접 공격 범위 검색과 충돌 감지 모양 편집 개선",
+    "date": "2026-12-19T22:44:48+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-19-explicit-impulse-launch.md",
     "title": "밀치기와 띄우기 독립 노드 전환 및 명중 배열 입력 정리",
     "date": "2026-12-19T22:26:56+09:00"
