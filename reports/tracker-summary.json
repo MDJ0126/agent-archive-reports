@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/archer-guard-studio45.md",
+    "title": "철갑 궁수 스튜디오 4번 슈퍼아머와 5번 무적",
+    "date": "2026-12-19T21:53:38+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/skill-commands-1219.md",
     "title": "투사체 반사와 독립 피해·이동 동작 분리",
     "date": "2026-12-19T21:53:02+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-19-choice-parallel.md",
     "title": "모션 선택 목록 동시 재생",
     "date": "2026-12-19T17:14:55+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-19-choice-play.md",
-    "title": "모션 선택 메뉴 재생 제한 제거",
-    "date": "2026-12-19T17:11:29+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
