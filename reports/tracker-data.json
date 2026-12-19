@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-19-comment-group.md",
+    "title": "스킬 편집기 그룹 이동과 삭제 수정",
+    "date": "2026-12-19T16:31:58+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-19-inline-field.md",
     "title": "노드 변수명 옆에 입력란을 배치하는 공통 컴포넌트",
     "date": "2026-12-19T16:01:05+09:00"
