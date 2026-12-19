@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-19-static-collider.md",
+    "title": "투사체 판정 범위 노드의 이미지 고정",
+    "date": "2026-12-19T17:27:48+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-19-pan-close.md",
     "title": "캔버스 드래그 시작 시 팝업 닫기",
     "date": "2026-12-19T17:17:43+09:00"
