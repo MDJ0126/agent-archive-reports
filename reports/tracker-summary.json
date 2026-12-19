@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-19-skill-hit-result-channels.md",
+    "title": "충돌 결과 구조체와 Break Hit Result 및 채널 응답 추가",
+    "date": "2026-12-20T00:59:11+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-19-preserve-collision-geometry.md",
     "title": "기존 충돌 범위를 복원하고 블루프린트 방식으로 판정 입력과 결과 배치",
     "date": "2026-12-20T00:37:34+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/team-palette-sc-8.md",
     "title": "전투 진영색 8종 변경",
     "date": "2026-12-19T20:55:27+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/wire-reference-1219.md",
-    "title": "연결선 드래그 스크롤과 캐릭터 참조 입력",
-    "date": "2026-12-19T20:53:17+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
