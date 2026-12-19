@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-19-node-routing.md",
+    "title": "노드 편집기 공통 실행 지침과 회귀 검사",
+    "date": "2026-12-19T15:11:06+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-19-skill-execution-review.md",
     "title": "스킬 자동 실행 재발 방지 검토",
     "date": "2026-12-19T14:58:09+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-18-action-pins.md",
     "title": "액션 노드 결과 출력 정렬과 미리보기 비율 수정",
     "date": "2026-12-18T19:25:17+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-18-archer-guard.md",
-    "title": "철갑 궁수의 피격 자세 후방 회피와 프레임별 무적",
-    "date": "2026-12-18T19:17:58+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
