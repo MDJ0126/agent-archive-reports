@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-19-explicit-impulse-launch.md",
+    "title": "밀치기와 띄우기 독립 노드 전환 및 명중 배열 입력 정리",
+    "date": "2026-12-19T22:26:56+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-19-hit-array-foreach.md",
     "title": "광역과 연쇄 공격의 실제 명중 배열을 ForEachLoop와 Apply Damage로 연결",
     "date": "2026-12-19T22:15:59+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-19-target-search-node.md",
     "title": "대상 검색 노드 통합과 기존 스킬 변환",
     "date": "2026-12-19T17:56:24+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-19-skill-target-search.md",
-    "title": "전투 행동과 스킬의 대상 선정 방식 조사",
-    "date": "2026-12-19T17:32:05+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
