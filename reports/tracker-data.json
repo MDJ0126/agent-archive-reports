@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-19-target-search-node.md",
+    "title": "대상 검색 노드 통합과 기존 스킬 변환",
+    "date": "2026-12-19T17:56:24+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-19-skill-target-search.md",
     "title": "전투 행동과 스킬의 대상 선정 방식 조사",
     "date": "2026-12-19T17:32:05+09:00"
