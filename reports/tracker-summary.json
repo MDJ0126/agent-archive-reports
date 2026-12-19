@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/team-soft19.md",
+    "title": "진영색 세 단계 비교와 채도 조정",
+    "date": "2026-12-19T21:18:56+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/team-visual-dec19.md",
     "title": "빨강과 파랑 진영색 전투 및 제작대 검증",
     "date": "2026-12-19T21:16:24+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-19-group-reroute.md",
     "title": "스킬 그룹의 경유점 포함 기준 수정",
     "date": "2026-12-19T16:36:43+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-19-comment-group.md",
-    "title": "스킬 편집기 그룹 이동과 삭제 수정",
-    "date": "2026-12-19T16:31:58+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
