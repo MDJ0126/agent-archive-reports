@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-19-skill-controls.md",
+    "title": "액션 피격 판정 통합과 사출 오브젝트 설정 이동",
+    "date": "2026-12-19T12:48:53+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-19-empty-skill.md",
     "title": "스킬 시작 이벤트만 남기는 빈 스킬 편집",
     "date": "2026-12-19T12:43:30+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-18-studio-relaunch.md",
     "title": "스튜디오 재시작 확인",
     "date": "2026-12-18T18:54:10+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-18-server-restart.md",
-    "title": "스튜디오 서버 한 번에 재시작",
-    "date": "2026-12-18T18:52:44+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
