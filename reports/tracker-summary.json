@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/hammer-scale.md",
+    "title": "거대 망치병 표시 크기 비교",
+    "date": "2026-12-20T18:17:59+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/goblin-unified.md",
     "title": "습지 고블린 10종 대표 도트 통일",
     "date": "2026-12-20T18:13:54+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/infantry-shield-angle.md",
     "title": "후드 창방패병 기준 검방병과 근위대장 방패 기울기 조정",
     "date": "2026-12-20T14:21:29+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/hood-halberd.md",
-    "title": "후드 병사의 장도끼와 망토 복원",
-    "date": "2026-12-20T14:18:24+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
