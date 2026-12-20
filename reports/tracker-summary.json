@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/knight-cohort-rollback.md",
+    "title": "기사단 일반 병사 7종 대표 도트 일괄 변경 철회",
+    "date": "2026-12-20T13:54:22+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/royal-cape-hem.md",
     "title": "왕실 근위대장 망토 금색 밑단 연결",
     "date": "2026-12-20T13:48:14+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-19-hit-array-foreach.md",
     "title": "광역과 연쇄 공격의 실제 명중 배열을 ForEachLoop와 Apply Damage로 연결",
     "date": "2026-12-19T22:15:59+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-19-ranged-hit-damage.md",
-    "title": "철갑 궁수와 고블린 투석병의 명중 피해와 피격 경직 연결",
-    "date": "2026-12-19T22:09:23+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
