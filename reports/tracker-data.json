@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/studio-taskbar-system-sound-2026-12-21.md",
+    "title": "스튜디오 작업 표시줄 전환 중 Windows 경고음 조사",
+    "date": "2026-12-21T02:22:47+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/studio-cursor-ht-error.md",
     "title": "스튜디오 연속 클릭 시 Windows 경고음 경로 점검",
     "date": "2026-12-21T02:10:37+09:00"
