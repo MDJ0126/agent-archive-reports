@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/infantry-shield-angle.md",
+    "title": "후드 창방패병 기준 검방병과 근위대장 방패 기울기 조정",
+    "date": "2026-12-20T14:21:29+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/hood-halberd.md",
     "title": "후드 병사의 장도끼와 망토 복원",
     "date": "2026-12-20T14:18:24+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-19-explicit-hit-actor-wiring.md",
     "title": "스킬 34개의 명중 대상과 효과를 핀으로 연결",
     "date": "2026-12-20T01:16:10+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-19-skill-hit-result-channels.md",
-    "title": "충돌 결과 구조체와 Break Hit Result 및 채널 응답 추가",
-    "date": "2026-12-20T00:59:11+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
