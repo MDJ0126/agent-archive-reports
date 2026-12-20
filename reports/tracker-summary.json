@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/axe-shoulder.md",
+    "title": "장도끼병 뒤쪽 어깨판 보완",
+    "date": "2026-12-20T14:11:45+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/axe-from-sword.md",
     "title": "검방병 원본에 장도끼 장착",
     "date": "2026-12-20T14:08:48+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-19-migrate-melee-projectile-collision.md",
     "title": "기존 근접과 투사체 판정 18개를 Multi Box Overlap과 Box Trace로 교체",
     "date": "2026-12-20T00:21:23+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-19-trace-card-preview.md",
-    "title": "충돌 노드의 기본 예시와 트레이스 범위 표시 보완",
-    "date": "2026-12-20T00:05:55+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
