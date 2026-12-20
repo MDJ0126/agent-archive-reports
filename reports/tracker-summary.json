@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/bt-fixed-1903.md",
+    "title": "행동 트리 확대·축소 시 캔버스 높이 고정",
+    "date": "2026-12-20T19:05:38+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/crossbow-mid.md",
     "title": "석궁병 중간 크기 미적용 시안",
     "date": "2026-12-20T18:57:05+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/cavalry-roster-removal.md",
     "title": "철갑 기병 삭제와 전투 후보 자동 정리",
     "date": "2026-12-20T17:34:23+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/cavalry-delete-guard.md",
-    "title": "철갑 기병 삭제 차단 오류 수정",
-    "date": "2026-12-20T17:28:50+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
