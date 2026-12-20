@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/hammer-sword-armor.md",
+    "title": "검방병과 거대 망치병의 은색 판금 통일",
+    "date": "2026-12-20T17:41:38+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/character-dot-individual-size.md",
     "title": "캐릭터별 대표 도트 크기 기준 정리",
     "date": "2026-12-20T17:36:58+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/axe-steel.md",
     "title": "검방병 기준 장도끼병 은회색 판금 적용",
     "date": "2026-12-20T14:05:38+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/sword-steel.md",
-    "title": "검방병 갑옷과 검의 금장 제거",
-    "date": "2026-12-20T14:02:04+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
