@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/basic-motion-estimate.md",
+    "title": "제작대 기본 모션 7종 예상 생성 횟수",
+    "date": "2026-12-20T19:24:14+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/bt-fixed-1903.md",
     "title": "행동 트리 확대·축소 시 캔버스 높이 고정",
     "date": "2026-12-20T19:05:38+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/character-dot-individual-size.md",
     "title": "캐릭터별 대표 도트 크기 기준 정리",
     "date": "2026-12-20T17:36:58+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/cavalry-roster-removal.md",
-    "title": "철갑 기병 삭제와 전투 후보 자동 정리",
-    "date": "2026-12-20T17:34:23+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
