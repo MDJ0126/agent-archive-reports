@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/crossbow-mid.md",
+    "title": "석궁병 중간 크기 미적용 시안",
+    "date": "2026-12-20T18:57:05+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/crossbow-trial.md",
     "title": "석궁병 대형 석궁 미적용 시안",
     "date": "2026-12-20T18:49:21+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/cavalry-delete-guard.md",
     "title": "철갑 기병 삭제 차단 오류 수정",
     "date": "2026-12-20T17:28:50+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/archer-pair-names.md",
-    "title": "원거리 병사 명칭을 궁병과 석궁병으로 통일",
-    "date": "2026-12-20T17:24:22+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
