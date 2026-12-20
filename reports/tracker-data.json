@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/sword-steel.md",
+    "title": "검방병 갑옷과 검의 금장 제거",
+    "date": "2026-12-20T14:02:04+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/guard-base-sword.md",
     "title": "근위대장 원본을 활용한 검방병 대표 도트 수정",
     "date": "2026-12-20T13:59:07+09:00"

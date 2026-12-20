@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/sword-steel.md",
+    "title": "검방병 갑옷과 검의 금장 제거",
+    "date": "2026-12-20T14:02:04+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/guard-base-sword.md",
     "title": "근위대장 원본을 활용한 검방병 대표 도트 수정",
     "date": "2026-12-20T13:59:07+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-19-melee-overlap-editor.md",
     "title": "근접 공격 범위 검색과 충돌 감지 모양 편집 개선",
     "date": "2026-12-19T22:44:48+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-19-explicit-impulse-launch.md",
-    "title": "밀치기와 띄우기 독립 노드 전환 및 명중 배열 입력 정리",
-    "date": "2026-12-19T22:26:56+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
