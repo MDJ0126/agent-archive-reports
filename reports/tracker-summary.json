@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/athletic-hammer.md",
+    "title": "검방병 체형을 기준으로 거대 망치병 재제작",
+    "date": "2026-12-20T18:21:33+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/hammer-scale.md",
     "title": "거대 망치병 표시 크기 비교",
     "date": "2026-12-20T18:17:59+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/shield-spacing.md",
     "title": "검방병과 근위대장 방패 간격 미세 조정",
     "date": "2026-12-20T14:27:18+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/infantry-shield-angle.md",
-    "title": "후드 창방패병 기준 검방병과 근위대장 방패 기울기 조정",
-    "date": "2026-12-20T14:21:29+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
