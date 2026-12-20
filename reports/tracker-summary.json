@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/hood-halberd.md",
+    "title": "후드 병사의 장도끼와 망토 복원",
+    "date": "2026-12-20T14:18:24+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/hood-infantry.md",
     "title": "검방병 체형을 유지한 후드 창방패병",
     "date": "2026-12-20T14:15:04+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-19-skill-hit-result-channels.md",
     "title": "충돌 결과 구조체와 Break Hit Result 및 채널 응답 추가",
     "date": "2026-12-20T00:59:11+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-19-preserve-collision-geometry.md",
-    "title": "기존 충돌 범위를 복원하고 블루프린트 방식으로 판정 입력과 결과 배치",
-    "date": "2026-12-20T00:37:34+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
