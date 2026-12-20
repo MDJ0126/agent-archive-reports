@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/avalonia-workbench-1221.md",
+    "title": "Avalonia 캐릭터 제작대에서 궁병 모션 편집 검증",
+    "date": "2026-12-21T02:39:51+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/studio-taskbar-system-sound-2026-12-21.md",
     "title": "스튜디오 작업 표시줄 전환 중 Windows 경고음 조사",
     "date": "2026-12-21T02:22:47+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/greataxe-guard.md",
     "title": "거대 망치병의 체격 조정과 대형 양손 도끼 시안",
     "date": "2026-12-20T18:27:56+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-20-pose-prompt.md",
-    "title": "시작 자세와 반복 동작 프롬프트 분리",
-    "date": "2026-12-20T18:26:59+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
