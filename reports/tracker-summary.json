@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/knight-native-scale.md",
+    "title": "기사단 대표 도트 원본 크기와 축소 비교",
+    "date": "2026-12-20T16:53:58+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/shields-yaw.md",
     "title": "후드 병사 기준 방패의 수평 방향 조정",
     "date": "2026-12-20T16:36:27+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/royal-captain-rest.md",
     "title": "왕실 근위대장 장검과 방패 자세 수정",
     "date": "2026-12-20T13:34:37+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/royal-captain-112.md",
-    "title": "왕실 근위대장 112픽셀 대표 도트 재제작",
-    "date": "2026-12-20T13:29:12+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
