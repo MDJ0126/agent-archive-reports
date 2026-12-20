@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/mages-shoulder.md",
+    "title": "마법사 모자와 어깨 판금 조정",
+    "date": "2026-12-20T18:01:24+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/mages-smaller.md",
     "title": "기사단 마법사 디자인 유지와 표시 크기 조정",
     "date": "2026-12-20T17:52:52+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/hood-infantry.md",
     "title": "검방병 체형을 유지한 후드 창방패병",
     "date": "2026-12-20T14:15:04+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/axe-shoulder.md",
-    "title": "장도끼병 뒤쪽 어깨판 보완",
-    "date": "2026-12-20T14:11:45+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
