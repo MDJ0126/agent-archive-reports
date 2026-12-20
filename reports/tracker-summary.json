@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/knight-elemental-mages.md",
+    "title": "기사단 속성 마법사 4종 대표 도트 갱신",
+    "date": "2026-12-20T17:47:49+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/hammer-sword-armor.md",
     "title": "검방병과 거대 망치병의 은색 판금 통일",
     "date": "2026-12-20T17:41:38+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/axe-from-sword.md",
     "title": "검방병 원본에 장도끼 장착",
     "date": "2026-12-20T14:08:48+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/axe-steel.md",
-    "title": "검방병 기준 장도끼병 은회색 판금 적용",
-    "date": "2026-12-20T14:05:38+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
