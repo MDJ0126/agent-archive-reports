@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/cavalry-roster-removal.md",
+    "title": "철갑 기병 삭제와 전투 후보 자동 정리",
+    "date": "2026-12-20T17:34:23+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/cavalry-delete-guard.md",
     "title": "철갑 기병 삭제 차단 오류 수정",
     "date": "2026-12-20T17:28:50+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/guard-base-sword.md",
     "title": "근위대장 원본을 활용한 검방병 대표 도트 수정",
     "date": "2026-12-20T13:59:07+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/knight-cohort-rollback.md",
-    "title": "기사단 일반 병사 7종 대표 도트 일괄 변경 철회",
-    "date": "2026-12-20T13:54:22+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
