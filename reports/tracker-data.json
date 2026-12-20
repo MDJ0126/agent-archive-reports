@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/legacy-recruit-delete.md",
+    "title": "전투 장면에 직접 연결된 세 병사의 삭제 오류 수정",
+    "date": "2026-12-20T18:33:08+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/greataxe-guard.md",
     "title": "거대 망치병의 체격 조정과 대형 양손 도끼 시안",
     "date": "2026-12-20T18:27:56+09:00"
