@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/greataxe-guard.md",
+    "title": "거대 망치병의 체격 조정과 대형 양손 도끼 시안",
+    "date": "2026-12-20T18:27:56+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-20-pose-prompt.md",
     "title": "시작 자세와 반복 동작 프롬프트 분리",
     "date": "2026-12-20T18:26:59+09:00"

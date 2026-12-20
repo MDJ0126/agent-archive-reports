@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/greataxe-guard.md",
+    "title": "거대 망치병의 체격 조정과 대형 양손 도끼 시안",
+    "date": "2026-12-20T18:27:56+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-20-pose-prompt.md",
     "title": "시작 자세와 반복 동작 프롬프트 분리",
     "date": "2026-12-20T18:26:59+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/shields-original-size.md",
     "title": "방패 원래 디자인 복원과 세 병사의 높이 조정",
     "date": "2026-12-20T16:33:43+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/guard-hood-angle.md",
-    "title": "후드 도끼창방패병을 기준으로 방패 자세 재조정",
-    "date": "2026-12-20T16:30:30+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
