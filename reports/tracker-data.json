@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/infantry-e.md",
+    "title": "기사단 3종 E 축소 적용과 중복 처리 방지",
+    "date": "2026-12-20T17:12:15+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/captain112-methods.md",
     "title": "왕실 근위대장 112픽셀 축소 알고리즘 6종 비교",
     "date": "2026-12-20T17:01:57+09:00"

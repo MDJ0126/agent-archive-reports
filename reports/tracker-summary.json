@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/infantry-e.md",
+    "title": "기사단 3종 E 축소 적용과 중복 처리 방지",
+    "date": "2026-12-20T17:12:15+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/captain112-methods.md",
     "title": "왕실 근위대장 112픽셀 축소 알고리즘 6종 비교",
     "date": "2026-12-20T17:01:57+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/royal-shield-angle.md",
     "title": "왕실 근위대장 방패 각도와 팔 간격 조정",
     "date": "2026-12-20T13:44:54+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/royal-shield-up.md",
-    "title": "왕실 근위대장 방패를 가슴 높이로 복원",
-    "date": "2026-12-20T13:36:25+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
