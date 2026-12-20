@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/unit-workshop-only.md",
+    "title": "몬스터·NPC 제작대 제거",
+    "date": "2026-12-20T19:33:40+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/basic-motion-estimate.md",
     "title": "제작대 기본 모션 7종 예상 생성 횟수",
     "date": "2026-12-20T19:24:14+09:00"

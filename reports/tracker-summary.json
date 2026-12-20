@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/unit-workshop-only.md",
+    "title": "몬스터·NPC 제작대 제거",
+    "date": "2026-12-20T19:33:40+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/basic-motion-estimate.md",
     "title": "제작대 기본 모션 7종 예상 생성 횟수",
     "date": "2026-12-20T19:24:14+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/hammer-sword-armor.md",
     "title": "검방병과 거대 망치병의 은색 판금 통일",
     "date": "2026-12-20T17:41:38+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/character-dot-individual-size.md",
-    "title": "캐릭터별 대표 도트 크기 기준 정리",
-    "date": "2026-12-20T17:36:58+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
