@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/cavalry-delete-guard.md",
+    "title": "철갑 기병 삭제 차단 오류 수정",
+    "date": "2026-12-20T17:28:50+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/archer-pair-names.md",
     "title": "원거리 병사 명칭을 궁병과 석궁병으로 통일",
     "date": "2026-12-20T17:24:22+09:00"
