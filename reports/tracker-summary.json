@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/shields-original-size.md",
+    "title": "방패 원래 디자인 복원과 세 병사의 높이 조정",
+    "date": "2026-12-20T16:33:43+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/guard-hood-angle.md",
     "title": "후드 도끼창방패병을 기준으로 방패 자세 재조정",
     "date": "2026-12-20T16:30:30+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/knight-scale.md",
     "title": "후드 창방패병 기준 기사 두 명의 체형 조정",
     "date": "2026-12-20T13:24:10+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/royal-captain-teams.md",
-    "title": "왕실 근위대장 깃털과 망토 진영색 적용",
-    "date": "2026-12-20T13:22:06+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
