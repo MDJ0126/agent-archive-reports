@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-20-pose-prompt.md",
+    "title": "시작 자세와 반복 동작 프롬프트 분리",
+    "date": "2026-12-20T18:26:59+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-20-combat-idle-loop.md",
     "title": "캐릭터 제작대 전투 준비 대기 추가",
     "date": "2026-12-20T18:22:42+09:00"

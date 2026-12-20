@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-20-pose-prompt.md",
+    "title": "시작 자세와 반복 동작 프롬프트 분리",
+    "date": "2026-12-20T18:26:59+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-20-combat-idle-loop.md",
     "title": "캐릭터 제작대 전투 준비 대기 추가",
     "date": "2026-12-20T18:22:42+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/guard-hood-angle.md",
     "title": "후드 도끼창방패병을 기준으로 방패 자세 재조정",
     "date": "2026-12-20T16:30:30+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/guard-relaxed-redraw.md",
-    "title": "검방병과 왕실 근위대장 방패와 팔 재제작",
-    "date": "2026-12-20T14:30:44+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
