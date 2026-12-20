@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/dot-processing-terms.md",
+    "title": "대표 도트 작업과 처리 이력 용어 정리",
+    "date": "2026-12-20T18:43:32+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/halberd-e.md",
     "title": "장도끼병 대표 도트 윤곽 복원",
     "date": "2026-12-20T18:42:34+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/infantry-e.md",
     "title": "기사단 3종 E 축소 적용과 중복 처리 방지",
     "date": "2026-12-20T17:12:15+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/captain112-methods.md",
-    "title": "왕실 근위대장 112픽셀 축소 알고리즘 6종 비교",
-    "date": "2026-12-20T17:01:57+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
