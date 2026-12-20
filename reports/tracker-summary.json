@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/dot-processing-audit.md",
+    "title": "제작대 대표 도트 20종 보정 상태 점검",
+    "date": "2026-12-20T18:46:58+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/dot-processing-terms.md",
     "title": "대표 도트 작업과 처리 이력 용어 정리",
     "date": "2026-12-20T18:43:32+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/archer-pair-e.md",
     "title": "철갑 궁수 투구와 청강 석궁기사 대기 자세 재제작",
     "date": "2026-12-20T17:21:43+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/infantry-e.md",
-    "title": "기사단 3종 E 축소 적용과 중복 처리 방지",
-    "date": "2026-12-20T17:12:15+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
