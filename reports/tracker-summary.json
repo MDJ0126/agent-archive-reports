@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/character-speech-bubble-preview.md",
+    "title": "전투 캐릭터 말풍선 시안",
+    "date": "2026-12-21T00:36:06+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/fusion-only-studio.md",
     "title": "게임 폰트 통일과 Studio 적용 상태 표시",
     "date": "2026-12-21T00:04:14+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/hammer-scale.md",
     "title": "거대 망치병 표시 크기 비교",
     "date": "2026-12-20T18:17:59+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/goblin-unified.md",
-    "title": "습지 고블린 10종 대표 도트 통일",
-    "date": "2026-12-20T18:13:54+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
