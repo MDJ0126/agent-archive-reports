@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/inspector-active-preview-collider.md",
+    "title": "인스펙터 활성화와 리소스 미리보기, 박스 충돌체",
+    "date": "2026-12-21T18:00:01+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/runeprint-scene-icons.md",
     "title": "루네프린트 통합과 씬 확장자 변경",
     "date": "2026-12-21T17:47:50+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/20261221-marketing-review.md",
     "title": "캠프 가디언 마케팅 기능과 자료 위치 조사",
     "date": "2026-12-21T14:35:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/20261221-avalonia-cleanup.md",
-    "title": "Avalonia 시제품 삭제",
-    "date": "2026-12-21T14:32:57+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
