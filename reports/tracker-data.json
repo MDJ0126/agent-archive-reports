@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/studio-web-build-1221.md",
+    "title": "Studio 웹 탭과 배포 폴더 분리",
+    "date": "2026-12-21T15:53:59+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/engine-project-tools-1221.md",
     "title": "엔진 도구 메뉴에 리소스 메타데이터와 출시 대시보드 통합",
     "date": "2026-12-21T15:46:15+09:00"
