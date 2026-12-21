@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-21-skill-delete-cards.md",
+    "title": "일반 스킬 카드에 삭제 버튼 추가",
+    "date": "2026-12-21T12:03:21+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-21-basic-combo-slot.md",
     "title": "캐릭터 기본 연속 공격 고정과 유닛 타입 정리",
     "date": "2026-12-21T11:58:50+09:00"
