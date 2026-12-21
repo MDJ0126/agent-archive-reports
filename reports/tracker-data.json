@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/20261221-studio-migration-check.md",
+    "title": "기존 스튜디오 자료 이관 점검과 빌드 산출물 정리",
+    "date": "2026-12-21T14:29:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-21-playable-skills.md",
     "title": "플레이어블 스킬 분리와 공중 연속 공격 추가",
     "date": "2026-12-21T12:13:08+09:00"
