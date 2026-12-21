@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/character-functions-direct-1222.md",
+    "title": "캐릭터 룬프린트 함수에 전투 노드 통합",
+    "date": "2026-12-22T03:04:14+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/character-skill-runeprint-1222.md",
     "title": "캐릭터별 스킬 함수와 제작대 룬프린트 연동",
     "date": "2026-12-22T02:53:11+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/20261221-virtual-computer.md",
     "title": "게임과 Studio를 가상 화면에서 조작하는 MCP 도구",
     "date": "2026-12-21T21:11:16+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-21-viewport-themes.md",
-    "title": "Scene 격자와 Game 여백에 편집기 테마 적용",
-    "date": "2026-12-21T21:01:02+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
