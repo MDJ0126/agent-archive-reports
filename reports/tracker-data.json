@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/20261221-runeprint-tabs.md",
+    "title": "데이터 편집과 루네프린트 탭 분리",
+    "date": "2026-12-21T21:15:10+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/20261221-virtual-computer.md",
     "title": "게임과 Studio를 가상 화면에서 조작하는 MCP 도구",
     "date": "2026-12-21T21:11:16+09:00"
