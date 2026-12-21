@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-22-runeprint-easing-pins.md",
+    "title": "루네프린트 이징 핀과 컴포넌트 프로퍼티",
+    "date": "2026-12-22T02:43:37+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-22-runewidget-easing.md",
     "title": "루네위젯 타임라인과 공용 이징 프로퍼티",
     "date": "2026-12-22T02:27:08+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/rp-memo-review-1221.md",
     "title": "룬프린트 메모 그룹 저장과 이력 복원 검증",
     "date": "2026-12-21T21:00:19+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/20261221-input-actions-mcp.md",
-    "title": "게임 키 입력을 액션으로 통일하고 MCP로 RunePrint 검증",
-    "date": "2026-12-21T20:59:35+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
