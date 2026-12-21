@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/skill-delay-path-1222.md",
+    "title": "캐릭터 룬프린트 함수와 스킬 지연 실행 경로 조사",
+    "date": "2026-12-22T02:04:42+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-22-world-widget-timeline.md",
     "title": "루네위젯 애니메이션과 월드 공간 체력바",
     "date": "2026-12-22T02:00:15+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-21-content-themes.md",
     "title": "콘텐츠 브라우저에 RuneKra 공용 컨트롤과 테마 적용",
     "date": "2026-12-21T20:55:48+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/runeprint-editing-1221.md",
-    "title": "룬프린트 노드 단축키와 편집 이력, 출력 로그 및 디테일 패널",
-    "date": "2026-12-21T20:51:53+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
