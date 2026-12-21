@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-21-rune-content-browser.md",
+    "title": "룬프린트 콘텐츠 브라우저에서 도트와 공격 번호로 스킬 찾기",
+    "date": "2026-12-21T20:51:30+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/20261221-player-controls-runeprint.md",
     "title": "방어전과 Studio 미리보기에 입력 액션과 RunePrint 연결",
     "date": "2026-12-21T20:48:25+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/20261221-retired-rust-folder.md",
     "title": "통합 전 Rust 프로젝트 폴더 정리",
     "date": "2026-12-21T15:36:05+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/20261221-rust-only.md",
-    "title": "Rust 게임으로 통합하고 모바일 배포 대상 제거",
-    "date": "2026-12-21T15:33:41+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
