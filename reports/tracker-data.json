@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/engine-resource-metadata-1221.md",
+    "title": "리소스 메타데이터 도구를 엔진으로 이관",
+    "date": "2026-12-21T16:07:25+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/studio-web-build-1221.md",
     "title": "Studio 웹 탭과 배포 폴더 분리",
     "date": "2026-12-21T15:53:59+09:00"

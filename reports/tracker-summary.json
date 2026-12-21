@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/engine-resource-metadata-1221.md",
+    "title": "리소스 메타데이터 도구를 엔진으로 이관",
+    "date": "2026-12-21T16:07:25+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/studio-web-build-1221.md",
     "title": "Studio 웹 탭과 배포 폴더 분리",
     "date": "2026-12-21T15:53:59+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/remove-unit-orders-1221.md",
     "title": "전투 중 부대 선택과 이동 및 공격 명령 삭제",
     "date": "2026-12-21T11:40:51+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/avalonia-workbench-1221.md",
-    "title": "Avalonia 캐릭터 제작대에서 궁병 모션 편집 검증",
-    "date": "2026-12-21T02:39:51+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
