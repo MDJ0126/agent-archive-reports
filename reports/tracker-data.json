@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/search-tone-1221.md",
+    "title": "검색창에 각 패널의 입력칸 색상 적용",
+    "date": "2026-12-21T21:44:27+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/search-control-1221.md",
     "title": "편집기 검색창 통일과 입력 시 지우기 버튼 표시",
     "date": "2026-12-21T21:42:32+09:00"
