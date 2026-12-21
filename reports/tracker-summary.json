@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/production-fixed-basic-combo-1222.md",
+    "title": "제작대 기본 연속 공격 고정과 추가 스킬 삭제",
+    "date": "2026-12-22T01:58:16+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/groggy-motion-1222.md",
     "title": "스턴용 그로기 기본 모션 추가",
     "date": "2026-12-22T01:46:45+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-21-rune-content-browser.md",
     "title": "룬프린트 콘텐츠 브라우저에서 도트와 공격 번호로 스킬 찾기",
     "date": "2026-12-21T20:51:30+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/20261221-player-controls-runeprint.md",
-    "title": "방어전과 Studio 미리보기에 입력 액션과 RunePrint 연결",
-    "date": "2026-12-21T20:48:25+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
