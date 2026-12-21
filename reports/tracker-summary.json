@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/20261221-rust-only.md",
+    "title": "Rust 게임으로 통합하고 모바일 배포 대상 제거",
+    "date": "2026-12-21T15:33:41+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/20261221-root-review.md",
     "title": "프로젝트 루트 용도 점검과 비교 도구 정리",
     "date": "2026-12-21T15:09:08+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/hammer-d5632b9e.md",
     "title": "중갑 망치병 설정 등록",
     "date": "2026-12-21T00:55:12+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/character-speech-bubble-preview.md",
-    "title": "전투 캐릭터 말풍선 시안",
-    "date": "2026-12-21T00:36:06+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
