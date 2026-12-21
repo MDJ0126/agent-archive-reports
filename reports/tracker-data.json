@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/studio-scene-shared-frame.md",
+    "title": "씬 뷰와 게임 뷰의 화면 동기화",
+    "date": "2026-12-21T17:29:14+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/retire-web-nodes-1221.md",
     "title": "웹 노드 편집기와 구형 제작 도구 정리",
     "date": "2026-12-21T16:24:23+09:00"
