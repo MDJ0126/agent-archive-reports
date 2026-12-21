@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-22-runewidget-easing.md",
+    "title": "루네위젯 타임라인과 공용 이징 프로퍼티",
+    "date": "2026-12-22T02:27:08+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/skill-delay-path-1222.md",
     "title": "캐릭터 룬프린트 함수와 스킬 지연 실행 경로 조사",
     "date": "2026-12-22T02:04:42+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/20261221-input-actions-mcp.md",
     "title": "게임 키 입력을 액션으로 통일하고 MCP로 RunePrint 검증",
     "date": "2026-12-21T20:59:35+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-21-content-themes.md",
-    "title": "콘텐츠 브라우저에 RuneKra 공용 컨트롤과 테마 적용",
-    "date": "2026-12-21T20:55:48+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
