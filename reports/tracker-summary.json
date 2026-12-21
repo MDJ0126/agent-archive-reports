@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/bt-live-synapse-1221.md",
+    "title": "전투 중 행동 트리와 AI 판단을 추적하는 디버거",
+    "date": "2026-12-21T20:04:11+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/runeprint-viewport-tree-1221.md",
     "title": "루네프린트 뷰포트와 행동 트리 사용 설정",
     "date": "2026-12-21T19:54:41+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/20261221-offline-release.md",
     "title": "출시 대시보드 로컬 HTML 전환",
     "date": "2026-12-21T14:58:03+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/20261221-release-roadmap.md",
-    "title": "기존 출시 로드맵 디자인 복원과 구형 웹 스튜디오 제거",
-    "date": "2026-12-21T14:54:09+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
