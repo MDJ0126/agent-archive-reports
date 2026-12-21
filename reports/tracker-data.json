@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/dashboard-cleanup-1221.md",
+    "title": "기존 대시보드 폴더 정리와 제작 도구 경로 이전",
+    "date": "2026-12-21T16:17:11+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/engine-shared-tools-1221.md",
     "title": "공통 빌드 및 MCP 도구를 RuneKra Engine으로 이관",
     "date": "2026-12-21T16:15:34+09:00"
