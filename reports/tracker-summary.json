@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/20261221-player-controls-runeprint.md",
+    "title": "방어전과 Studio 미리보기에 입력 액션과 RunePrint 연결",
+    "date": "2026-12-21T20:48:25+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-21-mcp-workspace.md",
     "title": "MCP로 씬과 AI를 검사하고 승인한 문서 변경 적용하기",
     "date": "2026-12-21T20:24:23+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/20261221-rust-only.md",
     "title": "Rust 게임으로 통합하고 모바일 배포 대상 제거",
     "date": "2026-12-21T15:33:41+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/20261221-root-review.md",
-    "title": "프로젝트 루트 용도 점검과 비교 도구 정리",
-    "date": "2026-12-21T15:09:08+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
