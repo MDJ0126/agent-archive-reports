@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/20261221-remote-removal.md",
+    "title": "구형 스튜디오 원격 제작 연동 제거",
+    "date": "2026-12-21T15:03:36+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/20261221-offline-release.md",
     "title": "출시 대시보드 로컬 HTML 전환",
     "date": "2026-12-21T14:58:03+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/boss-tier-dec20.md",
     "title": "제작대 보스 분류 추가와 등급 배지 변경",
     "date": "2026-12-20T23:51:32+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-20-combat-guard-facing.md",
-    "title": "기사 전투 준비 대기 방향 확인",
-    "date": "2026-12-20T19:45:30+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
