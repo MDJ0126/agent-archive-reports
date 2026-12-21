@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/charcoal-sheet-1221.md",
+    "title": "데이터 표에 차콜색 다크 테마 적용",
+    "date": "2026-12-21T21:37:17+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/sheet-theme-1221.md",
     "title": "편집기 테마에 따른 데이터 표 밝기 조정",
     "date": "2026-12-21T21:31:36+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/inspector-active-preview-collider.md",
     "title": "인스펙터 활성화와 리소스 미리보기, 박스 충돌체",
     "date": "2026-12-21T18:00:01+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/runeprint-scene-icons.md",
-    "title": "루네프린트 통합과 씬 확장자 변경",
-    "date": "2026-12-21T17:47:50+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
