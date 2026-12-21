@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-21-content-themes.md",
+    "title": "콘텐츠 브라우저에 RuneKra 공용 컨트롤과 테마 적용",
+    "date": "2026-12-21T20:55:48+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/runeprint-editing-1221.md",
     "title": "룬프린트 노드 단축키와 편집 이력, 출력 로그 및 디테일 패널",
     "date": "2026-12-21T20:51:53+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/studio-web-build-1221.md",
     "title": "Studio 웹 탭과 배포 폴더 분리",
     "date": "2026-12-21T15:53:59+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/engine-project-tools-1221.md",
-    "title": "엔진 도구 메뉴에 리소스 메타데이터와 출시 대시보드 통합",
-    "date": "2026-12-21T15:46:15+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
