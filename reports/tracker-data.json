@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/20261221-input-actions-mcp.md",
+    "title": "게임 키 입력을 액션으로 통일하고 MCP로 RunePrint 검증",
+    "date": "2026-12-21T20:59:35+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-21-content-themes.md",
     "title": "콘텐츠 브라우저에 RuneKra 공용 컨트롤과 테마 적용",
     "date": "2026-12-21T20:55:48+09:00"
