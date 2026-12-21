@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/engine-project-tools-1221.md",
+    "title": "엔진 도구 메뉴에 리소스 메타데이터와 출시 대시보드 통합",
+    "date": "2026-12-21T15:46:15+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/20261221-retired-rust-folder.md",
     "title": "통합 전 Rust 프로젝트 폴더 정리",
     "date": "2026-12-21T15:36:05+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/studio-taskbar-system-sound-2026-12-21.md",
     "title": "스튜디오 작업 표시줄 전환 중 Windows 경고음 조사",
     "date": "2026-12-21T02:22:47+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/studio-cursor-ht-error.md",
-    "title": "스튜디오 연속 클릭 시 Windows 경고음 경로 점검",
-    "date": "2026-12-21T02:10:37+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
