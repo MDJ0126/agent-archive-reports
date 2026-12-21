@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/player-jump-1221.md",
+    "title": "시작 캐릭터 선택과 방향키 이동 및 점프",
+    "date": "2026-12-21T11:54:09+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/remove-unit-orders-1221.md",
     "title": "전투 중 부대 선택과 이동 및 공격 명령 삭제",
     "date": "2026-12-21T11:40:51+09:00"
