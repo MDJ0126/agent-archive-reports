@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/camp-pixel-tools-1221.md",
+    "title": "픽셀 제작 도구를 캠프 가디언 프로젝트로 복귀",
+    "date": "2026-12-21T16:19:36+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/dashboard-cleanup-1221.md",
     "title": "기존 대시보드 폴더 정리와 제작 도구 경로 이전",
     "date": "2026-12-21T16:17:11+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-21-skill-delete-cards.md",
     "title": "일반 스킬 카드에 삭제 버튼 추가",
     "date": "2026-12-21T12:03:21+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-21-basic-combo-slot.md",
-    "title": "캐릭터 기본 연속 공격 고정과 유닛 타입 정리",
-    "date": "2026-12-21T11:58:50+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
