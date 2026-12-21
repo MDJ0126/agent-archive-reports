@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-21-basic-combo-slot.md",
+    "title": "캐릭터 기본 연속 공격 고정과 유닛 타입 정리",
+    "date": "2026-12-21T11:58:50+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/player-jump-1221.md",
     "title": "시작 캐릭터 선택과 방향키 이동 및 점프",
     "date": "2026-12-21T11:54:09+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/halberd-e.md",
     "title": "장도끼병 대표 도트 윤곽 복원",
     "date": "2026-12-20T18:42:34+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/goblin-height.md",
-    "title": "고블린 10종 표시 크기와 검방병 비교",
-    "date": "2026-12-20T18:37:52+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
