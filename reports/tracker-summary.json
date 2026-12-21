@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/20261221-release-dashboard.md",
+    "title": "출시 계획과 Steam 지표를 독립 웹 대시보드로 분리",
+    "date": "2026-12-21T14:46:46+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/20261221-marketing-review.md",
     "title": "캠프 가디언 마케팅 기능과 자료 위치 조사",
     "date": "2026-12-21T14:35:00+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/unit-workshop-only.md",
     "title": "몬스터·NPC 제작대 제거",
     "date": "2026-12-20T19:33:40+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/basic-motion-estimate.md",
-    "title": "제작대 기본 모션 7종 예상 생성 횟수",
-    "date": "2026-12-20T19:24:14+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
