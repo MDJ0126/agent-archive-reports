@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-22-runewidget-split.md",
+    "title": "루네프린트와 루네위젯 분리",
+    "date": "2026-12-22T01:45:40+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/editor-hot-reload-1222.md",
     "title": "캠프 가디언 편집기 코드 자동 갱신과 플레이 중 컴파일 보류",
     "date": "2026-12-22T00:12:40+09:00"
