@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/20261221-avalonia-cleanup.md",
+    "title": "Avalonia 시제품 삭제",
+    "date": "2026-12-21T14:32:57+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/20261221-studio-migration-check.md",
     "title": "기존 스튜디오 자료 이관 점검과 빌드 산출물 정리",
     "date": "2026-12-21T14:29:00+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/bt-fixed-1903.md",
     "title": "행동 트리 확대·축소 시 캔버스 높이 고정",
     "date": "2026-12-20T19:05:38+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/crossbow-mid.md",
-    "title": "석궁병 중간 크기 미적용 시안",
-    "date": "2026-12-20T18:57:05+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
