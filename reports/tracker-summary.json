@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/20261221-root-review.md",
+    "title": "프로젝트 루트 용도 점검과 비교 도구 정리",
+    "date": "2026-12-21T15:09:08+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/20261221-dashboard-folders.md",
     "title": "대시보드 폴더 통합과 실행 파일 정리",
     "date": "2026-12-21T15:04:56+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/character-speech-bubble-preview.md",
     "title": "전투 캐릭터 말풍선 시안",
     "date": "2026-12-21T00:36:06+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/fusion-only-studio.md",
-    "title": "게임 폰트 통일과 Studio 적용 상태 표시",
-    "date": "2026-12-21T00:04:14+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
