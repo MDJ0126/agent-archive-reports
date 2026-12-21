@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/character-gallery-open-1221.md",
+    "title": "제작대 캐릭터 카드에서 에셋 열기",
+    "date": "2026-12-21T23:34:38+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/search-tone-1221.md",
     "title": "검색창에 각 패널의 입력칸 색상 적용",
     "date": "2026-12-21T21:44:27+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/bt-live-synapse-1221.md",
     "title": "전투 중 행동 트리와 AI 판단을 추적하는 디버거",
     "date": "2026-12-21T20:04:11+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/runeprint-viewport-tree-1221.md",
-    "title": "루네프린트 뷰포트와 행동 트리 사용 설정",
-    "date": "2026-12-21T19:54:41+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
