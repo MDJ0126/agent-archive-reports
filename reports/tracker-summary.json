@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/orca-gunner-96-1222.md",
+    "title": "오르카와 거너 96픽셀 도트 및 자동 변환기 복구",
+    "date": "2026-12-22T18:26:50+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/orca-tones-1222.md",
     "title": "오르카 은발과 붉은 망토의 명암 조정",
     "date": "2026-12-22T18:18:18+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/studio-markdown-audit-20261222.md",
     "title": "엔진 이전 후 스튜디오 문서 48개 점검과 정리 순서",
     "date": "2026-12-22T17:04:53+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/redmoon-1222.md",
-    "title": "홍월 검사 전신 원화",
-    "date": "2026-12-22T16:59:32+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
