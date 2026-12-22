@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/character-roles-and-skill-guide-1222.md",
+    "title": "캐릭터 데이터로 전투 참가자 결정 및 스킬 제작 문서 연결",
+    "date": "2026-12-22T21:46:53+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/single-campaign-1222.md",
     "title": "게임 시작과 캠페인 저장을 한 기록으로 통합",
     "date": "2026-12-22T21:45:11+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/black-iron-crossbow-1222.md",
     "title": "흑철 갑옷과 현대식 자동석궁을 갖춘 석궁병 시안",
     "date": "2026-12-22T19:01:49+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/orca-grip-1222.md",
-    "title": "오르카 장검 손잡이 길이 비교",
-    "date": "2026-12-22T18:56:23+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
