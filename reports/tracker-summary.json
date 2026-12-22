@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/android-arm64-runtime-1222.md",
+    "title": "Android ARM64 네이티브 플레이어 전환과 패키지 검증",
+    "date": "2026-12-22T15:09:10+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/android-packs-preview-1222.md",
     "title": "Android 게임 빌드와 Play 에셋 팩 검증 및 씬 미리보기 수정",
     "date": "2026-12-22T14:26:47+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/editor-hot-reload-1222.md",
     "title": "캠프 가디언 편집기 코드 자동 갱신과 플레이 중 컴파일 보류",
     "date": "2026-12-22T00:12:40+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/production-prompt-history-1221.md",
-    "title": "제작대 탐색 기록과 모션 기본 프롬프트 복원",
-    "date": "2026-12-21T23:48:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
