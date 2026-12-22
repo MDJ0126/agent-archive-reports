@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/resource-skills-cleanup-1222.md",
+    "title": "프로젝트 제작 스킬 17개 제거와 픽셀 후처리 실행기 분리",
+    "date": "2026-12-22T21:15:48+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/cg-runeprint-hitbox-preview-1222.md",
     "title": "룬프린트에서 읽어 표시하는 제작대 히트박스",
     "date": "2026-12-22T21:10:56+09:00"
