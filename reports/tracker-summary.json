@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/gunner-fedora-1222.md",
+    "title": "거너의 중절모와 정장 전신 원화",
+    "date": "2026-12-22T17:58:32+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/gunner-anime-references-1222.md",
     "title": "거너 디자인을 위한 일본 애니메이션 리볼버 캐릭터 조사",
     "date": "2026-12-22T17:54:14+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/apple-linux-web-1222.md",
     "title": "Apple 네이티브 호스트와 Linux·Web 빌드 검증",
     "date": "2026-12-22T15:42:05+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/board-dot-usage-1222.md",
-    "title": "캐릭터 제작대 도트 히트박스와 PixelLab 제작 기록",
-    "date": "2026-12-22T15:36:01+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
