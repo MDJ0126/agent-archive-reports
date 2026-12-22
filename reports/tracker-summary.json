@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/apple-linux-web-1222.md",
+    "title": "Apple 네이티브 호스트와 Linux·Web 빌드 검증",
+    "date": "2026-12-22T15:42:05+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/board-dot-usage-1222.md",
     "title": "캐릭터 제작대 도트 히트박스와 PixelLab 제작 기록",
     "date": "2026-12-22T15:36:01+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/production-fixed-basic-combo-1222.md",
     "title": "제작대 기본 연속 공격 고정과 추가 스킬 삭제",
     "date": "2026-12-22T01:58:16+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/groggy-motion-1222.md",
-    "title": "스턴용 그로기 기본 모션 추가",
-    "date": "2026-12-22T01:46:45+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
