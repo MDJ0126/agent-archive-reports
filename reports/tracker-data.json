@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/android-packs-preview-1222.md",
+    "title": "Android 게임 빌드와 Play 에셋 팩 검증 및 씬 미리보기 수정",
+    "date": "2026-12-22T14:26:47+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/catalog-demo-1222.md",
     "title": "데모 빌드의 에셋 카탈로그와 게임 로더 연결",
     "date": "2026-12-22T13:38:53+09:00"
