@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/longsword-hongwol-gunslinger-1222.md",
+    "title": "홍월 검사의 직선 장검과 거너 복장 수정",
+    "date": "2026-12-22T17:48:22+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/young-hongwol-gunslinger-1222.md",
     "title": "홍월 검사와 쌍권총 사수의 전신 기준 원화",
     "date": "2026-12-22T17:41:59+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/android-arm64-runtime-1222.md",
     "title": "Android ARM64 네이티브 플레이어 전환과 패키지 검증",
     "date": "2026-12-22T15:09:10+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/android-packs-preview-1222.md",
-    "title": "Android 게임 빌드와 Play 에셋 팩 검증 및 씬 미리보기 수정",
-    "date": "2026-12-22T14:26:47+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
