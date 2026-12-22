@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/standard-combat-functions-1222.md",
+    "title": "캠프 가디언 전투 함수 28개의 엔진 표준 노드 전환",
+    "date": "2026-12-22T11:29:09+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/combat-frame-hit-arrange-1222.md",
     "title": "캐릭터 스킬의 프레임 이벤트와 타격 순회 복원 및 노드 일괄 정리",
     "date": "2026-12-22T11:00:07+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/sheet-theme-1221.md",
     "title": "편집기 테마에 따른 데이터 표 밝기 조정",
     "date": "2026-12-21T21:31:36+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/light-sheet-ribbon-1221.md",
-    "title": "데이터 테이블에 밝은 표와 편집 리본 적용",
-    "date": "2026-12-21T21:26:17+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
