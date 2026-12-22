@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/orca-longsword-1222.md",
+    "title": "오르카 장검과 손잡이 비율 조정",
+    "date": "2026-12-22T18:53:47+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/orca-gunner-clean-1222.md",
     "title": "오르카와 거너 외곽선 정리 및 리볼버 수정",
     "date": "2026-12-22T18:49:19+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/studio-docs-cleanup-20261222.md",
     "title": "스튜디오 문서 48개를 5개로 정리하고 RuneKra 작업 지침으로 전환",
     "date": "2026-12-22T17:19:39+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/redmoon-dot-1222.md",
-    "title": "홍월 검사 장검 대표 도트 시안",
-    "date": "2026-12-22T17:05:40+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
