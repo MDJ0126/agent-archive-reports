@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/production-reload-1222.md",
+    "title": "제작대 편집기 핫 리로드 호환성 확인",
+    "date": "2026-12-22T20:27:28+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/orca-production-requests-1222.md",
     "title": "캐릭터 제작대의 PixelLab 요청과 작은 창 모션 상세 복원",
     "date": "2026-12-22T20:17:09+09:00"
