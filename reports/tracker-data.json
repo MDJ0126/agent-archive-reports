@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/cg-skill-damage-coverage-1222.md",
+    "title": "기존 캐릭터 스킬과 기본 콤보의 공용 피해 노드 적용 확인",
+    "date": "2026-12-22T22:31:35+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/cg-attack-events-1222.md",
     "title": "캠프 가디언 공용 공격 피해와 적중·피격 이벤트",
     "date": "2026-12-22T22:19:52+09:00"
