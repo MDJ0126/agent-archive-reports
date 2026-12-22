@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/dashboard-home-1223.md",
+    "title": "프로젝트 대시보드 홈과 출시 일정·제작 현황 복구",
+    "date": "2026-12-23T07:48:57+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/document-map-1223.md",
     "title": "전체 문서 관계도의 카드 탐색과 검색·정렬 복구",
     "date": "2026-12-23T07:29:11+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/arbalist-plume-1222.md",
     "title": "흑철 석궁병의 보라색 깃과 어깨 천 조정",
     "date": "2026-12-22T19:28:11+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/arbalist-helmet-review-1222.md",
-    "title": "흑철 석궁병 투구 장식 검토와 기존 시안 유지",
-    "date": "2026-12-22T19:22:35+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
