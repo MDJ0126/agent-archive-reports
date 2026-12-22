@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/hongwol-ranger-1222.md",
+    "title": "홍월 태도검사와 쌍권총 사수 원화 및 대표 도트 시안",
+    "date": "2026-12-22T17:35:39+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/virtual-defense-entry-20261222.md",
     "title": "가상 방어전에서 오른쪽 이동을 막던 시작 위치 충돌 재현과 수정",
     "date": "2026-12-22T17:27:09+09:00"
