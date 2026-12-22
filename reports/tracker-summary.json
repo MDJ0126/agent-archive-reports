@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/studio-tab-close-1222.md",
+    "title": "편집기 탭 안쪽 닫기 아이콘과 상태 표시줄 구분선",
+    "date": "2026-12-22T12:14:52+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/studio-file-tabs-1222.md",
     "title": "씬 에디터 기본 탭과 RunePrint·RuneWidget 파일 탭",
     "date": "2026-12-22T12:06:02+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/search-tone-1221.md",
     "title": "검색창에 각 패널의 입력칸 색상 적용",
     "date": "2026-12-21T21:44:27+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/search-control-1221.md",
-    "title": "편집기 검색창 통일과 입력 시 지우기 버튼 표시",
-    "date": "2026-12-21T21:42:32+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
