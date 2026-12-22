@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/single-campaign-1222.md",
+    "title": "게임 시작과 캠페인 저장을 한 기록으로 통합",
+    "date": "2026-12-22T21:45:11+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/long-axe-infantry-legacy-name-1222.md",
     "title": "장도끼병에 남은 카엘 이름과 전투 참조 확인",
     "date": "2026-12-22T21:20:01+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/orca-grip-1222.md",
     "title": "오르카 장검 손잡이 길이 비교",
     "date": "2026-12-22T18:56:23+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/orca-longsword-1222.md",
-    "title": "오르카 장검과 손잡이 비율 조정",
-    "date": "2026-12-22T18:53:47+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
