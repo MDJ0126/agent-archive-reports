@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/board-parity-audit-1222.md",
+    "title": "예전 캐릭터 제작대와 현재 제작대 비교",
+    "date": "2026-12-22T15:20:52+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/android-arm64-runtime-1222.md",
     "title": "Android ARM64 네이티브 플레이어 전환과 패키지 검증",
     "date": "2026-12-22T15:09:10+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/2026-12-22-runewidget-split.md",
     "title": "루네프린트와 루네위젯 분리",
     "date": "2026-12-22T01:45:40+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/editor-hot-reload-1222.md",
-    "title": "캠프 가디언 편집기 코드 자동 갱신과 플레이 중 컴파일 보류",
-    "date": "2026-12-22T00:12:40+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
