@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/remove-skill-arrange-1222.md",
+    "title": "캐릭터 제작대 전용 노드 일괄 정리 기능 제거",
+    "date": "2026-12-22T11:33:25+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/standard-combat-functions-1222.md",
     "title": "캠프 가디언 전투 함수 28개의 엔진 표준 노드 전환",
     "date": "2026-12-22T11:29:09+09:00"
