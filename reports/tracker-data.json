@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/document-map-1223.md",
+    "title": "전체 문서 관계도의 카드 탐색과 검색·정렬 복구",
+    "date": "2026-12-23T07:29:11+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/cg-effects-1222.md",
     "title": "회복·보호막·상태 이상 공용 노드와 전투 이벤트를 기존 스킬에 적용",
     "date": "2026-12-22T22:59:25+09:00"
