@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/cg-hit-events-1223.md",
+    "title": "공격자와 피격자의 공통 이벤트에 근거리·원거리 이벤트 추가",
+    "date": "2026-12-23T17:59:55+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/dashboard-home-1223.md",
     "title": "프로젝트 대시보드 홈과 출시 일정·제작 현황 복구",
     "date": "2026-12-23T07:48:57+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/camp-guardian/posts/orca-arbalist-registered-1222.md",
     "title": "오르카와 흑철 석궁병 신규 등록 및 진영색 확인",
     "date": "2026-12-22T19:41:29+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/arbalist-plume-1222.md",
-    "title": "흑철 석궁병의 보라색 깃과 어깨 천 조정",
-    "date": "2026-12-22T19:28:11+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
