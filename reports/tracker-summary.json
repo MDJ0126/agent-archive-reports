@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-25-h3-local-setup.md",
+    "title": "중갑 망치병 모션 제작용 MiniMax H3 실행 조건과 설정",
+    "date": "2026-12-25T02:40:25+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-25-hammer-instant-flurry.md",
     "title": "달리기 없이 시작하는 중갑 망치병 스킬 1 제자리 6연타 시안",
     "date": "2026-12-25T02:35:05+09:00"
@@ -138,11 +143,6 @@
     "path": "projects/lumern/posts/2026-12-24-lumern-title-android.md",
     "title": "루멜른의 첫 로고와 Android 패키지 검증",
     "date": "2026-12-24T01:58:39+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/cg-hit-events-1223.md",
-    "title": "공격자와 피격자의 공통 이벤트에 근거리·원거리 이벤트 추가",
-    "date": "2026-12-23T17:59:55+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
