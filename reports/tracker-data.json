@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/ascii-grid-1224.md",
+    "title": "이미지젠 시안을 고정 크기 문자 격자로 그리는 방식 검토",
+    "date": "2026-12-24T23:43:46+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-24-1080-filter.md",
     "title": "1080×2400 마을과 전투 화면의 도트 선명도 확인",
     "date": "2026-12-24T23:39:47+09:00"
