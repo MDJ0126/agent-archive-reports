@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-25-hammer-skills-moonwall.md",
+    "title": "중갑 망치병 두 기술과 달빛 성벽 기본맵 실전 검증",
+    "date": "2026-12-25T01:58:46+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-25-pixellab-hammer-next.md",
     "title": "중갑 망치병의 전진 회전 투척과 다음 망치 즉시 장착",
     "date": "2026-12-25T01:37:01+09:00"
@@ -138,11 +143,6 @@
     "path": "projects/camp-guardian/posts/cg-skill-damage-coverage-1222.md",
     "title": "기존 캐릭터 스킬과 기본 콤보의 공용 피해 노드 적용 확인",
     "date": "2026-12-22T22:31:35+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/cg-attack-events-1222.md",
-    "title": "캠프 가디언 공용 공격 피해와 적중·피격 이벤트",
-    "date": "2026-12-22T22:19:52+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
