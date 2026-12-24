@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-25-oni-combo.md",
+    "title": "백발 귀면 검사 PixelLab 원화와 전진·공중 9연격 전투 시안",
+    "date": "2026-12-25T03:27:55+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-25-pixellab-action-skill.md",
     "title": "PixelLab 액션 공통 스킬과 캠프 가디언 전용 제작 절차 분리",
     "date": "2026-12-25T03:01:12+09:00"
@@ -113,11 +118,6 @@
     "path": "projects/lumern/posts/2026-12-24-1080-filter.md",
     "title": "1080×2400 마을과 전투 화면의 도트 선명도 확인",
     "date": "2026-12-24T23:39:47+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-24-divine-battle-chess-steam.md",
-    "title": "디바인 배틀체스 후보명과 스팀 동명 게임 확인",
-    "date": "2026-12-24T23:36:13+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-24-native-dot-rendering.md",
