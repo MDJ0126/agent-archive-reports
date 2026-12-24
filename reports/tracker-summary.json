@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-25-hammer-throw.md",
+    "title": "중갑 망치병의 전방 투척과 제자리 회전 6연타 시안",
+    "date": "2026-12-25T01:05:53+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-25-fixed-width.md",
     "title": "가로 360칸 고정 후 마을과 전투 화면비 비교",
     "date": "2026-12-25T00:57:41+09:00"
@@ -138,11 +143,6 @@
     "path": "projects/camp-guardian/posts/long-axe-infantry-legacy-name-1222.md",
     "title": "장도끼병에 남은 카엘 이름과 전투 참조 확인",
     "date": "2026-12-22T21:20:01+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/character-skill-pixellab-flow-1222.md",
-    "title": "캐릭터 스킬의 RunePrint 편집과 PixelLab 모션 요청 경로 확인",
-    "date": "2026-12-22T21:17:29+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
