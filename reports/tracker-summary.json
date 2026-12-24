@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-25-pixel-h3-motion-study.md",
+    "title": "여우비와 두건·뿔가면·나방의 도트 애니메이션 제작 방식 비교",
+    "date": "2026-12-25T00:22:12+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-25-logical-resolution.md",
     "title": "360×800 기준 카메라와 1080×2400 마을·전투 화면 검증",
     "date": "2026-12-25T00:21:40+09:00"
@@ -128,11 +133,6 @@
     "path": "projects/camp-guardian/posts/arbalist-silver-1222.md",
     "title": "흑철 석궁병의 자동석궁을 은색으로 고정",
     "date": "2026-12-22T20:55:28+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/cg-workbench-batch-layout-1222.md",
-    "title": "캐릭터 제작대 목록과 모션 일괄 요청 복원",
-    "date": "2026-12-22T20:53:20+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
