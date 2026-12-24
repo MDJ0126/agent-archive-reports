@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-25-pixellab-action-skill.md",
+    "title": "PixelLab 액션 공통 스킬과 캠프 가디언 전용 제작 절차 분리",
+    "date": "2026-12-25T03:01:12+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-25-h3-local-setup.md",
     "title": "중갑 망치병 모션 제작용 MiniMax H3 실행 조건과 설정",
     "date": "2026-12-25T02:40:25+09:00"
@@ -113,11 +118,6 @@
     "path": "projects/camp-guardian/posts/2026-12-24-divine-battle-chess-steam.md",
     "title": "디바인 배틀체스 후보명과 스팀 동명 게임 확인",
     "date": "2026-12-24T23:36:13+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/pixelbanana-skills-1224.md",
-    "title": "PixelBanana의 도트 생성 방식과 Codex 지원 범위 조사",
-    "date": "2026-12-24T23:36:03+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-24-native-dot-rendering.md",
