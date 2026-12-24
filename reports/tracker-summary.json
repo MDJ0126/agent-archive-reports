@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/pixelbanana-skills-1224.md",
+    "title": "PixelBanana의 도트 생성 방식과 Codex 지원 범위 조사",
+    "date": "2026-12-24T23:36:03+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-24-native-dot-rendering.md",
     "title": "루멜른 인게임 도트 1배 고정과 UI 배율 분리",
     "date": "2026-12-24T23:30:29+09:00"
@@ -118,11 +123,6 @@
     "path": "projects/camp-guardian/posts/orca-team-edge-1222.md",
     "title": "오르카 제복과 망토 금테의 시안색 번짐 수정",
     "date": "2026-12-22T19:47:50+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/orca-arbalist-registered-1222.md",
-    "title": "오르카와 흑철 석궁병 신규 등록 및 진영색 확인",
-    "date": "2026-12-22T19:41:29+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
