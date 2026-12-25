@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-24-atlas.md",
+    "title": "스프라이트 아틀라스 패킹과 렌더링 비용 확인",
+    "date": "2026-12-26T07:39:50+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-23-coop.md",
     "title": "2D와 3D에서 서로 다른 역할을 맡는 로컬 협동 플레이",
     "date": "2026-12-26T07:39:33+09:00"
@@ -103,11 +108,6 @@
     "path": "projects/runekra-engine/posts/2026-12-22-docking.md",
     "title": "독립 창 분리와 재도킹, 창 이동 떨림 수정",
     "date": "2026-12-26T07:31:01+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-22-widget-history.md",
-    "title": "여러 위젯의 키를 옮긴 뒤 실행 취소와 다시 실행",
-    "date": "2026-12-26T07:30:52+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-26-archive-empty-boards.md",
