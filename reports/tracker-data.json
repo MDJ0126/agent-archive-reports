@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-21-studio.md",
+    "title": "프로젝트 허브와 씬·게임 뷰의 공통 조작",
+    "date": "2026-12-26T07:13:53+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-21-foundation.md",
     "title": "엔진 독립과 개발 환경별 빌드·정리 절차",
     "date": "2026-12-26T07:13:46+09:00"
