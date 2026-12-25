@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-25-resolution.md",
+    "title": "화면 너비를 고정하는 해상도 설정과 입력 변환",
+    "date": "2026-12-26T07:19:31+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-24-ai-workflows.md",
     "title": "MCP에서 그래프 편집과 게임 상태 복원 자동화",
     "date": "2026-12-26T07:19:22+09:00"
