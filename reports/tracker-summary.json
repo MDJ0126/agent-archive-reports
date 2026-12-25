@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-26-mages-goblin-redesign.md",
+    "title": "마법사 4종 대표 도트 교체와 고블린 11종 리디자인 시안",
+    "date": "2026-12-26T06:54:05+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-26-domain-gates.md",
     "title": "서로 다른 네 성문과 다리를 넓혀도 이어지는 성벽",
     "date": "2026-12-26T06:51:35+09:00"
@@ -128,11 +133,6 @@
     "path": "projects/camp-guardian/posts/2026-12-25-healthbar-hover-name.md",
     "title": "아군과 적군의 체력바 색 복원과 마우스 호버 이름 표시",
     "date": "2026-12-25T18:29:32+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-25-axe-guard-straight-haft.md",
-    "title": "장도끼병의 철창 투구 복원과 도끼 자루 교정",
-    "date": "2026-12-25T18:24:32+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-25-replay-rematch.md",
