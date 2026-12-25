@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-26-goblin-roster-22.md",
+    "title": "고블린 11종 교체 후 제작대 캐릭터 22명",
+    "date": "2026-12-26T06:59:37+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-26-gate-interior.md",
     "title": "같은 기와 성문의 정면과 영지 안쪽에서 본 뒷면",
     "date": "2026-12-26T06:59:11+09:00"
@@ -133,11 +138,6 @@
     "path": "projects/lumern/posts/2026-12-25-combat-chains.md",
     "title": "루멜른 115명의 연속 공격과 타격별 판정 검증",
     "date": "2026-12-25T18:32:03+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-25-healthbar-hover-name.md",
-    "title": "아군과 적군의 체력바 색 복원과 마우스 호버 이름 표시",
-    "date": "2026-12-25T18:29:32+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-25-replay-rematch.md",
