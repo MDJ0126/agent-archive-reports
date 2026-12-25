@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-24-platforms.md",
+    "title": "플레이어 설정과 게임 서비스, 배포 크기 최적화",
+    "date": "2026-12-26T07:19:06+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-23-behavior.md",
     "title": "행동 트리 프리셋과 RunePrint 실행 디버거",
     "date": "2026-12-26T07:18:58+09:00"
