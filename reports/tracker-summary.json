@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-25-pose-mesh.md",
+    "title": "애니메이션 자세에 맞춰 판정면 갱신하기",
+    "date": "2026-12-26T07:41:20+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-21-preferences.md",
     "title": "저장 데이터 창에서 게임별 값과 공용 설정 구분",
     "date": "2026-12-26T07:41:11+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/camp-guardian/posts/2026-12-26-goblin-roster-22-v3.md",
     "title": "고블린 7종 최종 시안 적용과 제작대 22명 비교",
     "date": "2026-12-26T07:36:41+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-23-bt-variants.md",
-    "title": "행동 트리의 파생 프리셋과 속성별 되돌리기",
-    "date": "2026-12-26T07:36:07+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-26-archive-empty-boards-deployment.md",
