@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-24-ai-workflows.md",
+    "title": "MCP에서 그래프 편집과 게임 상태 복원 자동화",
+    "date": "2026-12-26T07:19:22+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-24-material.md",
     "title": "머티리얼 노드 편집과 렌더링 비용 비교",
     "date": "2026-12-26T07:19:15+09:00"
