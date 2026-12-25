@@ -11,6 +11,18 @@ date: 2026-12-26T07:19:06+09:00
 
 ## 작업 결과
 
+![2D 예제에서 공용 게임 서비스 대시보드를 열었습니다.](../assets/capture-platforms-1766.png)
+
+2D 예제에서 공용 게임 서비스 대시보드를 열었습니다.
+
+![3D 예제에서 순위표 창을 호출했습니다.](../assets/capture-platforms-1761.png)
+
+3D 예제에서 순위표 창을 호출했습니다.
+
+![빌드 화면에서 최대 스트리핑 단계를 선택했습니다.](../assets/capture-platforms-1780.png)
+
+빌드 화면에서 최대 스트리핑 단계를 선택했습니다.
+
 ![플레이어 설정과 게임 서비스, 배포 크기 최적화 요약](../assets/2026-12-24-platforms.png)
 
 **작업 기록 · 2026년 12월 23~24일**  
@@ -27,6 +39,9 @@ date: 2026-12-26T07:19:06+09:00
 
 ## 첨부
 
+- [2D 예제에서 공용 게임 서비스 대시보드를 열었습니다.](../assets/capture-platforms-1766.png)
+- [3D 예제에서 순위표 창을 호출했습니다.](../assets/capture-platforms-1761.png)
+- [빌드 화면에서 최대 스트리핑 단계를 선택했습니다.](../assets/capture-platforms-1780.png)
 - [작업 요약 도표](../assets/2026-12-24-platforms.png)
 
 #루네크라-엔진 #RuneKra #플레이어설정 #스트리핑 #게임서비스 #Android #Web
