@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-25-oni-c-cleanup.md",
+    "title": "백발 귀면 검사 C안의 검광 주변 잔점 정리",
+    "date": "2026-12-25T14:18:52+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-25-motion-rtx3090-market.md",
     "title": "로컬 모션 제작용 RTX 3090 24GB 중고가와 전원 조건",
     "date": "2026-12-25T13:19:44+09:00"
@@ -103,11 +108,6 @@
     "path": "projects/camp-guardian/posts/kael-avatar-96-1225.md",
     "title": "카엘의 포즈 아바타와 이미지젠을 이용한 96×96 도트 실험",
     "date": "2026-12-25T00:25:50+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-25-pixel-h3-motion-study.md",
-    "title": "여우비와 두건·뿔가면·나방의 도트 애니메이션 제작 방식 비교",
-    "date": "2026-12-25T00:22:12+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-25-logical-resolution.md",
