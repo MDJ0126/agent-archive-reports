@@ -2,147 +2,147 @@
   {
     "path": "projects/runekra-engine/posts/2026-12-25-sdk-progress.md",
     "title": "SDK 설치 단계별 진행과 재검사 화면",
-    "date": "2026-12-26T07:43:21+09:00"
+    "date": "2026-12-25T19:39:33+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-25-local-lights.md",
     "title": "지역 광원의 그림자와 캐릭터 조명 비교",
-    "date": "2026-12-26T07:43:11+09:00"
+    "date": "2026-12-25T00:02:07+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-24-morph.md",
     "title": "GLB 모프 가중치 변화에 따른 Pip의 표정 비교",
-    "date": "2026-12-26T07:43:01+09:00"
+    "date": "2026-12-24T05:33:47+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-23-game-services.md",
     "title": "공용 게임 서비스에서 2D와 3D의 업적·순위표 확인",
-    "date": "2026-12-26T07:42:33+09:00"
+    "date": "2026-12-23T17:19:13+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-22-hot-reload.md",
     "title": "커스텀 편집기 자동 갱신과 플레이 중 빌드 보류",
-    "date": "2026-12-26T07:42:13+09:00"
+    "date": "2026-12-22T00:13:50+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-25-api-results.md",
     "title": "내장 도움말에서 API 예제와 결과 이미지를 찾는 방법",
-    "date": "2026-12-26T07:41:57+09:00"
+    "date": "2026-12-25T17:56:50+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-22-console.md",
     "title": "하단 콘솔의 중복 접기와 오류 일시정지",
-    "date": "2026-12-26T07:41:50+09:00"
+    "date": "2026-12-22T14:59:38+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-25-tearing.md",
     "title": "소프트바디 충격부터 표면 절단과 조각별 체적 보정까지",
-    "date": "2026-12-26T07:41:35+09:00"
+    "date": "2026-12-25T18:30:42+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-21-action-input.md",
     "title": "키를 액션에 연결하고 가상 전투에서 입력 확인",
-    "date": "2026-12-26T07:41:27+09:00"
+    "date": "2026-12-21T20:59:53+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-25-pose-mesh.md",
     "title": "애니메이션 자세에 맞춰 판정면 갱신하기",
-    "date": "2026-12-26T07:41:20+09:00"
+    "date": "2026-12-25T14:50:03+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-21-preferences.md",
     "title": "저장 데이터 창에서 게임별 값과 공용 설정 구분",
-    "date": "2026-12-26T07:41:11+09:00"
+    "date": "2026-12-21T23:08:38+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-23-shader-library.md",
     "title": "셰이더 템플릿에서 효과를 만들고 원본과 비교하기",
-    "date": "2026-12-26T07:40:53+09:00"
+    "date": "2026-12-23T09:19:40+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-24-steam-check.md",
     "title": "Steam 테스트 ID 경고와 네 가지 게임 실행 검사",
-    "date": "2026-12-26T07:40:44+09:00"
+    "date": "2026-12-24T07:06:17+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-23-effects.md",
     "title": "파티클 모듈을 연결하고 수명에 따라 발광 효과 바꾸기",
-    "date": "2026-12-26T07:40:27+09:00"
+    "date": "2026-12-23T20:07:47+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-24-stripping.md",
     "title": "네 단계 스트리핑 설정과 최대 단계의 게임 실행",
-    "date": "2026-12-26T07:40:18+09:00"
+    "date": "2026-12-24T01:00:31+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-23-terrain.md",
     "title": "타일과 높이 정보를 공유하는 지형 편집 및 경로 검사",
-    "date": "2026-12-26T07:40:01+09:00"
+    "date": "2026-12-23T14:33:24+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-24-atlas.md",
     "title": "스프라이트 아틀라스 패킹과 렌더링 비용 확인",
-    "date": "2026-12-26T07:39:50+09:00"
+    "date": "2026-12-24T23:26:14+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-23-coop.md",
     "title": "2D와 3D에서 서로 다른 역할을 맡는 로컬 협동 플레이",
-    "date": "2026-12-26T07:39:33+09:00"
+    "date": "2026-12-23T13:27:56+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-23-rts-tps.md",
     "title": "균열 전선과 야간 탈출의 캐릭터와 전투 화면",
-    "date": "2026-12-26T07:39:23+09:00"
+    "date": "2026-12-23T20:07:47+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-23-stage-edit.md",
     "title": "2D 편대와 3D 러너 코스를 편집한 뒤 플레이로 확인",
-    "date": "2026-12-26T07:39:02+09:00"
+    "date": "2026-12-23T09:19:40+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-23-scene-selection.md",
     "title": "씬 클릭 선택과 다중 정렬, 3D 변형 핸들",
-    "date": "2026-12-26T07:38:44+09:00"
+    "date": "2026-12-24T01:09:43+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-23-animation-keys.md",
     "title": "애니메이션의 키 위치와 이벤트 시점 조정",
-    "date": "2026-12-26T07:38:36+09:00"
+    "date": "2026-12-23T09:19:40+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-23-play-edits.md",
     "title": "플레이 중 바꾼 속성만 선택해 씬에 반영하기",
-    "date": "2026-12-26T07:38:21+09:00"
+    "date": "2026-12-23T02:13:56+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-23-model-motion.md",
     "title": "3D 모델의 클립·뼈대와 외부 동작을 기본 아바타에서 비교",
-    "date": "2026-12-26T07:38:12+09:00"
+    "date": "2026-12-23T09:19:40+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-23-animator.md",
     "title": "스프라이트 상태 전이와 애니메이션 이벤트 편집",
-    "date": "2026-12-26T07:37:54+09:00"
+    "date": "2026-12-23T02:13:56+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-23-debugger.md",
     "title": "RunePrint 함수 안으로 들어가 대기와 복귀 추적",
-    "date": "2026-12-26T07:37:38+09:00"
+    "date": "2026-12-23T02:13:56+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-22-window-tabs.md",
     "title": "파일 탭이 넘칠 때의 이동과 환경설정",
-    "date": "2026-12-26T07:37:30+09:00"
+    "date": "2026-12-22T13:39:18+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-23-bt-query.md",
     "title": "서비스 주기와 조건 중단, EQS 후보 비교",
-    "date": "2026-12-26T07:37:13+09:00"
+    "date": "2026-12-23T02:13:56+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-21-runeprint-layout.md",
     "title": "컴포넌트 뷰와 이벤트 그래프, 행동 트리를 한 문서에서 전환",
-    "date": "2026-12-26T07:37:00+09:00"
+    "date": "2026-12-21T20:18:18+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-26-goblin-roster-22-v3.md",
@@ -152,27 +152,27 @@
   {
     "path": "projects/runekra-engine/posts/2026-12-23-bt-variants.md",
     "title": "행동 트리의 파생 프리셋과 속성별 되돌리기",
-    "date": "2026-12-26T07:36:07+09:00"
+    "date": "2026-12-23T00:39:49+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-21-data-grid.md",
     "title": "XLSX 표 편집기에서 밝은 테마와 어두운 테마 비교",
-    "date": "2026-12-26T07:35:44+09:00"
+    "date": "2026-12-21T21:44:39+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-21-graph-history.md",
     "title": "그래프에서 노드 그룹과 메모를 저장하고 다시 열기",
-    "date": "2026-12-26T07:34:41+09:00"
+    "date": "2026-12-21T21:00:43+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-21-profiler.md",
     "title": "프로파일러에서 같은 프레임의 그래프와 그리기 명령 읽기",
-    "date": "2026-12-26T07:34:23+09:00"
+    "date": "2026-12-21T20:22:54+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-21-ai-selector.md",
     "title": "공방의 낮과 밤으로 비교한 AI 선택기의 판단 근거",
-    "date": "2026-12-26T07:34:01+09:00"
+    "date": "2026-12-21T19:30:24+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-26-archive-empty-boards-deployment.md",
@@ -182,17 +182,17 @@
   {
     "path": "projects/runekra-engine/posts/2026-12-22-inspector.md",
     "title": "공통 인스펙터에서 속성 편집과 미리보기 비교",
-    "date": "2026-12-26T07:31:09+09:00"
+    "date": "2026-12-22T19:29:22+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-22-docking.md",
     "title": "독립 창 분리와 재도킹, 창 이동 떨림 수정",
-    "date": "2026-12-26T07:31:01+09:00"
+    "date": "2026-12-22T21:32:48+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-22-widget-history.md",
     "title": "여러 위젯의 키를 옮긴 뒤 실행 취소와 다시 실행",
-    "date": "2026-12-26T07:30:52+09:00"
+    "date": "2026-12-22T10:30:24+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-26-archive-empty-boards.md",
@@ -202,17 +202,17 @@
   {
     "path": "projects/runekra-engine/posts/2026-12-22-widget-curves.md",
     "title": "위젯 키프레임의 채널과 곡선 편집",
-    "date": "2026-12-26T07:30:37+09:00"
+    "date": "2026-12-22T03:02:57+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-22-custom-events.md",
     "title": "프로젝트 노드와 이벤트를 검색에서 구분하는 방법",
-    "date": "2026-12-26T07:30:30+09:00"
+    "date": "2026-12-22T23:00:15+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-22-break-pins.md",
     "title": "복합 값을 핀에서 펼치거나 Break 노드로 분해하기",
-    "date": "2026-12-26T07:30:22+09:00"
+    "date": "2026-12-22T11:07:58+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-26-archive.md",
@@ -222,52 +222,52 @@
   {
     "path": "projects/runekra-engine/posts/2026-12-26-source-design.md",
     "title": "RunePrint 단일 원본 편집과 노코드 전환 범위 점검",
-    "date": "2026-12-26T07:22:05+09:00"
+    "date": "2026-12-26T06:35:51+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-23-avatar-effects.md",
     "title": "기본 아바타와 3D 이펙트 편집·재생 경로",
-    "date": "2026-12-26T07:21:57+09:00"
+    "date": "2026-12-23T14:33:24+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-23-project-values.md",
     "title": "프로젝트 값과 번역 표를 코드·그래프에서 함께 사용",
-    "date": "2026-12-26T07:21:50+09:00"
+    "date": "2026-12-23T09:19:40+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-26-setup.md",
     "title": "SDK 관리자와 Windows 첫 실행 도구 준비",
-    "date": "2026-12-26T07:21:32+09:00"
+    "date": "2026-12-26T01:32:24+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-25-tasks.md",
     "title": "백그라운드 작업 진행률과 취소 처리 통합",
-    "date": "2026-12-26T07:21:02+09:00"
+    "date": "2026-12-25T21:00:14+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-25-store-demo.md",
     "title": "Steam 테스트 빌드와 STOVE·플랫폼별 데모 정책",
-    "date": "2026-12-26T07:20:45+09:00"
+    "date": "2026-12-25T18:00:31+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-25-metadata.md",
     "title": "RuneMeta로 에셋 이동 추적과 음원 출처 관리",
-    "date": "2026-12-26T07:20:33+09:00"
+    "date": "2026-12-25T18:29:14+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-25-api.md",
     "title": "오프라인 API 문서와 개별 실행 예제",
-    "date": "2026-12-26T07:20:03+09:00"
+    "date": "2026-12-25T17:56:50+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-25-deformation.md",
     "title": "GPU 정점 변형과 메시 충돌·절단·관절 모터",
-    "date": "2026-12-26T07:19:55+09:00"
+    "date": "2026-12-25T18:30:42+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-25-loading.md",
     "title": "프로젝트 로딩 진행률과 코드 자동 갱신",
-    "date": "2026-12-26T07:19:47+09:00"
+    "date": "2026-12-25T01:37:03+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-26-goblin-roles-v3.md",
@@ -277,82 +277,82 @@
   {
     "path": "projects/runekra-engine/posts/2026-12-25-resolution.md",
     "title": "화면 너비를 고정하는 해상도 설정과 입력 변환",
-    "date": "2026-12-26T07:19:31+09:00"
+    "date": "2026-12-25T00:54:53+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-24-ai-workflows.md",
     "title": "MCP에서 그래프 편집과 게임 상태 복원 자동화",
-    "date": "2026-12-26T07:19:22+09:00"
+    "date": "2026-12-24T23:21:09+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-24-material.md",
     "title": "머티리얼 노드 편집과 렌더링 비용 비교",
-    "date": "2026-12-26T07:19:15+09:00"
+    "date": "2026-12-24T07:29:54+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-24-platforms.md",
     "title": "플레이어 설정과 게임 서비스, 배포 크기 최적화",
-    "date": "2026-12-26T07:19:06+09:00"
+    "date": "2026-12-24T22:25:13+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-23-behavior.md",
     "title": "행동 트리 프리셋과 RunePrint 실행 디버거",
-    "date": "2026-12-26T07:18:58+09:00"
+    "date": "2026-12-23T02:13:56+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-24-framework.md",
     "title": "게임 프레임워크 역할과 플레이어·AI 조종권 교대",
-    "date": "2026-12-26T07:18:49+09:00"
+    "date": "2026-12-24T07:29:26+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-22-sample-policy.md",
     "title": "내장 예제 검증 의무화와 개발 문서 정리",
-    "date": "2026-12-26T07:18:34+09:00"
+    "date": "2026-12-22T16:37:14+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-23-sound-haptics.md",
     "title": "음원 검색과 재생 노드, 기기 진동 API",
-    "date": "2026-12-26T07:18:25+09:00"
+    "date": "2026-12-23T18:37:10+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-22-assets.md",
     "title": "빌드 프로필별 씬 선택과 에셋 의존성 추적",
-    "date": "2026-12-26T07:18:16+09:00"
+    "date": "2026-12-22T17:26:39+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-23-world.md",
     "title": "월드 컴포넌트와 네 가지 내장 게임의 제작 검증",
-    "date": "2026-12-26T07:17:55+09:00"
+    "date": "2026-12-23T20:07:47+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-22-windows.md",
     "title": "도킹과 분리 창, 편집 순서를 따르는 실행 취소",
-    "date": "2026-12-26T07:17:41+09:00"
+    "date": "2026-12-22T21:32:48+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-22-widgets.md",
     "title": "RuneWidget 분리와 채널별 애니메이션 편집",
-    "date": "2026-12-26T07:17:18+09:00"
+    "date": "2026-12-22T10:30:24+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-22-runeprint.md",
     "title": "RunePrint 매크로와 프로젝트별 노드 확장",
-    "date": "2026-12-26T07:16:40+09:00"
+    "date": "2026-12-22T23:00:15+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-21-editor-data.md",
     "title": "데이터 표와 커스텀 인스펙터, 저장 데이터 관리",
-    "date": "2026-12-26T07:14:46+09:00"
+    "date": "2026-12-21T23:30:30+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-21-diagnostics.md",
     "title": "프레임 분석과 MCP 검사 도구, Git 변경 검토",
-    "date": "2026-12-26T07:14:32+09:00"
+    "date": "2026-12-21T21:11:41+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-21-learning.md",
     "title": "행동 트리에서 유닛별 학습과 선택 근거 추적",
-    "date": "2026-12-26T07:14:14+09:00"
+    "date": "2026-12-21T20:15:00+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-26-rune-attack.md",
@@ -362,12 +362,12 @@
   {
     "path": "projects/runekra-engine/posts/2026-12-21-studio.md",
     "title": "프로젝트 허브와 씬·게임 뷰의 공통 조작",
-    "date": "2026-12-26T07:13:53+09:00"
+    "date": "2026-12-21T21:27:15+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-21-foundation.md",
     "title": "엔진 독립과 개발 환경별 빌드·정리 절차",
-    "date": "2026-12-26T07:13:46+09:00"
+    "date": "2026-12-21T23:50:12+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-26-goblin-roles-v2.md",
