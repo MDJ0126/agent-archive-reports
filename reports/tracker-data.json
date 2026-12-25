@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-23-effects.md",
+    "title": "파티클 모듈을 연결하고 수명에 따라 발광 효과 바꾸기",
+    "date": "2026-12-26T07:40:27+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-24-stripping.md",
     "title": "네 단계 스트리핑 설정과 최대 단계의 게임 실행",
     "date": "2026-12-26T07:40:18+09:00"
