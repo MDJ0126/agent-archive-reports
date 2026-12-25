@@ -11,6 +11,18 @@ AI가 노드와 핀을 이름으로 찾아 수정하고 원하는 게임 상황�
 
 ## 작업 결과
 
+![내장 MCP로 노드를 선택하고 실행 핀과 값 핀을 연결한 그래프입니다.](../assets/capture-ai-workflows-2285.png)
+
+내장 MCP로 노드를 선택하고 실행 핀과 값 핀을 연결한 그래프입니다.
+
+![체력과 위치를 변경하고 되돌리는 2D 검사에서 남긴 화면입니다.](../assets/capture-ai-workflows-2283.png)
+
+체력과 위치를 변경하고 되돌리는 2D 검사에서 남긴 화면입니다.
+
+![차선과 진행 거리를 복원하는 3D 검사에서 남긴 화면입니다.](../assets/capture-ai-workflows-2284.png)
+
+차선과 진행 거리를 복원하는 3D 검사에서 남긴 화면입니다.
+
 ![MCP에서 그래프 편집과 게임 상태 복원 자동화 요약](../assets/2026-12-24-ai-workflows.png)
 
 **작업 기록 · 2026년 12월 24일**  
@@ -27,6 +39,9 @@ AI가 노드와 핀을 이름으로 찾아 수정하고 원하는 게임 상황�
 
 ## 첨부
 
+- [내장 MCP로 노드를 선택하고 실행 핀과 값 핀을 연결한 그래프입니다.](../assets/capture-ai-workflows-2285.png)
+- [체력과 위치를 변경하고 되돌리는 2D 검사에서 남긴 화면입니다.](../assets/capture-ai-workflows-2283.png)
+- [차선과 진행 거리를 복원하는 3D 검사에서 남긴 화면입니다.](../assets/capture-ai-workflows-2284.png)
 - [작업 요약 도표](../assets/2026-12-24-ai-workflows.png)
 
 #루네크라-엔진 #RuneKra #MCP #RunePrint #체크포인트 #자동화
