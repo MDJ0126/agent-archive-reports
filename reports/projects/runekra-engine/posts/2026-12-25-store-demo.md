@@ -11,6 +11,22 @@ date: 2026-12-26T07:20:45+09:00
 
 ## 작업 결과
 
+![빌드 화면에 Steam 테스트 App ID를 바꾸라는 안내가 표시됩니다.](../assets/capture-store-demo-1092.png)
+
+빌드 화면에 Steam 테스트 App ID를 바꾸라는 안내가 표시됩니다.
+
+![Steam 테스트 빌드에서 확인한 네 가지 내장 게임의 선택 화면입니다.](../assets/capture-store-demo-2095.png)
+
+Steam 테스트 빌드에서 확인한 네 가지 내장 게임의 선택 화면입니다.
+
+![테스트 빌드의 2D 슈팅 실행 장면입니다.](../assets/capture-store-demo-2096.png)
+
+테스트 빌드의 2D 슈팅 실행 장면입니다.
+
+![테스트 빌드의 3D 러너 실행 장면입니다.](../assets/capture-store-demo-2097.png)
+
+테스트 빌드의 3D 러너 실행 장면입니다.
+
 ![Steam 테스트 빌드와 STOVE·플랫폼별 데모 정책 요약](../assets/2026-12-25-store-demo.png)
 
 **작업 기록 · 2026년 12월 24~25일**  
@@ -27,6 +43,10 @@ Steam Windows 빌드는 운영체제별 기본 디포와 추가 콘텐츠 디포
 
 ## 첨부
 
+- [빌드 화면에 Steam 테스트 App ID를 바꾸라는 안내가 표시됩니다.](../assets/capture-store-demo-1092.png)
+- [Steam 테스트 빌드에서 확인한 네 가지 내장 게임의 선택 화면입니다.](../assets/capture-store-demo-2095.png)
+- [테스트 빌드의 2D 슈팅 실행 장면입니다.](../assets/capture-store-demo-2096.png)
+- [테스트 빌드의 3D 러너 실행 장면입니다.](../assets/capture-store-demo-2097.png)
 - [작업 요약 도표](../assets/2026-12-25-store-demo.png)
 
 #루네크라-엔진 #RuneKra #Steam #STOVE #데모 #빌드프로필 #SDK
