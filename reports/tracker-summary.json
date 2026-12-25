@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-25-warden-steel-arbalist-roster.md",
+    "title": "기사단 7인 키와 색감 조정 및 석궁병 명단 정리",
+    "date": "2026-12-25T17:57:37+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-25-replay-rematch.md",
     "title": "루멜른 동작 575개 재생 비교와 반복 연출 수정",
     "date": "2026-12-25T17:33:00+09:00"
@@ -123,11 +128,6 @@
     "path": "projects/lumern/posts/2026-12-25-village-expansion.md",
     "title": "마을 영지의 네 면을 한 번에 확장",
     "date": "2026-12-25T15:04:58+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-25-kandinsky-hammer-dot.md",
-    "title": "중갑 망치병 영상을 112픽셀 도트로 변환한 공격 모션",
-    "date": "2026-12-25T15:03:23+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-25-monster-redesign.md",
