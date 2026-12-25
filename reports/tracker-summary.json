@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-25-store-demo.md",
+    "title": "Steam 테스트 빌드와 STOVE·플랫폼별 데모 정책",
+    "date": "2026-12-26T07:20:45+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-25-metadata.md",
     "title": "RuneMeta로 에셋 이동 추적과 음원 출처 관리",
     "date": "2026-12-26T07:20:33+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/runekra-engine/posts/2026-12-21-diagnostics.md",
     "title": "프레임 분석과 MCP 검사 도구, Git 변경 검토",
     "date": "2026-12-26T07:14:32+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-21-learning.md",
-    "title": "행동 트리에서 유닛별 학습과 선택 근거 추적",
-    "date": "2026-12-26T07:14:14+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-26-rune-attack.md",
