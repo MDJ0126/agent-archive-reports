@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-23-game-services.md",
+    "title": "공용 게임 서비스에서 2D와 3D의 업적·순위표 확인",
+    "date": "2026-12-26T07:42:33+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-22-hot-reload.md",
     "title": "커스텀 편집기 자동 갱신과 플레이 중 빌드 보류",
     "date": "2026-12-26T07:42:13+09:00"

@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-23-game-services.md",
+    "title": "공용 게임 서비스에서 2D와 3D의 업적·순위표 확인",
+    "date": "2026-12-26T07:42:33+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-22-hot-reload.md",
     "title": "커스텀 편집기 자동 갱신과 플레이 중 빌드 보류",
     "date": "2026-12-26T07:42:13+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-engine/posts/2026-12-23-play-edits.md",
     "title": "플레이 중 바꾼 속성만 선택해 씬에 반영하기",
     "date": "2026-12-26T07:38:21+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-23-model-motion.md",
-    "title": "3D 모델의 클립·뼈대와 외부 동작을 기본 아바타에서 비교",
-    "date": "2026-12-26T07:38:12+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-26-goblin-roster-22-v3.md",
