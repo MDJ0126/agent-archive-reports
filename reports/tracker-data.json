@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-22-assets.md",
+    "title": "빌드 프로필별 씬 선택과 에셋 의존성 추적",
+    "date": "2026-12-26T07:18:16+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-23-world.md",
     "title": "월드 컴포넌트와 네 가지 내장 게임의 제작 검증",
     "date": "2026-12-26T07:17:55+09:00"
