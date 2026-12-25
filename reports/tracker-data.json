@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-23-sound-haptics.md",
+    "title": "음원 검색과 재생 노드, 기기 진동 API",
+    "date": "2026-12-26T07:18:25+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-22-assets.md",
     "title": "빌드 프로필별 씬 선택과 에셋 의존성 추적",
     "date": "2026-12-26T07:18:16+09:00"
