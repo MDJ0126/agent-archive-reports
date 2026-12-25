@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-26-graph-runtime.md",
+    "title": "루네프린트 단일 원본 편집과 행동 트리·프로젝트 계산 노드 통합",
+    "date": "2026-12-26T08:11:24+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-26-graph-growth.md",
     "title": "성장과 전투 규칙 7개를 루네프린트 계산 노드로 등록",
     "date": "2026-12-26T08:10:23+09:00"
@@ -303,11 +308,6 @@
     "path": "projects/runekra-engine/posts/2026-12-24-material.md",
     "title": "머티리얼 노드 편집과 렌더링 비용 비교",
     "date": "2026-12-24T07:29:54+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-24-framework.md",
-    "title": "게임 프레임워크 역할과 플레이어·AI 조종권 교대",
-    "date": "2026-12-24T07:29:26+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
