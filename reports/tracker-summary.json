@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-26-action-combat.md",
+    "title": "행동 트리의 공격 요청과 표적 점수 편집",
+    "date": "2026-12-26T08:46:52+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-26-estate-hall-growth.md",
     "title": "영지 중앙 본관과 재화 레벨업 및 중복 소환 승급",
     "date": "2026-12-26T08:17:27+09:00"
@@ -183,11 +188,6 @@
     "path": "projects/lumern/posts/2026-12-25-lumern-unique-cels.md",
     "title": "동료 115명의 공격 자세와 460개 기술의 전용 PixelFX 도안",
     "date": "2026-12-25T20:52:28+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-25-knight-capes-and-armor.md",
-    "title": "기사단 세 명의 갑옷과 망토 수정",
-    "date": "2026-12-25T20:41:47+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-25-sdk-progress.md",
