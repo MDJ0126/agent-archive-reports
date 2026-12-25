@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-23-model-motion.md",
+    "title": "3D 모델의 클립·뼈대와 외부 동작을 기본 아바타에서 비교",
+    "date": "2026-12-26T07:38:12+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-23-animator.md",
     "title": "스프라이트 상태 전이와 애니메이션 이벤트 편집",
     "date": "2026-12-26T07:37:54+09:00"
