@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-26-north-bridge-review.md",
+    "title": "영지 위쪽 다리 폭에 따른 숲 배경 겹침 확인",
+    "date": "2026-12-26T07:51:05+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-26-goblin-facing-trio.md",
     "title": "고블린 독창 사냥꾼과 뼈 주술사, 쌍검 약탈자의 얼굴 각도 조정",
     "date": "2026-12-26T07:47:50+09:00"
@@ -273,11 +278,6 @@
     "path": "projects/lumern/posts/2026-12-25-aspect-compare.md",
     "title": "1080×1920과 1080×2400에서 마을·전투 화면 비교",
     "date": "2026-12-25T00:36:15+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-25-logical-resolution.md",
-    "title": "360×800 기준 카메라와 1080×2400 마을·전투 화면 검증",
-    "date": "2026-12-25T00:21:40+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-25-local-lights.md",
