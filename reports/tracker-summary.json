@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-26-source-design.md",
+    "title": "RunePrint 단일 원본 편집과 노코드 전환 범위 점검",
+    "date": "2026-12-26T07:22:05+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-23-avatar-effects.md",
     "title": "기본 아바타와 3D 이펙트 편집·재생 경로",
     "date": "2026-12-26T07:21:57+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/runekra-engine/posts/2026-12-23-world.md",
     "title": "월드 컴포넌트와 네 가지 내장 게임의 제작 검증",
     "date": "2026-12-26T07:17:55+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-22-windows.md",
-    "title": "도킹과 분리 창, 편집 순서를 따르는 실행 취소",
-    "date": "2026-12-26T07:17:41+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-26-rune-attack.md",
