@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-22-widgets.md",
+    "title": "RuneWidget 분리와 채널별 애니메이션 편집",
+    "date": "2026-12-26T07:17:18+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-22-runeprint.md",
     "title": "RunePrint 매크로와 프로젝트별 노드 확장",
     "date": "2026-12-26T07:16:40+09:00"
