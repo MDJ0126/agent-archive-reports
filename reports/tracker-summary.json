@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-25-kael-iron-tone.md",
+    "title": "흑철 형리 카엘의 원래 디자인을 유지한 명암 조정",
+    "date": "2026-12-25T16:39:52+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-25-action-motion.md",
     "title": "동료 115명의 평타와 스킬 동작 575개 재설계 및 중복 검사",
     "date": "2026-12-25T16:37:20+09:00"
@@ -123,11 +128,6 @@
     "path": "projects/camp-guardian/posts/2026-12-25-oni-lineless.md",
     "title": "백발 귀면 검사 무테 원화와 두 가지 도트 크기",
     "date": "2026-12-25T14:29:34+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-25-pixellab-action-edges.md",
-    "title": "PixelLab 액션 제작 절차와 캠프 가디언 캐릭터의 무테 표현",
-    "date": "2026-12-25T14:25:27+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-25-fixed-width.md",
