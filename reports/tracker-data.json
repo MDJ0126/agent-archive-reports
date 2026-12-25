@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-21-preferences.md",
+    "title": "저장 데이터 창에서 게임별 값과 공용 설정 구분",
+    "date": "2026-12-26T07:41:11+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-23-shader-library.md",
     "title": "셰이더 템플릿에서 효과를 만들고 원본과 비교하기",
     "date": "2026-12-26T07:40:53+09:00"
