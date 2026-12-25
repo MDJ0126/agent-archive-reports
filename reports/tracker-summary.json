@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-26-goblin-roles-v3.md",
+    "title": "고블린 투석병 자세 복원과 뼈 주술사·독창 사냥꾼 수정안",
+    "date": "2026-12-26T07:19:39+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-25-resolution.md",
     "title": "화면 너비를 고정하는 해상도 설정과 입력 변환",
     "date": "2026-12-26T07:19:31+09:00"
@@ -228,11 +233,6 @@
     "path": "projects/camp-guardian/posts/2026-12-25-crimson-halberd-grip.md",
     "title": "장도끼병의 양손 자세와 붉은 깃 수정",
     "date": "2026-12-25T18:59:26+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-25-crimson-halberd-proportions.md",
-    "title": "검방병 기준으로 장도끼병의 체형 수정",
-    "date": "2026-12-25T18:52:22+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-25-combat-chains.md",
