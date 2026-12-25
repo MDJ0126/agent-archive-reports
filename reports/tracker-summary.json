@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-25-faction-color-removal.md",
+    "title": "캐릭터 제작과 전투에서 진영색 제거",
+    "date": "2026-12-25T16:35:43+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-25-kael-gate.md",
     "title": "장도끼병 카엘의 성문 형리 시안",
     "date": "2026-12-25T16:29:21+09:00"
@@ -118,11 +123,6 @@
     "path": "projects/camp-guardian/posts/2026-12-25-oni-c-cleanup.md",
     "title": "백발 귀면 검사 C안의 검광 주변 잔점 정리",
     "date": "2026-12-25T14:18:52+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-25-motion-rtx3090-market.md",
-    "title": "로컬 모션 제작용 RTX 3090 24GB 중고가와 전원 조건",
-    "date": "2026-12-25T13:19:44+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-25-fixed-width.md",
