@@ -11,6 +11,18 @@ date: 2026-12-26T07:18:34+09:00
 
 ## 작업 결과
 
+![저장소 첫 화면에 연결한 프로젝트 로딩 화면입니다.](../assets/capture-sample-policy-2091.png)
+
+저장소 첫 화면에 연결한 프로젝트 로딩 화면입니다.
+
+![내장 예제의 2D 슈팅에서 편대와 발사 효과를 확인했습니다.](../assets/capture-sample-policy-579.png)
+
+내장 예제의 2D 슈팅에서 편대와 발사 효과를 확인했습니다.
+
+![같은 프로젝트의 3D 러너에서 점프 구간을 확인했습니다.](../assets/capture-sample-policy-560.png)
+
+같은 프로젝트의 3D 러너에서 점프 구간을 확인했습니다.
+
 ![내장 예제 검증 의무화와 개발 문서 정리 요약](../assets/2026-12-22-sample-policy.png)
 
 **작업 기록 · 2026년 12월 22~24일**  
@@ -27,6 +39,9 @@ README 상단에 엔진 소개와 실제 로딩 화면을 배치하고 상세 �
 
 ## 첨부
 
+- [저장소 첫 화면에 연결한 프로젝트 로딩 화면입니다.](../assets/capture-sample-policy-2091.png)
+- [내장 예제의 2D 슈팅에서 편대와 발사 효과를 확인했습니다.](../assets/capture-sample-policy-579.png)
+- [같은 프로젝트의 3D 러너에서 점프 구간을 확인했습니다.](../assets/capture-sample-policy-560.png)
 - [작업 요약 도표](../assets/2026-12-22-sample-policy.png)
 
 #루네크라-엔진 #RuneKra #rune-game #검증지침 #README #빌드정리
