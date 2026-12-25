@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-25-roden-gold-leaf-shield.md",
+    "title": "순례 기사 검방병의 금잎 방패",
+    "date": "2026-12-25T16:04:36+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-25-hero-skill-kits.md",
     "title": "동료 115명의 고유 기술 460개와 재생 도감",
     "date": "2026-12-25T15:51:20+09:00"
@@ -118,11 +123,6 @@
     "path": "projects/camp-guardian/posts/2026-12-25-h3-local-setup.md",
     "title": "중갑 망치병 모션 제작용 MiniMax H3 실행 조건과 설정",
     "date": "2026-12-25T02:40:25+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-25-hammer-instant-flurry.md",
-    "title": "달리기 없이 시작하는 중갑 망치병 스킬 1 제자리 6연타 시안",
-    "date": "2026-12-25T02:35:05+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-25-fixed-width.md",
