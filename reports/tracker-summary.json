@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-25-roden-plain-scarf.md",
+    "title": "순례 기사 회색 방패 복원과 목도리 브로치 제거",
+    "date": "2026-12-25T16:07:07+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-25-roden-gold-leaf-shield.md",
     "title": "순례 기사 검방병의 금잎 방패",
     "date": "2026-12-25T16:04:36+09:00"
@@ -118,11 +123,6 @@
     "path": "projects/camp-guardian/posts/2026-12-25-pixellab-action-skill.md",
     "title": "PixelLab 액션 공통 스킬과 캠프 가디언 전용 제작 절차 분리",
     "date": "2026-12-25T03:01:12+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-25-h3-local-setup.md",
-    "title": "중갑 망치병 모션 제작용 MiniMax H3 실행 조건과 설정",
-    "date": "2026-12-25T02:40:25+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-25-fixed-width.md",
