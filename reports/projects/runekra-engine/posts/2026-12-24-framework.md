@@ -11,6 +11,22 @@ date: 2026-12-26T07:18:49+09:00
 
 ## 작업 결과
 
+![기본 레이아웃에서 게임 모드와 역할별 RunePrint를 지정합니다.](../assets/capture-framework-2280.png)
+
+기본 레이아웃에서 게임 모드와 역할별 RunePrint를 지정합니다.
+
+![HUD 역할에 연결할 새 그래프를 만드는 단계입니다.](../assets/capture-framework-2281.png)
+
+HUD 역할에 연결할 새 그래프를 만드는 단계입니다.
+
+![2D 빙의 검증에서 확인한 기체 조작 화면입니다.](../assets/capture-framework-2276.png)
+
+2D 빙의 검증에서 확인한 기체 조작 화면입니다.
+
+![3D 러너에서 조종 대상을 전환한 뒤의 화면입니다.](../assets/capture-framework-2279.png)
+
+3D 러너에서 조종 대상을 전환한 뒤의 화면입니다.
+
 ![게임 프레임워크 역할과 플레이어·AI 조종권 교대 요약](../assets/2026-12-24-framework.png)
 
 **작업 기록 · 2026년 12월 23~24일**  
@@ -27,6 +43,10 @@ date: 2026-12-26T07:18:49+09:00
 
 ## 첨부
 
+- [기본 레이아웃에서 게임 모드와 역할별 RunePrint를 지정합니다.](../assets/capture-framework-2280.png)
+- [HUD 역할에 연결할 새 그래프를 만드는 단계입니다.](../assets/capture-framework-2281.png)
+- [2D 빙의 검증에서 확인한 기체 조작 화면입니다.](../assets/capture-framework-2276.png)
+- [3D 러너에서 조종 대상을 전환한 뒤의 화면입니다.](../assets/capture-framework-2279.png)
 - [작업 요약 도표](../assets/2026-12-24-framework.png)
 
 #루네크라-엔진 #RuneKra #게임프레임워크 #빙의 #AI컨트롤러 #HUD
