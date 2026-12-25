@@ -11,6 +11,18 @@ date: 2026-12-26T07:14:46+09:00
 
 ## 작업 결과
 
+![데이터 표에서 헤더와 ID 열을 고정하고 여러 열의 값을 비교합니다.](../assets/capture-editor-data-2259.png)
+
+데이터 표에서 헤더와 ID 열을 고정하고 여러 열의 값을 비교합니다.
+
+![이미지와 음원, 글꼴, 이펙트의 미리보기를 같은 인스펙터에서 비교했습니다.](../assets/capture-editor-data-2268.png)
+
+이미지와 음원, 글꼴, 이펙트의 미리보기를 같은 인스펙터에서 비교했습니다.
+
+![플레이어 저장 데이터를 관리하는 창입니다.](../assets/capture-editor-data-66.png)
+
+플레이어 저장 데이터를 관리하는 창입니다.
+
 ![데이터 표와 커스텀 인스펙터, 저장 데이터 관리 요약](../assets/2026-12-21-editor-data.png)
 
 **작업 기록 · 2026년 12월 21~22일**  
@@ -32,6 +44,9 @@ PlayerPrefs는 게임별로, EditorPrefs는 편집기 공용으로, SessionState
 
 ## 첨부
 
+- [데이터 표에서 헤더와 ID 열을 고정하고 여러 열의 값을 비교합니다.](../assets/capture-editor-data-2259.png)
+- [이미지와 음원, 글꼴, 이펙트의 미리보기를 같은 인스펙터에서 비교했습니다.](../assets/capture-editor-data-2268.png)
+- [플레이어 저장 데이터를 관리하는 창입니다.](../assets/capture-editor-data-66.png)
 - [작업 요약 도표](../assets/2026-12-21-editor-data.png)
 
 #루네크라-엔진 #RuneKra #저장 #데이터테이블 #인스펙터 #EditorWindow
