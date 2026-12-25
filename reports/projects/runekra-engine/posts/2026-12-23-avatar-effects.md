@@ -11,6 +11,18 @@ date: 2026-12-26T07:21:57+09:00
 
 ## 작업 결과
 
+![기본 아바타에서 동작과 재질을 확인했습니다.](../assets/capture-avatar-effects-403.gif)
+
+기본 아바타에서 동작과 재질을 확인했습니다.
+
+![이펙트 편집기에서 방출 단계를 바꿔 미리 재생했습니다.](../assets/capture-avatar-effects-1020.gif)
+
+이펙트 편집기에서 방출 단계를 바꿔 미리 재생했습니다.
+
+![같은 이펙트의 모듈 연결을 그래프에서 살펴봅니다.](../assets/capture-avatar-effects-1013.png)
+
+같은 이펙트의 모듈 연결을 그래프에서 살펴봅니다.
+
 ![기본 아바타와 3D 이펙트 편집·재생 경로 요약](../assets/2026-12-23-avatar-effects.png)
 
 **작업 기록 · 2026년 12월 23~24일**  
@@ -27,6 +39,9 @@ Aurora.runefx에서 생성·초기화·업데이트·출력 단계를 고르면 
 
 ## 첨부
 
+- [기본 아바타에서 동작과 재질을 확인했습니다.](../assets/capture-avatar-effects-403.gif)
+- [이펙트 편집기에서 방출 단계를 바꿔 미리 재생했습니다.](../assets/capture-avatar-effects-1020.gif)
+- [같은 이펙트의 모듈 연결을 그래프에서 살펴봅니다.](../assets/capture-avatar-effects-1013.png)
 - [작업 요약 도표](../assets/2026-12-23-avatar-effects.png)
 
 #루네크라-엔진 #RuneKra #아바타 #애니메이션 #이펙트 #파티클
