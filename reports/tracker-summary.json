@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-26-goblin-facing-trio.md",
+    "title": "고블린 독창 사냥꾼과 뼈 주술사, 쌍검 약탈자의 얼굴 각도 조정",
+    "date": "2026-12-26T07:47:50+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-26-goblin-roster-22-v3.md",
     "title": "고블린 7종 최종 시안 적용과 제작대 22명 비교",
     "date": "2026-12-26T07:36:41+09:00"
@@ -173,11 +178,6 @@
     "path": "projects/camp-guardian/posts/2026-12-25-halberd-midpoint.md",
     "title": "양손 장도끼를 A와 B의 중간 길이로 조정",
     "date": "2026-12-25T19:12:02+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-25-halberd-length-axis.md",
-    "title": "장도끼병 무기 길이와 중심선 비교",
-    "date": "2026-12-25T19:06:26+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-25-combat-chains.md",
