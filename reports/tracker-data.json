@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-23-play-edits.md",
+    "title": "플레이 중 바꾼 속성만 선택해 씬에 반영하기",
+    "date": "2026-12-26T07:38:21+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-23-model-motion.md",
     "title": "3D 모델의 클립·뼈대와 외부 동작을 기본 아바타에서 비교",
     "date": "2026-12-26T07:38:12+09:00"
