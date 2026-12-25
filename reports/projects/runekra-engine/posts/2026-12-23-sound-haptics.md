@@ -11,6 +11,14 @@ date: 2026-12-26T07:18:25+09:00
 
 ## 작업 결과
 
+![그래프에서 개별 사운드 노드의 속성을 확인했습니다.](../assets/capture-sound-haptics-1060.png)
+
+그래프에서 개별 사운드 노드의 속성을 확인했습니다.
+
+![재생 위치와 오디오 파형을 비교하는 편집 화면입니다.](../assets/capture-sound-haptics-1616.png)
+
+재생 위치와 오디오 파형을 비교하는 편집 화면입니다.
+
 ![음원 검색과 재생 노드, 기기 진동 API 요약](../assets/2026-12-23-sound-haptics.png)
 
 **작업 기록 · 2026년 12월 21~23일**  
@@ -27,6 +35,8 @@ RunePrint 재생 노드로 배경음과 효과음을 연결했습니다. 혜성 
 
 ## 첨부
 
+- [그래프에서 개별 사운드 노드의 속성을 확인했습니다.](../assets/capture-sound-haptics-1060.png)
+- [재생 위치와 오디오 파형을 비교하는 편집 화면입니다.](../assets/capture-sound-haptics-1616.png)
 - [작업 요약 도표](../assets/2026-12-23-sound-haptics.png)
 
 #루네크라-엔진 #RuneKra #사운드 #GDC #진동 #RunePrint
