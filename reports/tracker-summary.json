@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-26-gate-roof.md",
+    "title": "성벽 중심에 용마루를 맞춘 성문 기와지붕",
+    "date": "2026-12-26T07:04:52+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-26-goblin-roster-22.md",
     "title": "고블린 11종 교체 후 제작대 캐릭터 22명",
     "date": "2026-12-26T06:59:37+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/lumern/posts/2026-12-24-1080-filter.md",
     "title": "1080×2400 마을과 전투 화면의 도트 선명도 확인",
     "date": "2026-12-24T23:39:47+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-24-native-dot-rendering.md",
-    "title": "루멜른 인게임 도트 1배 고정과 UI 배율 분리",
-    "date": "2026-12-24T23:30:29+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
