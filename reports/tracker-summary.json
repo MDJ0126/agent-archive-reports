@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-23-animation-keys.md",
+    "title": "애니메이션의 키 위치와 이벤트 시점 조정",
+    "date": "2026-12-26T07:38:36+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-23-play-edits.md",
     "title": "플레이 중 바꾼 속성만 선택해 씬에 반영하기",
     "date": "2026-12-26T07:38:21+09:00"
@@ -108,11 +113,6 @@
     "path": "projects/runekra-engine/posts/2026-12-26-archive.md",
     "title": "루네크라 엔진 프로젝트 등록과 12월 21~26일 작업 목차",
     "date": "2026-12-26T07:22:24+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-26-source-design.md",
-    "title": "RunePrint 단일 원본 편집과 노코드 전환 범위 점검",
-    "date": "2026-12-26T07:22:05+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-26-goblin-roles-v3.md",
