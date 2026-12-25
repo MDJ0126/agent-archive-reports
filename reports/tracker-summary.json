@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-25-oni-abc.md",
+    "title": "백발 귀면 검사 전진 연격의 캔버스 여백과 전신 변형 비교",
+    "date": "2026-12-25T11:44:27+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-25-oni-combo.md",
     "title": "백발 귀면 검사 PixelLab 원화와 전진·공중 9연격 전투 시안",
     "date": "2026-12-25T03:27:55+09:00"
@@ -108,11 +113,6 @@
     "path": "projects/camp-guardian/posts/2026-12-24-divine-battle-chess-trademark.md",
     "title": "디바인 배틀체스 출시명 검토와 미국 BATTLE CHESS 상표 확인",
     "date": "2026-12-24T23:48:38+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/ascii-grid-1224.md",
-    "title": "이미지젠 시안을 고정 크기 문자 격자로 그리는 방식 검토",
-    "date": "2026-12-24T23:43:46+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-24-1080-filter.md",
