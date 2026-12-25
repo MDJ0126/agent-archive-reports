@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-22-docking.md",
+    "title": "독립 창 분리와 재도킹, 창 이동 떨림 수정",
+    "date": "2026-12-26T07:31:01+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-22-widget-history.md",
     "title": "여러 위젯의 키를 옮긴 뒤 실행 취소와 다시 실행",
     "date": "2026-12-26T07:30:52+09:00"
