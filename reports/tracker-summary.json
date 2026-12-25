@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-26-gate-interior.md",
+    "title": "같은 기와 성문의 정면과 영지 안쪽에서 본 뒷면",
+    "date": "2026-12-26T06:59:11+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-26-mages-goblin-redesign.md",
     "title": "마법사 4종 대표 도트 교체와 고블린 11종 리디자인 시안",
     "date": "2026-12-26T06:54:05+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/lumern/posts/2026-12-24-native-dot-rendering.md",
     "title": "루멜른 인게임 도트 1배 고정과 UI 배율 분리",
     "date": "2026-12-24T23:30:29+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-24-character-dot-scale.md",
-    "title": "동료 화면에서 리안의 눈과 윤곽선 두께가 달라진 원인",
-    "date": "2026-12-24T23:12:32+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
