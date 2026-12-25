@@ -11,6 +11,18 @@ date: 2026-12-26T07:16:40+09:00
 
 ## 작업 결과
 
+![행동 그래프에서 프로젝트가 등록한 이벤트를 검색합니다.](../assets/capture-runeprint-176.png)
+
+행동 그래프에서 프로젝트가 등록한 이벤트를 검색합니다.
+
+![입력 타입을 선택하면 Break에서 꺼낼 수 있는 필드가 표시됩니다.](../assets/capture-runeprint-185.png)
+
+입력 타입을 선택하면 Break에서 꺼낼 수 있는 필드가 표시됩니다.
+
+![원래 노드의 핀을 펼쳐 필요한 값만 연결할 수 있습니다.](../assets/capture-runeprint-186.png)
+
+원래 노드의 핀을 펼쳐 필요한 값만 연결할 수 있습니다.
+
 ![RunePrint 매크로와 프로젝트별 노드 확장 요약](../assets/2026-12-22-runeprint.png)
 
 **작업 기록 · 2026년 12월 21~22일**  
@@ -32,6 +44,9 @@ date: 2026-12-26T07:16:40+09:00
 
 ## 첨부
 
+- [행동 그래프에서 프로젝트가 등록한 이벤트를 검색합니다.](../assets/capture-runeprint-176.png)
+- [입력 타입을 선택하면 Break에서 꺼낼 수 있는 필드가 표시됩니다.](../assets/capture-runeprint-185.png)
+- [원래 노드의 핀을 펼쳐 필요한 값만 연결할 수 있습니다.](../assets/capture-runeprint-186.png)
 - [작업 요약 도표](../assets/2026-12-22-runeprint.png)
 
 #루네크라-엔진 #RuneKra #RunePrint #매크로 #커스텀노드 #Break
