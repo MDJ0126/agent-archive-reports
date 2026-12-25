@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-26-action-growth.md",
+    "title": "특수기 해금과 부활 조건을 그래프로 편집",
+    "date": "2026-12-26T08:49:44+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-26-action-combat.md",
     "title": "행동 트리의 공격 요청과 표적 점수 편집",
     "date": "2026-12-26T08:46:52+09:00"
@@ -263,11 +268,6 @@
     "path": "projects/lumern/posts/2026-12-25-village-growth.md",
     "title": "9×9 이후에도 네 면씩 커지는 마을 영지",
     "date": "2026-12-25T15:17:30+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-25-village-expansion.md",
-    "title": "마을 영지의 네 면을 한 번에 확장",
-    "date": "2026-12-25T15:04:58+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-25-pose-mesh.md",
