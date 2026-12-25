@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-24-morph.md",
+    "title": "GLB 모프 가중치 변화에 따른 Pip의 표정 비교",
+    "date": "2026-12-26T07:43:01+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-23-game-services.md",
     "title": "공용 게임 서비스에서 2D와 3D의 업적·순위표 확인",
     "date": "2026-12-26T07:42:33+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-engine/posts/2026-12-23-animation-keys.md",
     "title": "애니메이션의 키 위치와 이벤트 시점 조정",
     "date": "2026-12-26T07:38:36+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-23-play-edits.md",
-    "title": "플레이 중 바꾼 속성만 선택해 씬에 반영하기",
-    "date": "2026-12-26T07:38:21+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-26-goblin-roster-22-v3.md",
