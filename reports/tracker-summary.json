@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-26-domain-bridge.md",
+    "title": "영지 동문 다리를 중심에서 양쪽으로 한 줄씩 넓히기",
+    "date": "2026-12-26T06:31:45+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-26-elemental-mages-roster.md",
     "title": "마법사 네 명의 속성별 시안과 오르카 삭제",
     "date": "2026-12-26T06:18:22+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/lumern/posts/2026-12-24-celestial-ui.md",
     "title": "마을에서 레이드까지 이어지는 루멜른의 별빛 UI",
     "date": "2026-12-24T22:59:50+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-24-moon-post.md",
-    "title": "달빛 선물 7일 출석과 화면 크기별 보상 배치",
-    "date": "2026-12-24T22:20:01+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
