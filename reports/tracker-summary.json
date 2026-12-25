@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-23-scene-selection.md",
+    "title": "씬 클릭 선택과 다중 정렬, 3D 변형 핸들",
+    "date": "2026-12-26T07:38:44+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-23-animation-keys.md",
     "title": "애니메이션의 키 위치와 이벤트 시점 조정",
     "date": "2026-12-26T07:38:36+09:00"
@@ -108,11 +113,6 @@
     "path": "projects/runekra-engine/posts/2026-12-22-break-pins.md",
     "title": "복합 값을 핀에서 펼치거나 Break 노드로 분해하기",
     "date": "2026-12-26T07:30:22+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-26-archive.md",
-    "title": "루네크라 엔진 프로젝트 등록과 12월 21~26일 작업 목차",
-    "date": "2026-12-26T07:22:24+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-26-goblin-roles-v3.md",
