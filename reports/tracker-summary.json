@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-21-ai-selector.md",
+    "title": "공방의 낮과 밤으로 비교한 AI 선택기의 판단 근거",
+    "date": "2026-12-26T07:34:01+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-26-archive-empty-boards-deployment.md",
     "title": "빈 게시판 디자인 배포와 공개 사이트 확인",
     "date": "2026-12-26T07:33:34+09:00"
@@ -108,11 +113,6 @@
     "path": "projects/runekra-engine/posts/2026-12-24-ai-workflows.md",
     "title": "MCP에서 그래프 편집과 게임 상태 복원 자동화",
     "date": "2026-12-26T07:19:22+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-24-material.md",
-    "title": "머티리얼 노드 편집과 렌더링 비용 비교",
-    "date": "2026-12-26T07:19:15+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-26-rune-attack.md",
