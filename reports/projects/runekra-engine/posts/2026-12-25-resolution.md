@@ -11,6 +11,18 @@ date: 2026-12-26T07:19:31+09:00
 
 ## 작업 결과
 
+![플레이어 설정에서 가로 기준 맞춤을 선택했습니다.](../assets/capture-resolution-1790.png)
+
+플레이어 설정에서 가로 기준 맞춤을 선택했습니다.
+
+![기본 전체 맞춤을 적용한 Game 뷰입니다.](../assets/capture-resolution-1785.png)
+
+기본 전체 맞춤을 적용한 Game 뷰입니다.
+
+![같은 예제에서 가로 기준 맞춤으로 변경한 결과입니다.](../assets/capture-resolution-1786.png)
+
+같은 예제에서 가로 기준 맞춤으로 변경한 결과입니다.
+
 ![화면 너비를 고정하는 해상도 설정과 입력 변환 요약](../assets/2026-12-25-resolution.png)
 
 **작업 기록 · 2026년 12월 24~25일**  
@@ -29,6 +41,9 @@ date: 2026-12-26T07:19:31+09:00
 
 ## 첨부
 
+- [플레이어 설정에서 가로 기준 맞춤을 선택했습니다.](../assets/capture-resolution-1790.png)
+- [기본 전체 맞춤을 적용한 Game 뷰입니다.](../assets/capture-resolution-1785.png)
+- [같은 예제에서 가로 기준 맞춤으로 변경한 결과입니다.](../assets/capture-resolution-1786.png)
 - [작업 요약 도표](../assets/2026-12-25-resolution.png)
 
 #루네크라-엔진 #RuneKra #해상도 #가로고정 #입력변환 #모바일
