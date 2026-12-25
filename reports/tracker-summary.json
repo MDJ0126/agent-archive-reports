@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-26-domain-gates.md",
+    "title": "서로 다른 네 성문과 다리를 넓혀도 이어지는 성벽",
+    "date": "2026-12-26T06:51:35+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-26-domain-bridge.md",
     "title": "영지 동문 다리를 중심에서 양쪽으로 한 줄씩 넓히기",
     "date": "2026-12-26T06:31:45+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/lumern/posts/2026-12-24-character-dot-scale.md",
     "title": "동료 화면에서 리안의 눈과 윤곽선 두께가 달라진 원인",
     "date": "2026-12-24T23:12:32+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-24-celestial-ui.md",
-    "title": "마을에서 레이드까지 이어지는 루멜른의 별빛 UI",
-    "date": "2026-12-24T22:59:50+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
