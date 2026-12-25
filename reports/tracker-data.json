@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-26-setup.md",
+    "title": "SDK 관리자와 Windows 첫 실행 도구 준비",
+    "date": "2026-12-26T07:21:32+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-25-tasks.md",
     "title": "백그라운드 작업 진행률과 취소 처리 통합",
     "date": "2026-12-26T07:21:02+09:00"
