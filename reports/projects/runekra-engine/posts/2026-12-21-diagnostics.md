@@ -11,6 +11,18 @@ date: 2026-12-26T07:14:32+09:00
 
 ## 작업 결과
 
+![후속 검사에서 남긴 프로파일러입니다. 같은 프레임을 기준으로 여러 지표를 비교합니다.](../assets/capture-diagnostics-1432.png)
+
+후속 검사에서 남긴 프로파일러입니다. 같은 프레임을 기준으로 여러 지표를 비교합니다.
+
+![초기 가상 화면에서 확인한 RunePrint의 실행 연결입니다.](../assets/capture-diagnostics-2032.png)
+
+초기 가상 화면에서 확인한 RunePrint의 실행 연결입니다.
+
+![가상 게임 화면에서 입력 결과를 확인한 장면입니다.](../assets/capture-diagnostics-2034.png)
+
+가상 게임 화면에서 입력 결과를 확인한 장면입니다.
+
 ![프레임 분석과 MCP 검사 도구, Git 변경 검토 요약](../assets/2026-12-21-diagnostics.png)
 
 **작업 기록 · 2026년 12월 21일**  
@@ -32,6 +44,9 @@ Git 패널에서 작업 파일과 스테이징 목록을 분리하고 줄별 차
 
 ## 첨부
 
+- [후속 검사에서 남긴 프로파일러입니다. 같은 프레임을 기준으로 여러 지표를 비교합니다.](../assets/capture-diagnostics-1432.png)
+- [초기 가상 화면에서 확인한 RunePrint의 실행 연결입니다.](../assets/capture-diagnostics-2032.png)
+- [가상 게임 화면에서 입력 결과를 확인한 장면입니다.](../assets/capture-diagnostics-2034.png)
 - [작업 요약 도표](../assets/2026-12-21-diagnostics.png)
 
 #루네크라-엔진 #RuneKra #프로파일러 #MCP #Git #입력
