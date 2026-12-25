@@ -11,6 +11,14 @@ date: 2026-12-26T07:21:50+09:00
 
 ## 작업 결과
 
+![내장 게임에서 사용하는 프로젝트 값의 목록입니다.](../assets/capture-project-values-703.png)
+
+내장 게임에서 사용하는 프로젝트 값의 목록입니다.
+
+![키와 값 유형을 설정하는 편집 화면입니다.](../assets/capture-project-values-843.png)
+
+키와 값 유형을 설정하는 편집 화면입니다.
+
 ![프로젝트 값과 번역 표를 코드·그래프에서 함께 사용 요약](../assets/2026-12-23-project-values.png)
 
 **작업 기록 · 2026년 12월 23~24일**  
@@ -27,6 +35,8 @@ Studio에서 플레이할 때 입력과 프로젝트 값, 모델 설정, 셰이�
 
 ## 첨부
 
+- [내장 게임에서 사용하는 프로젝트 값의 목록입니다.](../assets/capture-project-values-703.png)
+- [키와 값 유형을 설정하는 편집 화면입니다.](../assets/capture-project-values-843.png)
 - [작업 요약 도표](../assets/2026-12-23-project-values.png)
 
 #루네크라-엔진 #RuneKra #프로젝트값 #번역 #RunePrint #미리보기
