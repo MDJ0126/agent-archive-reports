@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-23-world.md",
+    "title": "월드 컴포넌트와 네 가지 내장 게임의 제작 검증",
+    "date": "2026-12-26T07:17:55+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-22-windows.md",
     "title": "도킹과 분리 창, 편집 순서를 따르는 실행 취소",
     "date": "2026-12-26T07:17:41+09:00"
