@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-25-hooded-archer-horizontal.md",
+    "title": "두건 궁병의 활을 반대 손에 옮겨 아래로 향하도록 수정",
+    "date": "2026-12-25T20:32:34+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-25-hooded-archer.md",
     "title": "두건 창방패병의 체형과 눈매를 살린 궁병 시안",
     "date": "2026-12-25T20:26:56+09:00"
@@ -113,11 +118,6 @@
     "path": "projects/camp-guardian/posts/2026-12-25-kael-belltower.md",
     "title": "장도끼병 카엘 교체와 종탑의 파수꾼 석궁병 시안",
     "date": "2026-12-25T16:48:16+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-25-kael-iron-tone.md",
-    "title": "흑철 형리 카엘의 원래 디자인을 유지한 명암 조정",
-    "date": "2026-12-25T16:39:52+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-25-action-motion.md",
