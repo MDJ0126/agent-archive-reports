@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-26-estate-hall-growth.md",
+    "title": "영지 중앙 본관과 재화 레벨업 및 중복 소환 승급",
+    "date": "2026-12-26T08:17:27+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-26-graph-runtime.md",
     "title": "루네프린트 단일 원본 편집과 행동 트리·프로젝트 계산 노드 통합",
     "date": "2026-12-26T08:11:24+09:00"
@@ -263,11 +268,6 @@
     "path": "projects/lumern/posts/2026-12-25-village-expansion.md",
     "title": "마을 영지의 네 면을 한 번에 확장",
     "date": "2026-12-25T15:04:58+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-25-monster-redesign.md",
-    "title": "마물 16종의 체형과 동작을 다시 그린 전투 화면",
-    "date": "2026-12-25T14:58:48+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-25-pose-mesh.md",
