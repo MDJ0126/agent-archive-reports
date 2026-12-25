@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-21-runeprint-layout.md",
+    "title": "컴포넌트 뷰와 이벤트 그래프, 행동 트리를 한 문서에서 전환",
+    "date": "2026-12-26T07:37:00+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-26-goblin-roster-22-v3.md",
     "title": "고블린 7종 최종 시안 적용과 제작대 22명 비교",
     "date": "2026-12-26T07:36:41+09:00"
@@ -108,11 +113,6 @@
     "path": "projects/runekra-engine/posts/2026-12-25-metadata.md",
     "title": "RuneMeta로 에셋 이동 추적과 음원 출처 관리",
     "date": "2026-12-26T07:20:33+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-25-api.md",
-    "title": "오프라인 API 문서와 개별 실행 예제",
-    "date": "2026-12-26T07:20:03+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-26-goblin-roles-v3.md",
