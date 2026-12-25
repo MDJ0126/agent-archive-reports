@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-26-estate-lake.md",
+    "title": "영지 확대에 맞춰 이동하는 네 방향 물가와 숲",
+    "date": "2026-12-26T08:02:50+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-26-production-roster-22-v4.md",
     "title": "고블린 얼굴 조정 후 제작대 캐릭터 22명",
     "date": "2026-12-26T07:53:39+09:00"
@@ -273,11 +278,6 @@
     "path": "projects/runekra-engine/posts/2026-12-25-resolution.md",
     "title": "화면 너비를 고정하는 해상도 설정과 입력 변환",
     "date": "2026-12-25T00:54:53+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-25-aspect-compare.md",
-    "title": "1080×1920과 1080×2400에서 마을·전투 화면 비교",
-    "date": "2026-12-25T00:36:15+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-25-local-lights.md",
