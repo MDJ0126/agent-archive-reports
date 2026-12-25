@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-23-bt-query.md",
+    "title": "서비스 주기와 조건 중단, EQS 후보 비교",
+    "date": "2026-12-26T07:37:13+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-21-runeprint-layout.md",
     "title": "컴포넌트 뷰와 이벤트 그래프, 행동 트리를 한 문서에서 전환",
     "date": "2026-12-26T07:37:00+09:00"
@@ -108,11 +113,6 @@
     "path": "projects/runekra-engine/posts/2026-12-25-store-demo.md",
     "title": "Steam 테스트 빌드와 STOVE·플랫폼별 데모 정책",
     "date": "2026-12-26T07:20:45+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-25-metadata.md",
-    "title": "RuneMeta로 에셋 이동 추적과 음원 출처 관리",
-    "date": "2026-12-26T07:20:33+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-26-goblin-roles-v3.md",
