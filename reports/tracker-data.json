@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-23-coop.md",
+    "title": "2D와 3D에서 서로 다른 역할을 맡는 로컬 협동 플레이",
+    "date": "2026-12-26T07:39:33+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-23-rts-tps.md",
     "title": "균열 전선과 야간 탈출의 캐릭터와 전투 화면",
     "date": "2026-12-26T07:39:23+09:00"
