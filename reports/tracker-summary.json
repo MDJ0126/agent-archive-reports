@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-26-rune-enemy-power.md",
+    "title": "적 등급별 공격력 계산을 루네프린트로 이전",
+    "date": "2026-12-26T07:12:07+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-26-gate-roof.md",
     "title": "성벽 중심에 용마루를 맞춘 성문 기와지붕",
     "date": "2026-12-26T07:04:52+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/lumern/posts/2026-12-25-logical-resolution.md",
     "title": "360×800 기준 카메라와 1080×2400 마을·전투 화면 검증",
     "date": "2026-12-25T00:21:40+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-24-1080-filter.md",
-    "title": "1080×2400 마을과 전투 화면의 도트 선명도 확인",
-    "date": "2026-12-24T23:39:47+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
