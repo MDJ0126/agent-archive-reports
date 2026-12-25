@@ -11,6 +11,18 @@ date: 2026-12-26T07:19:55+09:00
 
 ## 작업 결과
 
+![2D 스프라이트의 변형 메시를 절단하고 분리된 조각을 확인했습니다.](../assets/capture-deformation-1609.png)
+
+2D 스프라이트의 변형 메시를 절단하고 분리된 조각을 확인했습니다.
+
+![3D 구체를 자른 뒤의 표면과 절단면입니다.](../assets/capture-deformation-1598.png)
+
+3D 구체를 자른 뒤의 표면과 절단면입니다.
+
+![캐릭터 골격에 적용한 관절 제약을 확인했습니다.](../assets/capture-deformation-1602.png)
+
+캐릭터 골격에 적용한 관절 제약을 확인했습니다.
+
 ![GPU 정점 변형과 메시 충돌·절단·관절 모터 요약](../assets/2026-12-25-deformation.png)
 
 **작업 기록 · 2026년 12월 24~25일**  
@@ -27,6 +39,9 @@ date: 2026-12-26T07:19:55+09:00
 
 ## 첨부
 
+- [2D 스프라이트의 변형 메시를 절단하고 분리된 조각을 확인했습니다.](../assets/capture-deformation-1609.png)
+- [3D 구체를 자른 뒤의 표면과 절단면입니다.](../assets/capture-deformation-1598.png)
+- [캐릭터 골격에 적용한 관절 제약을 확인했습니다.](../assets/capture-deformation-1602.png)
 - [작업 요약 도표](../assets/2026-12-25-deformation.png)
 
 #루네크라-엔진 #RuneKra #물리 #메시충돌 #GPU #소프트바디 #관절모터
