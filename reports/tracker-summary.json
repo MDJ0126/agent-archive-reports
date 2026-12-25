@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-26-goblin-roles-v2.md",
+    "title": "직업별 장비와 자세를 살린 고블린 7종 시안",
+    "date": "2026-12-26T07:12:21+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-26-rune-enemy-power.md",
     "title": "적 등급별 공격력 계산을 루네프린트로 이전",
     "date": "2026-12-26T07:12:07+09:00"
@@ -138,11 +143,6 @@
     "path": "projects/camp-guardian/posts/2026-12-25-crimson-halberd.md",
     "title": "붉은 깃과 세운 도끼창을 갖춘 장도끼병",
     "date": "2026-12-25T18:47:39+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-25-axe-guard-red-plume.md",
-    "title": "장도끼병의 붉은 투구 깃과 망토 방향 조정",
-    "date": "2026-12-25T18:32:43+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-25-combat-chains.md",
