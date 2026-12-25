@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-26-rune-attack.md",
+    "title": "기본 피격 계산을 루네프린트로 이전하고 전투 노드 등록 정리",
+    "date": "2026-12-26T07:14:00+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-21-studio.md",
     "title": "프로젝트 허브와 씬·게임 뷰의 공통 조작",
     "date": "2026-12-26T07:13:53+09:00"
