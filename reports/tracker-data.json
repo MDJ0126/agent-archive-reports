@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-23-project-values.md",
+    "title": "프로젝트 값과 번역 표를 코드·그래프에서 함께 사용",
+    "date": "2026-12-26T07:21:50+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-26-setup.md",
     "title": "SDK 관리자와 Windows 첫 실행 도구 준비",
     "date": "2026-12-26T07:21:32+09:00"
