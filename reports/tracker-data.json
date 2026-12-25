@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-25-local-lights.md",
+    "title": "지역 광원의 그림자와 캐릭터 조명 비교",
+    "date": "2026-12-26T07:43:11+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-24-morph.md",
     "title": "GLB 모프 가중치 변화에 따른 Pip의 표정 비교",
     "date": "2026-12-26T07:43:01+09:00"
