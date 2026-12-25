@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-23-stage-edit.md",
+    "title": "2D 편대와 3D 러너 코스를 편집한 뒤 플레이로 확인",
+    "date": "2026-12-26T07:39:02+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-23-scene-selection.md",
     "title": "씬 클릭 선택과 다중 정렬, 3D 변형 핸들",
     "date": "2026-12-26T07:38:44+09:00"
@@ -108,11 +113,6 @@
     "path": "projects/runekra-engine/posts/2026-12-22-custom-events.md",
     "title": "프로젝트 노드와 이벤트를 검색에서 구분하는 방법",
     "date": "2026-12-26T07:30:30+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-22-break-pins.md",
-    "title": "복합 값을 핀에서 펼치거나 Break 노드로 분해하기",
-    "date": "2026-12-26T07:30:22+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-26-goblin-roles-v3.md",
