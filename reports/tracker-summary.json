@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-25-sdk-progress.md",
+    "title": "SDK 설치 단계별 진행과 재검사 화면",
+    "date": "2026-12-26T07:43:21+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-25-local-lights.md",
     "title": "지역 광원의 그림자와 캐릭터 조명 비교",
     "date": "2026-12-26T07:43:11+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-engine/posts/2026-12-23-stage-edit.md",
     "title": "2D 편대와 3D 러너 코스를 편집한 뒤 플레이로 확인",
     "date": "2026-12-26T07:39:02+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-23-scene-selection.md",
-    "title": "씬 클릭 선택과 다중 정렬, 3D 변형 핸들",
-    "date": "2026-12-26T07:38:44+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-26-goblin-roster-22-v3.md",
