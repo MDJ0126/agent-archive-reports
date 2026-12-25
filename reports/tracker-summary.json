@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-25-tasks.md",
+    "title": "백그라운드 작업 진행률과 취소 처리 통합",
+    "date": "2026-12-26T07:21:02+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-25-store-demo.md",
     "title": "Steam 테스트 빌드와 STOVE·플랫폼별 데모 정책",
     "date": "2026-12-26T07:20:45+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/runekra-engine/posts/2026-12-21-editor-data.md",
     "title": "데이터 표와 커스텀 인스펙터, 저장 데이터 관리",
     "date": "2026-12-26T07:14:46+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-21-diagnostics.md",
-    "title": "프레임 분석과 MCP 검사 도구, Git 변경 검토",
-    "date": "2026-12-26T07:14:32+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-26-rune-attack.md",
