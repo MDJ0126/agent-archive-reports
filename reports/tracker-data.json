@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-23-shader-library.md",
+    "title": "셰이더 템플릿에서 효과를 만들고 원본과 비교하기",
+    "date": "2026-12-26T07:40:53+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-24-steam-check.md",
     "title": "Steam 테스트 ID 경고와 네 가지 게임 실행 검사",
     "date": "2026-12-26T07:40:44+09:00"

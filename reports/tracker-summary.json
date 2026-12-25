@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-23-shader-library.md",
+    "title": "셰이더 템플릿에서 효과를 만들고 원본과 비교하기",
+    "date": "2026-12-26T07:40:53+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-24-steam-check.md",
     "title": "Steam 테스트 ID 경고와 네 가지 게임 실행 검사",
     "date": "2026-12-26T07:40:44+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/runekra-engine/posts/2026-12-21-data-grid.md",
     "title": "XLSX 표 편집기에서 밝은 테마와 어두운 테마 비교",
     "date": "2026-12-26T07:35:44+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-21-graph-history.md",
-    "title": "그래프에서 노드 그룹과 메모를 저장하고 다시 열기",
-    "date": "2026-12-26T07:34:41+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-26-archive-empty-boards-deployment.md",
