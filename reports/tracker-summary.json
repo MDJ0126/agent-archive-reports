@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-23-debugger.md",
+    "title": "RunePrint 함수 안으로 들어가 대기와 복귀 추적",
+    "date": "2026-12-26T07:37:38+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-22-window-tabs.md",
     "title": "파일 탭이 넘칠 때의 이동과 환경설정",
     "date": "2026-12-26T07:37:30+09:00"
@@ -108,11 +113,6 @@
     "path": "projects/runekra-engine/posts/2026-12-26-setup.md",
     "title": "SDK 관리자와 Windows 첫 실행 도구 준비",
     "date": "2026-12-26T07:21:32+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-25-tasks.md",
-    "title": "백그라운드 작업 진행률과 취소 처리 통합",
-    "date": "2026-12-26T07:21:02+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-26-goblin-roles-v3.md",
