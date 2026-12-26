@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-26-node-editor-review.md",
+    "title": "루네크라 엔진 공통 노드 편집기 개선 순서",
+    "date": "2026-12-26T17:13:13+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-26-node-editor-review.md",
     "title": "루멜른 스킬과 마물 행동 트리 편집 개선안",
     "date": "2026-12-26T17:13:01+09:00"
@@ -303,11 +308,6 @@
     "path": "projects/runekra-engine/posts/2026-12-25-store-demo.md",
     "title": "Steam 테스트 빌드와 STOVE·플랫폼별 데모 정책",
     "date": "2026-12-25T18:00:31+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-25-api-results.md",
-    "title": "내장 도움말에서 API 예제와 결과 이미지를 찾는 방법",
-    "date": "2026-12-25T17:56:50+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
