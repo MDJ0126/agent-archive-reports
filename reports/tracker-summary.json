@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-26-estate-grid.md",
+    "title": "영지 성벽과 건물 사이 간격 조정 및 본관 재설계",
+    "date": "2026-12-26T21:18:26+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-26-story-replay.md",
     "title": "삽화 여덟 장과 영지 첫걸음 이야기 다시 보기",
     "date": "2026-12-26T21:08:07+09:00"
@@ -213,11 +218,6 @@
     "path": "projects/camp-guardian/posts/2026-12-26-flow-combat.md",
     "title": "캠프 가디언 전투와 원정 규칙을 노드에서 조정하기",
     "date": "2026-12-26T10:27:42+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-26-flow-growth.md",
-    "title": "루멜른 성장과 출전 규칙을 루네프린트로 편집하기",
-    "date": "2026-12-26T10:25:54+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-26-studio-table-editors.md",
