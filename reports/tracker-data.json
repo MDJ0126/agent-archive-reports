@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-26-node-editor-review.md",
+    "title": "캠프 가디언 전투 노드와 행동 트리 편집 개선안",
+    "date": "2026-12-26T17:12:43+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-26-skill-nodes-capture.md",
     "title": "루멜른 스킬 이벤트와 전투 계산 노드 캡처",
     "date": "2026-12-26T17:00:07+09:00"
