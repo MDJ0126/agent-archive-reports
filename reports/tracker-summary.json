@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-26-economy.md",
+    "title": "하루 두 번 접속하는 영지 경제와 영웅 성장 속도 검산",
+    "date": "2026-12-26T18:46:42+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-26-node-studio.md",
     "title": "공통 노드 편집기와 두 게임의 그래프 탐색 개선",
     "date": "2026-12-26T18:34:02+09:00"
@@ -278,11 +283,6 @@
     "path": "projects/lumern/posts/2026-12-26-gate-interior.md",
     "title": "같은 기와 성문의 정면과 영지 안쪽에서 본 뒷면",
     "date": "2026-12-26T06:59:11+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-26-domain-gates.md",
-    "title": "서로 다른 네 성문과 다리를 넓혀도 이어지는 성벽",
-    "date": "2026-12-26T06:51:35+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-26-source-design.md",
