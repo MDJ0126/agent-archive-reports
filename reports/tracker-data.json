@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-26-flow-runtime.md",
+    "title": "루네크라 엔진 루네프린트 분기와 행동 트리 실행 검증",
+    "date": "2026-12-26T10:43:35+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-26-game-data-summary-sheets.md",
     "title": "게임 데이터 표에 타입 행과 여러 시트, 양방향 Summary 적용",
     "date": "2026-12-26T10:33:46+09:00"
