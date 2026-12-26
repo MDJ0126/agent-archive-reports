@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-26-nodeonly-combat.md",
+    "title": "캠프 가디언의 전투 루네프린트를 JSON 노드로 통일",
+    "date": "2026-12-26T13:37:23+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-26-ruststyle-runtime.md",
     "title": "루네크라 엔진의 Rune 2 문법과 노드 편집, 실행 검증",
     "date": "2026-12-26T13:17:44+09:00"
