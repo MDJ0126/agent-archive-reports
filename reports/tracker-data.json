@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-26-priority-combat.md",
+    "title": "캠프 가디언 방어전과 성장 시스템 개선 우선순위",
+    "date": "2026-12-26T14:29:53+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-26-nodeonly-runtime.md",
     "title": "루네프린트와 행동 트리를 노드 전용 편집기로 통일",
     "date": "2026-12-26T13:42:21+09:00"

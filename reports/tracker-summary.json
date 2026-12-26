@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-26-priority-combat.md",
+    "title": "캠프 가디언 방어전과 성장 시스템 개선 우선순위",
+    "date": "2026-12-26T14:29:53+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-26-nodeonly-runtime.md",
     "title": "루네프린트와 행동 트리를 노드 전용 편집기로 통일",
     "date": "2026-12-26T13:42:21+09:00"
@@ -243,11 +248,6 @@
     "path": "projects/camp-guardian/posts/2026-12-26-knight-roster-visor-plume.md",
     "title": "기사단 7인 대표 이미지 적용과 투구 및 깃 보정",
     "date": "2026-12-26T01:31:33+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-26-crossbowman-watchtower-winter.md",
-    "title": "석궁병 디자인 두 가지 비교",
-    "date": "2026-12-26T00:39:53+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-25-tasks.md",
