@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-26-wire-routing.md",
+    "title": "캠프 가디언 방어 설정과 전투 트리 배선 정리",
+    "date": "2026-12-26T19:55:38+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-26-pacific-vault.md",
     "title": "태평양 시간 기준 영지 금고와 저녁 일괄 수령",
     "date": "2026-12-26T19:25:45+09:00"
@@ -278,11 +283,6 @@
     "path": "projects/camp-guardian/posts/2026-12-26-rune-attack.md",
     "title": "기본 피격 계산을 루네프린트로 이전하고 전투 노드 등록 정리",
     "date": "2026-12-26T07:14:00+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-26-goblin-roles-v2.md",
-    "title": "직업별 장비와 자세를 살린 고블린 7종 시안",
-    "date": "2026-12-26T07:12:21+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-26-rune-enemy-power.md",
