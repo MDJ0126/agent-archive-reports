@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-26-nodeonly-growth.md",
+    "title": "루멜른의 전투·성장 계산 그래프를 JSON으로 통일",
+    "date": "2026-12-26T13:41:38+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-26-nodeonly-combat.md",
     "title": "캠프 가디언의 전투 루네프린트를 JSON 노드로 통일",
     "date": "2026-12-26T13:37:23+09:00"

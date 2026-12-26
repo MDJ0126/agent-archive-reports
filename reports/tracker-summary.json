@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-26-nodeonly-growth.md",
+    "title": "루멜른의 전투·성장 계산 그래프를 JSON으로 통일",
+    "date": "2026-12-26T13:41:38+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-26-nodeonly-combat.md",
     "title": "캠프 가디언의 전투 루네프린트를 JSON 노드로 통일",
     "date": "2026-12-26T13:37:23+09:00"
@@ -303,11 +308,6 @@
     "path": "projects/lumern/posts/2026-12-25-replay-rematch.md",
     "title": "루멜른 동작 575개 재생 비교와 반복 연출 수정",
     "date": "2026-12-25T17:33:00+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-25-action-motion.md",
-    "title": "동료 115명의 평타와 스킬 동작 575개 재설계 및 중복 검사",
-    "date": "2026-12-25T16:37:20+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
