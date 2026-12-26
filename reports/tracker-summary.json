@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-26-integration-audit.md",
+    "title": "루멜른의 루네크라 엔진 연동 현황과 개선 순서",
+    "date": "2026-12-26T14:59:07+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-26-p2-combat.md",
     "title": "캠프 가디언의 루네크라 엔진 연동 개선 PART 12~18",
     "date": "2026-12-26T14:54:09+09:00"
@@ -303,11 +308,6 @@
     "path": "projects/runekra-engine/posts/2026-12-25-api-results.md",
     "title": "내장 도움말에서 API 예제와 결과 이미지를 찾는 방법",
     "date": "2026-12-25T17:56:50+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-25-replay-rematch.md",
-    "title": "루멜른 동작 575개 재생 비교와 반복 연출 수정",
-    "date": "2026-12-25T17:33:00+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
