@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-26-engine-integration.md",
+    "title": "루멜른의 엔진 연동 12개 항목 적용과 회귀 검증",
+    "date": "2026-12-26T15:45:43+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-26-integration-audit.md",
     "title": "루멜른의 루네크라 엔진 연동 현황과 개선 순서",
     "date": "2026-12-26T14:59:07+09:00"
@@ -278,11 +283,6 @@
     "path": "projects/lumern/posts/2026-12-25-human-classes.md",
     "title": "기사 대검과 궁수 연사를 중심으로 직업별 타격 범위와 연출 개선",
     "date": "2026-12-25T19:13:20+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-25-combat-chains.md",
-    "title": "루멜른 115명의 연속 공격과 타격별 판정 검증",
-    "date": "2026-12-25T18:32:03+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-25-tearing.md",

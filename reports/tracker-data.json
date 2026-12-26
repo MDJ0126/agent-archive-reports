@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-26-engine-integration.md",
+    "title": "루멜른의 엔진 연동 12개 항목 적용과 회귀 검증",
+    "date": "2026-12-26T15:45:43+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-26-integration-audit.md",
     "title": "루멜른의 루네크라 엔진 연동 현황과 개선 순서",
     "date": "2026-12-26T14:59:07+09:00"
