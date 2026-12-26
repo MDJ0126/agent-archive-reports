@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-26-branch-routing.md",
+    "title": "분기 그래프의 가로 배치와 배선 교차 줄이기",
+    "date": "2026-12-26T23:06:30+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-26-branch-routing.md",
     "title": "훈련 계산의 긴 배선을 분리하고 실행 흐름을 가로로 펼치기",
     "date": "2026-12-26T23:02:20+09:00"
