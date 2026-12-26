@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-26-compact-rows.md",
+    "title": "루멜른 비용 설정의 변수 15개를 네 줄로 자동 정리",
+    "date": "2026-12-26T20:41:01+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-26-workshop-rewards.md",
     "title": "건물별 수확과 재화 입금 연출 및 전체 수급처",
     "date": "2026-12-26T20:38:55+09:00"
@@ -238,11 +243,6 @@
     "path": "projects/runekra-engine/posts/2026-12-26-graph-runtime.md",
     "title": "루네프린트 단일 원본 편집과 행동 트리·프로젝트 계산 노드 통합",
     "date": "2026-12-26T08:11:24+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-26-graph-growth.md",
-    "title": "성장과 전투 규칙 7개를 루네프린트 계산 노드로 등록",
-    "date": "2026-12-26T08:10:23+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-26-production-roster-22-v5.md",
