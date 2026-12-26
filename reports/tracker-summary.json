@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-26-graph-persistence.md",
+    "title": "캠프 가디언 카드 효과 함수 추출과 전투 작업 배선 복원",
+    "date": "2026-12-26T19:14:52+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-26-economy.md",
     "title": "하루 두 번 접속하는 영지 경제와 영웅 성장 속도 검산",
     "date": "2026-12-26T18:46:42+09:00"
@@ -273,11 +278,6 @@
     "path": "projects/lumern/posts/2026-12-26-gate-roof.md",
     "title": "성벽 중심에 용마루를 맞춘 성문 기와지붕",
     "date": "2026-12-26T07:04:52+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-26-goblin-roster-22.md",
-    "title": "고블린 11종 교체 후 제작대 캐릭터 22명",
-    "date": "2026-12-26T06:59:37+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-26-gate-interior.md",
