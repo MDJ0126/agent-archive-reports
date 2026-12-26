@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-26-wire-routing.md",
+    "title": "루멜른 비용 설정과 훈련 수식 배선 정리",
+    "date": "2026-12-26T19:57:02+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-26-wire-routing.md",
     "title": "캠프 가디언 방어 설정과 전투 트리 배선 정리",
     "date": "2026-12-26T19:55:38+09:00"
@@ -283,11 +288,6 @@
     "path": "projects/camp-guardian/posts/2026-12-26-rune-attack.md",
     "title": "기본 피격 계산을 루네프린트로 이전하고 전투 노드 등록 정리",
     "date": "2026-12-26T07:14:00+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-26-rune-enemy-power.md",
-    "title": "적 등급별 공격력 계산을 루네프린트로 이전",
-    "date": "2026-12-26T07:12:07+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-26-source-design.md",
