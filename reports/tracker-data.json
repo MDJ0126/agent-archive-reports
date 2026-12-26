@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-26-studio-table-editors.md",
+    "title": "팩터와 언어 테이블을 독립 도킹 탭으로 분리하고 데이터 편집기에 파일별 탭 추가",
+    "date": "2026-12-26T09:57:51+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-26-routing-runtime.md",
     "title": "루네프린트 이벤트와 행동 트리의 네이티브 실행 범위 확대",
     "date": "2026-12-26T09:45:47+09:00"
