@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-26-game-data-summary-sheets.md",
+    "title": "게임 데이터 표에 타입 행과 여러 시트, 양방향 Summary 적용",
+    "date": "2026-12-26T10:33:46+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-26-flow-combat.md",
     "title": "캠프 가디언 전투와 원정 규칙을 노드에서 조정하기",
     "date": "2026-12-26T10:27:42+09:00"
