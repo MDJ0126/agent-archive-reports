@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-26-pacific-vault.md",
+    "title": "태평양 시간 기준 영지 금고와 저녁 일괄 수령",
+    "date": "2026-12-26T19:25:45+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-26-graph-persistence.md",
     "title": "루네크라 엔진 배선과 즐겨찾기 복원 및 함수 추출 개선",
     "date": "2026-12-26T19:24:37+09:00"
@@ -283,11 +288,6 @@
     "path": "projects/lumern/posts/2026-12-26-rune-enemy-power.md",
     "title": "적 등급별 공격력 계산을 루네프린트로 이전",
     "date": "2026-12-26T07:12:07+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-26-gate-roof.md",
-    "title": "성벽 중심에 용마루를 맞춘 성문 기와지붕",
-    "date": "2026-12-26T07:04:52+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-26-source-design.md",
