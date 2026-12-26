@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-26-node-editor-review.md",
+    "title": "루멜른 스킬과 마물 행동 트리 편집 개선안",
+    "date": "2026-12-26T17:13:01+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-26-node-editor-review.md",
     "title": "캠프 가디언 전투 노드와 행동 트리 편집 개선안",
     "date": "2026-12-26T17:12:43+09:00"
