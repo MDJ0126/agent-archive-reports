@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-26-wire-routing.md",
+    "title": "루네크라 엔진 노드 정리 시 배선 겹침 완화",
+    "date": "2026-12-26T20:03:36+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-26-wire-routing.md",
     "title": "루멜른 비용 설정과 훈련 수식 배선 정리",
     "date": "2026-12-26T19:57:02+09:00"

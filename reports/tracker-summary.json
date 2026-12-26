@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-26-wire-routing.md",
+    "title": "루네크라 엔진 노드 정리 시 배선 겹침 완화",
+    "date": "2026-12-26T20:03:36+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-26-wire-routing.md",
     "title": "루멜른 비용 설정과 훈련 수식 배선 정리",
     "date": "2026-12-26T19:57:02+09:00"
@@ -303,11 +308,6 @@
     "path": "projects/runekra-engine/posts/2026-12-25-tasks.md",
     "title": "백그라운드 작업 진행률과 취소 처리 통합",
     "date": "2026-12-25T21:00:14+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-25-sdk-progress.md",
-    "title": "SDK 설치 단계별 진행과 재검사 화면",
-    "date": "2026-12-25T19:39:33+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
