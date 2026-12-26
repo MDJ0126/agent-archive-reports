@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-27-spring-citadel-workshop.md",
+    "title": "봄날의 성곽 초원에 제작대 캐릭터 22명 배치",
+    "date": "2026-12-27T01:40:30+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-27-commander-maps-and-spring-citadel.md",
     "title": "지휘관 전장 10종 비교와 봄날의 성곽 초원 콘셉트",
     "date": "2026-12-27T01:10:16+09:00"
@@ -293,11 +298,6 @@
     "path": "projects/camp-guardian/posts/2026-12-26-graph-combat.md",
     "title": "전투와 행동 트리의 계산 규칙 9개를 루네프린트로 연결",
     "date": "2026-12-26T08:08:42+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-26-crossbow-open-helm.md",
-    "title": "석궁병 투구의 황동 코받침 제거",
-    "date": "2026-12-26T08:05:50+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-26-archive-empty-boards-deployment.md",
