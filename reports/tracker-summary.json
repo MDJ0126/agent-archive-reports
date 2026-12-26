@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-26-ruststyle-combat.md",
+    "title": "캠프 가디언의 카드와 전투 규칙을 루네프린트에서 편집하기",
+    "date": "2026-12-26T13:12:34+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-26-ruststyle-growth.md",
     "title": "루멜른의 루네프린트 문법 이전과 영웅 성장 규칙",
     "date": "2026-12-26T13:11:01+09:00"
@@ -228,11 +233,6 @@
     "path": "projects/camp-guardian/posts/2026-12-26-halberdier-visor-applied.md",
     "title": "장도끼병 중간 폭 투구 적용과 기사단 7인 비교",
     "date": "2026-12-26T00:34:15+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-26-halberdier-visor-fit.md",
-    "title": "장도끼병 투구의 중간 폭 시안",
-    "date": "2026-12-26T00:28:35+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-25-tasks.md",
