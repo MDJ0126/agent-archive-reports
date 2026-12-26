@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-26-skill-reload-scope.md",
+    "title": "루네프린트 수식과 스킬 연출의 변경 반영 시점",
+    "date": "2026-12-26T15:55:56+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-26-engine-integration.md",
     "title": "루멜른의 엔진 연동 12개 항목 적용과 회귀 검증",
     "date": "2026-12-26T15:45:43+09:00"
