@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-26-table-context-menus.md",
+    "title": "데이터 편집기 도구 모음과 셀·행·열 우클릭 메뉴",
+    "date": "2026-12-26T13:01:34+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-26-game-data-excel-formulas.md",
     "title": "게임 데이터 편집기에 엑셀 수식과 선택 셀 기준 틀 고정 추가",
     "date": "2026-12-26T12:32:02+09:00"
