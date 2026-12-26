@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-26-building-sfx.md",
+    "title": "건물 선택부터 수확과 입금까지 이어지는 효과음",
+    "date": "2026-12-26T20:58:30+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-26-compact-rows.md",
     "title": "루네프린트의 긴 실행 흐름을 여러 줄로 정리하고 우회 배선까지 화면에 맞추기",
     "date": "2026-12-26T20:44:59+09:00"
