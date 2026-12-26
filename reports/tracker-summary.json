@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-27-studio24-pause.md",
+    "title": "네 게임 제작 도구와 협동 플레이 중간 점검",
+    "date": "2026-12-27T01:03:19+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-27-three-battlefields.md",
     "title": "성문과 황혼 전쟁터, 달빛 고성에서 인간과 고블린 대치 비교",
     "date": "2026-12-27T00:59:13+09:00"
@@ -303,11 +308,6 @@
     "path": "projects/codex-config/posts/2026-12-26-archive-empty-boards.md",
     "title": "일지와 보고서가 비었을 때 안내와 게시판 이동 버튼 표시",
     "date": "2026-12-26T07:30:45+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-26-archive.md",
-    "title": "루네크라 엔진 프로젝트 등록과 12월 21~26일 작업 목차",
-    "date": "2026-12-26T07:22:24+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
