@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-26-workshop-rewards.md",
+    "title": "건물별 수확과 재화 입금 연출 및 전체 수급처",
+    "date": "2026-12-26T20:38:55+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-26-compact-rows.md",
     "title": "캠프 가디언 방어 설정을 네 줄로 자동 정리",
     "date": "2026-12-26T20:32:17+09:00"
@@ -253,11 +258,6 @@
     "path": "projects/camp-guardian/posts/2026-12-26-crossbow-open-helm.md",
     "title": "석궁병 투구의 황동 코받침 제거",
     "date": "2026-12-26T08:05:50+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-26-estate-lake.md",
-    "title": "영지 확대에 맞춰 이동하는 네 방향 물가와 숲",
-    "date": "2026-12-26T08:02:50+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-26-production-roster-22-v4.md",
