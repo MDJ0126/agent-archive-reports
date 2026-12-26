@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-26-routing-growth.md",
+    "title": "공격 준비부터 타격과 복귀까지 루네프린트로 조정하기",
+    "date": "2026-12-26T09:40:11+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-26-routing-combat.md",
     "title": "공격 순번과 표적 우선순위를 루네프린트에서 조정하기",
     "date": "2026-12-26T09:37:57+09:00"
@@ -268,11 +273,6 @@
     "path": "projects/lumern/posts/2026-12-25-hero-skills.md",
     "title": "동료별 필살기와 무기별 자동 기술 확인",
     "date": "2026-12-25T15:20:51+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-25-village-growth.md",
-    "title": "9×9 이후에도 네 면씩 커지는 마을 영지",
-    "date": "2026-12-25T15:17:30+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-25-pose-mesh.md",
