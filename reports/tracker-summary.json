@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-26-node-studio.md",
+    "title": "전투 노드와 공통 행동 트리 편집기 연결",
+    "date": "2026-12-26T18:28:11+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-26-node-studio.md",
     "title": "모로 Q의 데이터·수식 탐색과 몬스터 행동 확인",
     "date": "2026-12-26T18:24:55+09:00"
@@ -263,11 +268,6 @@
     "path": "projects/lumern/posts/2026-12-26-gate-interior.md",
     "title": "같은 기와 성문의 정면과 영지 안쪽에서 본 뒷면",
     "date": "2026-12-26T06:59:11+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-26-mages-goblin-redesign.md",
-    "title": "마법사 4종 대표 도트 교체와 고블린 11종 리디자인 시안",
-    "date": "2026-12-26T06:54:05+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-26-domain-gates.md",
