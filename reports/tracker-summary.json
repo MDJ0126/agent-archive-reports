@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-26-p2-combat.md",
+    "title": "캠프 가디언의 루네크라 엔진 연동 개선 PART 12~18",
+    "date": "2026-12-26T14:54:09+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-26-priority-combat.md",
     "title": "캠프 가디언 방어전과 성장 시스템 개선 우선순위",
     "date": "2026-12-26T14:29:53+09:00"
@@ -243,11 +248,6 @@
     "path": "projects/runekra-engine/posts/2026-12-26-setup.md",
     "title": "SDK 관리자와 Windows 첫 실행 도구 준비",
     "date": "2026-12-26T01:32:24+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-26-knight-roster-visor-plume.md",
-    "title": "기사단 7인 대표 이미지 적용과 투구 및 깃 보정",
-    "date": "2026-12-26T01:31:33+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-25-tasks.md",
