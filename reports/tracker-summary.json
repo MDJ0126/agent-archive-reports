@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-26-ruststyle-growth.md",
+    "title": "루멜른의 루네프린트 문법 이전과 영웅 성장 규칙",
+    "date": "2026-12-26T13:11:01+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-26-table-context-menus.md",
     "title": "데이터 편집기 도구 모음과 셀·행·열 우클릭 메뉴",
     "date": "2026-12-26T13:01:34+09:00"
@@ -298,11 +303,6 @@
     "path": "projects/lumern/posts/2026-12-25-action-motion.md",
     "title": "동료 115명의 평타와 스킬 동작 575개 재설계 및 중복 검사",
     "date": "2026-12-25T16:37:20+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-25-hero-skill-kits.md",
-    "title": "동료 115명의 고유 기술 460개와 재생 도감",
-    "date": "2026-12-25T15:51:20+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-25-pose-mesh.md",
