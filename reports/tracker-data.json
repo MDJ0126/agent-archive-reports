@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-26-title-game-view-input.md",
+    "title": "계층 구조의 씬 아이콘과 게임뷰의 정지 중 입력 차단",
+    "date": "2026-12-26T17:17:16+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-26-node-editor-review.md",
     "title": "루네크라 엔진 공통 노드 편집기 개선 순서",
     "date": "2026-12-26T17:13:13+09:00"
