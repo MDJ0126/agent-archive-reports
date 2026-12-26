@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-26-skill-nodes-capture.md",
+    "title": "루멜른 스킬 이벤트와 전투 계산 노드 캡처",
+    "date": "2026-12-26T17:00:07+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-26-live-migration.md",
     "title": "루멜른 스킬과 연출, 위젯, 전투 이벤트 실시간 반영",
     "date": "2026-12-26T16:39:47+09:00"
@@ -273,11 +278,6 @@
     "path": "projects/runekra-engine/posts/2026-12-25-tasks.md",
     "title": "백그라운드 작업 진행률과 취소 처리 통합",
     "date": "2026-12-25T21:00:14+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-25-lumern-unique-cels.md",
-    "title": "동료 115명의 공격 자세와 460개 기술의 전용 PixelFX 도안",
-    "date": "2026-12-25T20:52:28+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-25-sdk-progress.md",

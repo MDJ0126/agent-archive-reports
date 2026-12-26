@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-26-skill-nodes-capture.md",
+    "title": "루멜른 스킬 이벤트와 전투 계산 노드 캡처",
+    "date": "2026-12-26T17:00:07+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-26-live-migration.md",
     "title": "루멜른 스킬과 연출, 위젯, 전투 이벤트 실시간 반영",
     "date": "2026-12-26T16:39:47+09:00"
