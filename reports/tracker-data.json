@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-26-compact-rows.md",
+    "title": "루네프린트의 긴 실행 흐름을 여러 줄로 정리하고 우회 배선까지 화면에 맞추기",
+    "date": "2026-12-26T20:44:59+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-26-compact-rows.md",
     "title": "루멜른 비용 설정의 변수 15개를 네 줄로 자동 정리",
     "date": "2026-12-26T20:41:01+09:00"
