@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-26-node-studio.md",
+    "title": "공통 노드 편집기와 두 게임의 그래프 탐색 개선",
+    "date": "2026-12-26T18:34:02+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-26-pastel-ruby.md",
     "title": "루네크라 엔진의 네 면 루비를 확대한 투명 아이콘",
     "date": "2026-12-26T18:31:13+09:00"
@@ -302,11 +307,6 @@
   {
     "path": "projects/runekra-engine/posts/2026-12-25-tearing.md",
     "title": "소프트바디 충격부터 표면 절단과 조각별 체적 보정까지",
-    "date": "2026-12-25T18:30:42+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-25-deformation.md",
-    "title": "GPU 정점 변형과 메시 충돌·절단·관절 모터",
     "date": "2026-12-25T18:30:42+09:00"
   },
   {
