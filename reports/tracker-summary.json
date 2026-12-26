@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-27-spring-character-colors.md",
+    "title": "초원 전장에서 캐릭터의 명암과 32색 팔레트 비교",
+    "date": "2026-12-27T01:55:07+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-27-controls-combat.md",
     "title": "남은 메뉴 아이콘을 도트로 교체하고 원정 전투 화면 확인",
     "date": "2026-12-27T01:52:20+09:00"
@@ -293,11 +298,6 @@
     "path": "projects/camp-guardian/posts/2026-12-26-production-roster-22-v5.md",
     "title": "석궁병 투구 수정 후 제작대 캐릭터 22명",
     "date": "2026-12-26T08:09:52+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-26-graph-combat.md",
-    "title": "전투와 행동 트리의 계산 규칙 9개를 루네프린트로 연결",
-    "date": "2026-12-26T08:08:42+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-26-archive-empty-boards-deployment.md",
