@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-26-reader-wires.md",
+    "title": "공유 조회 노드의 출력 핀을 받는 카드 순서로 표시하고 줄별 배선을 분리",
+    "date": "2026-12-26T22:03:09+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-26-reader-wires.md",
     "title": "캠프 가디언의 테이블과 데이터 에셋 배선을 받는 노드 순서로 정리",
     "date": "2026-12-26T22:02:09+09:00"
