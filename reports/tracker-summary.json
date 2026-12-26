@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-26-ruststyle-runtime.md",
+    "title": "루네크라 엔진의 Rune 2 문법과 노드 편집, 실행 검증",
+    "date": "2026-12-26T13:17:44+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-26-ruststyle-combat.md",
     "title": "캠프 가디언의 카드와 전투 규칙을 루네프린트에서 편집하기",
     "date": "2026-12-26T13:12:34+09:00"
@@ -303,11 +308,6 @@
     "path": "projects/lumern/posts/2026-12-25-action-motion.md",
     "title": "동료 115명의 평타와 스킬 동작 575개 재설계 및 중복 검사",
     "date": "2026-12-25T16:37:20+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-25-pose-mesh.md",
-    "title": "애니메이션 자세에 맞춰 판정면 갱신하기",
-    "date": "2026-12-25T14:50:03+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
