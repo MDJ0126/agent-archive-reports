@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-26-branch-routing.md",
+    "title": "훈련 계산의 긴 배선을 분리하고 실행 흐름을 가로로 펼치기",
+    "date": "2026-12-26T23:02:20+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-26-branch-routing.md",
     "title": "증원 계산의 분기 배선을 가로로 분리하고 교차 줄이기",
     "date": "2026-12-26T23:02:01+09:00"
@@ -138,11 +143,6 @@
     "path": "projects/camp-guardian/posts/2026-12-26-graph-persistence.md",
     "title": "캠프 가디언 카드 효과 함수 추출과 전투 작업 배선 복원",
     "date": "2026-12-26T19:14:52+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-26-economy.md",
-    "title": "하루 두 번 접속하는 영지 경제와 영웅 성장 속도 검산",
-    "date": "2026-12-26T18:46:42+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-26-node-studio.md",
