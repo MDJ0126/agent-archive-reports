@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-26-kingdom-economy.md",
+    "title": "쿠키런 킹덤과 루멜른의 생산·교역·영웅 성장 비교",
+    "date": "2026-12-26T22:27:00+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-26-workshop-outline.md",
     "title": "받을 수 있는 생산 건물을 금빛 외곽선으로 표시",
     "date": "2026-12-26T22:18:14+09:00"
@@ -163,11 +168,6 @@
     "path": "projects/runekra-engine/posts/2026-12-26-node-editor-review.md",
     "title": "루네크라 엔진 공통 노드 편집기 개선 순서",
     "date": "2026-12-26T17:13:13+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-26-node-editor-review.md",
-    "title": "루멜른 스킬과 마물 행동 트리 편집 개선안",
-    "date": "2026-12-26T17:13:01+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-26-node-editor-review.md",
