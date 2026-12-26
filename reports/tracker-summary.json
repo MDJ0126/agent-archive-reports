@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-26-compact-rows.md",
+    "title": "캠프 가디언 방어 설정을 네 줄로 자동 정리",
+    "date": "2026-12-26T20:32:17+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-26-claim-clock.md",
     "title": "금고 6시간 타이머에 가입 시각과 개인별 수령 기록 적용",
     "date": "2026-12-26T20:15:02+09:00"
@@ -288,11 +293,6 @@
     "path": "projects/camp-guardian/posts/2026-12-26-goblin-roles-v3.md",
     "title": "고블린 투석병 자세 복원과 뼈 주술사·독창 사냥꾼 수정안",
     "date": "2026-12-26T07:19:39+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-26-rune-attack.md",
-    "title": "기본 피격 계산을 루네프린트로 이전하고 전투 노드 등록 정리",
-    "date": "2026-12-26T07:14:00+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-26-source-design.md",
