@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-26-routing-runtime.md",
+    "title": "루네프린트 이벤트와 행동 트리의 네이티브 실행 범위 확대",
+    "date": "2026-12-26T09:45:47+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-26-routing-growth.md",
     "title": "공격 준비부터 타격과 복귀까지 루네프린트로 조정하기",
     "date": "2026-12-26T09:40:11+09:00"
@@ -303,11 +308,6 @@
     "path": "projects/runekra-engine/posts/2026-12-24-ai-workflows.md",
     "title": "MCP에서 그래프 편집과 게임 상태 복원 자동화",
     "date": "2026-12-24T23:21:09+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-24-platforms.md",
-    "title": "플레이어 설정과 게임 서비스, 배포 크기 최적화",
-    "date": "2026-12-24T22:25:13+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-18-activity-3121.md",
