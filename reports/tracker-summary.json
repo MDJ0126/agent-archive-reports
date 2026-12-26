@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-26-flow-growth.md",
+    "title": "루멜른 성장과 출전 규칙을 루네프린트로 편집하기",
+    "date": "2026-12-26T10:25:54+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-26-studio-table-editors.md",
     "title": "팩터와 언어 테이블을 독립 도킹 탭으로 분리하고 데이터 편집기에 파일별 탭 추가",
     "date": "2026-12-26T09:57:51+09:00"
@@ -278,11 +283,6 @@
     "path": "projects/lumern/posts/2026-12-25-hero-skill-kits.md",
     "title": "동료 115명의 고유 기술 460개와 재생 도감",
     "date": "2026-12-25T15:51:20+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-25-hero-skills.md",
-    "title": "동료별 필살기와 무기별 자동 기술 확인",
-    "date": "2026-12-25T15:20:51+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-25-pose-mesh.md",
