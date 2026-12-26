@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-27-expedition-lineup.md",
+    "title": "원정에 함께할 동료 네 명을 직접 편성하기",
+    "date": "2026-12-27T00:27:11+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-26-village-speech.md",
     "title": "영지 동료의 도트 말풍선",
     "date": "2026-12-27T00:00:12+09:00"
@@ -118,11 +123,6 @@
     "path": "projects/lumern/posts/2026-12-26-compact-rows.md",
     "title": "루멜른 비용 설정의 변수 15개를 네 줄로 자동 정리",
     "date": "2026-12-26T20:41:01+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-26-workshop-rewards.md",
-    "title": "건물별 수확과 재화 입금 연출 및 전체 수급처",
-    "date": "2026-12-26T20:38:55+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-26-compact-rows.md",
