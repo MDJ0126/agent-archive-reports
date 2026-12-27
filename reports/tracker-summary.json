@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-27-input-context-profile.md",
+    "title": "입력 탭에 표시되는 컨텍스트와 조작 프로필 지원 범위",
+    "date": "2026-12-27T17:46:51+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-27-project-input-actions.md",
     "title": "프로젝트 설정의 입력 탭과 인풋 시스템의 관계",
     "date": "2026-12-27T17:44:29+09:00"
@@ -273,11 +278,6 @@
     "path": "projects/camp-guardian/posts/2026-12-26-human-goblin-standoff.md",
     "title": "인간 11명과 고블린 11명의 전투 대치 장면",
     "date": "2026-12-26T18:16:02+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-26-title-game-view-input.md",
-    "title": "계층 구조의 씬 아이콘과 게임뷰의 정지 중 입력 차단",
-    "date": "2026-12-26T17:17:16+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-26-node-editor-review.md",
