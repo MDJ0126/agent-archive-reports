@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-27-cloudway-pip-zip.md",
+    "title": "구름길 질주의 Pip과 Zip이 계층 구조에 표시되는 이유",
+    "date": "2026-12-27T19:18:20+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-27-scene-actor-inspector.md",
     "title": "씬 계층 구조와 인스펙터에서 액터 편집하기",
     "date": "2026-12-27T19:15:52+09:00"
