@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-27-input-system-window.md",
+    "title": "인풋 시스템을 독립 편집 창으로 분리",
+    "date": "2026-12-27T19:08:38+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-27-build-player-windows.md",
     "title": "빌드 프로필 독립 창과 플레이어 설정 정리",
     "date": "2026-12-27T18:45:21+09:00"

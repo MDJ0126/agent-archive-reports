@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-27-input-system-window.md",
+    "title": "인풋 시스템을 독립 편집 창으로 분리",
+    "date": "2026-12-27T19:08:38+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-27-build-player-windows.md",
     "title": "빌드 프로필 독립 창과 플레이어 설정 정리",
     "date": "2026-12-27T18:45:21+09:00"
@@ -258,11 +263,6 @@
     "path": "projects/camp-guardian/posts/2026-12-26-compact-rows.md",
     "title": "캠프 가디언 방어 설정을 네 줄로 자동 정리",
     "date": "2026-12-26T20:32:17+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-26-wire-routing.md",
-    "title": "루네크라 엔진 노드 정리 시 배선 겹침 완화",
-    "date": "2026-12-26T20:03:36+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-26-wire-routing.md",
