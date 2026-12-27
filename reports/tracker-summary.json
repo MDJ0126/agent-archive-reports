@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-27-roden-128-sword-shield.md",
+    "title": "검방병 B안의 직검과 남색 방패 수정",
+    "date": "2026-12-27T22:41:22+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-27-roden-armor-fit-128.md",
     "title": "검방병 6등신 시안의 어깨와 다리 폭 조정",
     "date": "2026-12-27T22:36:28+09:00"
@@ -293,11 +298,6 @@
     "path": "projects/camp-guardian/posts/2026-12-26-node-studio.md",
     "title": "전투 노드와 공통 행동 트리 편집기 연결",
     "date": "2026-12-26T18:28:11+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-26-human-goblin-standoff.md",
-    "title": "인간 11명과 고블린 11명의 전투 대치 장면",
-    "date": "2026-12-26T18:16:02+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-26-archive-empty-boards-deployment.md",
