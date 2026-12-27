@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-27-hub-remove-project.md",
+    "title": "허브에서 프로젝트 목록 제거와 확인창 개선",
+    "date": "2026-12-27T13:12:36+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-27-production-tools.md",
     "title": "루네 게임 네 작품으로 확인한 캐릭터·후처리·편집 도구",
     "date": "2026-12-27T08:24:13+09:00"
@@ -283,11 +288,6 @@
     "path": "projects/camp-guardian/posts/2026-12-26-routing-combat.md",
     "title": "공격 순번과 표적 우선순위를 루네프린트에서 조정하기",
     "date": "2026-12-26T09:37:57+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-26-action-runtime.md",
-    "title": "루네프린트 액션 공유와 행동 트리 편집",
-    "date": "2026-12-26T09:13:29+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-26-action-combat.md",
