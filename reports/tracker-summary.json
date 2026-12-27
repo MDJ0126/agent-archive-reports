@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-27-shoprows-hub-open.md",
+    "title": "루멜른 상점 화면의 부모 누락 오류 수정",
+    "date": "2026-12-27T14:11:52+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-27-hub-parallel-launch.md",
     "title": "허브가 로딩 중에도 다른 프로젝트를 열도록 수정",
     "date": "2026-12-27T14:11:44+09:00"
@@ -163,11 +168,6 @@
     "path": "projects/lumern/posts/2026-12-26-woodland-unlocks.md",
     "title": "첫 영지에서 차례로 열리는 메뉴와 나무 프레임",
     "date": "2026-12-26T21:42:28+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-26-bomi-guide.md",
-    "title": "영지 첫걸음과 길잡이에서 봄이가 직접 안내합니다",
-    "date": "2026-12-26T21:21:06+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-26-compact-rows.md",
