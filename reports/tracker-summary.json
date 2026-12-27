@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-27-project-input-actions.md",
+    "title": "프로젝트 설정의 입력 탭과 인풋 시스템의 관계",
+    "date": "2026-12-27T17:44:29+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-27-world-component-scope.md",
     "title": "월드 컴포넌트의 편집 범위와 설계 배경",
     "date": "2026-12-27T17:40:33+09:00"
@@ -273,11 +278,6 @@
     "path": "projects/runekra-engine/posts/2026-12-26-title-game-view-input.md",
     "title": "계층 구조의 씬 아이콘과 게임뷰의 정지 중 입력 차단",
     "date": "2026-12-26T17:17:16+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-26-node-editor-review.md",
-    "title": "루네크라 엔진 공통 노드 편집기 개선 순서",
-    "date": "2026-12-26T17:13:13+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-26-node-editor-review.md",

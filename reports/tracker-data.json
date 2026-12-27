@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-27-project-input-actions.md",
+    "title": "프로젝트 설정의 입력 탭과 인풋 시스템의 관계",
+    "date": "2026-12-27T17:44:29+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-27-world-component-scope.md",
     "title": "월드 컴포넌트의 편집 범위와 설계 배경",
     "date": "2026-12-27T17:40:33+09:00"
