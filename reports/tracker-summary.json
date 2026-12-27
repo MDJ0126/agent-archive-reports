@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-27-inspector-and-game-tab-menu.md",
+    "title": "씬 인스펙터 정리와 게임 탭 메뉴 통합",
+    "date": "2026-12-27T22:34:58+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-27-roden-standing-128.md",
     "title": "검방병 직립 자세의 128픽셀 체형 비교",
     "date": "2026-12-27T22:29:48+09:00"
@@ -148,11 +153,6 @@
     "path": "projects/lumern/posts/2026-12-27-build-output-cleanup.md",
     "title": "빌드 캐시와 테스트 결과물 정리",
     "date": "2026-12-27T13:58:40+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-27-hub-dialog-hover.md",
-    "title": "허브 확인창에서 손 모양 커서와 버튼 호버 애니메이션 복구",
-    "date": "2026-12-27T13:35:23+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-27-party-iris.md",
