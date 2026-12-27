@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-27-hub-parallel-launch.md",
+    "title": "허브가 로딩 중에도 다른 프로젝트를 열도록 수정",
+    "date": "2026-12-27T14:11:44+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-27-build-output-cleanup.md",
     "title": "빌드 캐시와 테스트 결과물 정리",
     "date": "2026-12-27T13:58:52+09:00"
@@ -283,11 +288,6 @@
     "path": "projects/camp-guardian/posts/2026-12-26-flow-combat.md",
     "title": "캠프 가디언 전투와 원정 규칙을 노드에서 조정하기",
     "date": "2026-12-26T10:27:42+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-26-studio-table-editors.md",
-    "title": "팩터와 언어 테이블을 독립 도킹 탭으로 분리하고 데이터 편집기에 파일별 탭 추가",
-    "date": "2026-12-26T09:57:51+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-26-routing-combat.md",
