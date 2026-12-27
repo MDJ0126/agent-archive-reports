@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-27-square-icon-buttons.md",
+    "title": "루네크라 엔진의 작은 버튼을 정사각형 벡터 아이콘으로 통합",
+    "date": "2026-12-27T14:56:49+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-27-scene-ui-picking.md",
     "title": "에디터 번역 키 노출 수정과 씬 뷰의 미리보기 UI 선택",
     "date": "2026-12-27T14:36:11+09:00"
@@ -278,11 +283,6 @@
     "path": "projects/runekra-engine/posts/2026-12-26-game-data-excel-formulas.md",
     "title": "게임 데이터 편집기에 엑셀 수식과 선택 셀 기준 틀 고정 추가",
     "date": "2026-12-26T12:32:02+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-26-flow-runtime.md",
-    "title": "루네크라 엔진 루네프린트 분기와 행동 트리 실행 검증",
-    "date": "2026-12-26T10:43:35+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-26-flow-combat.md",
