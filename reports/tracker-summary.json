@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-27-roden-six-hit-40.md",
+    "title": "검방병 대표 도트 한 건으로 만든 40프레임 6연타",
+    "date": "2026-12-27T18:34:26+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-27-input-profile-files.md",
     "title": "입력 프로필을 독립 파일로 편집하는 구조 설계",
     "date": "2026-12-27T17:52:44+09:00"
@@ -293,11 +298,6 @@
     "path": "projects/camp-guardian/posts/2026-12-26-priority-combat.md",
     "title": "캠프 가디언 방어전과 성장 시스템 개선 우선순위",
     "date": "2026-12-26T14:29:53+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-26-nodeonly-combat.md",
-    "title": "캠프 가디언의 전투 루네프린트를 JSON 노드로 통일",
-    "date": "2026-12-26T13:37:23+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-26-archive-empty-boards-deployment.md",
