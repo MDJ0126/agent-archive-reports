@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-28-mannequin-b04-match.md",
+    "title": "검방병 04번 B안과 마네킹의 자세 및 카메라 정렬",
+    "date": "2026-12-28T01:26:40+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-28-roden-b-rear-shield.md",
     "title": "검방병 B안에 방패를 뒤로 든 자세 적용",
     "date": "2026-12-28T01:19:23+09:00"
@@ -218,11 +223,6 @@
     "path": "projects/lumern/posts/2026-12-27-controls-combat.md",
     "title": "남은 메뉴 아이콘을 도트로 교체하고 원정 전투 화면 확인",
     "date": "2026-12-27T01:52:20+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-27-spring-citadel-workshop.md",
-    "title": "봄날의 성곽 초원에 제작대 캐릭터 22명 배치",
-    "date": "2026-12-27T01:40:30+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-27-pixel-ui.md",
