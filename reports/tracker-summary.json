@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-27-scene-actor-inspector.md",
+    "title": "씬 계층 구조와 인스펙터에서 액터 편집하기",
+    "date": "2026-12-27T19:15:52+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-27-input-system-window.md",
     "title": "인풋 시스템을 독립 편집 창으로 분리",
     "date": "2026-12-27T19:08:38+09:00"
@@ -253,11 +258,6 @@
     "path": "projects/lumern/posts/2026-12-26-woodland-unlocks.md",
     "title": "첫 영지에서 차례로 열리는 메뉴와 나무 프레임",
     "date": "2026-12-26T21:42:28+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-26-compact-rows.md",
-    "title": "루네프린트의 긴 실행 흐름을 여러 줄로 정리하고 우회 배선까지 화면에 맞추기",
-    "date": "2026-12-26T20:44:59+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-26-compact-rows.md",
