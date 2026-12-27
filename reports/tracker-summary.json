@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-27-ui-transform-snap.md",
+    "title": "씬 뷰에서 UI 위치·크기·회전 편집과 독립 스냅 설정",
+    "date": "2026-12-27T15:06:03+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-27-roden-sword-combo-sprite.md",
     "title": "검방병 대표 도트로 만든 3연속 공격 스프라이트",
     "date": "2026-12-27T14:57:28+09:00"
@@ -283,11 +288,6 @@
     "path": "projects/runekra-engine/posts/2026-12-26-table-context-menus.md",
     "title": "데이터 편집기 도구 모음과 셀·행·열 우클릭 메뉴",
     "date": "2026-12-26T13:01:34+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-26-game-data-excel-formulas.md",
-    "title": "게임 데이터 편집기에 엑셀 수식과 선택 셀 기준 틀 고정 추가",
-    "date": "2026-12-26T12:32:02+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-26-flow-combat.md",
