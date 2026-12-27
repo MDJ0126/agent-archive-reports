@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-28-graph-native-audit.md",
+    "title": "노드 그래프의 Rust 변환 범위와 릴리즈 실행 경로 점검",
+    "date": "2026-12-28T02:58:40+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-28-editor-title-input.md",
     "title": "편집 창 제목줄 개선과 인풋 시스템 도구 모음 정리",
     "date": "2026-12-28T02:57:36+09:00"
