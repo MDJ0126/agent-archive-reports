@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-27-world-component-scope.md",
+    "title": "월드 컴포넌트의 편집 범위와 설계 배경",
+    "date": "2026-12-27T17:40:33+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-27-roden-advancing-combo.md",
     "title": "검방병 대표 도트로 다시 만든 전진 3연타 스프라이트",
     "date": "2026-12-27T16:20:06+09:00"
@@ -288,11 +293,6 @@
     "path": "projects/camp-guardian/posts/2026-12-26-priority-combat.md",
     "title": "캠프 가디언 방어전과 성장 시스템 개선 우선순위",
     "date": "2026-12-26T14:29:53+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-26-nodeonly-runtime.md",
-    "title": "루네프린트와 행동 트리를 노드 전용 편집기로 통일",
-    "date": "2026-12-26T13:42:21+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-26-nodeonly-combat.md",

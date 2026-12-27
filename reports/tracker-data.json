@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-27-world-component-scope.md",
+    "title": "월드 컴포넌트의 편집 범위와 설계 배경",
+    "date": "2026-12-27T17:40:33+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-27-roden-advancing-combo.md",
     "title": "검방병 대표 도트로 다시 만든 전진 3연타 스프라이트",
     "date": "2026-12-27T16:20:06+09:00"
