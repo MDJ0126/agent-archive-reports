@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-28-editor-title-input.md",
+    "title": "편집 창 제목줄 개선과 인풋 시스템 도구 모음 정리",
+    "date": "2026-12-28T02:57:36+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-28-widget-authoring-plan.md",
     "title": "게임 설정 화면을 루네위젯으로 제작하기 위한 7시간 작업안",
     "date": "2026-12-28T02:13:25+09:00"
@@ -198,11 +203,6 @@
     "path": "projects/runekra-engine/posts/2026-12-27-scene-toolbar-spacing.md",
     "title": "씬 뷰 툴바 정렬과 캔버스 편집 여백 개선",
     "date": "2026-12-27T15:41:17+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-27-transform-toolbar-icons.md",
-    "title": "씬 뷰와 3D 월드의 변형 도구·스냅 아이콘",
-    "date": "2026-12-27T15:21:28+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-27-shoprows-hub-open.md",
