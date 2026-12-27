@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-27-shared-scene-object-fields.md",
+    "title": "액터와 UI의 Tag·Layer·Static 편집 통일",
+    "date": "2026-12-27T23:14:34+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-27-roden-128-sword-shield.md",
     "title": "검방병 B안의 직검과 남색 방패 수정",
     "date": "2026-12-27T22:41:22+09:00"
@@ -148,11 +153,6 @@
     "path": "projects/lumern/posts/2026-12-27-shoprows-hub-open.md",
     "title": "루멜른 상점 화면의 부모 누락 오류 수정",
     "date": "2026-12-27T14:11:52+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-27-hub-parallel-launch.md",
-    "title": "허브가 로딩 중에도 다른 프로젝트를 열도록 수정",
-    "date": "2026-12-27T14:11:44+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-27-build-output-cleanup.md",
