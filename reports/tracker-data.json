@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-27-scene-scoped-hierarchy.md",
+    "title": "활성 씬에 맞춰 계층 구조와 인스펙터 전환",
+    "date": "2026-12-27T21:26:26+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-27-test-build.md",
     "title": "루멜른 0.1.0 안드로이드와 Windows 테스트 빌드",
     "date": "2026-12-27T20:51:37+09:00"
