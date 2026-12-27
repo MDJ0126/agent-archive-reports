@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-28-game-feel-component.md",
+    "title": "이벤트 하나로 카메라와 파티클을 재생하는 게임 필링 컴포넌트",
+    "date": "2026-12-28T03:33:21+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-28-graph-native-audit.md",
     "title": "노드 그래프의 Rust 변환 범위와 릴리즈 실행 경로 점검",
     "date": "2026-12-28T02:58:40+09:00"
@@ -188,11 +193,6 @@
     "path": "projects/runekra-engine/posts/2026-12-27-project-input-actions.md",
     "title": "프로젝트 설정의 입력 탭과 인풋 시스템의 관계",
     "date": "2026-12-27T17:44:29+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-27-world-component-scope.md",
-    "title": "월드 컴포넌트의 편집 범위와 설계 배경",
-    "date": "2026-12-27T17:40:33+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-27-roden-advancing-combo.md",
