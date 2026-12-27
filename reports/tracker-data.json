@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-27-wandering-knight-poncho.md",
+    "title": "주인공 방랑기사의 후드 판초와 여행 망토",
+    "date": "2026-12-27T23:27:42+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-27-shared-scene-object-fields.md",
     "title": "액터와 UI의 Tag·Layer·Static 편집 통일",
     "date": "2026-12-27T23:14:34+09:00"
