@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-27-scene-root-and-inherited-transforms.md",
+    "title": "씬 루트와 액터·UI의 회전 및 크기 상속",
+    "date": "2026-12-27T20:50:26+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-27-drag-hierarchy-parenting.md",
     "title": "씬 계층 구조에서 드래그로 액터와 UI의 부모 바꾸기",
     "date": "2026-12-27T20:18:45+09:00"
@@ -133,11 +138,6 @@
     "path": "projects/runekra-engine/posts/2026-12-27-hub-remove-project.md",
     "title": "허브에서 프로젝트 목록 제거와 확인창 개선",
     "date": "2026-12-27T13:12:36+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-27-production-tools.md",
-    "title": "루네 게임 네 작품으로 확인한 캐릭터·후처리·편집 도구",
-    "date": "2026-12-27T08:24:13+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-27-party-iris.md",
