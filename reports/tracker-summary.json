@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-28-b04-shield-turn.md",
+    "title": "검방병 B안에서 왼팔을 내리고 방패 안쪽이 보이도록 조정",
+    "date": "2026-12-28T01:57:17+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-28-b04-rest-arm.md",
     "title": "검방병 B안 마네킹에서 방패를 든 팔을 내린 자세",
     "date": "2026-12-28T01:29:03+09:00"
@@ -203,11 +208,6 @@
     "path": "projects/lumern/posts/2026-12-27-shoprows-hub-open.md",
     "title": "루멜른 상점 화면의 부모 누락 오류 수정",
     "date": "2026-12-27T14:11:52+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-27-build-output-cleanup.md",
-    "title": "빌드 캐시와 테스트 결과물 정리",
-    "date": "2026-12-27T13:58:52+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-27-build-output-cleanup.md",
