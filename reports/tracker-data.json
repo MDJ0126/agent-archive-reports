@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-27-unified-scene-hierarchy.md",
+    "title": "씬 계층 구조에서 액터와 UI 오브젝트 함께 편집하기",
+    "date": "2026-12-27T19:34:43+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-27-cloudway-pip-zip.md",
     "title": "구름길 질주의 Pip과 Zip이 계층 구조에 표시되는 이유",
     "date": "2026-12-27T19:18:20+09:00"
