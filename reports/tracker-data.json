@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-27-build-player-windows.md",
+    "title": "빌드 프로필 독립 창과 플레이어 설정 정리",
+    "date": "2026-12-27T18:45:21+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-27-input-system-profiles.md",
     "title": "프로젝트 설정에서 파일별로 관리하는 인풋 시스템",
     "date": "2026-12-27T18:43:36+09:00"
