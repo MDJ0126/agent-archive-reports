@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-27-test-build.md",
+    "title": "루멜른 0.1.0 안드로이드와 Windows 테스트 빌드",
+    "date": "2026-12-27T20:51:37+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-27-scene-root-and-inherited-transforms.md",
     "title": "씬 루트와 액터·UI의 회전 및 크기 상속",
     "date": "2026-12-27T20:50:26+09:00"
