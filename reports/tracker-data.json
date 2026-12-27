@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-27-scene-ui-picking.md",
+    "title": "에디터 번역 키 노출 수정과 씬 뷰의 미리보기 UI 선택",
+    "date": "2026-12-27T14:36:11+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-27-shoprows-hub-open.md",
     "title": "루멜른 상점 화면의 부모 누락 오류 수정",
     "date": "2026-12-27T14:11:52+09:00"
