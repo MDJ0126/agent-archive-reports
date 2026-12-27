@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-27-roden-advancing-combo.md",
+    "title": "검방병 대표 도트로 다시 만든 전진 3연타 스프라이트",
+    "date": "2026-12-27T16:20:06+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-27-pixellab-action-weapon-workflow.md",
     "title": "무기별 PixelLab 액션 제작 8단계와 영문 스킬 이름",
     "date": "2026-12-27T15:44:29+09:00"
@@ -293,11 +298,6 @@
     "path": "projects/camp-guardian/posts/2026-12-26-nodeonly-combat.md",
     "title": "캠프 가디언의 전투 루네프린트를 JSON 노드로 통일",
     "date": "2026-12-26T13:37:23+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-26-ruststyle-combat.md",
-    "title": "캠프 가디언의 카드와 전투 규칙을 루네프린트에서 편집하기",
-    "date": "2026-12-26T13:12:34+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-26-archive-empty-boards-deployment.md",
