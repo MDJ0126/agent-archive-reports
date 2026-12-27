@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-27-input-profile-files.md",
+    "title": "입력 프로필을 독립 파일로 편집하는 구조 설계",
+    "date": "2026-12-27T17:52:44+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-27-input-context-profile.md",
     "title": "입력 탭에 표시되는 컨텍스트와 조작 프로필 지원 범위",
     "date": "2026-12-27T17:46:51+09:00"
@@ -263,11 +268,6 @@
     "path": "projects/runekra-engine/posts/2026-12-26-node-studio.md",
     "title": "공통 노드 편집기와 두 게임의 그래프 탐색 개선",
     "date": "2026-12-26T18:34:02+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-26-pastel-ruby.md",
-    "title": "루네크라 엔진의 네 면 루비를 확대한 투명 아이콘",
-    "date": "2026-12-26T18:31:13+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-26-node-studio.md",
