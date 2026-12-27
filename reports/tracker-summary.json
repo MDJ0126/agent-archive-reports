@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-27-scene-toolbar-spacing.md",
+    "title": "씬 뷰 툴바 정렬과 캔버스 편집 여백 개선",
+    "date": "2026-12-27T15:41:17+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-27-pixellab-action-gen-clean-metadata.md",
     "title": "귀면 검사 연격의 제출 전 검사와 이미지·영상 메타데이터 자동 정리",
     "date": "2026-12-27T15:27:33+09:00"
@@ -283,11 +288,6 @@
     "path": "projects/camp-guardian/posts/2026-12-26-nodeonly-combat.md",
     "title": "캠프 가디언의 전투 루네프린트를 JSON 노드로 통일",
     "date": "2026-12-26T13:37:23+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-26-ruststyle-runtime.md",
-    "title": "루네크라 엔진의 Rune 2 문법과 노드 편집, 실행 검증",
-    "date": "2026-12-26T13:17:44+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-26-ruststyle-combat.md",
