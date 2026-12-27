@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-27-build-output-cleanup.md",
+    "title": "빌드 캐시와 테스트 결과물 정리",
+    "date": "2026-12-27T13:58:52+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-27-build-output-cleanup.md",
     "title": "빌드 캐시와 테스트 결과물 정리",
     "date": "2026-12-27T13:58:40+09:00"
@@ -293,11 +298,6 @@
     "path": "projects/camp-guardian/posts/2026-12-26-action-combat.md",
     "title": "행동 트리의 공격 요청과 표적 점수 편집",
     "date": "2026-12-26T08:46:52+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-26-production-roster-22-v5.md",
-    "title": "석궁병 투구 수정 후 제작대 캐릭터 22명",
-    "date": "2026-12-26T08:09:52+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-26-archive-empty-boards-deployment.md",
