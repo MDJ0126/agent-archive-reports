@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-28-roden-wood-shield-fit.md",
+    "title": "검방병 갈색 목재 방패의 높이를 3픽셀 줄인 시안",
+    "date": "2026-12-28T00:33:14+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-28-roden-small-striped-shield.md",
     "title": "검방병 붉은 띠 방패의 크기 비교",
     "date": "2026-12-28T00:29:26+09:00"
@@ -278,11 +283,6 @@
     "path": "projects/lumern/posts/2026-12-26-estate-layout.md",
     "title": "영지 첫 화면의 버튼과 퀘스트 재배치",
     "date": "2026-12-26T22:09:54+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-26-reader-wires.md",
-    "title": "캠프 가디언의 테이블과 데이터 에셋 배선을 받는 노드 순서로 정리",
-    "date": "2026-12-26T22:02:09+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-26-reader-wires.md",
