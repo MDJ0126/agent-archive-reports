@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-28-roden-b-shield-grip.md",
+    "title": "검방병 B안에 마네킹의 왼팔과 방패 자세 적용",
+    "date": "2026-12-28T02:03:23+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-28-b04-shield-turn.md",
     "title": "검방병 B안에서 왼팔을 내리고 방패 안쪽이 보이도록 조정",
     "date": "2026-12-28T01:57:17+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/runekra-engine/posts/2026-12-27-ui-transform-snap.md",
     "title": "씬 뷰에서 UI 위치·크기·회전 편집과 독립 스냅 설정",
     "date": "2026-12-27T15:06:03+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-27-roden-sword-combo-sprite.md",
-    "title": "검방병 대표 도트로 만든 3연속 공격 스프라이트",
-    "date": "2026-12-27T14:57:28+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-27-square-icon-buttons.md",
