@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-28-knight-pose-rig.md",
+    "title": "검방병의 자세를 조정하는 Blender 마네킹과 교체형 장비",
+    "date": "2026-12-28T00:56:59+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-28-roden-wood-shield-fit.md",
     "title": "검방병 갈색 목재 방패의 높이를 3픽셀 줄인 시안",
     "date": "2026-12-28T00:33:14+09:00"
@@ -258,11 +263,6 @@
     "path": "projects/lumern/posts/2026-12-26-branch-routing.md",
     "title": "훈련 계산의 긴 배선을 분리하고 실행 흐름을 가로로 펼치기",
     "date": "2026-12-26T23:02:20+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-26-branch-routing.md",
-    "title": "증원 계산의 분기 배선을 가로로 분리하고 교차 줄이기",
-    "date": "2026-12-26T23:02:01+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-26-merchant-growth.md",
