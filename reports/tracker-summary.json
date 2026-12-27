@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-27-unified-prefab-workflow.md",
+    "title": "프로젝트 프리팹 목록과 인스펙터 컴포넌트 아이콘",
+    "date": "2026-12-27T23:56:03+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-27-roden-base-leather-cloth.md",
     "title": "검방병 기본 복장의 가죽과 붉은 천 비교",
     "date": "2026-12-27T23:51:13+09:00"
@@ -153,11 +158,6 @@
     "path": "projects/runekra-engine/posts/2026-12-27-square-icon-buttons.md",
     "title": "루네크라 엔진의 작은 버튼을 정사각형 벡터 아이콘으로 통합",
     "date": "2026-12-27T14:56:49+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-27-scene-ui-picking.md",
-    "title": "에디터 번역 키 노출 수정과 씬 뷰의 미리보기 UI 선택",
-    "date": "2026-12-27T14:36:11+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-27-shoprows-hub-open.md",
