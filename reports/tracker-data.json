@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-28-native-runeprint.md",
+    "title": "루멜른 전투 이벤트와 몬스터 행동의 Rust 빌드 전환",
+    "date": "2026-12-28T05:13:26+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-28-runeprint-ui-viewport.md",
     "title": "혼합 계층의 UI 부모와 루네프린트·3D 편집기 미리보기",
     "date": "2026-12-28T03:58:49+09:00"
