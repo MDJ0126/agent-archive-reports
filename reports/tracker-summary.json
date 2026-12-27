@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-28-native-runeprint.md",
+    "title": "캠프 가디언의 스킬과 전투 이벤트를 Rust로 사전 컴파일",
+    "date": "2026-12-28T05:20:41+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-28-native-runeprint.md",
     "title": "루멜른 전투 이벤트와 몬스터 행동의 Rust 빌드 전환",
     "date": "2026-12-28T05:13:26+09:00"
@@ -203,11 +208,6 @@
     "path": "projects/camp-guardian/posts/2026-12-27-roden-advancing-combo.md",
     "title": "검방병 대표 도트로 다시 만든 전진 3연타 스프라이트",
     "date": "2026-12-27T16:20:06+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-27-pixellab-action-weapon-workflow.md",
-    "title": "무기별 PixelLab 액션 제작 8단계와 영문 스킬 이름",
-    "date": "2026-12-27T15:44:29+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-27-shoprows-hub-open.md",
