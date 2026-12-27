@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-28-knight-rear-carry.md",
+    "title": "검방병 마네킹의 방패를 허벅지 뒤로 뺀 대기 자세",
+    "date": "2026-12-28T01:15:11+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-28-knight-pose-rig.md",
     "title": "검방병의 자세를 조정하는 Blender 마네킹과 교체형 장비",
     "date": "2026-12-28T00:56:59+09:00"
@@ -223,11 +228,6 @@
     "path": "projects/lumern/posts/2026-12-27-pixel-ui.md",
     "title": "원정대 카드에 맞춘 도트 버튼과 창틀",
     "date": "2026-12-27T01:08:10+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-27-three-battlefields.md",
-    "title": "성문과 황혼 전쟁터, 달빛 고성에서 인간과 고블린 대치 비교",
-    "date": "2026-12-27T00:59:13+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-27-expedition-cards.md",
