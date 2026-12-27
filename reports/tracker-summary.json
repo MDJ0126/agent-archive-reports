@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-28-roden-idle-shield-shape.md",
+    "title": "검방병 별도 아이들 자세 보관과 04번 방패 적용 시안",
+    "date": "2026-12-28T02:10:24+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-28-runeprint-scene-instances.md",
     "title": "루네프린트에 혼합 계층 저장과 원본 변경 반영",
     "date": "2026-12-28T02:08:38+09:00"
@@ -188,11 +193,6 @@
     "path": "projects/runekra-engine/posts/2026-12-27-scene-toolbar-spacing.md",
     "title": "씬 뷰 툴바 정렬과 캔버스 편집 여백 개선",
     "date": "2026-12-27T15:41:17+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-27-pixellab-action-gen-clean-metadata.md",
-    "title": "귀면 검사 연격의 제출 전 검사와 이미지·영상 메타데이터 자동 정리",
-    "date": "2026-12-27T15:27:33+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-27-transform-toolbar-icons.md",
