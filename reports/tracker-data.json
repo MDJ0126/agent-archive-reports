@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-27-hub-dialog-hover.md",
+    "title": "허브 확인창에서 손 모양 커서와 버튼 호버 애니메이션 복구",
+    "date": "2026-12-27T13:35:23+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-27-hub-remove-project.md",
     "title": "허브에서 프로젝트 목록 제거와 확인창 개선",
     "date": "2026-12-27T13:12:36+09:00"
