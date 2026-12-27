@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-28-roden-red-scarf-shields.md",
+    "title": "붉은 목도리 검방병의 방패 색과 형태 비교",
+    "date": "2026-12-28T00:22:36+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-27-unified-prefab-workflow.md",
     "title": "프로젝트 프리팹 목록과 인스펙터 컴포넌트 아이콘",
     "date": "2026-12-27T23:56:03+09:00"
@@ -293,11 +298,6 @@
     "path": "projects/camp-guardian/posts/2026-12-26-compact-rows.md",
     "title": "캠프 가디언 방어 설정을 네 줄로 자동 정리",
     "date": "2026-12-26T20:32:17+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-26-wire-routing.md",
-    "title": "캠프 가디언 방어 설정과 전투 트리 배선 정리",
-    "date": "2026-12-26T19:55:38+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-26-archive-empty-boards-deployment.md",
