@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-28-monster-roster-studies.md",
+    "title": "아군을 닮은 몬스터 24종과 작은 몬스터 18종 시안",
+    "date": "2026-12-28T21:04:09+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-28-eight-map-clips.md",
     "title": "전투 맵 8곳의 4인 자동전투 GIF",
     "date": "2026-12-28T20:51:20+09:00"
@@ -218,11 +223,6 @@
     "path": "projects/camp-guardian/posts/2026-12-28-knight06-project-rig.md",
     "title": "캠프 가디언에서 검방병 Rig2D 문서를 도킹 탭으로 열기",
     "date": "2026-12-28T16:05:07+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-28-firebase-auth.md",
-    "title": "루멜른 Firebase 로그인 설정과 개발용 앱 서명 확인",
-    "date": "2026-12-28T15:50:49+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-28-multi-base-render-textures.md",
