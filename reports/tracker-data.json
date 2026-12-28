@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-28-rig2d-dock.md",
+    "title": "Rig2D 도킹 편집기와 2D 씬 적용",
+    "date": "2026-12-28T16:10:36+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-28-firebase-login.md",
     "title": "루멜른 Android 개발 빌드에 게스트 로그인과 Google 계정 연결 추가",
     "date": "2026-12-28T16:09:09+09:00"
