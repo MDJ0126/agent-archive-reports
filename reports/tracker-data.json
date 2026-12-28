@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-28-cpu-build-benchmark.md",
+    "title": "백그라운드 CPU 제한과 중복 컴파일이 테스트 빌드 시간에 미치는 영향",
+    "date": "2026-12-28T19:39:39+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-28-gate-demo-gifs.md",
     "title": "루멜른 성문 강화와 100% 수금 조작 영상",
     "date": "2026-12-28T19:38:11+09:00"

@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-28-cpu-build-benchmark.md",
+    "title": "백그라운드 CPU 제한과 중복 컴파일이 테스트 빌드 시간에 미치는 영향",
+    "date": "2026-12-28T19:39:39+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-28-gate-demo-gifs.md",
     "title": "루멜른 성문 강화와 100% 수금 조작 영상",
     "date": "2026-12-28T19:38:11+09:00"
@@ -223,11 +228,6 @@
     "path": "projects/lumern/posts/2026-12-28-village-progression.md",
     "title": "건물 10레벨과 계정 경험치, 원정 피로도",
     "date": "2026-12-28T11:43:32+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-28-widget-studio.md",
-    "title": "루네위젯으로 만든 게임 설정과 2D·3D 편집 흐름",
-    "date": "2026-12-28T09:09:22+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-28-native-runeprint.md",
