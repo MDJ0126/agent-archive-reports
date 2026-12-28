@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-28-firestore-progress.md",
+    "title": "루멜른 설정에서 Google 계정 연동과 Firestore 진행 기록 선택",
+    "date": "2026-12-28T18:19:02+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-28-mcp-auto-layout.md",
     "title": "MCP에서 그래프 구조가 바뀌면 노드를 자동 정리",
     "date": "2026-12-28T18:02:17+09:00"
