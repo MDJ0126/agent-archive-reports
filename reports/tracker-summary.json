@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-29-gear-merge.md",
+    "title": "반지 두 칸과 장비 합성, 분해, 증폭",
+    "date": "2026-12-29T03:16:05+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-29-boss-difficulty.md",
     "title": "4인 자동전투에서 왕뿔불용이 빨리 쓰러지는 이유와 레이드 난이도",
     "date": "2026-12-29T03:15:06+09:00"
@@ -133,11 +138,6 @@
     "path": "projects/runekra-engine/posts/2026-12-28-cpu-build-benchmark.md",
     "title": "백그라운드 CPU 제한과 중복 컴파일이 테스트 빌드 시간에 미치는 영향",
     "date": "2026-12-28T19:39:39+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-28-gate-demo-gifs.md",
-    "title": "루멜른 성문 강화와 100% 수금 조작 영상",
-    "date": "2026-12-28T19:38:11+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-28-render-texture-inspector-unity6.md",
