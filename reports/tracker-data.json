@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-28-camera-stack-mesh.md",
+    "title": "3D 메시 콜라이더와 베이스·오버레이 카메라 스택, 볼륨 후처리",
+    "date": "2026-12-28T14:54:42+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-28-sprite-rig-scope.md",
     "title": "2D 스프라이트 골격과 관절별 파츠 작업의 지원 범위",
     "date": "2026-12-28T14:44:23+09:00"
