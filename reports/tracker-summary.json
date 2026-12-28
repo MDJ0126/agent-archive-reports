@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-28-eight-map-clips.md",
+    "title": "전투 맵 8곳의 4인 자동전투 GIF",
+    "date": "2026-12-28T20:51:20+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-28-game-feel-library.md",
     "title": "게임 필링에 사용자 이벤트와 프로젝트 공용 효과 프리셋 추가",
     "date": "2026-12-28T20:47:12+09:00"
@@ -228,11 +233,6 @@
     "path": "projects/runekra-engine/posts/2026-12-28-rig2d-studio.md",
     "title": "Rig2D 골격과 PNG 파츠 편집기",
     "date": "2026-12-28T15:25:08+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-28-signup-country.md",
-    "title": "루멜른 가입 국가 고정과 국기 변경 기능 제거",
-    "date": "2026-12-28T15:19:03+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-28-knight06-rig2d.md",
