@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-29-armory.md",
+    "title": "동료별 장비 150종과 25단계 강화",
+    "date": "2026-12-29T02:34:44+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-29-breath-jet.md",
     "title": "왕뿔불용의 부채꼴 브레스에 입에서 뿜는 화염 추가",
     "date": "2026-12-29T02:29:23+09:00"
@@ -128,11 +133,6 @@
     "path": "projects/lumern/posts/2026-12-28-gameplay-boss-gifs.md",
     "title": "얼음 묘지와 호숫가 초소 보스전 플레이 GIF",
     "date": "2026-12-28T19:29:07+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-28-gate-income.md",
-    "title": "루멜른 성문 강화와 직접 수금",
-    "date": "2026-12-28T19:22:11+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-28-render-texture-inspector-unity6.md",
