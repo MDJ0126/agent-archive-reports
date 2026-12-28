@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-28-village-markers.md",
+    "title": "루멜른 성문과 작업장 표시 개선 및 본관 앞뒤 그리기 순서 수정",
+    "date": "2026-12-28T19:52:23+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-28-shader-library.md",
     "title": "셰이더 간 공유 함수와 로컬 서브그래프 분리",
     "date": "2026-12-28T19:50:26+09:00"
