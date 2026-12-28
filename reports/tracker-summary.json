@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-28-shader-authoring.md",
+    "title": "셰이더 그래프와 직접 작성한 WGSL의 사용 범위",
+    "date": "2026-12-28T17:11:37+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-28-render-texture-hdr-msaa.md",
     "title": "렌더 텍스처에 HDR 색상 포맷과 MSAA 설정, 실시간 카메라 미리보기 추가",
     "date": "2026-12-28T17:09:59+09:00"
@@ -163,11 +168,6 @@
     "path": "projects/runekra-engine/posts/2026-12-28-editor-title-input.md",
     "title": "편집 창 제목줄 개선과 인풋 시스템 도구 모음 정리",
     "date": "2026-12-28T02:57:36+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-28-widget-authoring-plan.md",
-    "title": "게임 설정 화면을 루네위젯으로 제작하기 위한 7시간 작업안",
-    "date": "2026-12-28T02:13:25+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-28-roden-idle-shield-shape.md",
