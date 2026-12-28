@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-28-account-panel.md",
+    "title": "루멜른 설정 상단에 계정 정보와 연동 버튼 배치",
+    "date": "2026-12-28T18:28:09+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-28-firestore-progress.md",
     "title": "루멜른 설정에서 Google 계정 연동과 Firestore 진행 기록 선택",
     "date": "2026-12-28T18:19:02+09:00"
