@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-29-surface-library-32.md",
+    "title": "장르와 분위기로 찾는 기본 3D 셰이더 32종과 오버라이드",
+    "date": "2026-12-29T03:47:16+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-29-estate-industry.md",
     "title": "영지 공방 31종과 창고 납품 수입",
     "date": "2026-12-29T03:46:34+09:00"
@@ -248,11 +253,6 @@
     "path": "projects/camp-guardian/posts/2026-12-28-knight06-project-rig.md",
     "title": "캠프 가디언에서 검방병 Rig2D 문서를 도킹 탭으로 열기",
     "date": "2026-12-28T16:05:07+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-28-multi-base-render-textures.md",
-    "title": "여러 베이스 카메라의 화면 분할과 렌더 텍스처",
-    "date": "2026-12-28T15:31:53+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-28-knight06-rig2d.md",
