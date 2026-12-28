@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-28-knight-combat-idle.md",
+    "title": "검방병 전투 아이들 자세와 일반 아이들 비교",
+    "date": "2026-12-28T14:32:55+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-28-mesh-collider-camera-stack-check.md",
     "title": "액터 메시 콜라이더와 카메라 스택 지원 범위",
     "date": "2026-12-28T14:03:05+09:00"
@@ -208,11 +213,6 @@
     "path": "projects/camp-guardian/posts/2026-12-27-roden-six-hit-40.md",
     "title": "검방병 대표 도트 한 건으로 만든 40프레임 6연타",
     "date": "2026-12-27T18:34:26+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-27-roden-advancing-combo.md",
-    "title": "검방병 대표 도트로 다시 만든 전진 3연타 스프라이트",
-    "date": "2026-12-27T16:20:06+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-27-shoprows-hub-open.md",
