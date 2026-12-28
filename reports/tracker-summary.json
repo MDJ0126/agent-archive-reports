@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-28-knight06-project-rig.md",
+    "title": "캠프 가디언에서 검방병 Rig2D 문서를 도킹 탭으로 열기",
+    "date": "2026-12-28T16:05:07+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-28-firebase-auth.md",
     "title": "루멜른 Firebase 로그인 설정과 개발용 앱 서명 확인",
     "date": "2026-12-28T15:50:49+09:00"
@@ -213,11 +218,6 @@
     "path": "projects/runekra-engine/posts/2026-12-27-inspector-and-game-tab-menu.md",
     "title": "씬 인스펙터 정리와 게임 탭 메뉴 통합",
     "date": "2026-12-27T22:34:58+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-27-roden-standing-128.md",
-    "title": "검방병 직립 자세의 128픽셀 체형 비교",
-    "date": "2026-12-27T22:29:48+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-27-scene-scoped-hierarchy.md",
