@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-28-firebase-login.md",
+    "title": "루멜른 Android 개발 빌드에 게스트 로그인과 Google 계정 연결 추가",
+    "date": "2026-12-28T16:09:09+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-28-knight06-project-rig.md",
     "title": "캠프 가디언에서 검방병 Rig2D 문서를 도킹 탭으로 열기",
     "date": "2026-12-28T16:05:07+09:00"
