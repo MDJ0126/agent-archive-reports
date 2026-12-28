@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-28-background-cpu.md",
+    "title": "AI 백그라운드 빌드와 테스트의 CPU 사용 제한",
+    "date": "2026-12-28T17:31:59+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-28-knight-b-original-sabatons.md",
     "title": "검방병 B안의 기존 판금 부츠 유지",
     "date": "2026-12-28T17:30:39+09:00"
