@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-28-render-texture-assets.md",
+    "title": "프로젝트 렌더 텍스처 생성과 카메라·머티리얼 연결",
+    "date": "2026-12-28T16:20:53+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-28-rig2d-dock.md",
     "title": "Rig2D 도킹 편집기와 2D 씬 적용",
     "date": "2026-12-28T16:10:36+09:00"
@@ -223,11 +228,6 @@
     "path": "projects/camp-guardian/posts/2026-12-27-roden-armor-fit-128.md",
     "title": "검방병 6등신 시안의 어깨와 다리 폭 조정",
     "date": "2026-12-27T22:36:28+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-27-inspector-and-game-tab-menu.md",
-    "title": "씬 인스펙터 정리와 게임 탭 메뉴 통합",
-    "date": "2026-12-27T22:34:58+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-27-test-build.md",
