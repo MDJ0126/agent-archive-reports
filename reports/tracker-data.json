@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-28-player-flags.md",
+    "title": "루멜른 플레이어 국기와 계정 정보 표시",
+    "date": "2026-12-28T15:09:55+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-28-camera-stack-mesh.md",
     "title": "3D 메시 콜라이더와 베이스·오버레이 카메라 스택, 볼륨 후처리",
     "date": "2026-12-28T14:54:42+09:00"
