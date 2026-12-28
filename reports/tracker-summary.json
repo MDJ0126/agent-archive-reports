@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-28-offline-audio.md",
+    "title": "AI 백그라운드 작업에서 엔진 소리 차단",
+    "date": "2026-12-28T16:44:12+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-28-render-texture-assets.md",
     "title": "프로젝트 렌더 텍스처 생성과 카메라·머티리얼 연결",
     "date": "2026-12-28T16:20:53+09:00"
@@ -213,11 +218,6 @@
     "path": "projects/camp-guardian/posts/2026-12-27-wandering-knight-poncho.md",
     "title": "주인공 방랑기사의 후드 판초와 여행 망토",
     "date": "2026-12-27T23:27:42+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-27-shared-scene-object-fields.md",
-    "title": "액터와 UI의 Tag·Layer·Static 편집 통일",
-    "date": "2026-12-27T23:14:34+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-27-roden-128-sword-shield.md",
