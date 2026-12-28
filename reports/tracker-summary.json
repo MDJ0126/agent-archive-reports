@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-28-knight-forward-guard.md",
+    "title": "검방병 B안 비율을 유지한 전방 가드 자세",
+    "date": "2026-12-28T14:40:48+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-28-knight-combat-idle.md",
     "title": "검방병 전투 아이들 자세와 일반 아이들 비교",
     "date": "2026-12-28T14:32:55+09:00"
@@ -208,11 +213,6 @@
     "path": "projects/runekra-engine/posts/2026-12-27-cloudway-pip-zip.md",
     "title": "구름길 질주의 Pip과 Zip이 계층 구조에 표시되는 이유",
     "date": "2026-12-27T19:18:20+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-27-roden-six-hit-40.md",
-    "title": "검방병 대표 도트 한 건으로 만든 40프레임 6연타",
-    "date": "2026-12-27T18:34:26+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-27-shoprows-hub-open.md",
