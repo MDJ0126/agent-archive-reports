@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-29-battle-game-feel.md",
+    "title": "왕뿔불용 4인 전투에 게임 필링 적용과 효과음 조정",
+    "date": "2026-12-29T03:01:55+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-29-armory.md",
     "title": "동료별 장비 150종과 25단계 강화",
     "date": "2026-12-29T02:34:44+09:00"
@@ -128,11 +133,6 @@
     "path": "projects/lumern/posts/2026-12-28-gate10-collection.md",
     "title": "루멜른 성문 10레벨 강화와 동료 배치 수금",
     "date": "2026-12-28T19:33:49+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-28-gameplay-boss-gifs.md",
-    "title": "얼음 묘지와 호숫가 초소 보스전 플레이 GIF",
-    "date": "2026-12-28T19:29:07+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-28-render-texture-inspector-unity6.md",
