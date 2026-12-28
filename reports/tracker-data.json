@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-28-firebase-auth.md",
+    "title": "루멜른 Firebase 로그인 설정과 개발용 앱 서명 확인",
+    "date": "2026-12-28T15:50:49+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-28-multi-base-render-textures.md",
     "title": "여러 베이스 카메라의 화면 분할과 렌더 텍스처",
     "date": "2026-12-28T15:31:53+09:00"
