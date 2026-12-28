@@ -51,7 +51,7 @@ Unity에서 확인한 약 430픽셀 폭의 인스펙터를 기준으로 54픽셀
 - 엔진 전체 611건 통과, 0건 실패, 34건 기본 제외. 예제 rune-game 전체 417건 통과, 0건 실패, 305건 기본 제외. 관리 작업 폴더 안에서 Cargo 테스트를 실행했습니다. 별도로 실행한 검사는 기본 통과 수에 합산하지 않았습니다.
 - 내장 computer_use 검사 `render_target_hdr`에서 2D와 3D의 연속 프레임을 비교하고 75% 동적 해상도, 채널 전환과 확대 창을 확인했습니다. `render_target_drag`에서는 카메라와 머티리얼에 에셋을 드래그해 연결했습니다.
 - 예제의 `project_texture_resolution_and_material_survive_reopening`에서 2D 및 3D 액터 카메라에 HDR, 4× MSAA, 3개 레이어와 10개 밉 레벨이 전달됐습니다. 잘못된 설정을 다시 불러와도 이전 정상 출력이 유지됐습니다.
-- 위 예제 전체 검사를 통과한 빌드의 실행 파일로 `runeprint_object_editor_2d_and_3d`와 `multi_base_render_texture`가 각각 통과했습니다. Patrol 2D와 Cloudway 3D의 컴포넌트 편집·저장·다시 열기·플레이, 여러 Base 카메라의 출력 분리 및 텍스처 연결을 확인했습니다. 이후 동시에 변경 중인 효과 API의 `play_haptics`, `visual_stretch`, `simulation_seconds` 메서드를 찾지 못해 별도 studio 재컴파일이 한 번 실패했습니다. 전체 통과 수는 이후의 병행 변경분을 포함하지 않습니다.
+- 위 예제 전체 검사를 통과한 빌드의 실행 파일로 `runeprint_object_editor_2d_and_3d`와 `multi_base_render_texture`가 각각 통과했습니다. Patrol 2D와 Cloudway 3D의 컴포넌트 편집·저장·다시 열기·플레이, 여러 Base 카메라의 출력 분리 및 텍스처 연결을 확인했습니다. 이후 동시에 변경 중인 효과 API의 `play_haptics`, `visual_stretch`, `simulation_seconds` 메서드를 찾지 못해 별도 studio 재컴파일이 한 번 실패했습니다. 추가 capture 재컴파일에서는 예제의 feel_lab.rs에서 호출한 egui의 current_pass_index를 찾지 못했습니다. 전체 통과 수와 두 화면 검사의 성공은 앞서 확보한 동일 빌드의 결과이며 뒤이어 변경된 예제 소스 전체의 컴파일 성공을 뜻하지 않습니다.
 - 최초 검사에서 발견한 생성 메뉴 검색과 API 문서 누락, 확대 창의 채널 선택 충돌, 깊이 저장을 끈 장면의 가림 오류를 수정했습니다. 빌드 중 변경된 셰이더 서브그래프 코드에서 현재 egui 버전의 메뉴 닫기 함수와 부모 모듈의 검증 함수 접근 범위도 맞췄습니다.
 - 첨부 영상은 가상 화면에서 얻은 캡처 45장을 32.72초로 구성했습니다. 전체 디코딩과 화면 및 자막을 확인했습니다. `$clean-metadata`로 영상 1건을 정리했고 스크린샷 6건은 이미 깨끗했습니다. 재검사 7건 통과, 미처리와 실패 0건입니다.
 
