@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-29-estate-industry.md",
+    "title": "영지 공방 31종과 창고 납품 수입",
+    "date": "2026-12-29T03:46:34+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-29-basic-motion-slots.md",
     "title": "검방병 모션 슬롯 정리와 달리기 생성",
     "date": "2026-12-29T03:43:08+09:00"
@@ -133,11 +138,6 @@
     "path": "projects/lumern/posts/2026-12-28-independent-ultimates-and-joints.md",
     "title": "동료마다 따로 충전되는 궁극기와 팔·다리 관절 모션",
     "date": "2026-12-28T19:55:59+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-28-village-markers.md",
-    "title": "루멜른 성문과 작업장 표시 개선 및 본관 앞뒤 그리기 순서 수정",
-    "date": "2026-12-28T19:52:23+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-28-shader-library.md",
