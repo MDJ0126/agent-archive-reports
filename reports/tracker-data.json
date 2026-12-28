@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-28-render-texture-hdr-msaa.md",
+    "title": "렌더 텍스처에 HDR 색상 포맷과 MSAA 설정, 실시간 카메라 미리보기 추가",
+    "date": "2026-12-28T17:09:59+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-28-knight-boots-game-reference.md",
     "title": "다크 소울 3 기사 장비 세 종류와 검방병의 발 실루엣 비교",
     "date": "2026-12-28T17:03:11+09:00"
