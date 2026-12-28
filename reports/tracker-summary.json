@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-28-gate-demo-gifs.md",
+    "title": "루멜른 성문 강화와 100% 수금 조작 영상",
+    "date": "2026-12-28T19:38:11+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-28-gate10-collection.md",
     "title": "루멜른 성문 10레벨 강화와 동료 배치 수금",
     "date": "2026-12-28T19:33:49+09:00"
@@ -293,11 +298,6 @@
     "path": "projects/lumern/posts/2026-12-27-party-iris.md",
     "title": "원정대 위치에서 닫히고 열리는 도트 원형 전환",
     "date": "2026-12-27T01:55:23+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-27-controls-combat.md",
-    "title": "남은 메뉴 아이콘을 도트로 교체하고 원정 전투 화면 확인",
-    "date": "2026-12-27T01:52:20+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-26-archive-empty-boards-deployment.md",
