@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-28-guard-rewards.md",
+    "title": "루멜른 로비 성문 수비의 처치 보상과 지급 한도 확인",
+    "date": "2026-12-28T19:03:11+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-28-shader-functions.md",
     "title": "셰이더 그래프에서 수식을 묶고 함수로 재사용하기",
     "date": "2026-12-28T18:56:45+09:00"
@@ -293,11 +298,6 @@
     "path": "projects/lumern/posts/2026-12-27-expedition-lineup.md",
     "title": "원정에 함께할 동료 네 명을 직접 편성하기",
     "date": "2026-12-27T00:27:11+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-26-village-speech.md",
-    "title": "영지 동료의 도트 말풍선",
-    "date": "2026-12-27T00:00:12+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-26-archive-empty-boards-deployment.md",
