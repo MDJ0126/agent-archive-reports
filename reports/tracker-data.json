@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-28-widget-studio.md",
+    "title": "루네위젯으로 만든 게임 설정과 2D·3D 편집 흐름",
+    "date": "2026-12-28T09:09:22+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-28-native-runeprint.md",
     "title": "루네프린트와 오브젝트·컴포넌트 그래프의 Rust 사전 컴파일",
     "date": "2026-12-28T05:31:00+09:00"
