@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-28-test-cpu-time.md",
+    "title": "백그라운드 테스트 최적화 전후 CPU 사용량 실측",
+    "date": "2026-12-28T21:36:50+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-28-monster-battle-lords.md",
     "title": "몬스터 42종 전투 적용과 스토리 보스 5종 개편",
     "date": "2026-12-28T21:32:29+09:00"
@@ -238,11 +243,6 @@
     "path": "projects/camp-guardian/posts/2026-12-28-knight06-rig2d.md",
     "title": "검방병 06 일반 아이들의 관절 분리와 전투 가드 문서",
     "date": "2026-12-28T15:13:48+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-28-camera-stack-mesh.md",
-    "title": "3D 메시 콜라이더와 베이스·오버레이 카메라 스택, 볼륨 후처리",
-    "date": "2026-12-28T14:54:42+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-28-knight-forward-guard.md",
