@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-28-gate10-collection.md",
+    "title": "루멜른 성문 10레벨 강화와 동료 배치 수금",
+    "date": "2026-12-28T19:33:49+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-28-gameplay-boss-gifs.md",
     "title": "얼음 묘지와 호숫가 초소 보스전 플레이 GIF",
     "date": "2026-12-28T19:29:07+09:00"
@@ -293,11 +298,6 @@
     "path": "projects/lumern/posts/2026-12-27-controls-combat.md",
     "title": "남은 메뉴 아이콘을 도트로 교체하고 원정 전투 화면 확인",
     "date": "2026-12-27T01:52:20+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-27-pixel-ui.md",
-    "title": "원정대 카드에 맞춘 도트 버튼과 창틀",
-    "date": "2026-12-27T01:08:10+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-26-archive-empty-boards-deployment.md",
