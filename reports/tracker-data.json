@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-28-mesh-silhouette.md",
+    "title": "3D 메시 실루엣을 따라 움직이는 선택 점선",
+    "date": "2026-12-28T12:28:29+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-28-model-selection-shape.md",
     "title": "3D 모델 클릭 판정과 선택 점선의 표시 범위",
     "date": "2026-12-28T12:05:27+09:00"
