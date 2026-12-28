@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-28-diamond-architecture.md",
+    "title": "마을 격자의 두 대각선에 맞춰 다시 그린 전투 건물",
+    "date": "2026-12-28T20:41:47+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-28-isometric-battlefields.md",
     "title": "마름모 격자로 다시 만든 전투 맵 8종과 건물 앞뒤 표현",
     "date": "2026-12-28T20:24:10+09:00"

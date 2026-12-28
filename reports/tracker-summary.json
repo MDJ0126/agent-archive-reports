@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-28-diamond-architecture.md",
+    "title": "마을 격자의 두 대각선에 맞춰 다시 그린 전투 건물",
+    "date": "2026-12-28T20:41:47+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-28-isometric-battlefields.md",
     "title": "마름모 격자로 다시 만든 전투 맵 8종과 건물 앞뒤 표현",
     "date": "2026-12-28T20:24:10+09:00"
@@ -228,11 +233,6 @@
     "path": "projects/camp-guardian/posts/2026-12-28-knight06-rig2d.md",
     "title": "검방병 06 일반 아이들의 관절 분리와 전투 가드 문서",
     "date": "2026-12-28T15:13:48+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-28-player-flags.md",
-    "title": "루멜른 플레이어 국기와 계정 정보 표시",
-    "date": "2026-12-28T15:09:55+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-28-camera-stack-mesh.md",
