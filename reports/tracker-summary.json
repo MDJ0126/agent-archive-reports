@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-29-breath-jet.md",
+    "title": "왕뿔불용의 부채꼴 브레스에 입에서 뿜는 화염 추가",
+    "date": "2026-12-29T02:29:23+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-29-breath-fan.md",
     "title": "왕뿔불용의 공격 가이드를 따라 퍼지는 화염 숨결",
     "date": "2026-12-29T02:17:14+09:00"
@@ -133,11 +138,6 @@
     "path": "projects/runekra-engine/posts/2026-12-28-render-texture-inspector-unity6.md",
     "title": "Unity 6와 대조한 렌더 텍스처 인스펙터와 전용 아이콘",
     "date": "2026-12-28T19:16:52+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-28-guard-rewards.md",
-    "title": "루멜른 로비 성문 수비의 처치 보상과 지급 한도 확인",
-    "date": "2026-12-28T19:03:11+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-28-shader-functions.md",
