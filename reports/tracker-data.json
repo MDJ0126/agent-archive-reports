@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-28-account-xp.md",
+    "title": "루멜른 설정의 계정 정보에 유저 레벨과 경험치 표시",
+    "date": "2026-12-28T18:35:04+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-28-account-panel.md",
     "title": "루멜른 설정 상단에 계정 정보와 연동 버튼 배치",
     "date": "2026-12-28T18:28:09+09:00"
