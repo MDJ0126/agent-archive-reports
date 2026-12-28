@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-28-sprite-rig-scope.md",
+    "title": "2D 스프라이트 골격과 관절별 파츠 작업의 지원 범위",
+    "date": "2026-12-28T14:44:23+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-28-knight-forward-guard.md",
     "title": "검방병 B안 비율을 유지한 전방 가드 자세",
     "date": "2026-12-28T14:40:48+09:00"
