@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-28-isometric-hall.md",
+    "title": "루멜른 중앙 성의 규모와 지붕·계단 각도 조정",
+    "date": "2026-12-28T18:53:34+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-28-lobby-motion.md",
     "title": "루멜른 로비에서 캐릭터 이동과 성문 수비 장면 캡처",
     "date": "2026-12-28T18:42:05+09:00"
@@ -293,11 +298,6 @@
     "path": "projects/lumern/posts/2026-12-26-village-speech.md",
     "title": "영지 동료의 도트 말풍선",
     "date": "2026-12-27T00:00:12+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-26-estate-buttons.md",
-    "title": "하단 탭에 맞춘 영지와 메뉴 버튼",
-    "date": "2026-12-26T23:25:01+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-26-archive-empty-boards-deployment.md",
