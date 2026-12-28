@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-28-shader-library.md",
+    "title": "셰이더 간 공유 함수와 로컬 서브그래프 분리",
+    "date": "2026-12-28T19:50:26+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-28-game-feel-impact.md",
     "title": "게임 필링 컴포넌트 확장과 캡슐 피격 비교",
     "date": "2026-12-28T19:46:26+09:00"
