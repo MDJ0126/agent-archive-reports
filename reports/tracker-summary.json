@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-28-village-clock.md",
+    "title": "마을 타이머를 캐릭터 레벨과 같은 모양으로 바꾸고 왼쪽에 시계 추가",
+    "date": "2026-12-28T19:59:21+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-28-independent-ultimates-and-joints.md",
     "title": "동료마다 따로 충전되는 궁극기와 팔·다리 관절 모션",
     "date": "2026-12-28T19:55:59+09:00"
@@ -293,11 +298,6 @@
     "path": "projects/camp-guardian/posts/2026-12-28-knight-pose-rig.md",
     "title": "검방병의 자세를 조정하는 Blender 마네킹과 교체형 장비",
     "date": "2026-12-28T00:56:59+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-27-test-build.md",
-    "title": "루멜른 0.1.0 안드로이드와 Windows 테스트 빌드",
-    "date": "2026-12-27T20:51:37+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-26-archive-empty-boards-deployment.md",
