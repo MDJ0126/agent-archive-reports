@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-28-mesh-collider-camera-stack-check.md",
+    "title": "액터 메시 콜라이더와 카메라 스택 지원 범위",
+    "date": "2026-12-28T14:03:05+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-28-mesh-silhouette.md",
     "title": "3D 메시 실루엣을 따라 움직이는 선택 점선",
     "date": "2026-12-28T12:28:29+09:00"
