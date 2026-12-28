@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-28-focus-component-menu.md",
+    "title": "선택 점선 애니메이션과 컴포넌트 추가 메뉴 통합",
+    "date": "2026-12-28T11:58:26+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-28-village-progression.md",
     "title": "건물 10레벨과 계정 경험치, 원정 피로도",
     "date": "2026-12-28T11:43:32+09:00"
@@ -198,11 +203,6 @@
     "path": "projects/runekra-engine/posts/2026-12-27-build-player-windows.md",
     "title": "빌드 프로필 독립 창과 플레이어 설정 정리",
     "date": "2026-12-27T18:45:21+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-27-input-system-profiles.md",
-    "title": "프로젝트 설정에서 파일별로 관리하는 인풋 시스템",
-    "date": "2026-12-27T18:43:36+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-27-roden-six-hit-40.md",
