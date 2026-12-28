@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-29-knight-basic-motions.md",
+    "title": "검방병 기본 모션 5종 생성 및 검수",
+    "date": "2026-12-29T03:24:19+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-29-idle-clip-registration.md",
     "title": "검방병 일반 대기 애니메이션 등록",
     "date": "2026-12-29T03:17:52+09:00"
