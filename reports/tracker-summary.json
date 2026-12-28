@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-28-game-feel-impact.md",
+    "title": "게임 필링 컴포넌트 확장과 캡슐 피격 비교",
+    "date": "2026-12-28T19:46:26+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-28-ultimate-portraits.md",
     "title": "초상화로 궁극기를 쓰는 전투 화면과 캐릭터별 스킬 도감",
     "date": "2026-12-28T19:45:27+09:00"
@@ -223,11 +228,6 @@
     "path": "projects/runekra-engine/posts/2026-12-28-model-selection-shape.md",
     "title": "3D 모델 클릭 판정과 선택 점선의 표시 범위",
     "date": "2026-12-28T12:05:27+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-28-focus-component-menu.md",
-    "title": "선택 점선 애니메이션과 컴포넌트 추가 메뉴 통합",
-    "date": "2026-12-28T11:58:26+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-28-village-progression.md",
