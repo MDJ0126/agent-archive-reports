@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-28-isometric-battlefields.md",
+    "title": "마름모 격자로 다시 만든 전투 맵 8종과 건물 앞뒤 표현",
+    "date": "2026-12-28T20:24:10+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-28-game-feel-events.md",
     "title": "게임 필링 이벤트별 효과 편집과 인스펙터 캡슐 피격 미리보기",
     "date": "2026-12-28T20:19:13+09:00"

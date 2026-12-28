@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-28-isometric-battlefields.md",
+    "title": "마름모 격자로 다시 만든 전투 맵 8종과 건물 앞뒤 표현",
+    "date": "2026-12-28T20:24:10+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-28-game-feel-events.md",
     "title": "게임 필링 이벤트별 효과 편집과 인스펙터 캡슐 피격 미리보기",
     "date": "2026-12-28T20:19:13+09:00"
@@ -248,11 +253,6 @@
     "path": "projects/camp-guardian/posts/2026-12-28-knight-combat-idle.md",
     "title": "검방병 전투 아이들 자세와 일반 아이들 비교",
     "date": "2026-12-28T14:32:55+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-28-village-progression.md",
-    "title": "건물 10레벨과 계정 경험치, 원정 피로도",
-    "date": "2026-12-28T11:43:32+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-28-native-runeprint.md",
