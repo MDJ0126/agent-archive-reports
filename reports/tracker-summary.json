@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-29-game-production-guide.md",
+    "title": "게임 제작 기본 매뉴얼을 허브와 워크스페이스 MCP에 내장",
+    "date": "2026-12-29T03:53:44+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-29-surface-library-32.md",
     "title": "장르와 분위기로 찾는 기본 3D 셰이더 32종과 오버라이드",
     "date": "2026-12-29T03:47:16+09:00"
@@ -243,11 +248,6 @@
     "path": "projects/runekra-engine/posts/2026-12-28-render-texture-assets.md",
     "title": "프로젝트 렌더 텍스처 생성과 카메라·머티리얼 연결",
     "date": "2026-12-28T16:20:53+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-28-rig2d-dock.md",
-    "title": "Rig2D 도킹 편집기와 2D 씬 적용",
-    "date": "2026-12-28T16:10:36+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-28-knight06-project-rig.md",
