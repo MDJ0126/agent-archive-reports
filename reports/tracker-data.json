@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-29-play-iarc-guest.md",
+    "title": "루멜른 심사자 게스트 접근 등록과 IARC 등급 결과",
+    "date": "2026-12-29T20:23:42+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-29-runtime-feature-linking.md",
     "title": "런타임 10개 기능 분리와 게임 재컴파일 검사",
     "date": "2026-12-29T20:19:49+09:00"
