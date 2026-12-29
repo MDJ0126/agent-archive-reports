@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-29-play-achievements-check.md",
+    "title": "Google Play 게임즈 업적 연동 상태 점검",
+    "date": "2026-12-29T19:25:32+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-29-knight-10-rig2d.md",
     "title": "검방병 걷기 10번의 상체 방향 조절과 Rig2D 관절 분리",
     "date": "2026-12-29T19:23:53+09:00"
@@ -218,11 +223,6 @@
     "path": "projects/runekra-engine/posts/2026-12-29-surface-library-32.md",
     "title": "장르와 분위기로 찾는 기본 3D 셰이더 32종과 오버라이드",
     "date": "2026-12-29T03:47:16+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-29-estate-industry.md",
-    "title": "영지 공방 31종과 창고 납품 수입",
-    "date": "2026-12-29T03:46:34+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-29-basic-motion-slots.md",
