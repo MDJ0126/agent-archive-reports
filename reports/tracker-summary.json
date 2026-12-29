@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-29-play-games-100-achievements.md",
+    "title": "Google Play 게임즈 업적 100개 등록과 게임 연동",
+    "date": "2026-12-29T20:07:29+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-29-play-age-goals.md",
     "title": "루멜른 10세 이상 이용자와 지역별 등급 목표",
     "date": "2026-12-29T20:05:21+09:00"
@@ -193,11 +198,6 @@
     "path": "projects/runekra-engine/posts/2026-12-29-material-shaders.md",
     "title": "3D 재질 상속과 투명 렌더링, 기본 셰이더 70종과 스프라이트 표현 22종",
     "date": "2026-12-29T13:14:35+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-29-estate-motion.md",
-    "title": "한 달 차 마을과 설치물 79종의 애니메이션",
-    "date": "2026-12-29T13:07:35+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-29-hub-no-agent-file.md",
