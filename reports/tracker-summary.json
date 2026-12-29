@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-29-runtime-feature-linking.md",
+    "title": "런타임 10개 기능 분리와 게임 재컴파일 검사",
+    "date": "2026-12-29T20:19:49+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-29-holiday-postcards.md",
     "title": "기념일에 맞춰 열리는 연간 이벤트와 수집용 엽서 50종",
     "date": "2026-12-29T20:13:51+09:00"
@@ -263,11 +268,6 @@
     "path": "projects/runekra-engine/posts/2026-12-28-test-all-reuse.md",
     "title": "엔진과 예제 테스트의 중복 빌드 줄이기",
     "date": "2026-12-28T20:16:33+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-28-shader-library.md",
-    "title": "셰이더 간 공유 함수와 로컬 서브그래프 분리",
-    "date": "2026-12-28T19:50:26+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-28-knight-b-silver-sabatons.md",
