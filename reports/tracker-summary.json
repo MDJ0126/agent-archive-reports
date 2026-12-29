@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-29-play-age-goals.md",
+    "title": "루멜른 10세 이상 이용자와 지역별 등급 목표",
+    "date": "2026-12-29T20:05:21+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-29-global-store-locales.md",
     "title": "루멜른 Google Play 7개 언어 등록과 기기 언어 설정",
     "date": "2026-12-29T19:57:46+09:00"
@@ -198,11 +203,6 @@
     "path": "projects/runekra-engine/posts/2026-12-29-hub-no-agent-file.md",
     "title": "새 게임에 AGENTS.md를 생성하지 않고 MCP에서 제작 매뉴얼 안내",
     "date": "2026-12-29T12:56:22+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-29-reward-rim.md",
-    "title": "성문과 금고에 수령 가능한 보상을 알리는 금색 윤곽선 추가",
-    "date": "2026-12-29T12:54:14+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-29-mcp-only-game-guide.md",
