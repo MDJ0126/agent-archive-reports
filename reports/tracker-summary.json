@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-29-estate-quiet.md",
+    "title": "분수와 오리, 꽃만 움직이는 마을",
+    "date": "2026-12-29T13:34:54+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-29-pixellab-preflight.md",
     "title": "PixelLab 기본 모션의 제작대 설정과 시작 자세 검사",
     "date": "2026-12-29T13:21:24+09:00"
@@ -158,11 +163,6 @@
     "path": "projects/runekra-engine/posts/2026-12-28-game-feel-library.md",
     "title": "게임 필링에 사용자 이벤트와 프로젝트 공용 효과 프리셋 추가",
     "date": "2026-12-28T20:47:12+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-28-diamond-architecture.md",
-    "title": "마을 격자의 두 대각선에 맞춰 다시 그린 전투 건물",
-    "date": "2026-12-28T20:41:47+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-28-game-feel-events.md",
