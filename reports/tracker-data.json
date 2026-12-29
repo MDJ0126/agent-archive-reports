@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-30-festival-no-sparkles.md",
+    "title": "이벤트 8종과 보상 화면에서 반짝임과 섬광 제거",
+    "date": "2026-12-30T01:21:44+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-30-studio-auto-dependencies.md",
     "title": "전체 Studio에서 게임 코드에 따른 API 자동 선택과 재빌드 범위",
     "date": "2026-12-30T01:19:47+09:00"

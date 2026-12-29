@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-30-festival-no-sparkles.md",
+    "title": "이벤트 8종과 보상 화면에서 반짝임과 섬광 제거",
+    "date": "2026-12-30T01:21:44+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-30-studio-auto-dependencies.md",
     "title": "전체 Studio에서 게임 코드에 따른 API 자동 선택과 재빌드 범위",
     "date": "2026-12-30T01:19:47+09:00"
@@ -118,11 +123,6 @@
     "path": "projects/lumern/posts/2026-12-29-event-lobby.md",
     "title": "영지에서 바로 여는 시즌 이벤트와 전용 재화 교환소",
     "date": "2026-12-29T20:37:03+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-29-play-data-age-review.md",
-    "title": "데이터 보안 설문 작성과 타겟 연령 검토",
-    "date": "2026-12-29T20:33:41+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-29-runtime-feature-linking.md",
