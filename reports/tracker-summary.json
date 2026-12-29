@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-30-studio-live-state.md",
+    "title": "씬·액터 시뮬레이션·RunePrint 상태 분리와 원본 게임의 재빌드 범위",
+    "date": "2026-12-30T02:16:45+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-30-standalone-h3-slash.md",
     "title": "H3에서 검광만 생성해 기존 검방병 연격에 적용",
     "date": "2026-12-30T02:08:51+09:00"
@@ -293,11 +298,6 @@
     "path": "projects/camp-guardian/posts/2026-12-29-idle-clip-registration.md",
     "title": "검방병 일반 대기 애니메이션 등록",
     "date": "2026-12-29T03:17:52+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-29-builtin-shaders.md",
-    "title": "기본 3D 표면 셰이더 4종과 이펙트 템플릿 구분",
-    "date": "2026-12-29T03:14:49+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-28-knight-b-silver-sabatons.md",
