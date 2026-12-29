@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-29-garden.md",
+    "title": "입체적으로 다듬은 영지 55종과 아기 오리의 산책",
+    "date": "2026-12-29T12:44:37+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-29-mcp-only-game-guide.md",
     "title": "새 게임에서 MCP 연결 시에만 내장 제작 매뉴얼 조회",
     "date": "2026-12-29T12:26:48+09:00"
@@ -153,11 +158,6 @@
     "path": "projects/lumern/posts/2026-12-28-solo-boss-waves.md",
     "title": "해일 제왕과의 4인 자동전투와 일반 웨이브 증원",
     "date": "2026-12-28T20:10:10+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-28-village-clock.md",
-    "title": "마을 타이머를 캐릭터 레벨과 같은 모양으로 바꾸고 왼쪽에 시계 추가",
-    "date": "2026-12-28T19:59:21+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-28-shader-library.md",
