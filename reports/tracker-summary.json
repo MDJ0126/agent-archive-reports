@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-29-android-export.md",
+    "title": "Android 릴리스 빌드 복구와 뒤로가기 입력 지원",
+    "date": "2026-12-29T21:26:27+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-29-play-welcome-closed.md",
     "title": "루멜른 첫 실행과 비공개 테스트 버전 6",
     "date": "2026-12-29T21:21:54+09:00"
@@ -263,11 +268,6 @@
     "path": "projects/runekra-engine/posts/2026-12-28-game-feel-events.md",
     "title": "게임 필링 이벤트별 효과 편집과 인스펙터 캡슐 피격 미리보기",
     "date": "2026-12-28T20:19:13+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-28-test-all-reuse.md",
-    "title": "엔진과 예제 테스트의 중복 빌드 줄이기",
-    "date": "2026-12-28T20:16:33+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-28-knight-b-silver-sabatons.md",
