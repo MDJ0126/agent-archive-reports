@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-29-knight-34-walk-04.md",
+    "title": "검방병 34번 B안의 상체를 세운 16프레임 걷기",
+    "date": "2026-12-29T13:51:23+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-29-estate-sway.md",
     "title": "나무 중심은 고정하고 잎 끝에만 바람을 담은 마을",
     "date": "2026-12-29T13:49:23+09:00"
@@ -293,11 +298,6 @@
     "path": "projects/camp-guardian/posts/2026-12-28-roden-idle-shield-shape.md",
     "title": "검방병 별도 아이들 자세 보관과 04번 방패 적용 시안",
     "date": "2026-12-28T02:10:24+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-28-roden-b-shield-grip.md",
-    "title": "검방병 B안에 마네킹의 왼팔과 방패 자세 적용",
-    "date": "2026-12-28T02:03:23+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-26-archive-empty-boards-deployment.md",
