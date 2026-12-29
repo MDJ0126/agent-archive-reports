@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-29-lumern-studio-context-check.md",
+    "title": "루멜른 게임 창에서 확인한 주아 글꼴과 한글 안내",
+    "date": "2026-12-29T16:19:48+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-29-lumern-studio-context-check.md",
     "title": "Studio 모듈 분리 후 루멜른으로 확인한 에디터와 게임의 글꼴",
     "date": "2026-12-29T16:19:25+09:00"
@@ -213,11 +218,6 @@
     "path": "projects/lumern/posts/2026-12-29-battle-game-feel.md",
     "title": "왕뿔불용 4인 전투에 게임 필링 적용과 효과음 조정",
     "date": "2026-12-29T03:01:55+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-29-armory.md",
-    "title": "동료별 장비 150종과 25단계 강화",
-    "date": "2026-12-29T02:34:44+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-28-test-cpu-time.md",
