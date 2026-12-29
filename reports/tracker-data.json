@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-30-dice.md",
+    "title": "보드 위로 던지는 3D 주사위와 착지 효과음",
+    "date": "2026-12-30T00:05:09+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-30-lobby-exit.md",
     "title": "마을 기본 화면에서 뒤로가기로 게임 종료 확인",
     "date": "2026-12-30T00:03:44+09:00"

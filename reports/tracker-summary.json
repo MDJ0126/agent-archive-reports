@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-30-dice.md",
+    "title": "보드 위로 던지는 3D 주사위와 착지 효과음",
+    "date": "2026-12-30T00:05:09+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-30-lobby-exit.md",
     "title": "마을 기본 화면에서 뒤로가기로 게임 종료 확인",
     "date": "2026-12-30T00:03:44+09:00"
@@ -108,11 +113,6 @@
     "path": "projects/lumern/posts/2026-12-29-annual-events.md",
     "title": "월간·격주·월말 이벤트 50개를 배치한 연간 달력",
     "date": "2026-12-29T19:57:30+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-29-play-achievements-check.md",
-    "title": "Google Play 게임즈 업적 연동 상태 점검",
-    "date": "2026-12-29T19:25:32+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-29-knight-10-rig2d.md",
