@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-30-build-cache-cleanup.md",
+    "title": "캠프 가디언 빌드 캐시 정리와 Git 재압축",
+    "date": "2026-12-30T00:22:08+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-30-play-data-safety-saved.md",
     "title": "Google Play 데이터 보안 선언 저장과 주의 항목 해소",
     "date": "2026-12-30T00:21:00+09:00"
@@ -293,11 +298,6 @@
     "path": "projects/camp-guardian/posts/2026-12-28-knight-boots-game-reference.md",
     "title": "다크 소울 3 기사 장비 세 종류와 검방병의 발 실루엣 비교",
     "date": "2026-12-28T17:03:11+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-28-knight-sabaton-reference.md",
-    "title": "검방병 B안 발등 구조와 사바톤 실물 비교",
-    "date": "2026-12-28T16:59:05+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-26-archive-empty-boards-deployment.md",

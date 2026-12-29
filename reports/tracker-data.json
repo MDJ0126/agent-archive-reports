@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-30-build-cache-cleanup.md",
+    "title": "캠프 가디언 빌드 캐시 정리와 Git 재압축",
+    "date": "2026-12-30T00:22:08+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-30-play-data-safety-saved.md",
     "title": "Google Play 데이터 보안 선언 저장과 주의 항목 해소",
     "date": "2026-12-30T00:21:00+09:00"
