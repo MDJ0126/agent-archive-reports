@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-29-estate-walk.md",
+    "title": "마을 주민이 칸 경계에서 멈추지 않고 걷도록 수정",
+    "date": "2026-12-29T14:13:34+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-29-estate-dot-wind.md",
     "title": "잎 끝만 한 칸씩 움직이는 나무 도트 애니메이션",
     "date": "2026-12-29T13:55:48+09:00"
@@ -163,11 +168,6 @@
     "path": "projects/lumern/posts/2026-12-28-dragon-breath-and-boss-actions.md",
     "title": "왕뿔불용의 날갯짓과 브레스, 보스 다섯 종의 공격 모션",
     "date": "2026-12-28T23:39:43+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-28-dragon-and-building-depth.md",
-    "title": "왕뿔불용과 스토리 보스의 새 실루엣, 건물 뒤 가림 수정",
-    "date": "2026-12-28T23:12:53+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-28-test-cpu-time.md",
