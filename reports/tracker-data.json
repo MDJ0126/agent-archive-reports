@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-30-studio-auto-dependencies.md",
+    "title": "전체 Studio에서 게임 코드에 따른 API 자동 선택과 재빌드 범위",
+    "date": "2026-12-30T01:19:47+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-30-native-heroes.md",
     "title": "이벤트 캐릭터를 원래 도트 크기와 전투 동작으로 통일",
     "date": "2026-12-30T00:56:32+09:00"
