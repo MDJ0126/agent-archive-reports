@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-29-editor-font-scope-analysis.md",
+    "title": "게임 글꼴이 에디터 메뉴까지 바꾼 원인과 우선순위 재현",
+    "date": "2026-12-29T14:30:38+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-29-estate-foot-depth.md",
     "title": "주민의 실제 발 위치로 깊이를 판정하고 같은 좌표에서만 순서 고정",
     "date": "2026-12-29T14:29:06+09:00"
@@ -233,11 +238,6 @@
     "path": "projects/runekra-engine/posts/2026-12-28-shader-functions.md",
     "title": "셰이더 그래프에서 수식을 묶고 함수로 재사용하기",
     "date": "2026-12-28T18:56:45+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-28-mcp-auto-layout.md",
-    "title": "MCP에서 그래프 구조가 바뀌면 노드를 자동 정리",
-    "date": "2026-12-28T18:02:17+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-28-knight-b-silver-sabatons.md",
