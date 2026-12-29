@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-29-play-google-login.md",
+    "title": "Google Play 내부 테스트에서 Google 계정 연동 준비",
+    "date": "2026-12-29T16:25:55+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-29-knight-34-walk-11.md",
     "title": "검방병 34번 걷기 11의 시작 자세와 달리기 비교",
     "date": "2026-12-29T16:23:38+09:00"
@@ -218,11 +223,6 @@
     "path": "projects/runekra-engine/posts/2026-12-29-builtin-shaders.md",
     "title": "기본 3D 표면 셰이더 4종과 이펙트 템플릿 구분",
     "date": "2026-12-29T03:14:49+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-29-battle-game-feel.md",
-    "title": "왕뿔불용 4인 전투에 게임 필링 적용과 효과음 조정",
-    "date": "2026-12-29T03:01:55+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-28-test-cpu-time.md",
