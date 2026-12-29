@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-29-estate-resident-order.md",
+    "title": "마을 주민이 겹칠 때 앞뒤가 깜박이는 현상 수정",
+    "date": "2026-12-29T14:22:47+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-29-knight-34-walk-05.md",
     "title": "검방병 34번 B안 대표 도트에서 다시 만든 8프레임 전방 걷기",
     "date": "2026-12-29T14:14:22+09:00"
@@ -168,11 +173,6 @@
     "path": "projects/lumern/posts/2026-12-28-boss-family-art.md",
     "title": "일반 몬스터의 얼굴과 색을 이어받은 보스 다섯 종",
     "date": "2026-12-28T23:58:32+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-28-dragon-breath-and-boss-actions.md",
-    "title": "왕뿔불용의 날갯짓과 브레스, 보스 다섯 종의 공격 모션",
-    "date": "2026-12-28T23:39:43+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-28-test-cpu-time.md",
