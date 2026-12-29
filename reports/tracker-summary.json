@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-29-play-child-privacy.md",
+    "title": "루멜른 기기 저장 기본값과 성인 온라인 연동 검증",
+    "date": "2026-12-29T20:55:19+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-29-aab-button-check.md",
     "title": "Android AAB 빌드 버튼의 동작과 릴리스 중단 원인",
     "date": "2026-12-29T20:47:49+09:00"
@@ -148,11 +153,6 @@
     "path": "projects/camp-guardian/posts/2026-12-29-knight-34-walk-09.md",
     "title": "검방병 34번 걷기 09의 어깨와 골반 움직임",
     "date": "2026-12-29T15:12:26+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-29-play-upload-check.md",
-    "title": "Google Play 첫 내부 테스트 업로드 준비 상태",
-    "date": "2026-12-29T15:11:04+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-29-editor-font-scope-analysis.md",
