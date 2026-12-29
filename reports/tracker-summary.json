@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-29-engine-autopush.md",
+    "title": "누적 변경 436개 파일 반영과 작업 완료 시 자동 커밋·푸시",
+    "date": "2026-12-29T14:24:14+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-29-estate-resident-order.md",
     "title": "마을 주민이 겹칠 때 앞뒤가 깜박이는 현상 수정",
     "date": "2026-12-29T14:22:47+09:00"
@@ -253,11 +258,6 @@
     "path": "projects/camp-guardian/posts/2026-12-28-knight-b-leather-shoes.md",
     "title": "검방병 B안 09번 가죽 신발 시안",
     "date": "2026-12-28T17:12:46+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-28-shader-authoring.md",
-    "title": "셰이더 그래프와 직접 작성한 WGSL의 사용 범위",
-    "date": "2026-12-28T17:11:37+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-28-knight-boots-game-reference.md",
