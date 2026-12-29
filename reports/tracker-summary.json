@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-29-knight-34-walk-12.md",
+    "title": "검방병 34번 걷기 12 시작 자세의 갑옷 검수",
+    "date": "2026-12-29T18:03:21+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-29-studio-build-boundaries.md",
     "title": "도킹·인스펙터·셰이더 수정 시 게임 모듈 재빌드 방지",
     "date": "2026-12-29T16:42:57+09:00"
@@ -293,11 +298,6 @@
     "path": "projects/camp-guardian/posts/2026-12-28-knight06-project-rig.md",
     "title": "캠프 가디언에서 검방병 Rig2D 문서를 도킹 탭으로 열기",
     "date": "2026-12-28T16:05:07+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-28-knight06-rig2d.md",
-    "title": "검방병 06 일반 아이들의 관절 분리와 전투 가드 문서",
-    "date": "2026-12-28T15:13:48+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-26-archive-empty-boards-deployment.md",
