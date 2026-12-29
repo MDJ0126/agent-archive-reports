@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-29-lumern-studio-context-check.md",
+    "title": "Studio 모듈 분리 후 루멜른으로 확인한 에디터와 게임의 글꼴",
+    "date": "2026-12-29T16:19:25+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-29-aab-delivery.md",
     "title": "내부 테스트용 AAB의 리소스 배치와 다운로드 시점 점검",
     "date": "2026-12-29T16:17:05+09:00"

@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-29-lumern-studio-context-check.md",
+    "title": "Studio 모듈 분리 후 루멜른으로 확인한 에디터와 게임의 글꼴",
+    "date": "2026-12-29T16:19:25+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-29-aab-delivery.md",
     "title": "내부 테스트용 AAB의 리소스 배치와 다운로드 시점 점검",
     "date": "2026-12-29T16:17:05+09:00"
@@ -243,11 +248,6 @@
     "path": "projects/runekra-engine/posts/2026-12-28-game-feel-impact.md",
     "title": "게임 필링 컴포넌트 확장과 캡슐 피격 비교",
     "date": "2026-12-28T19:46:26+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-28-cpu-build-benchmark.md",
-    "title": "백그라운드 CPU 제한과 중복 컴파일이 테스트 빌드 시간에 미치는 영향",
-    "date": "2026-12-28T19:39:39+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-28-knight-b-silver-sabatons.md",
