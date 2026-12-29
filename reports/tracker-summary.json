@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-29-surface-feature-comparison.md",
+    "title": "3D 재질 기능 비교와 우선 보완 항목",
+    "date": "2026-12-29T12:12:47+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-29-game-production-guide.md",
     "title": "게임 제작 기본 매뉴얼을 허브와 워크스페이스 MCP에 내장",
     "date": "2026-12-29T03:53:44+09:00"
@@ -243,11 +248,6 @@
     "path": "projects/runekra-engine/posts/2026-12-28-offline-audio.md",
     "title": "AI 백그라운드 작업에서 엔진 소리 차단",
     "date": "2026-12-28T16:44:12+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-28-render-texture-assets.md",
-    "title": "프로젝트 렌더 텍스처 생성과 카메라·머티리얼 연결",
-    "date": "2026-12-28T16:20:53+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-28-knight06-project-rig.md",
