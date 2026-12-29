@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-29-knight-34-walk-09.md",
+    "title": "검방병 34번 걷기 09의 어깨와 골반 움직임",
+    "date": "2026-12-29T15:12:26+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-29-play-upload-check.md",
     "title": "Google Play 첫 내부 테스트 업로드 준비 상태",
     "date": "2026-12-29T15:11:04+09:00"
@@ -293,11 +298,6 @@
     "path": "projects/camp-guardian/posts/2026-12-28-knight-combat-idle.md",
     "title": "검방병 전투 아이들 자세와 일반 아이들 비교",
     "date": "2026-12-28T14:32:55+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-28-native-runeprint.md",
-    "title": "캠프 가디언의 스킬과 전투 이벤트를 Rust로 사전 컴파일",
-    "date": "2026-12-28T05:20:41+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-26-archive-empty-boards-deployment.md",
