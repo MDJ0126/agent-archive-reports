@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-30-play-data-safety-saved.md",
+    "title": "Google Play 데이터 보안 선언 저장과 주의 항목 해소",
+    "date": "2026-12-30T00:21:00+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-30-build-cache-cleanup.md",
     "title": "루멜른 빌드 캐시 정리와 Git 재압축",
     "date": "2026-12-30T00:13:28+09:00"
@@ -108,11 +113,6 @@
     "path": "projects/lumern/posts/2026-12-29-play-games-100-achievements.md",
     "title": "Google Play 게임즈 업적 100개 등록과 게임 연동",
     "date": "2026-12-29T20:07:29+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-29-play-age-goals.md",
-    "title": "루멜른 10세 이상 이용자와 지역별 등급 목표",
-    "date": "2026-12-29T20:05:21+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-29-knight-10-rig2d.md",
