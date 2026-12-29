@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-29-play-store-listing.md",
+    "title": "루멜른 Google Play 한영 등록정보와 일러스트 타이틀",
+    "date": "2026-12-29T18:12:36+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-29-knight-34-walk-13.md",
     "title": "검방병 34번 걷기 13의 어깨 회전과 갑옷 검수",
     "date": "2026-12-29T18:11:27+09:00"
@@ -228,11 +233,6 @@
     "path": "projects/camp-guardian/posts/2026-12-29-idle-clip-registration.md",
     "title": "검방병 일반 대기 애니메이션 등록",
     "date": "2026-12-29T03:17:52+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-29-gear-merge.md",
-    "title": "반지 두 칸과 장비 합성, 분해, 증폭",
-    "date": "2026-12-29T03:16:05+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-29-builtin-shaders.md",
