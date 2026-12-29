@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-30-closed-alpha-ready.md",
+    "title": "루멜른 비공개 테스트 심사 전 점검",
+    "date": "2026-12-30T00:33:29+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-30-boards.md",
     "title": "파티 선두와 함께 달리는 주사위판과 이벤트 게임 8종",
     "date": "2026-12-30T00:24:52+09:00"
@@ -113,11 +118,6 @@
     "path": "projects/runekra-engine/posts/2026-12-29-runtime-feature-linking.md",
     "title": "런타임 10개 기능 분리와 게임 재컴파일 검사",
     "date": "2026-12-29T20:19:49+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-29-holiday-postcards.md",
-    "title": "기념일에 맞춰 열리는 연간 이벤트와 수집용 엽서 50종",
-    "date": "2026-12-29T20:13:51+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-29-knight-10-rig2d.md",
