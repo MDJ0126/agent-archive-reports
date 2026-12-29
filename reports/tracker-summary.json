@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-29-studio-module-split.md",
+    "title": "프로젝트를 열 때 Studio 전용 변경으로 게임을 다시 빌드하지 않도록 분리",
+    "date": "2026-12-29T15:30:17+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-29-studio-game-context-isolation.md",
     "title": "루네크라 엔진의 에디터와 게임 미리보기 UI 상태 분리",
     "date": "2026-12-29T15:26:57+09:00"
@@ -238,11 +243,6 @@
     "path": "projects/runekra-engine/posts/2026-12-28-cpu-build-benchmark.md",
     "title": "백그라운드 CPU 제한과 중복 컴파일이 테스트 빌드 시간에 미치는 영향",
     "date": "2026-12-28T19:39:39+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-28-render-texture-inspector-unity6.md",
-    "title": "Unity 6와 대조한 렌더 텍스처 인스펙터와 전용 아이콘",
-    "date": "2026-12-28T19:16:52+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-28-knight-b-silver-sabatons.md",
