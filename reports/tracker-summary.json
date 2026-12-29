@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-29-aab-delivery.md",
+    "title": "내부 테스트용 AAB의 리소스 배치와 다운로드 시점 점검",
+    "date": "2026-12-29T16:17:05+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-29-play-internal-aab.md",
     "title": "Google Play 내부 테스트용 첫 릴리스 AAB 빌드",
     "date": "2026-12-29T16:01:38+09:00"
@@ -208,11 +213,6 @@
     "path": "projects/lumern/posts/2026-12-29-armory.md",
     "title": "동료별 장비 150종과 25단계 강화",
     "date": "2026-12-29T02:34:44+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-29-breath-jet.md",
-    "title": "왕뿔불용의 부채꼴 브레스에 입에서 뿜는 화염 추가",
-    "date": "2026-12-29T02:29:23+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-28-test-cpu-time.md",
