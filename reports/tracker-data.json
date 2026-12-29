@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-30-native-heroes.md",
+    "title": "이벤트 캐릭터를 원래 도트 크기와 전투 동작으로 통일",
+    "date": "2026-12-30T00:56:32+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-30-native-module-selection.md",
     "title": "씬·액터·에셋·RunePrint·UI 분리와 게임별 API 선택",
     "date": "2026-12-30T00:41:12+09:00"
