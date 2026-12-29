@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-29-play-internal-aab.md",
+    "title": "Google Play 내부 테스트용 첫 릴리스 AAB 빌드",
+    "date": "2026-12-29T16:01:38+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-29-knight-34-walk-10.md",
     "title": "검방병 34번 걷기 10의 검을 든 팔과 흉갑 움직임",
     "date": "2026-12-29T15:54:03+09:00"
@@ -208,11 +213,6 @@
     "path": "projects/lumern/posts/2026-12-29-breath-jet.md",
     "title": "왕뿔불용의 부채꼴 브레스에 입에서 뿜는 화염 추가",
     "date": "2026-12-29T02:29:23+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-29-breath-fan.md",
-    "title": "왕뿔불용의 공격 가이드를 따라 퍼지는 화염 숨결",
-    "date": "2026-12-29T02:17:14+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-28-test-cpu-time.md",
