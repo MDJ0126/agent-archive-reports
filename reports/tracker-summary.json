@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-29-pixellab-preflight.md",
+    "title": "PixelLab 기본 모션의 제작대 설정과 시작 자세 검사",
+    "date": "2026-12-29T13:21:24+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-29-material-shaders.md",
     "title": "3D 재질 상속과 투명 렌더링, 기본 셰이더 70종과 스프라이트 표현 22종",
     "date": "2026-12-29T13:14:35+09:00"
@@ -293,11 +298,6 @@
     "path": "projects/camp-guardian/posts/2026-12-28-b04-rest-arm.md",
     "title": "검방병 B안 마네킹에서 방패를 든 팔을 내린 자세",
     "date": "2026-12-28T01:29:03+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-28-mannequin-b04-match.md",
-    "title": "검방병 04번 B안과 마네킹의 자세 및 카메라 정렬",
-    "date": "2026-12-28T01:26:40+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-26-archive-empty-boards-deployment.md",
