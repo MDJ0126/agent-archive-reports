@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-29-first-run-age.md",
+    "title": "첫 실행 나이 확인과 기기 저장 제한",
+    "date": "2026-12-29T20:46:03+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-29-event-lobby.md",
     "title": "영지에서 바로 여는 시즌 이벤트와 전용 재화 교환소",
     "date": "2026-12-29T20:37:03+09:00"
@@ -168,11 +173,6 @@
     "path": "projects/runekra-engine/posts/2026-12-29-engine-autopush.md",
     "title": "누적 변경 436개 파일 반영과 작업 완료 시 자동 커밋·푸시",
     "date": "2026-12-29T14:24:14+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-29-estate-resident-order.md",
-    "title": "마을 주민이 겹칠 때 앞뒤가 깜박이는 현상 수정",
-    "date": "2026-12-29T14:22:47+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-29-knight-34-walk-05.md",
