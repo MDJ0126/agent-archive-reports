@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-29-editor-preview-fonts.md",
+    "title": "게임 미리보기에서 글꼴을 추가해도 에디터는 프리텐다드 유지",
+    "date": "2026-12-29T14:24:22+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-29-engine-autopush.md",
     "title": "누적 변경 436개 파일 반영과 작업 완료 시 자동 커밋·푸시",
     "date": "2026-12-29T14:24:14+09:00"
@@ -248,11 +253,6 @@
     "path": "projects/camp-guardian/posts/2026-12-28-knight-b-shoes-redrawn.md",
     "title": "검방병 04번 B안을 바탕으로 다시 그린 가죽 신발",
     "date": "2026-12-28T17:20:47+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-28-mcp-node-arrange.md",
-    "title": "MCP 편집 후 노드 자동 정리 여부",
-    "date": "2026-12-28T17:16:37+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-28-knight-b-leather-shoes.md",
