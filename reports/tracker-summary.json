@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-29-closed-test-setup.md",
+    "title": "Google Play 비공개 테스트 준비와 스토어 등록정보 점검",
+    "date": "2026-12-29T20:25:06+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-29-play-iarc-guest.md",
     "title": "루멜른 심사자 게스트 접근 등록과 IARC 등급 결과",
     "date": "2026-12-29T20:23:42+09:00"
@@ -178,11 +183,6 @@
     "path": "projects/camp-guardian/posts/2026-12-29-knight-34-walk-04.md",
     "title": "검방병 34번 B안의 상체를 세운 16프레임 걷기",
     "date": "2026-12-29T13:51:23+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-29-estate-sway.md",
-    "title": "나무 중심은 고정하고 잎 끝에만 바람을 담은 마을",
-    "date": "2026-12-29T13:49:23+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-29-knight-34-walk-03.md",
