@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-29-estate-foot-depth.md",
+    "title": "주민의 실제 발 위치로 깊이를 판정하고 같은 좌표에서만 순서 고정",
+    "date": "2026-12-29T14:29:06+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-29-module-rebuild-diagnosis.md",
     "title": "프로젝트 모듈 재빌드 원인과 Windows 캐시 판정 검증",
     "date": "2026-12-29T14:28:52+09:00"
@@ -183,11 +188,6 @@
     "path": "projects/lumern/posts/2026-12-29-dragon-fire.md",
     "title": "왕뿔불용의 입과 불길을 연결한 화염 숨결",
     "date": "2026-12-29T01:43:25+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-28-boss-family-art.md",
-    "title": "일반 몬스터의 얼굴과 색을 이어받은 보스 다섯 종",
-    "date": "2026-12-28T23:58:32+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-28-test-cpu-time.md",
