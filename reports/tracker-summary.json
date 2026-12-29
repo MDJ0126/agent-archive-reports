@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-29-month-town.md",
+    "title": "한 달 차 영지의 분수 광장과 생산 거리",
+    "date": "2026-12-29T12:15:37+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-29-surface-feature-comparison.md",
     "title": "3D 재질 기능 비교와 우선 보완 항목",
     "date": "2026-12-29T12:12:47+09:00"
@@ -148,11 +153,6 @@
     "path": "projects/lumern/posts/2026-12-28-village-clock.md",
     "title": "마을 타이머를 캐릭터 레벨과 같은 모양으로 바꾸고 왼쪽에 시계 추가",
     "date": "2026-12-28T19:59:21+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-28-independent-ultimates-and-joints.md",
-    "title": "동료마다 따로 충전되는 궁극기와 팔·다리 관절 모션",
-    "date": "2026-12-28T19:55:59+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-28-shader-library.md",
