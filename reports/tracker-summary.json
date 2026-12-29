@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-30-boards.md",
+    "title": "파티 선두와 함께 달리는 주사위판과 이벤트 게임 8종",
+    "date": "2026-12-30T00:24:52+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-30-build-cache-cleanup.md",
     "title": "캠프 가디언 빌드 캐시 정리와 Git 재압축",
     "date": "2026-12-30T00:22:08+09:00"
@@ -113,11 +118,6 @@
     "path": "projects/lumern/posts/2026-12-29-holiday-postcards.md",
     "title": "기념일에 맞춰 열리는 연간 이벤트와 수집용 엽서 50종",
     "date": "2026-12-29T20:13:51+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-29-play-games-100-achievements.md",
-    "title": "Google Play 게임즈 업적 100개 등록과 게임 연동",
-    "date": "2026-12-29T20:07:29+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-29-knight-10-rig2d.md",
