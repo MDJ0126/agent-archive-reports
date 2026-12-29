@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-29-studio-build-boundaries.md",
+    "title": "도킹·인스펙터·셰이더 수정 시 게임 모듈 재빌드 방지",
+    "date": "2026-12-29T16:42:57+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-29-play-asset-delivery.md",
     "title": "Google 로그인 유지와 Play Asset Delivery 분리 빌드",
     "date": "2026-12-29T16:37:07+09:00"
@@ -248,11 +253,6 @@
     "path": "projects/runekra-engine/posts/2026-12-28-shader-library.md",
     "title": "셰이더 간 공유 함수와 로컬 서브그래프 분리",
     "date": "2026-12-28T19:50:26+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-28-game-feel-impact.md",
-    "title": "게임 필링 컴포넌트 확장과 캡슐 피격 비교",
-    "date": "2026-12-28T19:46:26+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-28-knight-b-silver-sabatons.md",
