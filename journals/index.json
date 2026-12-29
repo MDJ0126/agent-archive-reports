@@ -1,5 +1,23 @@
 [
   {
+    "path": "2026-12-28-runekra-engine.md",
+    "title": "실행 그래프를 Rust로 사전 컴파일하고 Rig2D·렌더 텍스처·게임 필링을 확장했다",
+    "date": "2026-12-28T23:59:00+09:00",
+    "project": "runekra-engine"
+  },
+  {
+    "path": "2026-12-28-lumern.md",
+    "title": "동료별 궁극기와 8개 전투 맵을 개편하고 Google 계정과 진행 기록 저장을 연결했다",
+    "date": "2026-12-28T23:59:00+09:00",
+    "project": "lumern"
+  },
+  {
+    "path": "2026-12-28-camp-guardian.md",
+    "title": "검방병의 일반·전투 자세를 리깅하고 전투 스크립트를 Rust로 사전 컴파일했다",
+    "date": "2026-12-28T23:59:00+09:00",
+    "project": "camp-guardian"
+  },
+  {
     "path": "2026-12-27-runekra-engine.md",
     "title": "씬의 액터와 UI를 한 계층에서 편집하고 프리팹·입력·빌드 프로필을 통합했다",
     "date": "2026-12-27T23:59:00+09:00",
