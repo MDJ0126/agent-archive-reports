@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-30-native-module-selection.md",
+    "title": "씬·액터·에셋·RunePrint·UI 분리와 게임별 API 선택",
+    "date": "2026-12-30T00:41:12+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-30-festival-stage.md",
     "title": "이벤트 배경과 캐릭터 동작, 활쏘기와 보물 상자",
     "date": "2026-12-30T00:40:57+09:00"
