@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-29-lobby-history.md",
+    "title": "로비 뒤로가기로 방문한 화면을 역순으로 복귀",
+    "date": "2026-12-29T23:54:45+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-29-runtime-api-dependencies.md",
     "title": "네이티브 런타임 API 21개 분리와 기능별 재컴파일 검증",
     "date": "2026-12-29T21:29:13+09:00"
@@ -128,11 +133,6 @@
     "path": "projects/lumern/posts/2026-12-29-play-asset-delivery.md",
     "title": "Google 로그인 유지와 Play Asset Delivery 분리 빌드",
     "date": "2026-12-29T16:37:07+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-29-play-google-login.md",
-    "title": "Google Play 내부 테스트에서 Google 계정 연동 준비",
-    "date": "2026-12-29T16:25:55+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-29-knight-34-walk-11.md",

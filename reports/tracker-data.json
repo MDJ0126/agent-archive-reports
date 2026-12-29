@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-29-lobby-history.md",
+    "title": "로비 뒤로가기로 방문한 화면을 역순으로 복귀",
+    "date": "2026-12-29T23:54:45+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2026-12-29-runtime-api-dependencies.md",
     "title": "네이티브 런타임 API 21개 분리와 기능별 재컴파일 검증",
     "date": "2026-12-29T21:29:13+09:00"
