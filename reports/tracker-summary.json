@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-dot-palette-step.md",
+    "title": "원화 도트화의 팔레트 색상 제한 분리와 영상 공통 팔레트 검증",
+    "date": "2026-12-31T02:38:40+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-native-video-scale.md",
     "title": "영상 생성에서 원화 자동 확대와 결과 재축소 제거",
     "date": "2026-12-31T02:32:59+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-31-node-menu-and-pins.md",
     "title": "노드 추가와 복사, 핀 연결 해제 메뉴와 단축키",
     "date": "2026-12-31T00:38:11+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-31-generation-postprocess.md",
-    "title": "생성 독의 처리 순서와 프레임 공통 팔레트",
-    "date": "2026-12-31T00:32:36+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",

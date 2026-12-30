@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-dot-palette-step.md",
+    "title": "원화 도트화의 팔레트 색상 제한 분리와 영상 공통 팔레트 검증",
+    "date": "2026-12-31T02:38:40+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-native-video-scale.md",
     "title": "영상 생성에서 원화 자동 확대와 결과 재축소 제거",
     "date": "2026-12-31T02:32:59+09:00"
