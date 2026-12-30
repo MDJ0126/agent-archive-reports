@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-hood-reference-palette.md",
+    "title": "보라 후드 전체 모션에 참고 영상의 대표색 적용",
+    "date": "2026-12-31T00:03:56+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-30-dock-menus.md",
     "title": "독 편집기 우클릭 메뉴와 단축키",
     "date": "2026-12-30T23:57:30+09:00"
@@ -158,11 +163,6 @@
     "path": "projects/camp-guardian/posts/2026-12-30-guard-helm-and-spear.md",
     "title": "황실 근위기사의 투구 폭 축소와 두 장창의 각도 정렬",
     "date": "2026-12-30T18:34:23+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-30-simple-studio-generation.md",
-    "title": "세 작업의 툴바 통일과 영상 생성 간소화",
-    "date": "2026-12-30T18:32:48+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-30-expedition-augments.md",
