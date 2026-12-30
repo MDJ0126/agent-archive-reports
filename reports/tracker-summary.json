@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-30-agents-cleanup.md",
+    "title": "AGENTS.md의 저장소별 커밋·푸시와 보고서 발행 절차 정리",
+    "date": "2026-12-30T16:30:42+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-30-imperial-guard-four.md",
     "title": "제국 성벽 기사와 황실 근위기사의 검방·장창 원화와 도트",
     "date": "2026-12-30T16:29:39+09:00"
@@ -353,11 +358,6 @@
     "path": "projects/runekra-engine/posts/2026-12-29-studio-game-context-isolation.md",
     "title": "루네크라 엔진의 에디터와 게임 미리보기 UI 상태 분리",
     "date": "2026-12-29T15:26:57+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-29-knight-34-walk-09.md",
-    "title": "검방병 34번 걷기 09의 어깨와 골반 움직임",
-    "date": "2026-12-29T15:12:26+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-29-editor-font-scope-analysis.md",
