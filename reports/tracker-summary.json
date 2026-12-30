@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-workspace-order.md",
+    "title": "도트·영상·사운드 작업 순서와 생성 버튼 통일",
+    "date": "2026-12-31T01:37:10+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-dot-generation-history.md",
     "title": "원화 도트화 결과를 라이브러리의 도트 생성 기록에 저장",
     "date": "2026-12-31T01:28:02+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-30-hood-effects-timing.md",
     "title": "보라 후드 타격 효과 수정과 난무 화면 반전 시점 검증",
     "date": "2026-12-30T23:22:35+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-30-hood-effects-comparison.md",
-    "title": "보라 후드의 타격 섬광과 잔상 비교",
-    "date": "2026-12-30T23:10:33+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
