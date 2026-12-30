@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-30-workspace-cursors-8b.md",
+    "title": "검은색 커서와 프롬프트 전용 번역 표시, 8B·H3 자동 설치",
+    "date": "2026-12-30T12:32:33+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-30-minimax-only.md",
     "title": "MiniMax H3만 남겨 영상 생성 모델 저장 공간 36.06 GB 확보",
     "date": "2026-12-30T12:10:53+09:00"
