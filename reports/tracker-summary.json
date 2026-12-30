@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-30-plain-attacks.md",
+    "title": "무기별 평타와 스킬 연계 분리",
+    "date": "2026-12-30T17:52:26+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-30-undead-guard.md",
     "title": "망자가 된 제국 기사단의 장비 파손과 상급 장창 길이 조정",
     "date": "2026-12-30T17:38:53+09:00"
@@ -338,11 +343,6 @@
     "path": "projects/lumern/posts/2026-12-29-play-welcome-closed.md",
     "title": "루멜른 첫 실행과 비공개 테스트 버전 6",
     "date": "2026-12-29T21:21:54+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-29-android-back.md",
-    "title": "휴대폰 뒤로가기로 마을 복귀와 전투 일시정지",
-    "date": "2026-12-29T21:16:42+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-29-runtime-feature-linking.md",
