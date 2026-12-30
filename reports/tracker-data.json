@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-30-prompt-editor-language-test.md",
+    "title": "생성 요청문 직접 편집과 한국어·영어·중국어 연격 비교",
+    "date": "2026-12-30T10:18:58+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-30-resolution-controls.md",
     "title": "영상 생성 해상도 직접 지정과 원본 크기 유지",
     "date": "2026-12-30T10:15:46+09:00"
