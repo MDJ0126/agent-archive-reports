@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-30-vulkan-translation.md",
+    "title": "검방병 10연격 요청문의 로컬 GPU 번역과 영상 생성 우선 처리",
+    "date": "2026-12-30T11:40:44+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-30-cloud-gpu-lifecycle.md",
     "title": "모션 스튜디오의 클라우드 GPU 대여와 자동 반납 가능성 검토",
     "date": "2026-12-30T11:27:41+09:00"
