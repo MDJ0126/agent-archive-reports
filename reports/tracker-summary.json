@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-30-hood-full-comparison.md",
+    "title": "보라 후드 전투 네 장면의 프레임 선별과 동시 재생 검증",
+    "date": "2026-12-30T23:07:23+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-30-video-tab-monitor.md",
     "title": "영상 탭에서 생성 진행률과 결과 확인",
     "date": "2026-12-30T23:05:25+09:00"
@@ -248,11 +253,6 @@
     "path": "projects/lumern/posts/2026-12-30-basic-attack-cadence.md",
     "title": "평타 중심으로 바꾼 4인 자동 전투",
     "date": "2026-12-30T16:35:58+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-30-sound-node-editor.md",
-    "title": "사운드 탭에서 기존 노드 편집기 열기",
-    "date": "2026-12-30T16:02:02+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-30-android-guest-cycle.md",
