@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-30-cape-gap-review.md",
+    "title": "황실 근위기사 두 명의 다리 사이 망토 확인",
+    "date": "2026-12-30T17:11:08+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-30-dot-maker-tool.md",
     "title": "원화 도트 만들기를 전용 도구로 분리",
     "date": "2026-12-30T17:09:15+09:00"
@@ -263,11 +268,6 @@
     "path": "projects/lumern/posts/2026-12-30-boards.md",
     "title": "파티 선두와 함께 달리는 주사위판과 이벤트 게임 8종",
     "date": "2026-12-30T00:24:52+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-30-build-cache-cleanup.md",
-    "title": "캠프 가디언 빌드 캐시 정리와 Git 재압축",
-    "date": "2026-12-30T00:22:08+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-30-play-data-safety-saved.md",
