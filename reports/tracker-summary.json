@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-30-camp-common-only.md",
+    "title": "캠프가디언 공통 기본 모션 7개만 유지",
+    "date": "2026-12-30T11:57:58+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-30-camp-motion-import.md",
     "title": "캠프가디언 모션 프롬프트 108개 가져오기",
     "date": "2026-12-30T11:55:38+09:00"
@@ -108,11 +113,6 @@
     "path": "projects/runekra-engine/posts/2026-12-30-studio-live-state.md",
     "title": "씬·액터 시뮬레이션·RunePrint 상태 분리와 원본 게임의 재빌드 범위",
     "date": "2026-12-30T02:16:45+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-30-standalone-h3-slash.md",
-    "title": "H3에서 검광만 생성해 기존 검방병 연격에 적용",
-    "date": "2026-12-30T02:08:51+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-30-report-sync-recovery.md",
