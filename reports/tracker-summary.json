@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-30-camp-motion-import.md",
+    "title": "캠프가디언 모션 프롬프트 108개 가져오기",
+    "date": "2026-12-30T11:55:38+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-30-qwen-4b-8b-translation.md",
     "title": "검방병 10연격으로 비교한 Qwen3 4B와 8B의 번역 품질과 속도",
     "date": "2026-12-30T11:48:43+09:00"
@@ -108,11 +113,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-30-standalone-h3-slash.md",
     "title": "H3에서 검광만 생성해 기존 검방병 연격에 적용",
     "date": "2026-12-30T02:08:51+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-30-h3-combo-comparison.md",
-    "title": "검방병 연격에서 H3 일괄 생성과 개별 모션 합성 비교",
-    "date": "2026-12-30T02:01:43+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-30-report-sync-recovery.md",
