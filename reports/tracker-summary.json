@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-30-video-tab-monitor.md",
+    "title": "영상 탭에서 생성 진행률과 결과 확인",
+    "date": "2026-12-30T23:05:25+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-30-hood-h3-selection.md",
     "title": "보라 후드의 연속 공격을 로컬 H3로 생성하고 프레임 선별하기",
     "date": "2026-12-30T22:38:04+09:00"
@@ -248,11 +253,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-30-sound-node-editor.md",
     "title": "사운드 탭에서 기존 노드 편집기 열기",
     "date": "2026-12-30T16:02:02+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-30-h3-only-catalog.md",
-    "title": "Wan 지원을 제거하고 MiniMax H3만 표시하도록 변경",
-    "date": "2026-12-30T15:43:51+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-30-android-guest-cycle.md",
