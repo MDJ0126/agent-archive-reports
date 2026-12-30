@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-isolated-pixel-default.md",
+    "title": "새 영상에서 고립점 제거 기본 적용",
+    "date": "2026-12-31T02:45:21+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-video-palette-background-defaults.md",
     "title": "영상 생성 시 배경색 제거와 공통 팔레트 기본 적용",
     "date": "2026-12-31T02:42:55+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-31-wire-node-picker.md",
     "title": "핀에서 선을 끌어 연결 가능한 노드 추가하기",
     "date": "2026-12-31T00:53:11+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-31-generation-dock-nodes.md",
-    "title": "세로로 연결한 생성 노드와 전체 프리셋",
-    "date": "2026-12-31T00:44:08+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
