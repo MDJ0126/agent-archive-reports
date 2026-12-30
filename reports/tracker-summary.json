@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-30-steam-name-search.md",
+    "title": "Steam 한국·미국 상점에서 게임명 후보 8개와 코드명 대조",
+    "date": "2026-12-30T16:34:30+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-30-agents-cleanup.md",
     "title": "AGENTS.md의 저장소별 커밋·푸시와 보고서 발행 절차 정리",
     "date": "2026-12-30T16:30:42+09:00"
@@ -343,11 +348,6 @@
     "path": "projects/runekra-engine/posts/2026-12-29-lumern-studio-context-check.md",
     "title": "Studio 모듈 분리 후 루멜른으로 확인한 에디터와 게임의 글꼴",
     "date": "2026-12-29T16:19:25+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-29-knight-34-walk-10.md",
-    "title": "검방병 34번 걷기 10의 검을 든 팔과 흉갑 움직임",
-    "date": "2026-12-29T15:54:03+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-29-studio-module-split.md",
