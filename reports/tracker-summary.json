@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-30-comfyui-backend-check.md",
+    "title": "ComfyUI 연결 방식과 생성 기록 대조",
+    "date": "2026-12-30T15:31:17+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-30-h3-sound-output-review.md",
     "title": "MiniMax H3로 원화 없이 효과음만 저장하는 방법 검토",
     "date": "2026-12-30T15:26:01+09:00"
@@ -148,11 +153,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-30-h3-storage.md",
     "title": "H3 기본과 터보 모델을 보관하는 데 필요한 Runpod 저장 용량",
     "date": "2026-12-30T11:21:43+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-30-h3-gpu-rental.md",
-    "title": "H3 모션 12건의 로컬 처리 시간과 클라우드 GPU 대여 비용 비교",
-    "date": "2026-12-30T11:12:58+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-30-support-design.md",
