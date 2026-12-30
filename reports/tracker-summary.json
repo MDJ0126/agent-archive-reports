@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-shared-dock-headers.md",
+    "title": "독 제목 높이와 아이콘 크기 통일",
+    "date": "2026-12-31T02:22:34+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-preset-add-label.md",
     "title": "직접 설정에서 전체 프리셋 버튼을 ‘추가’로 표시",
     "date": "2026-12-31T02:21:13+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-31-node-editing-seek-history.md",
     "title": "노드 격자 이동과 실행 취소, 영상 탐색과 생성 기록 정리",
     "date": "2026-12-31T00:27:06+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-31-comfy-save-ports.md",
-    "title": "ComfyUI 저장 노드 출력 복구와 요청문 언어 점검",
-    "date": "2026-12-31T00:22:33+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
