@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-30-hood-h3-selection.md",
+    "title": "보라 후드의 연속 공격을 로컬 H3로 생성하고 프레임 선별하기",
+    "date": "2026-12-30T22:38:04+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-30-hood-pose-holds.md",
     "title": "두건 참고 영상의 자세 유지와 타격 효과 구분",
     "date": "2026-12-30T22:24:36+09:00"
@@ -248,11 +253,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-30-h3-only-catalog.md",
     "title": "Wan 지원을 제거하고 MiniMax H3만 표시하도록 변경",
     "date": "2026-12-30T15:43:51+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-30-h3-sound-tab.md",
-    "title": "미니맥스 H3 사운드 생성 탭과 구간별 WAV 저장",
-    "date": "2026-12-30T15:37:02+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-30-android-guest-cycle.md",
