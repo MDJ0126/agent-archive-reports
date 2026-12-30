@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-dot-generation-history.md",
+    "title": "원화 도트화 결과를 라이브러리의 도트 생성 기록에 저장",
+    "date": "2026-12-31T01:28:02+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-library-tree-reference.md",
     "title": "공용 라이브러리 폴더와 기준 원화 확대 보기",
     "date": "2026-12-31T01:21:40+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-30-hood-effects-comparison.md",
     "title": "보라 후드의 타격 섬광과 잔상 비교",
     "date": "2026-12-30T23:10:33+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-30-hood-full-comparison.md",
-    "title": "보라 후드 전투 네 장면의 프레임 선별과 동시 재생 검증",
-    "date": "2026-12-30T23:07:23+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
