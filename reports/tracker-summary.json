@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-30-support-design.md",
+    "title": "루멜른 고객지원 페이지 개편",
+    "date": "2026-12-30T10:58:04+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-30-h3-language-four-seeds.md",
     "title": "검방병 연격을 네 시드에서 한영중 요청문으로 비교",
     "date": "2026-12-30T10:52:27+09:00"
@@ -203,11 +208,6 @@
     "path": "projects/lumern/posts/2026-12-29-first-run-age.md",
     "title": "첫 실행 나이 확인과 기기 저장 제한",
     "date": "2026-12-29T20:46:03+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-29-event-lobby.md",
-    "title": "영지에서 바로 여는 시즌 이벤트와 전용 재화 교환소",
-    "date": "2026-12-29T20:37:03+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-29-runtime-feature-linking.md",
