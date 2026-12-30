@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-native-video-scale.md",
+    "title": "영상 생성에서 원화 자동 확대와 결과 재축소 제거",
+    "date": "2026-12-31T02:32:59+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-shared-dock-headers.md",
     "title": "독 제목 높이와 아이콘 크기 통일",
     "date": "2026-12-31T02:22:34+09:00"
