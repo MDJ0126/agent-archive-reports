@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-generation-dock-nodes.md",
+    "title": "세로로 연결한 생성 노드와 전체 프리셋",
+    "date": "2026-12-31T00:44:08+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-node-menu-and-pins.md",
     "title": "노드 추가와 복사, 핀 연결 해제 메뉴와 단축키",
     "date": "2026-12-31T00:38:11+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-30-hood-motion-timing.md",
     "title": "두건 참고 영상의 타격 시점과 프레임 선별 검토",
     "date": "2026-12-30T22:22:05+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-30-hood-still.md",
-    "title": "보라색 후드의 기본 자세와 투명 PNG 확인",
-    "date": "2026-12-30T22:13:46+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
