@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-30-hero-imperial-lineup.md",
+    "title": "검방병 주인공과 제국 기사 네 명의 전신 비례 비교",
+    "date": "2026-12-30T19:06:30+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-30-winged-lion-lance.md",
     "title": "황도 기창기사의 날개 달린 사자 장창",
     "date": "2026-12-30T18:44:30+09:00"
@@ -228,11 +233,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-30-standalone-sound-feasibility.md",
     "title": "원화 없이 효과음을 생성하는 기능 검토",
     "date": "2026-12-30T15:23:44+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-30-character-retention.md",
-    "title": "캐릭터 도트와 원화 보관 및 게임 파일 삭제",
-    "date": "2026-12-30T15:21:19+09:00"
   },
   {
     "path": "projects/runekra-motion-studio/posts/2026-12-30-knight-h3-audio.md",
