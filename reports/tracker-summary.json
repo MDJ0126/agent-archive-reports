@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-30-narrow-spearheads.md",
+    "title": "제국 창기사 두 명의 창날을 좁힌 4차 시안",
+    "date": "2026-12-30T16:56:23+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-30-illustration-auto-dot.md",
     "title": "PNG 원화 한 장을 모션용 도트로 자동 변환",
     "date": "2026-12-30T16:55:22+09:00"
@@ -333,11 +338,6 @@
     "path": "projects/runekra-engine/posts/2026-12-29-runtime-feature-linking.md",
     "title": "런타임 10개 기능 분리와 게임 재컴파일 검사",
     "date": "2026-12-29T20:19:49+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-29-knight-10-rig2d.md",
-    "title": "검방병 걷기 10번의 상체 방향 조절과 Rig2D 관절 분리",
-    "date": "2026-12-29T19:23:53+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-29-studio-build-boundaries.md",
