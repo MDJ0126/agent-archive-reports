@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-30-augment-names.md",
+    "title": "효과로 알아보는 원정 증강 이름 22개",
+    "date": "2026-12-30T18:44:04+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-30-guard-helm-and-spear.md",
     "title": "황실 근위기사의 투구 폭 축소와 두 장창의 각도 정렬",
     "date": "2026-12-30T18:34:23+09:00"
@@ -328,11 +333,6 @@
     "path": "projects/lumern/posts/2026-12-30-lobby-exit.md",
     "title": "마을 기본 화면에서 뒤로가기로 게임 종료 확인",
     "date": "2026-12-30T00:03:44+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-30-play-teen-audience.md",
-    "title": "청소년과 성인을 대상으로 한 Google Play 연령대 검토",
-    "date": "2026-12-30T00:02:29+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-29-runtime-api-dependencies.md",
