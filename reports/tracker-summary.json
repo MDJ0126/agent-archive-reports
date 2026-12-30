@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2026-12-30-hierarchy-scene-file.md",
+    "title": "계층 구조에서 씬 파일로 이동하는 메뉴 복구",
+    "date": "2026-12-30T10:22:02+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-30-prompt-editor-language-test.md",
     "title": "생성 요청문 직접 편집과 한국어·영어·중국어 연격 비교",
     "date": "2026-12-30T10:18:58+09:00"
@@ -323,11 +328,6 @@
     "path": "projects/runekra-engine/posts/2026-12-29-game-production-guide.md",
     "title": "게임 제작 기본 매뉴얼을 허브와 워크스페이스 MCP에 내장",
     "date": "2026-12-29T03:53:44+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-29-surface-library-32.md",
-    "title": "장르와 분위기로 찾는 기본 3D 셰이더 32종과 오버라이드",
-    "date": "2026-12-29T03:47:16+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-29-basic-motion-slots.md",
