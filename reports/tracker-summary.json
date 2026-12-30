@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-30-selected-explorers.md",
+    "title": "탐사대 2차 시안에서 검사와 엘프 마법사 선택",
+    "date": "2026-12-30T13:55:31+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-30-knight-pixminimax-cost.md",
     "title": "검방병 모션 20건의 PixelLab 환산 비용",
     "date": "2026-12-30T13:51:35+09:00"
@@ -398,11 +403,6 @@
     "path": "projects/camp-guardian/posts/2026-12-29-idle-clip-registration.md",
     "title": "검방병 일반 대기 애니메이션 등록",
     "date": "2026-12-29T03:17:52+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-28-knight-b-silver-sabatons.md",
-    "title": "검방병 B안 10번의 체형에 맞춰 다시 그린 은색 판금 신발",
-    "date": "2026-12-28T17:35:22+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-26-archive-empty-boards-deployment.md",
