@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-30-pixel-cleanup-audit.md",
+    "title": "영상에서 도트를 뽑을 때 고립점과 밝기 변화가 얼마나 남는지 측정",
+    "date": "2026-12-30T18:11:25+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-30-studio-workspace-tabs.md",
     "title": "영상·사운드·원화 도트화 편집 화면 통일",
     "date": "2026-12-30T18:09:49+09:00"
