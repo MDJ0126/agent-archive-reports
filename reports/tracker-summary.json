@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-30-imperial-guard-four.md",
+    "title": "제국 성벽 기사와 황실 근위기사의 검방·장창 원화와 도트",
+    "date": "2026-12-30T16:29:39+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-30-imperial-knights.md",
     "title": "제국 기사단의 최하급 기사와 상급 기사 장비 설계",
     "date": "2026-12-30T16:15:36+09:00"
@@ -373,11 +378,6 @@
     "path": "projects/runekra-engine/posts/2026-12-29-engine-autopush.md",
     "title": "누적 변경 436개 파일 반영과 작업 완료 시 자동 커밋·푸시",
     "date": "2026-12-29T14:24:14+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-29-knight-34-walk-05.md",
-    "title": "검방병 34번 B안 대표 도트에서 다시 만든 8프레임 전방 걷기",
-    "date": "2026-12-29T14:14:22+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-29-material-shaders.md",
