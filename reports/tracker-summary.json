@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-30-camp-preset-check.md",
+    "title": "캠프가디언 제작대와 모션 스튜디오의 프리셋 대조",
+    "date": "2026-12-30T11:46:43+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-30-cloud-gpu-rentals.md",
     "title": "Runpod과 Vast.ai GPU 대여부터 생성 결과 저장과 반납까지 자동화",
     "date": "2026-12-30T11:43:39+09:00"
@@ -113,11 +118,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-30-motion-studio-windows-launcher.md",
     "title": "작업표시줄의 Python 아이콘 수정과 모션 스튜디오 경로 이전",
     "date": "2026-12-30T01:46:01+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-30-task-publishing.md",
-    "title": "작업별 커밋·푸시 지침과 전용 보고서 게시판 등록",
-    "date": "2026-12-30T01:44:45+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-30-festival-no-sparkles.md",
