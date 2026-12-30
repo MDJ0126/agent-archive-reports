@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-dash-cleanup-comparison.md",
+    "title": "기존 돌진 연격 영상 90장의 윤곽과 색상 안정화 및 동시 재생",
+    "date": "2026-12-31T03:11:53+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-hood-edge-flicker-study.md",
     "title": "녹색 배경 제거 후 남는 픽셀 떨림과 빠른 검격 보존 실험",
     "date": "2026-12-31T03:06:51+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-31-workspace-order.md",
     "title": "도트·영상·사운드 작업 순서와 생성 버튼 통일",
     "date": "2026-12-31T01:37:10+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-31-dot-generation-history.md",
-    "title": "원화 도트화 결과를 라이브러리의 도트 생성 기록에 저장",
-    "date": "2026-12-31T01:28:02+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
