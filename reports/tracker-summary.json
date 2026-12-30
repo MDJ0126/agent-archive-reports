@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-node-editing-seek-history.md",
+    "title": "노드 격자 이동과 실행 취소, 영상 탐색과 생성 기록 정리",
+    "date": "2026-12-31T00:27:06+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-comfy-save-ports.md",
     "title": "ComfyUI 저장 노드 출력 복구와 요청문 언어 점검",
     "date": "2026-12-31T00:22:33+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-30-34b-three.md",
     "title": "검방병의 연속 3연격과 투명 시트",
     "date": "2026-12-30T21:59:35+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-30-34b-anvil.md",
-    "title": "중갑 기사 3연격의 타격 간격과 자세 회복",
-    "date": "2026-12-30T21:52:43+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
