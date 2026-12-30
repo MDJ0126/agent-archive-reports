@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-automatic-generation-queue.md",
+    "title": "생성 중 추가한 영상과 사운드를 순서대로 자동 실행",
+    "date": "2026-12-31T01:51:57+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-library-video-playback.md",
     "title": "라이브러리에서 영상 바로 재생과 대기열 정리",
     "date": "2026-12-31T01:43:54+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-30-studio-virtual-pointer.md",
     "title": "직접 조작할 때 기본 마우스 포인터 유지",
     "date": "2026-12-30T23:46:36+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-30-hood-effects-contact-check.md",
-    "title": "보라 후드 등불 타격과 폭발 위치 보정",
-    "date": "2026-12-30T23:35:45+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
