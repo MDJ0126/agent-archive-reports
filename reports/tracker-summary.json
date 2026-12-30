@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-30-resolution-controls.md",
+    "title": "영상 생성 해상도 직접 지정과 원본 크기 유지",
+    "date": "2026-12-30T10:15:46+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-30-generation-import-resolution.md",
     "title": "영상 생성 해상도와 편집기 결과 폭의 차이",
     "date": "2026-12-30T10:05:25+09:00"
