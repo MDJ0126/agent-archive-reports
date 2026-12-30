@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-30-original-heroes.md",
+    "title": "전투 중 동료 원본 도트 복구",
+    "date": "2026-12-30T17:58:09+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-30-studio-screen-capture.md",
     "title": "홈과 세 제작 화면 다시 캡처",
     "date": "2026-12-30T17:56:03+09:00"
@@ -338,11 +343,6 @@
     "path": "projects/runekra-engine/posts/2026-12-29-android-export.md",
     "title": "Android 릴리스 빌드 복구와 뒤로가기 입력 지원",
     "date": "2026-12-29T21:26:27+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-29-play-welcome-closed.md",
-    "title": "루멜른 첫 실행과 비공개 테스트 버전 6",
-    "date": "2026-12-29T21:21:54+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-29-runtime-feature-linking.md",
