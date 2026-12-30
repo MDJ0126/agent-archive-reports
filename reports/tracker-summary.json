@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-preset-delete-video-start.md",
+    "title": "프리셋 그룹과 다중 선택 삭제 및 영상 시작 화면 통일",
+    "date": "2026-12-31T02:08:01+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-palette-targets.md",
     "title": "팔레트 목표 색 수에 따라 색 범위 자동 조절",
     "date": "2026-12-31T02:07:50+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-30-dock-menus.md",
     "title": "독 편집기 우클릭 메뉴와 단축키",
     "date": "2026-12-30T23:57:30+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-30-hood-palette-audit.md",
-    "title": "보라 후드의 팔레트 제한과 그림자 색상 비교",
-    "date": "2026-12-30T23:55:48+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
