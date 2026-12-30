@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-dot-edges.md",
+    "title": "원화 도트화와 영상 도트 정리에서 경계에 섞인 색 줄이기",
+    "date": "2026-12-31T01:58:45+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-automatic-generation-queue.md",
     "title": "생성 중 추가한 영상과 사운드를 순서대로 자동 실행",
     "date": "2026-12-31T01:51:57+09:00"

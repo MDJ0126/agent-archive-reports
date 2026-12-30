@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-dot-edges.md",
+    "title": "원화 도트화와 영상 도트 정리에서 경계에 섞인 색 줄이기",
+    "date": "2026-12-31T01:58:45+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-automatic-generation-queue.md",
     "title": "생성 중 추가한 영상과 사운드를 순서대로 자동 실행",
     "date": "2026-12-31T01:51:57+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-30-hood-first-attack.md",
     "title": "보라 후드 첫 공격의 슬라이딩과 등불 타격 보정",
     "date": "2026-12-30T23:48:48+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-30-studio-virtual-pointer.md",
-    "title": "직접 조작할 때 기본 마우스 포인터 유지",
-    "date": "2026-12-30T23:46:36+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
