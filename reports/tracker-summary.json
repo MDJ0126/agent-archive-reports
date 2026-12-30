@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-preset-add-label.md",
+    "title": "직접 설정에서 전체 프리셋 버튼을 ‘추가’로 표시",
+    "date": "2026-12-31T02:21:13+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-dash-frame-boundary.md",
     "title": "돌진 연격에서 검격이 화면 오른쪽에 잘리는 원인",
     "date": "2026-12-31T02:20:49+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-31-comfy-save-ports.md",
     "title": "ComfyUI 저장 노드 출력 복구와 요청문 언어 점검",
     "date": "2026-12-31T00:22:33+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-31-hood-outline-12.md",
-    "title": "보라 후드 외곽선 정리와 12색 도트 검증",
-    "date": "2026-12-31T00:10:29+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
