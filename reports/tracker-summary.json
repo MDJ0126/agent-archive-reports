@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-30-expedition-dodge.md",
+    "title": "몬스터의 분산 공격과 4인 원정 회피",
+    "date": "2026-12-30T17:25:42+09:00"
+  },
+  {
     "path": "projects/codex-config/posts/2026-12-30-iron-dirge-board.md",
     "title": "캠프 가디언 기록을 아이언 더지로 통합하고 프로젝트 아이콘 갱신",
     "date": "2026-12-30T17:21:18+09:00"
@@ -333,11 +338,6 @@
     "path": "projects/lumern/posts/2026-12-29-android-back.md",
     "title": "휴대폰 뒤로가기로 마을 복귀와 전투 일시정지",
     "date": "2026-12-29T21:16:42+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-29-event-games.md",
-    "title": "계절마다 다른 이벤트 게임판 8종과 연간 50개 행사 배치",
-    "date": "2026-12-29T20:58:55+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-29-runtime-feature-linking.md",
