@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-studio-single-instance.md",
+    "title": "스튜디오 중복 실행 방지와 기존 창 복원",
+    "date": "2026-12-31T02:54:22+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-isolated-pixel-default.md",
     "title": "새 영상에서 고립점 제거 기본 적용",
     "date": "2026-12-31T02:45:21+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-31-generation-model-menu.md",
     "title": "공용 라이브러리와 프리셋 폴더, 생성 설정 정리",
     "date": "2026-12-31T01:06:17+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-31-wire-node-picker.md",
-    "title": "핀에서 선을 끌어 연결 가능한 노드 추가하기",
-    "date": "2026-12-31T00:53:11+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
