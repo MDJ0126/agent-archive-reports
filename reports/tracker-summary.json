@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-unified-generation-docks.md",
+    "title": "영상과 사운드 생성 독의 프롬프트 및 실행 버튼 통합",
+    "date": "2026-12-31T01:14:19+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-generation-model-menu.md",
     "title": "공용 라이브러리와 프리셋 폴더, 생성 설정 정리",
     "date": "2026-12-31T01:06:17+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-30-video-tab-monitor.md",
     "title": "영상 탭에서 생성 진행률과 결과 확인",
     "date": "2026-12-30T23:05:25+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-30-hood-h3-selection.md",
-    "title": "보라 후드의 연속 공격을 로컬 H3로 생성하고 프레임 선별하기",
-    "date": "2026-12-30T22:38:04+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
