@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-30-undead-guard.md",
+    "title": "망자가 된 제국 기사단의 장비 파손과 상급 장창 길이 조정",
+    "date": "2026-12-30T17:38:53+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-30-studio-home-help.md",
     "title": "세 가지 제작 기능을 홈과 창 메뉴에서 열고 F1으로 도움말 보기",
     "date": "2026-12-30T17:33:15+09:00"
@@ -208,11 +213,6 @@
     "path": "projects/camp-guardian/posts/2026-12-30-explorer-faces.md",
     "title": "검방병 톤 탐사대 6인의 얼굴과 체형 수정",
     "date": "2026-12-30T13:08:03+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-30-knight-tone.md",
-    "title": "검방병 원화에 맞춘 탐사대와 호위대 11인 대표 도트 시안",
-    "date": "2026-12-30T12:46:36+09:00"
   },
   {
     "path": "projects/runekra-motion-studio/posts/2026-12-30-workspace-cursors-8b.md",
