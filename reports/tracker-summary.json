@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-30-short-title-20.md",
+    "title": "Google과 Steam에서 동명 게임을 찾지 못한 짧은 제목 20개",
+    "date": "2026-12-30T18:25:29+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-30-pixel-cleanup-audit.md",
     "title": "영상에서 도트를 뽑을 때 고립점과 밝기 변화가 얼마나 남는지 측정",
     "date": "2026-12-30T18:11:25+09:00"
@@ -223,11 +228,6 @@
     "path": "projects/lumern/posts/2026-12-30-android-guest-cycle.md",
     "title": "Android 게스트의 첫 원정과 앱 재실행 후 편성 복원",
     "date": "2026-12-30T14:38:11+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-30-healer-04.md",
-    "title": "검방병과 탐사대 옆에서 비교한 치유사 4차 시안",
-    "date": "2026-12-30T14:32:18+09:00"
   },
   {
     "path": "projects/runekra-motion-studio/posts/2026-12-30-studio-gradient-cursors.md",
