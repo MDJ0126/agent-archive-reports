@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-30-knight-34b-live-motions.md",
+    "title": "검방병 34-B의 성벽 10연격과 공통 동작 7종·개별 공격 8종 생성 검증",
+    "date": "2026-12-30T13:29:12+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-30-explorer-faces.md",
     "title": "검방병 톤 탐사대 6인의 얼굴과 체형 수정",
     "date": "2026-12-30T13:08:03+09:00"
@@ -123,11 +128,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-30-motion-reference-check.md",
     "title": "이전 도트 모션 참고 영상 네 편 재확인",
     "date": "2026-12-30T10:03:55+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-30-frame-resolution.md",
-    "title": "생성 해상도와 결과 폭 256px의 관계",
-    "date": "2026-12-30T09:59:46+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-30-studio-live-state.md",
