@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-30-h3-only-catalog.md",
+    "title": "Wan 지원을 제거하고 MiniMax H3만 표시하도록 변경",
+    "date": "2026-12-30T15:43:51+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-30-h3-sound-tab.md",
     "title": "미니맥스 H3 사운드 생성 탭과 구간별 WAV 저장",
     "date": "2026-12-30T15:37:02+09:00"
@@ -148,11 +153,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-30-camp-preset-check.md",
     "title": "캠프가디언 제작대와 모션 스튜디오의 프리셋 대조",
     "date": "2026-12-30T11:46:43+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-30-cloud-gpu-rentals.md",
-    "title": "Runpod과 Vast.ai GPU 대여부터 생성 결과 저장과 반납까지 자동화",
-    "date": "2026-12-30T11:43:39+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-30-support-design.md",
