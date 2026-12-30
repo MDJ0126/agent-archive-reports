@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-30-studio-workspace-tabs.md",
+    "title": "영상·사운드·원화 도트화 편집 화면 통일",
+    "date": "2026-12-30T18:09:49+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-30-guard-horizontal-visors.md",
     "title": "프로젝트 아이콘의 가로 눈구멍을 적용한 황실 근위기사 투구",
     "date": "2026-12-30T18:07:31+09:00"
@@ -238,11 +243,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-30-workspace-cursors-8b.md",
     "title": "검은색 커서와 프롬프트 전용 번역 표시, 8B·H3 자동 설치",
     "date": "2026-12-30T12:32:33+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-30-minimax-only.md",
-    "title": "MiniMax H3만 남겨 영상 생성 모델 저장 공간 36.06 GB 확보",
-    "date": "2026-12-30T12:10:53+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-30-support-design.md",
