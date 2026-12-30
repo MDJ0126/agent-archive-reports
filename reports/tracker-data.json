@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-30-local-english-prompt.md",
+    "title": "한국어 동작 설명을 로컬에서 번역하고 영어 생성 요청문 직접 편집",
+    "date": "2026-12-30T11:24:11+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-30-h3-storage.md",
     "title": "H3 기본과 터보 모델을 보관하는 데 필요한 Runpod 저장 용량",
     "date": "2026-12-30T11:21:43+09:00"
