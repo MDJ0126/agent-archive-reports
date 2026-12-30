@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-30-local-model-storage-filters.md",
+    "title": "설치된 영상 모델 세 종류의 용량과 콘텐츠 필터 확인",
+    "date": "2026-12-30T09:59:36+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-30-start-model-search.md",
     "title": "첫 실행 환경 자동 설치와 영상 모델 검색",
     "date": "2026-12-30T02:44:18+09:00"
