@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-30-qwen-14b-translation-progress.md",
+    "title": "검방병 10연격의 4B·8B·14B 번역 비교와 번역 진행 표시",
+    "date": "2026-12-30T12:02:23+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-30-camp-common-only.md",
     "title": "캠프가디언 공통 기본 모션 7개만 유지",
     "date": "2026-12-30T11:57:58+09:00"
@@ -103,11 +108,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-30-main-push-check.md",
     "title": "누적 변경 사항과 main 푸시 결과 확인",
     "date": "2026-12-30T02:27:35+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-30-h3-20-vs-turbo.md",
-    "title": "H3 터보 8스텝과 기본 20스텝의 검방병 연격 비교",
-    "date": "2026-12-30T02:18:04+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-30-studio-live-state.md",
