@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-hood-edge-flicker-study.md",
+    "title": "녹색 배경 제거 후 남는 픽셀 떨림과 빠른 검격 보존 실험",
+    "date": "2026-12-31T03:06:51+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-hood-green-edge-analysis.md",
     "title": "돌진 연격 캐릭터의 밝은 테두리 원인 확인",
     "date": "2026-12-31T03:03:24+09:00"
