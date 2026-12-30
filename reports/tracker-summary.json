@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-30-qwen-4b-8b-translation.md",
+    "title": "검방병 10연격으로 비교한 Qwen3 4B와 8B의 번역 품질과 속도",
+    "date": "2026-12-30T11:48:43+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-30-camp-preset-check.md",
     "title": "캠프가디언 제작대와 모션 스튜디오의 프리셋 대조",
     "date": "2026-12-30T11:46:43+09:00"
@@ -113,11 +118,6 @@
     "path": "projects/codex-config/posts/2026-12-30-report-sync-recovery.md",
     "title": "기존 자료를 보존하고 보고서 저장소의 로컬 동기화 복구",
     "date": "2026-12-30T01:53:58+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-30-motion-studio-windows-launcher.md",
-    "title": "작업표시줄의 Python 아이콘 수정과 모션 스튜디오 경로 이전",
-    "date": "2026-12-30T01:46:01+09:00"
   },
   {
     "path": "projects/lumern/posts/2026-12-30-festival-no-sparkles.md",
