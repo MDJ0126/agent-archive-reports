@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-30-studio-virtual-pointer.md",
+    "title": "직접 조작할 때 기본 마우스 포인터 유지",
+    "date": "2026-12-30T23:46:36+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-30-hood-effects-contact-check.md",
     "title": "보라 후드 등불 타격과 폭발 위치 보정",
     "date": "2026-12-30T23:35:45+09:00"
@@ -203,11 +208,6 @@
     "path": "projects/camp-guardian/posts/2026-12-30-undead-guard.md",
     "title": "망자가 된 제국 기사단의 장비 파손과 상급 장창 길이 조정",
     "date": "2026-12-30T17:38:53+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-30-studio-home-help.md",
-    "title": "세 가지 제작 기능을 홈과 창 메뉴에서 열고 F1으로 도움말 보기",
-    "date": "2026-12-30T17:33:15+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-30-iron-dirge-commander-icon.md",
