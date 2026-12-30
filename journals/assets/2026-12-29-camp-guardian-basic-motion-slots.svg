@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="380" viewBox="0 0 860 380">
+<rect width="860" height="380" rx="16" fill="#162336"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#EDF2FA">
+<text x="36" y="53" font-size="25" font-weight="bold">검방병 모션 슬롯</text>
+<text x="36" y="104" font-size="19" fill="#87E6CA">기본 모션 7개</text>
+<g transform="translate(36 121)"><rect width="104" height="56" rx="7" fill="#344865"/><text x="52" y="35" text-anchor="middle" font-size="18" fill="#FFFFFF">대기</text></g>
+<g transform="translate(150 121)"><rect width="104" height="56" rx="7" fill="#344865"/><text x="52" y="35" text-anchor="middle" font-size="18" fill="#FFFFFF">걷기</text></g>
+<g transform="translate(264 121)"><rect width="104" height="56" rx="7" fill="#99F1D0"/><text x="52" y="35" text-anchor="middle" font-size="18" fill="#10332A">달리기</text></g>
+<g transform="translate(378 121)"><rect width="104" height="56" rx="7" fill="#344865"/><text x="52" y="35" text-anchor="middle" font-size="18" fill="#FFFFFF">피격</text></g>
+<g transform="translate(492 121)"><rect width="104" height="56" rx="7" fill="#344865"/><text x="52" y="35" text-anchor="middle" font-size="18" fill="#FFFFFF">그로기</text></g>
+<g transform="translate(606 121)"><rect width="104" height="56" rx="7" fill="#344865"/><text x="52" y="35" text-anchor="middle" font-size="18" fill="#FFFFFF">사망</text></g>
+<g transform="translate(720 121)"><rect width="104" height="56" rx="7" fill="#344865"/><text x="52" y="35" text-anchor="middle" font-size="18" fill="#FFFFFF">일어나기</text></g>
+<text x="36" y="221" fill="#A8BCED" font-size="19">추가 모션 2개</text>
+<g transform="translate(36 238)"><rect width="104" height="56" rx="7" fill="#344865"/><text x="52" y="35" text-anchor="middle" font-size="18">공격 1</text></g>
+<g transform="translate(150 238)"><rect width="104" height="56" rx="7" fill="#344865"/><text x="52" y="35" text-anchor="middle" font-size="18">공격 2</text></g>
+<text x="36" y="343" font-size="17" fill="#BCCDE6">걷기와 달리기를 분리하고 중복 이동 슬롯을 제거했습니다.</text>
+</g></svg>

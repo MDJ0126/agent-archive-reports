@@ -1,5 +1,23 @@
 [
   {
+    "path": "2026-12-29-runekra-engine.md",
+    "title": "편집기와 런타임 구현을 분리하고 재질·Android 내보내기를 확장했다",
+    "date": "2026-12-29T23:59:00+09:00",
+    "project": "runekra-engine"
+  },
+  {
+    "path": "2026-12-29-lumern.md",
+    "title": "비공개 테스트 버전 6을 준비하고 연간 행사·장비·마을을 확장했다",
+    "date": "2026-12-29T23:59:00+09:00",
+    "project": "lumern"
+  },
+  {
+    "path": "2026-12-29-camp-guardian.md",
+    "title": "검방병의 기본 모션을 정리하고 걷기 자세를 Rig2D 관절로 조절했다",
+    "date": "2026-12-29T23:59:00+09:00",
+    "project": "camp-guardian"
+  },
+  {
     "path": "2026-12-28-runekra-engine.md",
     "title": "실행 그래프를 Rust로 사전 컴파일하고 Rig2D·렌더 텍스처·게임 필링을 확장했다",
     "date": "2026-12-28T23:59:00+09:00",
