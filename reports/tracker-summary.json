@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-30-studio-gradient-cursors.md",
+    "title": "스튜디오 커서 9종에 보라색·파란색·초록색 그라데이션 적용",
+    "date": "2026-12-30T14:24:26+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-30-healer-03.md",
     "title": "탐사대 치유사 3차 시안과 128픽셀 비교",
     "date": "2026-12-30T14:04:49+09:00"
@@ -133,11 +138,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-30-resolution-controls.md",
     "title": "영상 생성 해상도 직접 지정과 원본 크기 유지",
     "date": "2026-12-30T10:15:46+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-30-generation-import-resolution.md",
-    "title": "영상 생성 해상도와 편집기 결과 폭의 차이",
-    "date": "2026-12-30T10:05:25+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-30-studio-live-state.md",
