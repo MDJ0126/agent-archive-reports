@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-video-palette-background-defaults.md",
+    "title": "영상 생성 시 배경색 제거와 공통 팔레트 기본 적용",
+    "date": "2026-12-31T02:42:55+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-dot-palette-step.md",
     "title": "원화 도트화의 팔레트 색상 제한 분리와 영상 공통 팔레트 검증",
     "date": "2026-12-31T02:38:40+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-31-generation-dock-nodes.md",
     "title": "세로로 연결한 생성 노드와 전체 프리셋",
     "date": "2026-12-31T00:44:08+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-31-node-menu-and-pins.md",
-    "title": "노드 추가와 복사, 핀 연결 해제 메뉴와 단축키",
-    "date": "2026-12-31T00:38:11+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
