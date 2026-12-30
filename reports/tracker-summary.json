@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-hood-16-32.md",
+    "title": "돌진 연격에 같은 후처리를 적용한 16색과 32색 비교",
+    "date": "2026-12-31T03:23:03+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-hood-pixel-clusters.md",
     "title": "돌진 연격의 윤곽과 색 떨림 줄이기",
     "date": "2026-12-31T03:19:50+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-31-automatic-generation-queue.md",
     "title": "생성 중 추가한 영상과 사운드를 순서대로 자동 실행",
     "date": "2026-12-31T01:51:57+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-31-library-video-playback.md",
-    "title": "라이브러리에서 영상 바로 재생과 대기열 정리",
-    "date": "2026-12-31T01:43:54+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
