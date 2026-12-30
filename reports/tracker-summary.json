@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-generation-postprocess.md",
+    "title": "생성 독의 처리 순서와 프레임 공통 팔레트",
+    "date": "2026-12-31T00:32:36+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-node-editing-seek-history.md",
     "title": "노드 격자 이동과 실행 취소, 영상 탐색과 생성 기록 정리",
     "date": "2026-12-31T00:27:06+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-30-hood-lantern.md",
     "title": "진홍 후드의 등불 사슬 3연격",
     "date": "2026-12-30T22:08:23+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-30-34b-three.md",
-    "title": "검방병의 연속 3연격과 투명 시트",
-    "date": "2026-12-30T21:59:35+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
