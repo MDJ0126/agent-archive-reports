@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-dash-512-seed-comparison.md",
+    "title": "같은 시드로 돌진 연격을 512×512에서 생성하고 이전 영상과 비교",
+    "date": "2026-12-31T03:00:48+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-studio-single-instance.md",
     "title": "스튜디오 중복 실행 방지와 기존 창 복원",
     "date": "2026-12-31T02:54:22+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-31-unified-generation-docks.md",
     "title": "영상과 사운드 생성 독의 프롬프트 및 실행 버튼 통합",
     "date": "2026-12-31T01:14:19+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-31-generation-model-menu.md",
-    "title": "공용 라이브러리와 프리셋 폴더, 생성 설정 정리",
-    "date": "2026-12-31T01:06:17+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
