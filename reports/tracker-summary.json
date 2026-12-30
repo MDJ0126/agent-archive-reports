@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-30-hero-34b-helm-proportions.md",
+    "title": "검방병 34-B의 둥근 투구와 전신 비율 재설계",
+    "date": "2026-12-30T19:37:13+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-30-basic-augments.md",
     "title": "영웅 증강 7종과 공격 적중에 따른 궁극기 충전",
     "date": "2026-12-30T19:30:46+09:00"
@@ -188,11 +193,6 @@
     "path": "projects/camp-guardian/posts/2026-12-30-agents-cleanup.md",
     "title": "AGENTS.md의 저장소별 커밋·푸시와 보고서 발행 절차 정리",
     "date": "2026-12-30T16:30:42+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-30-imperial-guard-four.md",
-    "title": "제국 성벽 기사와 황실 근위기사의 검방·장창 원화와 도트",
-    "date": "2026-12-30T16:29:39+09:00"
   },
   {
     "path": "projects/runekra-motion-studio/posts/2026-12-30-sound-node-editor.md",
