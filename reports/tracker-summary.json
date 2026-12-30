@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-30-straight-spears.md",
+    "title": "하급 기사의 가죽과 철판 색 조정 및 두 장창의 직선 정렬",
+    "date": "2026-12-30T16:55:02+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-30-iron-dirge-rename.md",
     "title": "프로젝트와 GitHub 저장소 이름을 Iron Dirge로 변경",
     "date": "2026-12-30T16:45:01+09:00"
@@ -333,11 +338,6 @@
     "path": "projects/camp-guardian/posts/2026-12-29-knight-10-rig2d.md",
     "title": "검방병 걷기 10번의 상체 방향 조절과 Rig2D 관절 분리",
     "date": "2026-12-29T19:23:53+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-29-knight-34-walk-13.md",
-    "title": "검방병 34번 걷기 13의 어깨 회전과 갑옷 검수",
-    "date": "2026-12-29T18:11:27+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-29-studio-build-boundaries.md",
