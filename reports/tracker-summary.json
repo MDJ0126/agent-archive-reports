@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2026-12-30-archer-arrow.md",
+    "title": "궁수 평타 화살 모양과 발사 위치 수정",
+    "date": "2026-12-30T18:07:04+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-30-iron-dirge-recheck.md",
     "title": "Google과 Steam에서 확인한 Iron Dirge 동명 게임과 기존 후보 재검토",
     "date": "2026-12-30T18:01:56+09:00"
@@ -328,11 +333,6 @@
     "path": "projects/lumern/posts/2026-12-29-play-declarations-v6.md",
     "title": "Google Play 앱 콘텐츠 경고 두 건과 버전 6 점검",
     "date": "2026-12-29T23:58:20+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-29-lobby-history.md",
-    "title": "로비 뒤로가기로 방문한 화면을 역순으로 복귀",
-    "date": "2026-12-29T23:54:45+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-29-runtime-api-dependencies.md",
