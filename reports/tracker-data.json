@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-30-cloud-gpu-rentals.md",
+    "title": "Runpod과 Vast.ai GPU 대여부터 생성 결과 저장과 반납까지 자동화",
+    "date": "2026-12-30T11:43:39+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-30-vulkan-translation.md",
     "title": "검방병 10연격 요청문의 로컬 GPU 번역과 영상 생성 우선 처리",
     "date": "2026-12-30T11:40:44+09:00"
