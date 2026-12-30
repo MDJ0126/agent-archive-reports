@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-30-imperial-knights.md",
+    "title": "제국 기사단의 최하급 기사와 상급 기사 장비 설계",
+    "date": "2026-12-30T16:15:36+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2026-12-30-roster-only.md",
     "title": "제작대 등록 캐릭터 22명의 대표 도트와 원화만 보관",
     "date": "2026-12-30T16:02:11+09:00"
@@ -373,11 +378,6 @@
     "path": "projects/camp-guardian/posts/2026-12-29-knight-34-walk-05.md",
     "title": "검방병 34번 B안 대표 도트에서 다시 만든 8프레임 전방 걷기",
     "date": "2026-12-29T14:14:22+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-29-knight-34-walk-04.md",
-    "title": "검방병 34번 B안의 상체를 세운 16프레임 걷기",
-    "date": "2026-12-29T13:51:23+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-29-material-shaders.md",
