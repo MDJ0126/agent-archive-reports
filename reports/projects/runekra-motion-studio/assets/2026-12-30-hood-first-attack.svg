@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="420" viewBox="0 0 940 420">
+<rect width="940" height="420" rx="16" fill="#111522"/>
+<g fill="#f7f5ff" font-family="Malgun Gothic, Noto Sans KR, sans-serif">
+<text x="44" y="57" font-size="28" font-weight="700">첫 공격에서 등불이 앞으로 넘어오는 시점</text>
+<text x="44" y="97" font-size="18" fill="#c6cbe0">화면 왼쪽 끝을 기준으로 측정한 등불 중심의 가로 위치입니다. 화면 폭은 480 px입니다.</text>
+<g font-size="17" fill="#c6cbe0"><text x="44" y="145">프레임</text><text x="205" y="145">이전</text><text x="367" y="145">수정 후</text><text x="557" y="145">수정 후 동작</text></g>
+<g transform="translate(0,187)" font-size="20"><rect x="28" y="-29" width="884" height="42" rx="6" fill="#1e2333"/><text x="44">22 F</text><text x="205" fill="#ffbd78">98 px</text><text x="367" fill="#83efcf">43 px</text><text x="557">다리를 뻗고 미끄러짐</text></g><g transform="translate(0,235)" font-size="20"><rect x="28" y="-29" width="884" height="42" rx="6" fill="#1e2333"/><text x="44">23 F</text><text x="205" fill="#ffbd78">98 px</text><text x="367" fill="#83efcf">59 px</text><text x="557">등불을 뒤에 유지</text></g><g transform="translate(0,283)" font-size="20"><rect x="28" y="-29" width="884" height="42" rx="6" fill="#35314b"/><text x="44">24 F</text><text x="205" fill="#ffbd78">247 px</text><text x="367" fill="#83efcf">64 px</text><text x="557">타격 직전까지 뒤에 유지</text></g><g transform="translate(0,331)" font-size="20"><rect x="28" y="-29" width="884" height="42" rx="6" fill="#1e2333"/><text x="44">25 F</text><text x="205" fill="#ffbd78">262 px</text><text x="367" fill="#83efcf">261 px</text><text x="557">적과 처음 접촉</text></g>
+<text x="44" y="389" fill="#c6cbe0" font-size="18">25~32프레임에는 등불 중심이 피격 대상의 실루엣 안에 있습니다.</text></g></svg>
