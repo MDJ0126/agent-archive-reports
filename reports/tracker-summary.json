@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-wire-node-picker.md",
+    "title": "핀에서 선을 끌어 연결 가능한 노드 추가하기",
+    "date": "2026-12-31T00:53:11+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-generation-dock-nodes.md",
     "title": "세로로 연결한 생성 노드와 전체 프리셋",
     "date": "2026-12-31T00:44:08+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-30-hood-pose-holds.md",
     "title": "두건 참고 영상의 자세 유지와 타격 효과 구분",
     "date": "2026-12-30T22:24:36+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-30-hood-motion-timing.md",
-    "title": "두건 참고 영상의 타격 시점과 프레임 선별 검토",
-    "date": "2026-12-30T22:22:05+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
