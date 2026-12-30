@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2026-12-30-silver-guards.md",
+    "title": "제국 창기사의 파지와 은빛 근위기사의 긴 망토",
+    "date": "2026-12-30T16:37:19+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2026-12-30-basic-attack-cadence.md",
     "title": "평타 중심으로 바꾼 4인 자동 전투",
     "date": "2026-12-30T16:35:58+09:00"
@@ -338,11 +343,6 @@
     "path": "projects/runekra-engine/posts/2026-12-29-studio-build-boundaries.md",
     "title": "도킹·인스펙터·셰이더 수정 시 게임 모듈 재빌드 방지",
     "date": "2026-12-29T16:42:57+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-29-knight-34-walk-11.md",
-    "title": "검방병 34번 걷기 11의 시작 자세와 달리기 비교",
-    "date": "2026-12-29T16:23:38+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-29-lumern-studio-context-check.md",
