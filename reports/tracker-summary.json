@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-static-views.md",
+    "title": "8방향 화면에서 원화 방향 설정과 칸별 재생 바 제거",
+    "date": "2026-12-31T20:43:52+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-eight-image-ui.md",
     "title": "8방향 기본 생성을 H3 Image로 전환하고 선택 재생성과 잠금 추가",
     "date": "2026-12-31T20:14:11+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-31-shield-bash-thrust-slam.md",
     "title": "방패 타격에서 찌르기와 내려찍기로 이어지는 3연격",
     "date": "2026-12-31T15:35:18+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-31-native-horizontal-double-slash.md",
-    "title": "두 번의 횡베기와 지면 내려찍기",
-    "date": "2026-12-31T15:15:58+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
