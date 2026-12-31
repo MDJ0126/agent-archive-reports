@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-h3-image-eight-views.md",
+    "title": "H3 Image로 캐릭터 8방향을 한 장씩 생성한 결과",
+    "date": "2026-12-31T19:41:08+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-bundle-common-motions.md",
     "title": "기본 브랜치 최신화와 공통 모션 7개 기본 제공",
     "date": "2026-12-31T19:40:59+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-31-toolbar-spacing.md",
     "title": "새로 만들기 버튼 위치와 상단 도구 모음 간격 조정",
     "date": "2026-12-31T15:09:59+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-31-directions-native-scale.md",
-    "title": "8방향 생성·추출 자동 확대 제거와 미리보기 배율 분리",
-    "date": "2026-12-31T15:06:34+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
