@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-video-history-toast.md",
+    "title": "영상 기록 로딩을 좌하단 알림으로 표시",
+    "date": "2026-12-31T14:03:34+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-video-history-loading.md",
     "title": "영상 생성 기록을 여는 동안 진행 상황 표시와 취소 지원",
     "date": "2026-12-31T13:59:33+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-31-sprite-contour-cleanup.md",
     "title": "영상 생성과 도트 편집에 잔점·윤곽 정리 추가",
     "date": "2026-12-31T11:36:41+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-31-h3-character-guides-local.md",
-    "title": "H3 캐릭터 형태 유지와 로컬 학습 가능성 조사",
-    "date": "2026-12-31T03:48:28+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",

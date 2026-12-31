@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-video-history-toast.md",
+    "title": "영상 기록 로딩을 좌하단 알림으로 표시",
+    "date": "2026-12-31T14:03:34+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-video-history-loading.md",
     "title": "영상 생성 기록을 여는 동안 진행 상황 표시와 취소 지원",
     "date": "2026-12-31T13:59:33+09:00"
