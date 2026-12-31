@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-reference-gpu-timing.md",
+    "title": "PNG와 GIF 및 MP4 참고 파일의 GPU 분석 시간 비교",
+    "date": "2026-12-31T14:11:32+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-editor-menu-cleanup.md",
     "title": "메뉴 오른쪽의 중복 로고와 영상 결과 문구 제거",
     "date": "2026-12-31T14:05:51+09:00"
