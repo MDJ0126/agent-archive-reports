@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-h3-directions-workspace.md",
+    "title": "H3로 캐릭터 8방향을 만들고 방향별 구간에서 한 장씩 고르기",
+    "date": "2026-12-31T14:13:38+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-reference-gpu-timing.md",
     "title": "PNG와 GIF 및 MP4 참고 파일의 GPU 분석 시간 비교",
     "date": "2026-12-31T14:11:32+09:00"
