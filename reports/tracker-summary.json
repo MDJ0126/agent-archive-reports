@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-directions-selection.md",
+    "title": "8방향 생성 패널과 선택한 방향만 저장하는 기능",
+    "date": "2026-12-31T14:20:04+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-reference-model-reuse.md",
     "title": "참고 파일 분석 모델 재사용과 GPU 처리 시간 비교",
     "date": "2026-12-31T14:18:24+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-31-neighbor-color-cleanup.md",
     "title": "투명한 칸을 제외한 주변색으로 튀는 도트 보정",
     "date": "2026-12-31T12:40:29+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-31-hood-keypose-transfer.md",
-    "title": "보라색 후드 기준 자세 8장으로 세 모션의 장식과 외곽선 보정",
-    "date": "2026-12-31T12:32:07+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
