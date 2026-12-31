@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-video-preview-left-drag.md",
+    "title": "확대한 영상에서 왼쪽 드래그로 화면 이동",
+    "date": "2026-12-31T16:16:09+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-video-preview-controls.md",
     "title": "영상 미리보기 클릭으로 이어 재생하고 휠로 확대·축소",
     "date": "2026-12-31T16:03:48+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-31-directions-selection.md",
     "title": "8방향 생성 패널과 선택한 방향만 저장하는 기능",
     "date": "2026-12-31T14:20:04+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-31-reference-model-reuse.md",
-    "title": "참고 파일 분석 모델 재사용과 GPU 처리 시간 비교",
-    "date": "2026-12-31T14:18:24+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
