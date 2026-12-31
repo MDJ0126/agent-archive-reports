@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-directions-front-default.md",
+    "title": "8방향 생성에서 정면을 기본으로 설정하고 한 칸 크기를 첫 줄로 이동",
+    "date": "2026-12-31T14:56:32+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-directions-auto-facing.md",
     "title": "8방향 원화 자동 판별과 카메라 프리셋",
     "date": "2026-12-31T14:44:57+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-31-grounded-combo-selection.md",
     "title": "중갑 기사 3연격 프리셋과 타격 전후 자세 선별",
     "date": "2026-12-31T13:27:06+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-31-hood-final-comparison.md",
-    "title": "세 모션의 보정 전후 비교 영상 내보내기",
-    "date": "2026-12-31T13:15:48+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
