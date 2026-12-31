@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-hood-ornament.md",
+    "title": "돌진 연격의 후드 장식과 외곽선 32색 보정 비교",
+    "date": "2026-12-31T11:49:14+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-sprite-contour-cleanup.md",
     "title": "영상 생성과 도트 편집에 잔점·윤곽 정리 추가",
     "date": "2026-12-31T11:36:41+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-31-reference-palette-default.md",
     "title": "영상 팔레트의 기본 색상 추출 기준을 기준 원화로 변경",
     "date": "2026-12-31T02:17:32+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-31-video-transport.md",
-    "title": "영상 재생바 길이 고정과 아이콘 버튼",
-    "date": "2026-12-31T02:08:11+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
