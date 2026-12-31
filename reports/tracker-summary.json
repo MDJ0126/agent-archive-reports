@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-video-history-loading.md",
+    "title": "영상 생성 기록을 여는 동안 진행 상황 표시와 취소 지원",
+    "date": "2026-12-31T13:59:33+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-h3-knight-eight-views.md",
     "title": "H3 회전 영상에서 검방병 34-B의 여덟 방향 추출",
     "date": "2026-12-31T13:46:05+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-31-h3-character-guides-local.md",
     "title": "H3 캐릭터 형태 유지와 로컬 학습 가능성 조사",
     "date": "2026-12-31T03:48:28+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-31-hood-tracking-32.md",
-    "title": "32색 돌진 연격에서 정지 영역 고정과 움직임 추적 검증",
-    "date": "2026-12-31T03:43:02+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
