@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-hood-keypose-transfer.md",
+    "title": "보라색 후드 기준 자세 8장으로 세 모션의 장식과 외곽선 보정",
+    "date": "2026-12-31T12:32:07+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-pixel-motion-stability-trial.md",
     "title": "픽셀 애니메이션의 명암 떨림과 움직임 추적 실험",
     "date": "2026-12-31T12:21:23+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-31-native-video-scale.md",
     "title": "영상 생성에서 원화 자동 확대와 결과 재축소 제거",
     "date": "2026-12-31T02:32:59+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-31-shared-dock-headers.md",
-    "title": "독 제목 높이와 아이콘 크기 통일",
-    "date": "2026-12-31T02:22:34+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
