@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="434" viewBox="0 0 960 434">
+<rect width="960" height="434" rx="18" fill="#111523"/>
+<g font-family="Malgun Gothic, Noto Sans KR, sans-serif" fill="#f6f6ff">
+<text x="48" y="58" font-size="28" font-weight="700">회전 타격 때 등불과 적 사이의 거리</text>
+<text x="48" y="96" font-size="18" fill="#c8c8df">480 × 270 화면에서 등불 중심과 적의 가장 가까운 불투명 픽셀 사이를 측정했습니다.</text>
+<g font-size="18" fill="#b4b1d9"><text x="48" y="152">프레임</text><text x="222" y="152">보정 전</text><text x="770" y="152">보정 후</text></g>
+<g transform="translate(0 201)"><text x="48" font-size="22">160 F</text><rect x="222" y="-18" width="350" height="19" rx="4" fill="#ffaf64"/><text x="590" font-size="22">25.0 px</text><text x="770" font-size="22" font-weight="700" fill="#79edcf">0 px</text></g>
+<g transform="translate(0 260)"><text x="48" font-size="22">166 F</text><rect x="222" y="-18" width="378" height="19" rx="4" fill="#ffaf64"/><text x="618" font-size="22">27.0 px</text><text x="770" font-size="22" font-weight="700" fill="#79edcf">0 px</text></g>
+<g transform="translate(0 319)"><text x="48" font-size="22">354 F</text><rect x="222" y="-18" width="296.8" height="19" rx="4" fill="#ffaf64"/><text x="536.8" font-size="22">21.2 px</text><text x="770" font-size="22" font-weight="700" fill="#79edcf">0 px</text></g>
+<path stroke="#383f54" d="M48 356H912"/>
+<text x="48" y="399" fill="#d4d9eb" font-size="18">세 장면 모두 타격 순간에 등불 중심이 적의 실루엣 안에 들어옵니다.</text>
+</g></svg>
