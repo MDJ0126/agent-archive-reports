@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-commit-audit.md",
+    "title": "작업 브랜치 9개의 main 반영과 누적 커밋 100개 확인",
+    "date": "2026-12-31T21:27:45+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-hood-8-test.md",
     "title": "보라색 두건 원화로 H3 Image 8방향 첫 결과 확인",
     "date": "2026-12-31T20:57:56+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-31-combo-effects-between-poses.md",
     "title": "3연격의 준비 자세와 타격 자세 사이를 이펙트로 연결",
     "date": "2026-12-31T15:51:36+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-31-30-frame-combo-timing.md",
-    "title": "방패 3연격을 62프레임에서 30프레임으로 선별",
-    "date": "2026-12-31T15:47:04+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
