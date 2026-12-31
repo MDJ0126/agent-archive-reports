@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-palette-tone-flecks.md",
+    "title": "팔레트 안에서 주변보다 밝거나 색이 다른 한두 점 보정",
+    "date": "2026-12-31T12:47:51+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-neighbor-color-cleanup.md",
     "title": "투명한 칸을 제외한 주변색으로 튀는 도트 보정",
     "date": "2026-12-31T12:40:29+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-31-video-palette-background-defaults.md",
     "title": "영상 생성 시 배경색 제거와 공통 팔레트 기본 적용",
     "date": "2026-12-31T02:42:55+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-31-dot-palette-step.md",
-    "title": "원화 도트화의 팔레트 색상 제한 분리와 영상 공통 팔레트 검증",
-    "date": "2026-12-31T02:38:40+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",

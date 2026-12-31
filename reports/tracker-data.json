@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-palette-tone-flecks.md",
+    "title": "팔레트 안에서 주변보다 밝거나 색이 다른 한두 점 보정",
+    "date": "2026-12-31T12:47:51+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-neighbor-color-cleanup.md",
     "title": "투명한 칸을 제외한 주변색으로 튀는 도트 보정",
     "date": "2026-12-31T12:40:29+09:00"
