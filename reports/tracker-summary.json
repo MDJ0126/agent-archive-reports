@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-directions-scale-check.md",
+    "title": "8방향 미리보기와 H3 입력 배율 확인",
+    "date": "2026-12-31T14:59:20+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-directions-front-default.md",
     "title": "8방향 생성에서 정면을 기본으로 설정하고 한 칸 크기를 첫 줄로 이동",
     "date": "2026-12-31T14:56:32+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-31-sound-tab-home-gem.md",
     "title": "사운드 탭 이름 변경과 원화 도트화 카드의 보석 복원",
     "date": "2026-12-31T13:35:17+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-31-grounded-combo-selection.md",
-    "title": "중갑 기사 3연격 프리셋과 타격 전후 자세 선별",
-    "date": "2026-12-31T13:27:06+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
