@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-toolbar-spacing.md",
+    "title": "새로 만들기 버튼 위치와 상단 도구 모음 간격 조정",
+    "date": "2026-12-31T15:09:59+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-directions-native-scale.md",
     "title": "8방향 생성·추출 자동 확대 제거와 미리보기 배율 분리",
     "date": "2026-12-31T15:06:34+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-31-video-history-loading.md",
     "title": "영상 생성 기록을 여는 동안 진행 상황 표시와 취소 지원",
     "date": "2026-12-31T13:59:33+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-31-h3-knight-eight-views.md",
-    "title": "H3 회전 영상에서 검방병 34-B의 여덟 방향 추출",
-    "date": "2026-12-31T13:46:05+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
