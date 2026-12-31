@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-directions-auto-facing.md",
+    "title": "8방향 원화 자동 판별과 카메라 프리셋",
+    "date": "2026-12-31T14:44:57+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-unified-4b-translation.md",
     "title": "Qwen3-VL 4B로 번역과 참고 파일 분석 통합",
     "date": "2026-12-31T14:43:54+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-31-hood-final-comparison.md",
     "title": "세 모션의 보정 전후 비교 영상 내보내기",
     "date": "2026-12-31T13:15:48+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-31-pale-edge-groups.md",
-    "title": "목 뒤와 후드 끝의 밝은 점 묶음 분석 및 공통 보정",
-    "date": "2026-12-31T13:11:58+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
