@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-directions-native-scale.md",
+    "title": "8방향 생성·추출 자동 확대 제거와 미리보기 배율 분리",
+    "date": "2026-12-31T15:06:34+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-single-model-native-sprite.md",
     "title": "기존 번역 모델 정리와 원본 도트 크기에서의 돌진 3연격 검증",
     "date": "2026-12-31T15:05:14+09:00"

@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-directions-native-scale.md",
+    "title": "8방향 생성·추출 자동 확대 제거와 미리보기 배율 분리",
+    "date": "2026-12-31T15:06:34+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-single-model-native-sprite.md",
     "title": "기존 번역 모델 정리와 원본 도트 크기에서의 돌진 3연격 검증",
     "date": "2026-12-31T15:05:14+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-31-h3-knight-eight-views.md",
     "title": "H3 회전 영상에서 검방병 34-B의 여덟 방향 추출",
     "date": "2026-12-31T13:46:05+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-31-motion-comparison-notes.md",
-    "title": "기사 기본 3연격과 보라색 후드의 동작 구성 비교",
-    "date": "2026-12-31T13:40:22+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
