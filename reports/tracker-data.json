@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-vision-cold-start.md",
+    "title": "로컬 참고 파일 분석의 첫 실행 지연 단축",
+    "date": "2026-12-31T14:27:56+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-directions-selection.md",
     "title": "8방향 생성 패널과 선택한 방향만 저장하는 기능",
     "date": "2026-12-31T14:20:04+09:00"
