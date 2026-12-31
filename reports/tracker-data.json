@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-neighbor-color-cleanup.md",
+    "title": "투명한 칸을 제외한 주변색으로 튀는 도트 보정",
+    "date": "2026-12-31T12:40:29+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-hood-keypose-transfer.md",
     "title": "보라색 후드 기준 자세 8장으로 세 모션의 장식과 외곽선 보정",
     "date": "2026-12-31T12:32:07+09:00"
