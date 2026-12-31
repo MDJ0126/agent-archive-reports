@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-local-reference-prompt.md",
+    "title": "이미지 한 장과 GIF 및 영상으로 로컬 동작 프롬프트 작성",
+    "date": "2026-12-31T14:05:43+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-video-history-toast.md",
     "title": "영상 기록 로딩을 좌하단 알림으로 표시",
     "date": "2026-12-31T14:03:34+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-31-hood-ornament.md",
     "title": "돌진 연격의 후드 장식과 외곽선 32색 보정 비교",
     "date": "2026-12-31T11:49:14+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-31-sprite-contour-cleanup.md",
-    "title": "영상 생성과 도트 편집에 잔점·윤곽 정리 추가",
-    "date": "2026-12-31T11:36:41+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
