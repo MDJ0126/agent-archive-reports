@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-transparent-gap-guard.md",
+    "title": "움직이는 윤곽에서 깜빡임 검사가 잔점 보정을 되돌린 원인",
+    "date": "2026-12-31T12:56:30+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-palette-tone-flecks.md",
     "title": "팔레트 안에서 주변보다 밝거나 색이 다른 한두 점 보정",
     "date": "2026-12-31T12:47:51+09:00"
