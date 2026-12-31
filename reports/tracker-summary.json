@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-translation-cuda-shared-model.md",
+    "title": "로컬 번역의 CUDA 성능과 이미지 분석 모델 재사용 비교",
+    "date": "2026-12-31T14:34:35+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-directions-inline-controls.md",
     "title": "8방향 설정을 오른쪽 생성 패널로 통합",
     "date": "2026-12-31T14:28:03+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-31-general-edge-contrast.md",
     "title": "움직이는 윤곽의 밝은 잔점과 프레임 사이 명암 차이 판정 개선",
     "date": "2026-12-31T13:04:25+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-31-transparent-gap-guard.md",
-    "title": "움직이는 윤곽에서 깜빡임 검사가 잔점 보정을 되돌린 원인",
-    "date": "2026-12-31T12:56:30+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
