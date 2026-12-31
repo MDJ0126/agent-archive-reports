@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-dot-character-eight-directions.md",
+    "title": "원화 도트화 카드 이미지 변경과 8방향 생성 가능성 검토",
+    "date": "2026-12-31T13:38:43+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-motion-draft-guidance.md",
     "title": "새 영상 요청에 무게 이동과 동작 타이밍 자동 반영",
     "date": "2026-12-31T13:37:14+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-31-hood-16-32.md",
     "title": "돌진 연격에 같은 후처리를 적용한 16색과 32색 비교",
     "date": "2026-12-31T03:23:03+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-31-hood-pixel-clusters.md",
-    "title": "돌진 연격의 윤곽과 색 떨림 줄이기",
-    "date": "2026-12-31T03:19:50+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
