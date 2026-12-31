@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-new-workspace-label.md",
+    "title": "새로 만들기 아이콘 옆에 버튼 이름 표시",
+    "date": "2026-12-31T15:03:32+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-new-workspace.md",
     "title": "네 작업 탭에서 같은 아이콘으로 새 작업 시작",
     "date": "2026-12-31T15:00:58+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-31-dot-character-eight-directions.md",
     "title": "원화 도트화 카드 이미지 변경과 8방향 생성 가능성 검토",
     "date": "2026-12-31T13:38:43+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-31-motion-draft-guidance.md",
-    "title": "새 영상 요청에 무게 이동과 동작 타이밍 자동 반영",
-    "date": "2026-12-31T13:37:14+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
