@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-h3-pose-check.md",
+    "title": "H3에서 캐릭터의 관절 동작을 제어할 수 있는지 확인",
+    "date": "2026-12-31T17:45:28+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-rig2d-review.md",
     "title": "모션 스튜디오의 2D 리그 편집 가능성 검토",
     "date": "2026-12-31T17:30:11+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-31-unified-4b-translation.md",
     "title": "Qwen3-VL 4B로 번역과 참고 파일 분석 통합",
     "date": "2026-12-31T14:43:54+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-31-translation-cuda-shared-model.md",
-    "title": "로컬 번역의 CUDA 성능과 이미지 분석 모델 재사용 비교",
-    "date": "2026-12-31T14:34:35+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
