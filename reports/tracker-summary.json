@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-new-workspace.md",
+    "title": "네 작업 탭에서 같은 아이콘으로 새 작업 시작",
+    "date": "2026-12-31T15:00:58+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-directions-scale-check.md",
     "title": "8방향 미리보기와 H3 입력 배율 확인",
     "date": "2026-12-31T14:59:20+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-31-motion-draft-guidance.md",
     "title": "새 영상 요청에 무게 이동과 동작 타이밍 자동 반영",
     "date": "2026-12-31T13:37:14+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-31-sound-tab-home-gem.md",
-    "title": "사운드 탭 이름 변경과 원화 도트화 카드의 보석 복원",
-    "date": "2026-12-31T13:35:17+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
