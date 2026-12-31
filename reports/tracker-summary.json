@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-rig-single-frame-check.md",
+    "title": "리깅 자세로 이미지 한 장을 직접 생성하는 방법 검토",
+    "date": "2026-12-31T18:39:54+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-rig-arm-arc.md",
     "title": "검을 들어 올릴 때 팔이 짧아지는 문제 수정",
     "date": "2026-12-31T18:20:55+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-31-directions-scale-check.md",
     "title": "8방향 미리보기와 H3 입력 배율 확인",
     "date": "2026-12-31T14:59:20+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-31-directions-front-default.md",
-    "title": "8방향 생성에서 정면을 기본으로 설정하고 한 칸 크기를 첫 줄로 이동",
-    "date": "2026-12-31T14:56:32+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
