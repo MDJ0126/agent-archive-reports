@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2026-12-31-h3-rig-shared-queue.md",
+    "title": "H3 리깅과 라이브러리 아래 공용 생성 대기열",
+    "date": "2026-12-31T18:08:17+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2026-12-31-h3-pose-check.md",
     "title": "H3에서 캐릭터의 관절 동작을 제어할 수 있는지 확인",
     "date": "2026-12-31T17:45:28+09:00"
