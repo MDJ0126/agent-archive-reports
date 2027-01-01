@@ -11,6 +11,12 @@ date: 2026-12-30T23:07:23+09:00
 
 ## 작업 결과
 
+![보라 후드 네 장면 첫 3.2초](../assets/2026-12-30-hood-full-comparison-result-1.gif)
+
+[보라 후드 네 장면 전체 영상](../assets/2026-12-30-hood-full-comparison-result-2.mp4)
+
+### 작업 과정
+
 ![네 장면의 구간과 타격 시점 22개](../assets/2026-12-30-hood-full-comparison.png)
 
 공중 추격, 두 적 사이에서의 좌우 회전, 방어 후 구르기와 반격, 포위 상태에서 사라졌다가 돌아오는 난무를 편집했습니다. 로컬 H3로 90장씩 9번 추가 생성했습니다. 기존 후보까지 포함해 서로 다른 275장을 사용했습니다.
@@ -29,6 +35,8 @@ date: 2026-12-30T23:07:23+09:00
 
 ## 첨부
 
+- [보라 후드 네 장면 첫 3.2초](../assets/2026-12-30-hood-full-comparison-result-1.gif)
+- [보라 후드 네 장면 전체 영상](../assets/2026-12-30-hood-full-comparison-result-2.mp4)
 - [네 장면의 타격 시점과 재생 구간](../assets/2026-12-30-hood-full-comparison.png)
 
 #루네크라모션스튜디오 #보라후드 #MiniMaxH3 #프레임선별 #영상비교 #회피 #반격
