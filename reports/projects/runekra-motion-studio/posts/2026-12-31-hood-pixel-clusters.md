@@ -11,6 +11,14 @@ date: 2026-12-31T03:19:50+09:00
 
 ## 작업 결과
 
+![후드 16색과 고립점 정리 확대 비교](../assets/2026-12-31-hood-pixel-clusters-result-1.gif)
+
+[후드 16색과 고립점 정리 전체 비교](../assets/2026-12-31-hood-pixel-clusters-result-2.mp4)
+
+![투명 배경 동작](../assets/2026-12-31-hood-pixel-clusters-result-3.gif)
+
+### 작업 과정
+
 ![색 떨림과 고립된 색 점 측정](../assets/2026-12-31-hood-pixel-clusters.png)
 
 같은 자세를 유지하는 동안에도 후드의 색이 프레임마다 달라졌습니다. 원화 팔레트의 비슷한 색을 묶어 32색을 16색으로 줄이고, 주변 점과 앞뒤 프레임을 함께 살펴 한 점씩 튀는 색을 정리했습니다. 검광이 지나가는 구간에는 밝은 부분을 보존하고, 눈과 등불의 주황색은 별도로 살렸습니다. 기존 영상의 크기와 속도를 유지했습니다.
@@ -25,6 +33,9 @@ date: 2026-12-31T03:19:50+09:00
 
 ## 첨부
 
+- [후드 16색과 고립점 정리 확대 비교](../assets/2026-12-31-hood-pixel-clusters-result-1.gif)
+- [후드 16색과 고립점 정리 전체 비교](../assets/2026-12-31-hood-pixel-clusters-result-2.mp4)
+- [투명 배경 동작](../assets/2026-12-31-hood-pixel-clusters-result-3.gif)
 - [색 떨림과 고립된 색 점 측정](../assets/2026-12-31-hood-pixel-clusters.png)
 
 #루네크라모션스튜디오 #후처리 #픽셀아트
