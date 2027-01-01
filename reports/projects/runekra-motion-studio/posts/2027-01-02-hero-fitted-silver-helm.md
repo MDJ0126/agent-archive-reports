@@ -11,6 +11,12 @@ date: 2027-01-02T00:25:38+09:00
 
 ## 작업 결과
 
+![체형 보정본과 은빛 투구 비교](../assets/2027-01-02-hero-fitted-silver-helm-result-1.png)
+
+![은빛 투구와 기사단](../assets/2027-01-02-hero-fitted-silver-helm-result-2.png)
+
+### 작업 과정
+
 ![체형 보정 34B와 수정안의 RGBA 비교](../assets/2027-01-02-hero-fitted-silver-helm.png)
 
 앞서 복원 대상으로 잡았던 갑옷 두 벌은 요청한 버전과 달랐다. 체형 보정 원화의 양쪽 어깨 갑옷과 칼자국이 남은 흉갑, 짧은 남색 옷자락을 보존했다. 새 투구는 정수리를 낮추고 턱 끝을 둥글게 다듬었다. 세로 통풍구 다섯 개를 유지하고 쇠의 밝기를 어깨 갑옷에 맞췄다.
@@ -23,6 +29,8 @@ date: 2027-01-02T00:25:38+09:00
 
 ## 첨부
 
+- [체형 보정본과 은빛 투구 비교](../assets/2027-01-02-hero-fitted-silver-helm-result-1.png)
+- [은빛 투구와 기사단](../assets/2027-01-02-hero-fitted-silver-helm-result-2.png)
 - [전신 원화와 정렬 이미지 검증 도표](../assets/2027-01-02-hero-fitted-silver-helm.png)
 
 #루네크라-모션-스튜디오 #34B #투구 #체형보정
