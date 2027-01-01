@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-02-inpaint-selection.md",
+    "title": "드래그로 마스크를 만들고 선택한 부분 다시 그리기",
+    "date": "2027-01-02T01:23:55+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-02-pose-image.md",
     "title": "원화와 프롬프트로 포즈 한 장 생성",
     "date": "2027-01-02T01:18:38+09:00"
