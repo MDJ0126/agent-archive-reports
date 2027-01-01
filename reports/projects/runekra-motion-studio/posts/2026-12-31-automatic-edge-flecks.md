@@ -11,6 +11,12 @@ date: 2026-12-31T12:09:42+09:00
 
 ## 작업 결과
 
+![자동 보정 결과](../assets/2026-12-31-automatic-edge-flecks-result-1.gif)
+
+![윤곽 잔점 비교](../assets/2026-12-31-automatic-edge-flecks-result-2.gif)
+
+### 작업 과정
+
 ![원본과 투명 영상에서 윤곽 주변 색 점의 누적 수 비교](../assets/2026-12-31-automatic-edge-flecks.png)
 
 새 영상에서 잔점·윤곽 정리를 기본으로 켰습니다. 기존에 명시적으로 끈 프리셋과 저장된 프로젝트 설정은 유지합니다. 주변이 모두 투명해야 작동하던 고립점 제거와 별개로 천 가장자리에 붙은 작은 색 점도 확인합니다.
@@ -29,6 +35,8 @@ date: 2026-12-31T12:09:42+09:00
 
 ## 첨부
 
+- [자동 보정 결과](../assets/2026-12-31-automatic-edge-flecks-result-1.gif)
+- [윤곽 잔점 비교](../assets/2026-12-31-automatic-edge-flecks-result-2.gif)
 - [자동 보정 전후 측정 도표](../assets/2026-12-31-automatic-edge-flecks.png)
 
 #루네크라모션스튜디오 #영상후처리 #도트정리 #윤곽선
