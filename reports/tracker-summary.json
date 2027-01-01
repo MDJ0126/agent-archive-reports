@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-01-knight-video-originals.md",
+    "title": "영상 생성에 사용한 고해상도 기사 원화 네 장 등록",
+    "date": "2027-01-01T22:58:24+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-01-knight-input-comparison.md",
     "title": "하급·상급 기사 네 명의 공통 8색 도트와 영상용 원화 대조",
     "date": "2027-01-01T22:56:36+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2027-01-01-gate-idle-native-size.md",
     "title": "성문지기 대기 동작을 기존 대표 도트 크기로 조정",
     "date": "2027-01-01T18:45:55+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-01-imperial-palette-gate-idle.md",
-    "title": "기사 네 명의 8색 대표 도트와 성문지기 원화 대기 동작",
-    "date": "2027-01-01T18:42:05+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
