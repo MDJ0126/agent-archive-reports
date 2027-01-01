@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-01-video-library-five.md",
+    "title": "영상용 캐릭터 원화 다섯 장으로 라이브러리 정리",
+    "date": "2027-01-01T22:39:13+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-01-hero-knight-motion-set.md",
     "title": "기사단 톤 검방병 원화로 동작 16종 생성과 검수",
     "date": "2027-01-01T22:18:04+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2027-01-01-34b-cloak-drape.md",
     "title": "검방병 34B의 정지 자세에서 망토가 아래로 떨어지도록 조정",
     "date": "2027-01-01T18:18:15+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-01-34b-resting-cloak.md",
-    "title": "검방병 34B의 기존 자세를 유지한 긴 망토와 붉은 깃",
-    "date": "2027-01-01T18:15:06+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
