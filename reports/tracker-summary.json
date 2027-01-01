@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-02-campfire-pose.md",
+    "title": "양반다리로 화톳불을 바라보는 검방병",
+    "date": "2027-01-02T01:53:06+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-02-inpaint-selection.md",
     "title": "드래그로 마스크를 만들고 선택한 부분 다시 그리기",
     "date": "2027-01-02T01:23:55+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2027-01-01-library-rename.md",
     "title": "라이브러리에서 F2로 파일과 생성 기록 이름 변경",
     "date": "2027-01-01T23:57:54+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-01-hero-angular-helm.md",
-    "title": "34B의 투구를 좁은 눈틈과 각진 면갑의 클로즈 헬름으로 교체",
-    "date": "2027-01-01T23:56:37+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2027-01-01-motion-cursor.md",
