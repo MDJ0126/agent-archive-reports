@@ -11,9 +11,16 @@ date: 2027-01-01T18:18:15+09:00
 
 ## 작업 결과
 
-![세로로 떨어지는 망토와 기존 자세](../assets/2027-01-01-34b-cloak-drape-result-1.png)
+![망토 폭을 78픽셀에서 65픽셀로 줄인 전후](../assets/2027-01-01-34b-cloak-drape-preview-1.png)
 
-![망토를 적용한 대기](../assets/2027-01-01-34b-cloak-drape-result-2.gif)
+![세로로 떨어지는 망토](../assets/2027-01-01-34b-cloak-drape-preview-2.png)
+
+### 후속 시안
+
+![후속 드레이프 시안 비교](../assets/2027-01-01-34b-cloak-drape-result-1.png)
+
+![후속 시안의 대기 동작](../assets/2027-01-01-34b-cloak-drape-result-2.gif)
+
 
 ### 작업 과정
 
@@ -31,8 +38,10 @@ date: 2027-01-01T18:18:15+09:00
 
 ## 첨부
 
-- [세로로 떨어지는 망토와 기존 자세](../assets/2027-01-01-34b-cloak-drape-result-1.png)
-- [망토를 적용한 대기](../assets/2027-01-01-34b-cloak-drape-result-2.gif)
+- [망토 폭을 78픽셀에서 65픽셀로 줄인 전후](../assets/2027-01-01-34b-cloak-drape-preview-1.png)
+- [세로로 떨어지는 망토](../assets/2027-01-01-34b-cloak-drape-preview-2.png)
+- [후속 드레이프 시안 비교](../assets/2027-01-01-34b-cloak-drape-result-1.png)
+- [후속 시안의 대기 동작](../assets/2027-01-01-34b-cloak-drape-result-2.gif)
 - [망토 폭 비교 도표](../assets/2027-01-01-34b-cloak-drape.png)
 
 #검방병 #대표도트 #망토 #중력 #도트아트
