@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2027-01-02-bomi-clockwise.md",
+    "title": "봄이 회전 미리보기와 시트의 시계 방향 순서 수정",
+    "date": "2027-01-02T02:51:34+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-02-hero-eight-views.md",
     "title": "이전 캐릭터 생성 기록 정리와 새 주인공 8방향 검수",
     "date": "2027-01-02T02:49:04+09:00"
@@ -333,11 +338,6 @@
     "path": "projects/lumern/posts/2026-12-30-build-cache-cleanup.md",
     "title": "루멜른 빌드 캐시 정리와 Git 재압축",
     "date": "2026-12-30T00:13:28+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-30-play-audience-saved.md",
-    "title": "Google Play 타겟층을 만 13세 이상으로 저장",
-    "date": "2026-12-30T00:07:09+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-29-runtime-api-dependencies.md",
