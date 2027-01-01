@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-01-rig-extraction.md",
+    "title": "리깅 탭에서 이미지 선택과 관절 추출, 한 장 생성 확인",
+    "date": "2027-01-01T21:17:49+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-01-artwork-motion-default.md",
     "title": "H3 원화 모션 생성과 배경 정리 후 도트화를 기본으로 통합",
     "date": "2027-01-01T21:16:02+09:00"
