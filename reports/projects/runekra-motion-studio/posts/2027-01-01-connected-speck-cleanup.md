@@ -11,6 +11,12 @@ date: 2027-01-01T17:03:18+09:00
 
 ## 작업 결과
 
+![후드 달리기 보정 비교](../assets/2027-01-01-connected-speck-cleanup-result-1.gif)
+
+[후드 달리기 보정 비교 영상](../assets/2027-01-01-connected-speck-cleanup-result-2.mp4)
+
+### 작업 과정
+
 ![후처리 전후 여섯 영상의 잔점 후보와 강한 색 복귀](../assets/2027-01-01-connected-speck-cleanup.png)
 
 같은 색 점이 두 개 붙으면 서로를 같은 색의 이웃으로 인정해 검사에서 빠졌습니다. 이제 같은 색의 작은 조각을 묶고 바깥쪽의 불투명한 픽셀을 한 번씩 셉니다. 두 명암이 만나는 곳에서는 기존 색에 가까운 이웃을 우선합니다. 색이 한 프레임만 강하게 변하면 보정을 되돌리되 움직이는 윤곽에서 주변색이 일치하는 경우는 따로 확인합니다.
@@ -29,6 +35,8 @@ date: 2027-01-01T17:03:18+09:00
 
 ## 첨부
 
+- [후드 달리기 보정 비교](../assets/2027-01-01-connected-speck-cleanup-result-1.gif)
+- [후드 달리기 보정 비교 영상](../assets/2027-01-01-connected-speck-cleanup-result-2.mp4)
 - [후처리 전후 여섯 영상 검증 도표](../assets/2027-01-01-connected-speck-cleanup.png)
 
 #루네크라모션스튜디오 #도트정리 #후처리
