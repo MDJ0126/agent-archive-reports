@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-01-sprite-reference-restoration.md",
+    "title": "원화 기반 형태·명암 복원과 기준 자세에서 다른 프레임으로 보정 전파",
+    "date": "2027-01-01T16:19:52+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-01-local-reference-repair-study.md",
     "title": "후드 장식과 명암 수정을 자동화하는 방법과 로컬 위치 추정 시험",
     "date": "2027-01-01T15:54:30+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2027-01-01-rig-processing.md",
     "title": "리깅 한 장과 영상에 원화 32색 공통 후처리 적용",
     "date": "2027-01-01T00:06:04+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-31-hood-postcheck.md",
-    "title": "두건 8방향의 후처리 일치 여부와 영상·리깅 기본값 비교",
-    "date": "2026-12-31T23:51:27+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
