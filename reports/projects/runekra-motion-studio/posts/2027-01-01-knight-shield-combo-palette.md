@@ -11,6 +11,12 @@ date: 2027-01-01T14:53:55+09:00
 
 ## 작업 결과
 
+![기존 도트와 8색 도트의 3연격 비교](../assets/2027-01-01-knight-shield-combo-palette-result-1.gif)
+
+[기존 도트와 8색 도트의 3연격 비교 영상](../assets/2027-01-01-knight-shield-combo-palette-result-2.mp4)
+
+### 작업 과정
+
 ![두 버전의 타격과 자세 유지 시점](../assets/2027-01-01-knight-shield-combo-palette.png)
 
 이전 영상이 정리된 상태라 기존 도트와 8색 도트 두 장을 같은 시드와 동작 지시로 다시 생성했다. 생성 영상은 각각 107프레임이며 공통 후처리를 거친 전체 동작을 먼저 비교했다. 이어 각 영상에서 서로 다른 자세 20개를 골랐다. 찌를 때 검날을 보정하고 타격 사이에 충격과 검기 효과를 넣어 30프레임으로 편집했다.
@@ -28,6 +34,8 @@ date: 2027-01-01T14:53:55+09:00
 
 ## 첨부
 
+- [기존 도트와 8색 도트의 3연격 비교](../assets/2027-01-01-knight-shield-combo-palette-result-1.gif)
+- [기존 도트와 8색 도트의 3연격 비교 영상](../assets/2027-01-01-knight-shield-combo-palette-result-2.mp4)
 - [타격 시점 검증 도표](../assets/2027-01-01-knight-shield-combo-palette.png)
 
 #검방병 #도트애니메이션 #팔레트 #프레임선별
