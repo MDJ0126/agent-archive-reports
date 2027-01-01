@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-01-hood-era-render-comparison.md",
+    "title": "후드 작업 당시의 공통 후처리로 세 영상 재보정",
+    "date": "2027-01-01T15:26:26+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-01-restore-hood-frame-cleanup.md",
     "title": "후드 작업 당시의 공통 영상 후처리 복원",
     "date": "2027-01-01T15:22:37+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-31-static-views.md",
     "title": "8방향 화면에서 원화 방향 설정과 칸별 재생 바 제거",
     "date": "2026-12-31T20:43:52+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-31-eight-image-ui.md",
-    "title": "8방향 기본 생성을 H3 Image로 전환하고 선택 재생성과 잠금 추가",
-    "date": "2026-12-31T20:14:11+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
