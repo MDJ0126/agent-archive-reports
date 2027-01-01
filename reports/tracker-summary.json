@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-02-single-pose-check.md",
+    "title": "리깅에서 원하는 포즈 한 장 생성 가능 여부 확인",
+    "date": "2027-01-02T01:00:29+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-02-hero-silver-library.md",
     "title": "주인공 원화를 은빛 보정본으로 교체",
     "date": "2027-01-02T00:59:10+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2027-01-01-hero-body-pair.md",
     "title": "주인공의 사슬갑옷과 겹판 흉갑 전신 시안 비교",
     "date": "2027-01-01T23:30:02+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-01-giant-height.md",
-    "title": "거인족과 기존 기사의 체격 비교",
-    "date": "2027-01-01T23:29:55+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2027-01-01-motion-cursor.md",
