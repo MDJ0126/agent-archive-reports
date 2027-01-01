@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-02-wardrobe-workspace.md",
+    "title": "스튜디오 본창에서 의상과 장비 편집하기",
+    "date": "2027-01-02T01:16:01+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-02-moonlit-knight-combo.md",
     "title": "월하연격 5타 전투 애니메이션",
     "date": "2027-01-02T01:13:55+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2027-01-01-hero-original-fit.md",
     "title": "기존 34B의 장비를 유지한 체형 보정",
     "date": "2027-01-01T23:41:24+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-01-giant-combo.md",
-    "title": "성문 파쇄자의 공성 망치 돌진 연격",
-    "date": "2027-01-01T23:38:45+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2027-01-01-motion-cursor.md",
