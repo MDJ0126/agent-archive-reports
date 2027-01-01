@@ -11,6 +11,20 @@ H3 회전 시험을 편집기에서 반복할 수 있도록 홈에 전용 입구
 
 ## 작업 결과
 
+![0도 시트](../assets/2026-12-31-h3-directions-workspace-preview-1.png)
+
+![0도 회전](../assets/2026-12-31-h3-directions-workspace-preview-2.gif)
+
+![30도 시트](../assets/2026-12-31-h3-directions-workspace-preview-3.png)
+
+![30도 회전](../assets/2026-12-31-h3-directions-workspace-preview-4.gif)
+
+![45도 시트](../assets/2026-12-31-h3-directions-workspace-preview-5.png)
+
+![45도 회전](../assets/2026-12-31-h3-directions-workspace-preview-6.gif)
+
+### 작업 과정
+
 ![아바타 실루엣과 여덟 화살표가 있는 홈](../assets/2026-12-31-h3-directions-workspace-entry.png)
 
 홈의 **8방향 만들기** 또는 Ctrl+4로 시작합니다. 홈 카드와 편집기 탭, 라이브러리에 같은 실루엣을 사용했습니다.
@@ -41,6 +55,12 @@ H3 회전 시험을 편집기에서 반복할 수 있도록 홈에 전용 입구
 
 ## 첨부
 
+- [0도 시트](../assets/2026-12-31-h3-directions-workspace-preview-1.png)
+- [0도 회전](../assets/2026-12-31-h3-directions-workspace-preview-2.gif)
+- [30도 시트](../assets/2026-12-31-h3-directions-workspace-preview-3.png)
+- [30도 회전](../assets/2026-12-31-h3-directions-workspace-preview-4.gif)
+- [45도 시트](../assets/2026-12-31-h3-directions-workspace-preview-5.png)
+- [45도 회전](../assets/2026-12-31-h3-directions-workspace-preview-6.gif)
 - [홈과 실루엣 아이콘](../assets/2026-12-31-h3-directions-workspace-entry.png)
 - [기본 설정](../assets/2026-12-31-h3-directions-workspace-settings.png)
 - [전용 기록과 여덟 칸](../assets/2026-12-31-h3-directions-workspace-review.png)
