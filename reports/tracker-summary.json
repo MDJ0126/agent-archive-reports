@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-01-gatekeeper-motions.md",
+    "title": "성문지기 공격과 피격 등 12개 동작 검수",
+    "date": "2027-01-01T19:05:50+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-01-gate-idle-native-size.md",
     "title": "성문지기 대기 동작을 기존 대표 도트 크기로 조정",
     "date": "2027-01-01T18:45:55+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2027-01-01-sprite-pose-tracking.md",
     "title": "영상 공통 후처리에 기준 자세 자동 선정과 부위별 추적 추가",
     "date": "2027-01-01T15:44:14+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-01-hood-keypose-vs-common.md",
-    "title": "후드 점프에서 색이 다시 떨리는 이유와 기준 자세 보정의 차이",
-    "date": "2027-01-01T15:29:29+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
