@@ -11,6 +11,12 @@ date: 2027-01-02T00:56:15+09:00
 
 ## 작업 결과
 
+![밝기 세 가지 비교](../assets/2027-01-02-hero-silver-midtones-result-1.png)
+
+![은빛을 살린 주인공과 기사단](../assets/2027-01-02-hero-silver-midtones-result-2.png)
+
+### 작업 과정
+
 ![직전 보정본과 이번 보정본 및 원본의 투구 밝기](../assets/2027-01-02-hero-silver-midtones.png)
 
 금색 테두리의 채도를 원본보다 낮게 유지하면서 투구, 흉갑과 방패의 은빛을 살렸다. 원화의 형태는 유지하고 밝기와 채도만 조정했다. 투명 PNG와 세 가지 밝기 비교 이미지, 다섯 명을 나란히 세운 이미지를 로컬에 별도로 저장했다. 라이브러리 원본은 유지했다.
@@ -25,6 +31,8 @@ date: 2027-01-02T00:56:15+09:00
 
 ## 첨부
 
+- [밝기 세 가지 비교](../assets/2027-01-02-hero-silver-midtones-result-1.png)
+- [은빛을 살린 주인공과 기사단](../assets/2027-01-02-hero-silver-midtones-result-2.png)
 - [주인공 투구의 밝기 비교 도표](../assets/2027-01-02-hero-silver-midtones.png)
 
 #루네크라-모션-스튜디오 #주인공 #밝기 #색보정
