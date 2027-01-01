@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-02-game-assets.md",
+    "title": "게임 에셋 탭에서 UI·프랍·배경을 PNG로 생성",
+    "date": "2027-01-02T02:32:04+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-02-view-motion.md",
     "title": "8방향 원화에 같은 모션을 한 번에 적용하기",
     "date": "2027-01-02T02:30:25+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2027-01-02-hero-fitted-long-cuirass.md",
     "title": "체형 보정 34B의 흉갑을 허리띠까지 늘리고 앞면 곡률 조정",
     "date": "2027-01-02T00:29:44+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-02-hero-fitted-silver-helm.md",
-    "title": "체형 보정 34B의 원래 갑옷에 맞춘 투구 형태와 은빛 조정",
-    "date": "2027-01-02T00:25:38+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2027-01-01-motion-cursor.md",
