@@ -11,6 +11,14 @@ date: 2027-01-02T00:29:44+09:00
 
 ## 작업 결과
 
+![흉갑 길이 수정 전후](../assets/2027-01-02-hero-fitted-long-cuirass-result-1.png)
+
+![흉갑과 허리띠 확대](../assets/2027-01-02-hero-fitted-long-cuirass-result-2.png)
+
+![기사단 정렬](../assets/2027-01-02-hero-fitted-long-cuirass-result-3.png)
+
+### 작업 과정
+
 ![흉갑 수정 범위 검증 도표](../assets/2027-01-02-hero-fitted-long-cuirass.png)
 
 은빛 투구를 적용한 원화에서 흉갑을 허리띠까지 늘렸다. 넓은 두 면이 가운데 세로 모서리에서 만나도록 하고 옆선은 곧게 내렸다. 대각선 칼자국 두 줄을 남겼다.
@@ -23,6 +31,9 @@ date: 2027-01-02T00:29:44+09:00
 
 ## 첨부
 
+- [흉갑 길이 수정 전후](../assets/2027-01-02-hero-fitted-long-cuirass-result-1.png)
+- [흉갑과 허리띠 확대](../assets/2027-01-02-hero-fitted-long-cuirass-result-2.png)
+- [기사단 정렬](../assets/2027-01-02-hero-fitted-long-cuirass-result-3.png)
 - [흉갑 길이 조정 전후 비교 결과](../assets/2027-01-02-hero-fitted-long-cuirass.png)
 
 #루네크라-모션-스튜디오 #34B #흉갑 #체형보정
