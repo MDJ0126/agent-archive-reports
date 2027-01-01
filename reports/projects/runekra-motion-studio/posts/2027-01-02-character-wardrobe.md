@@ -11,6 +11,12 @@ date: 2027-01-02T00:59:03+09:00
 
 ## 작업 결과
 
+![장비 교체 후 방어 동작](../assets/2027-01-02-character-wardrobe-result-1.gif)
+
+![투구 후보 적용](../assets/2027-01-02-character-wardrobe-result-2.png)
+
+### 작업 과정
+
 ![커스터마이징 창의 바리에이션 탭](../assets/2027-01-02-character-wardrobe.png)
 
 홈의 캐릭터 커스터마이징 버튼이나 창 메뉴, Ctrl+6으로 전용 창을 연다. 원화와 미리보기는 공유하고 탭마다 필요한 설정과 실행 버튼을 표시한다. 공개 화면에서는 비공개 캐릭터를 제외했다.
@@ -42,6 +48,8 @@ Qt 오프스크린 창에서 실제 탭을 차례로 눌러 도구 전환을 확
 
 ## 첨부
 
+- [장비 교체 후 방어 동작](../assets/2027-01-02-character-wardrobe-result-1.gif)
+- [투구 후보 적용](../assets/2027-01-02-character-wardrobe-result-2.png)
 - [바리에이션 탭 화면](../assets/2027-01-02-character-wardrobe.png)
 - [기능별 탭 전환](../assets/2027-01-02-character-wardrobe.gif)
 
