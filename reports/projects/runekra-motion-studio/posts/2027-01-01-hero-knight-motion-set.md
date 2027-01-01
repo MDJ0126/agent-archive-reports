@@ -11,6 +11,14 @@ date: 2027-01-01T22:18:04+09:00
 
 ## 작업 결과
 
+![검방병 동작 16종](../assets/2027-01-01-hero-knight-motion-set-result-1.gif)
+
+[동작 16종 모아 보기](../assets/2027-01-01-hero-knight-motion-set-result-2.mp4)
+
+[순서대로 재생](../assets/2027-01-01-hero-knight-motion-set-result-3.mp4)
+
+### 작업 과정
+
 ![16종 구성과 원본 대조 결과](../assets/2027-01-01-hero-knight-motion-set.png)
 
 기본 이동 네 가지, 피격과 방어 네 가지, 단일 공격 네 가지, 연격 두 가지, 쓰러짐과 일어나기를 준비했습니다. 로컬 스튜디오에서 원화로 모션을 생성하고 기본 배경 제거와 가장자리 처리, 도트화를 실행했습니다. 일어나기는 쓰러짐의 마지막 원본 프레임을 자동으로 배경 제거해 입력했습니다. 일어나면서 방패 폭이 변하고 달리기는 반복 경계가 보입니다.
@@ -25,6 +33,9 @@ date: 2027-01-01T22:18:04+09:00
 
 ## 첨부
 
+- [검방병 동작 16종](../assets/2027-01-01-hero-knight-motion-set-result-1.gif)
+- [동작 16종 모아 보기](../assets/2027-01-01-hero-knight-motion-set-result-2.mp4)
+- [순서대로 재생](../assets/2027-01-01-hero-knight-motion-set-result-3.mp4)
 - [동작 종류와 시트 검증 도표](../assets/2027-01-01-hero-knight-motion-set.png)
 
 #루네크라모션스튜디오 #검방병 #도트화 #모션검수
