@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-01-enemy-pixminimax-estimate.md",
+    "title": "적 72종 모션의 PixelLab 월 제공량 환산",
+    "date": "2027-01-01T20:56:35+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-01-motion-art-first-experiment.md",
     "title": "횡베기 모션에서 도트화 순서와 원화 크기 비교",
     "date": "2027-01-01T20:51:34+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2027-01-01-restored-neighbor-check.md",
     "title": "원화 복원 뒤 주변 8칸을 검사해 달리기의 색 튐 줄이기",
     "date": "2027-01-01T16:33:27+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-01-sprite-reference-restoration.md",
-    "title": "원화 기반 형태·명암 복원과 기준 자세에서 다른 프레임으로 보정 전파",
-    "date": "2027-01-01T16:19:52+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
