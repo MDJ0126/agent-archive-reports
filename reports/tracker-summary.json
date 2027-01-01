@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-01-stroke-shading-cleanup.md",
+    "title": "초록 배경의 가는 선 보존과 32색 모션의 명암·윤곽 안정화",
+    "date": "2027-01-01T14:13:41+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-01-knight-palette-diagnosis.md",
     "title": "기사단 모션에서 무기가 끊기는 단계와 팔레트 영향 확인",
     "date": "2027-01-01T13:28:03+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-31-rig-arm-arc.md",
     "title": "검을 들어 올릴 때 팔이 짧아지는 문제 수정",
     "date": "2026-12-31T18:20:55+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-31-h3-rig-shared-queue.md",
-    "title": "H3 리깅과 라이브러리 아래 공용 생성 대기열",
-    "date": "2026-12-31T18:08:17+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
