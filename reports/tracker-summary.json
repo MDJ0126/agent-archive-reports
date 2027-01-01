@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-01-gate-idle-native-size.md",
+    "title": "성문지기 대기 동작을 기존 대표 도트 크기로 조정",
+    "date": "2027-01-01T18:45:55+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-01-imperial-palette-gate-idle.md",
     "title": "기사 네 명의 8색 대표 도트와 성문지기 원화 대기 동작",
     "date": "2027-01-01T18:42:05+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2027-01-01-hood-keypose-vs-common.md",
     "title": "후드 점프에서 색이 다시 떨리는 이유와 기준 자세 보정의 차이",
     "date": "2027-01-01T15:29:29+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-01-hood-era-render-comparison.md",
-    "title": "후드 작업 당시의 공통 후처리로 세 영상 재보정",
-    "date": "2027-01-01T15:26:26+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
