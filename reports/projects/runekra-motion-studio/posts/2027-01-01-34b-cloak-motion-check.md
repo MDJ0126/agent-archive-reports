@@ -11,6 +11,16 @@ date: 2027-01-01T18:23:33+09:00
 
 ## 작업 결과
 
+![망토 대기와 피격](../assets/2027-01-01-34b-cloak-motion-check-result-1.gif)
+
+[대기와 피격 영상](../assets/2027-01-01-34b-cloak-motion-check-result-2.mp4)
+
+![대기 동작](../assets/2027-01-01-34b-cloak-motion-check-result-3.gif)
+
+![피격 동작](../assets/2027-01-01-34b-cloak-motion-check-result-4.gif)
+
+### 작업 과정
+
 ![대기와 피격의 구간별 검수 요약](../assets/2027-01-01-34b-cloak-motion-check.png)
 
 내장 H3 모델의 대기와 피격을 같은 시드로 한 건씩 생성했다. 대기에서는 어깨가 움직여도 망토 왼쪽 외곽의 위치 변화가 작다. 투구 앞에는 요청에 없는 입김이 생겼다. 피격에서는 24~31프레임에 망토가 등 뒤로 둥글게 부풀고 밑단이 옆으로 퍼졌다. 37프레임 이후에는 웅크린 자세를 끝까지 유지했다. 이 현상은 배경을 제거하기 전에도 보였다.
@@ -28,6 +38,10 @@ date: 2027-01-01T18:23:33+09:00
 
 ## 첨부
 
+- [망토 대기와 피격](../assets/2027-01-01-34b-cloak-motion-check-result-1.gif)
+- [대기와 피격 영상](../assets/2027-01-01-34b-cloak-motion-check-result-2.mp4)
+- [대기 동작](../assets/2027-01-01-34b-cloak-motion-check-result-3.gif)
+- [피격 동작](../assets/2027-01-01-34b-cloak-motion-check-result-4.gif)
 - [구간별 움직임 검수 도표](../assets/2027-01-01-34b-cloak-motion-check.png)
 
 #검방병 #망토 #피격 #대기 #모션검수
