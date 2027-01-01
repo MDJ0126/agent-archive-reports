@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-02-hero-eight-views.md",
+    "title": "이전 캐릭터 생성 기록 정리와 새 주인공 8방향 검수",
+    "date": "2027-01-02T02:49:04+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2027-01-02-bomi-directions.md",
     "title": "봄이 8방향 원화와 정면 걷기 시험",
     "date": "2027-01-02T02:35:15+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/runekra-motion-studio/posts/2027-01-02-hero-guard-helmet-tone.md",
     "title": "하급 검방기사 원화에 주인공 투구를 적용하고 쇳빛 조정",
     "date": "2027-01-02T00:38:38+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-02-pixellab-equipment-variants.md",
-    "title": "픽셀랩 의상 교체와 캐릭터 바리에이션 기능 조사",
-    "date": "2027-01-02T00:35:14+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2027-01-01-motion-cursor.md",
