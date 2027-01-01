@@ -11,6 +11,14 @@ date: 2027-01-01T23:18:07+09:00
 
 ## 작업 결과
 
+![투구 눈틈과 면갑 비교](../assets/2027-01-01-hero-helm-pair-result-1.png)
+
+![투구 A](../assets/2027-01-01-hero-helm-pair-result-2.png)
+
+![투구 B](../assets/2027-01-01-hero-helm-pair-result-3.png)
+
+### 작업 과정
+
 ![기존 투구와 두 시안의 투구 폭 및 상단 평균색 비교](../assets/2027-01-01-hero-helm-pair.png)
 
 두 안 모두 기존의 둥근 윗부분과 경첩을 살리고 가로로 좁은 눈틈을 냈습니다. A는 어두운 철색을 입히고 앞쪽 세로 홈을 짧게 줄였습니다. B는 은색 면갑의 중앙을 접어 각을 세우고 통풍구를 옆으로 옮겼습니다. 주인공의 밝은 흉갑과 어울리고 작은 크기에서도 눈틈이 선명한 B안을 추천했습니다.
@@ -25,6 +33,9 @@ date: 2027-01-01T23:18:07+09:00
 
 ## 첨부
 
+- [투구 눈틈과 면갑 비교](../assets/2027-01-01-hero-helm-pair-result-1.png)
+- [투구 A](../assets/2027-01-01-hero-helm-pair-result-2.png)
+- [투구 B](../assets/2027-01-01-hero-helm-pair-result-3.png)
 - [투구 폭과 색 비교 결과](../assets/2027-01-01-hero-helm-pair.png)
 
 #루네크라-모션-스튜디오 #주인공 #투구 #기사단 #원화
