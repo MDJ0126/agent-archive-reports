@@ -11,6 +11,14 @@ date: 2027-01-01T21:35:29+09:00
 
 ## 작업 결과
 
+![검과 창 공격](../assets/2027-01-01-knight-attack-artwork-batch-result-1.gif)
+
+[기사단 공격 비교](../assets/2027-01-01-knight-attack-artwork-batch-result-2.mp4)
+
+[검방기사 화면 크기 비교](../assets/2027-01-01-knight-attack-artwork-batch-result-3.mp4)
+
+### 작업 과정
+
 ![원화 모션 생성 조건별 작업 시간 및 결과 크기](../assets/2027-01-01-knight-attack-artwork-batch.png)
 
 검과 방패를 든 두 캐릭터는 횡베기, 창을 든 두 캐릭터는 찌르기를 요청했습니다. 상급 창기사는 기본창과 장창 원화를 각각 사용했습니다. 검을 든 두 캐릭터는 타격광이 화면 오른쪽에 닿아 원화와 시드, 동작 지시를 유지하고 화면을 넓혀 두 건 더 생성했습니다. 주인공은 개별 최종 원화를 찾지 못해 깃 없는 투구와 사자 방패를 갖춘 당시 원화 시안을 사용했습니다.
@@ -25,6 +33,9 @@ date: 2027-01-01T21:35:29+09:00
 
 ## 첨부
 
+- [검과 창 공격](../assets/2027-01-01-knight-attack-artwork-batch-result-1.gif)
+- [기사단 공격 비교](../assets/2027-01-01-knight-attack-artwork-batch-result-2.mp4)
+- [검방기사 화면 크기 비교](../assets/2027-01-01-knight-attack-artwork-batch-result-3.mp4)
 - [로컬 생성 검증 도표](../assets/2027-01-01-knight-attack-artwork-batch.png)
 
 #루네크라모션스튜디오 #원화모션 #자동도트화 #기사단 #횡베기 #찌르기
