@@ -11,6 +11,14 @@ date: 2027-01-02T00:13:57+09:00
 
 ## 작업 결과
 
+![겹판 투구와 두 갑옷 비교](../assets/2027-01-02-hero-armor-restore-result-1.png)
+
+![전신 판금](../assets/2027-01-02-hero-armor-restore-result-2.png)
+
+![짧은 흉갑](../assets/2027-01-02-hero-armor-restore-result-3.png)
+
+### 작업 과정
+
 ![기존 원화별 픽셀 차이 범위](../assets/2027-01-02-hero-armor-restore.png)
 
 세로 통풍구가 있는 겹판 투구를 전신 판금 원화에 맞췄다. 이전 갑옷을 가리키는 시점이 모호해 짧은 흉갑에도 같은 투구를 적용하고 두 결과를 함께 배치했다. 라이브러리 원본은 유지했다.
@@ -23,6 +31,9 @@ date: 2027-01-02T00:13:57+09:00
 
 ## 첨부
 
+- [겹판 투구와 두 갑옷 비교](../assets/2027-01-02-hero-armor-restore-result-1.png)
+- [전신 판금](../assets/2027-01-02-hero-armor-restore-result-2.png)
+- [짧은 흉갑](../assets/2027-01-02-hero-armor-restore-result-3.png)
 - [갑옷 복원 대조 결과](../assets/2027-01-02-hero-armor-restore.png)
 
 #루네크라-모션-스튜디오 #34B #갑옷 #투구
