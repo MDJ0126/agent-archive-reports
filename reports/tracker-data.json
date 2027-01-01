@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-01-local-reference-repair-study.md",
+    "title": "후드 장식과 명암 수정을 자동화하는 방법과 로컬 위치 추정 시험",
+    "date": "2027-01-01T15:54:30+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-01-sprite-pose-tracking.md",
     "title": "영상 공통 후처리에 기준 자세 자동 선정과 부위별 추적 추가",
     "date": "2027-01-01T15:44:14+09:00"
