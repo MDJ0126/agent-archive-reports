@@ -11,6 +11,20 @@ H3 Image를 설치하고 리깅 편집기에서 뼈대에 맞춘 정지 이미�
 
 ## 작업 결과
 
+![검을 들어 올리는 39프레임 동작](../assets/2026-12-31-rig-image-video-result-1.gif)
+
+![17.7초에 완성한 한 장 생성 결과](../assets/2026-12-31-rig-image-video-result-2.png)
+
+![처음 생성한 자세](../assets/2026-12-31-rig-image-video-result-3.png)
+
+![팔 방향을 지정한 두 번째 결과](../assets/2026-12-31-rig-image-video-result-4.png)
+
+![후반에 인물이 사라진 5프레임 시험](../assets/2026-12-31-rig-image-video-result-5.gif)
+
+저장된 생성 기록을 스튜디오에서 다시 열어 내보낸 결과입니다. 투명 배경과 팔레트는 현재 편집기의 공통 후처리를 사용했습니다. 새 GPU 생성은 하지 않았습니다.
+
+### 작업 과정
+
 ![리깅 편집기의 현재 자세와 하단 한 장 생성 및 영상 생성 버튼](../assets/2026-12-31-rig-image-video.png)
 
 리깅 설정 하단에 두 버튼을 고정했습니다. 화면은 공개용 시험 자세로 캡처했습니다. 한 장 생성은 Ctrl+Shift+Enter, 영상 생성은 기존 Ctrl+Enter로 실행합니다. 둘 다 영상과 8방향이 쓰는 로컬 GPU 대기열에서 순서대로 실행됩니다.
@@ -30,6 +44,11 @@ H3 Image를 설치하고 리깅 편집기에서 뼈대에 맞춘 정지 이미�
 
 ## 첨부
 
+- [검을 들어 올리는 39프레임 동작](../assets/2026-12-31-rig-image-video-result-1.gif)
+- [17.7초에 완성한 한 장 생성 결과](../assets/2026-12-31-rig-image-video-result-2.png)
+- [처음 생성한 자세](../assets/2026-12-31-rig-image-video-result-3.png)
+- [팔 방향을 지정한 두 번째 결과](../assets/2026-12-31-rig-image-video-result-4.png)
+- [후반에 인물이 사라진 5프레임 시험](../assets/2026-12-31-rig-image-video-result-5.gif)
 - [리깅 편집기의 두 생성 버튼](../assets/2026-12-31-rig-image-video.png)
 
 #리깅 #H3-Image #포즈제어 #이미지생성 #영상생성 #대기열
