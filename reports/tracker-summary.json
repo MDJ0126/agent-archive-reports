@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-01-motion-art-first-experiment.md",
+    "title": "횡베기 모션에서 도트화 순서와 원화 크기 비교",
+    "date": "2027-01-01T20:51:34+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-01-gatekeeper-automatic-vs-selected.md",
     "title": "성문지기 12동작의 자동 후처리와 선별 편집 비교",
     "date": "2027-01-01T20:35:44+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2027-01-01-sprite-reference-restoration.md",
     "title": "원화 기반 형태·명암 복원과 기준 자세에서 다른 프레임으로 보정 전파",
     "date": "2027-01-01T16:19:52+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-01-local-reference-repair-study.md",
-    "title": "후드 장식과 명암 수정을 자동화하는 방법과 로컬 위치 추정 시험",
-    "date": "2027-01-01T15:54:30+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
