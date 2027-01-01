@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-02-pose-image.md",
+    "title": "원화와 프롬프트로 포즈 한 장 생성",
+    "date": "2027-01-02T01:18:38+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-02-wardrobe-workspace.md",
     "title": "스튜디오 본창에서 의상과 장비 편집하기",
     "date": "2027-01-02T01:16:01+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2027-01-01-hero-plain-dome.md",
     "title": "34B 투구 윗면의 두 줄 제거와 면갑 형태 확인",
     "date": "2027-01-01T23:50:32+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-01-hero-original-fit.md",
-    "title": "기존 34B의 장비를 유지한 체형 보정",
-    "date": "2027-01-01T23:41:24+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2027-01-01-motion-cursor.md",
