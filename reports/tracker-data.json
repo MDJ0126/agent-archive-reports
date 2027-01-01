@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-01-ornament-motion-and-edge-votes.md",
+    "title": "한 프레임 어긋난 장식 위치와 투명 경계의 잔점 보정",
+    "date": "2027-01-01T16:48:53+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-01-restored-neighbor-check.md",
     "title": "원화 복원 뒤 주변 8칸을 검사해 달리기의 색 튐 줄이기",
     "date": "2027-01-01T16:33:27+09:00"
