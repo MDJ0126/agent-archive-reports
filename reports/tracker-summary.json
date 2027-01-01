@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-01-knight-frame-color-instability.md",
+    "title": "검방병과 보라색 후드의 동작 중 색상 불안정 조사",
+    "date": "2027-01-01T15:08:03+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-01-knight-shield-combo-palette.md",
     "title": "검방병 34B 기존 도트와 8색 도트의 방패 3연격 비교",
     "date": "2027-01-01T14:53:55+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-31-bundle-common-motions.md",
     "title": "기본 브랜치 최신화와 공통 모션 7개 기본 제공",
     "date": "2026-12-31T19:40:59+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-31-rig-image-video.md",
-    "title": "리깅에서 현재 자세 한 장 생성과 영상 생성 분리",
-    "date": "2026-12-31T18:57:00+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
