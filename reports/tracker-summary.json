@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-02-pose-dot-256.md",
+    "title": "포즈 한 장의 256 × 256 도트 자동 변환",
+    "date": "2027-01-02T02:32:57+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-02-game-assets.md",
     "title": "게임 에셋 탭에서 UI·프랍·배경을 PNG로 생성",
     "date": "2027-01-02T02:32:04+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2027-01-02-pixellab-equipment-variants.md",
     "title": "픽셀랩 의상 교체와 캐릭터 바리에이션 기능 조사",
     "date": "2027-01-02T00:35:14+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-02-hero-fitted-long-cuirass.md",
-    "title": "체형 보정 34B의 흉갑을 허리띠까지 늘리고 앞면 곡률 조정",
-    "date": "2027-01-02T00:29:44+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2027-01-01-motion-cursor.md",
