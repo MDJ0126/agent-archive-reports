@@ -11,6 +11,12 @@ date: 2027-01-01T19:05:50+09:00
 
 ## 작업 결과
 
+![성문지기 공격과 피격](../assets/2027-01-01-gatekeeper-motions-result-1.gif)
+
+[성문지기 12동작](../assets/2027-01-01-gatekeeper-motions-result-2.mp4)
+
+### 작업 과정
+
 ![동작별 크기와 선별 자세 수, 재생 시간](../assets/2027-01-01-gatekeeper-motions.png)
 
 같은 원화에서 새 동작 11개를 생성해 기존 대기와 함께 묶었다. 왕복 베기, 찌르기, 방패 밀치기, 돌진 2연격, 피격, 방어, 회피, 쓰러짐, 대기, 걷기, 달리기, 점프를 전체 영상과 오프라인 검수 페이지에서 확인할 수 있다. 원화와 영상은 로컬에 보관했다.
@@ -27,6 +33,8 @@ date: 2027-01-01T19:05:50+09:00
 
 ## 첨부
 
+- [성문지기 공격과 피격](../assets/2027-01-01-gatekeeper-motions-result-1.gif)
+- [성문지기 12동작](../assets/2027-01-01-gatekeeper-motions-result-2.mp4)
 - [동작 12종 검수 도표](../assets/2027-01-01-gatekeeper-motions.png)
 
 #성문지기 #모션검수 #공격 #피격
