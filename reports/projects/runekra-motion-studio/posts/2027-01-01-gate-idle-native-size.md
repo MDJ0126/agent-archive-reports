@@ -11,6 +11,12 @@ date: 2027-01-01T18:45:55+09:00
 
 ## 작업 결과
 
+![검방병과 성문지기 크기 비교](../assets/2027-01-01-gate-idle-native-size-result-1.gif)
+
+![128픽셀 대기](../assets/2027-01-01-gate-idle-native-size-result-2.gif)
+
+### 작업 과정
+
 ![인물 높이와 접지선 비교](../assets/2027-01-01-gate-idle-native-size.png)
 
 원화로 생성한 512×512 영상을 그대로 내보내 인물 높이가 기존 도트의 약 네 배였다. 같은 동작을 128×128로 내보내고 기존의 111픽셀 높이와 아래 여백 8픽셀을 맞췄다. 주인공과 실제 크기로 나란히 볼 수 있는 비교 GIF를 추가했다. 기존 파일과 스튜디오 설정을 유지했다.
@@ -21,6 +27,8 @@ date: 2027-01-01T18:45:55+09:00
 
 ## 첨부
 
+- [검방병과 성문지기 크기 비교](../assets/2027-01-01-gate-idle-native-size-result-1.gif)
+- [128픽셀 대기](../assets/2027-01-01-gate-idle-native-size-result-2.gif)
 - [크기 검증 도표](../assets/2027-01-01-gate-idle-native-size.png)
 
 #크기 #대기동작 #대표도트
