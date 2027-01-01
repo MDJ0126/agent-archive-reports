@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-02-resource-gallery.md",
+    "title": "게임 에셋과 캐릭터 모션 모아보기 · 110개 보고서",
+    "date": "2027-01-02T03:27:29+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-02-directions-video-default.md",
     "title": "새 8방향 작업은 H3 Video로 시작",
     "date": "2027-01-02T03:25:31+09:00"
@@ -108,11 +113,6 @@
     "path": "projects/runekra-motion-studio/posts/2027-01-02-wardrobe-workspace.md",
     "title": "스튜디오 본창에서 의상과 장비 편집하기",
     "date": "2027-01-02T01:16:01+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-02-moonlit-knight-combo.md",
-    "title": "월하연격 5타 전투 애니메이션",
-    "date": "2027-01-02T01:13:55+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2027-01-01-motion-cursor.md",
