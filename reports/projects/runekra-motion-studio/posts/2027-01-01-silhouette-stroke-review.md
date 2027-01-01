@@ -11,6 +11,12 @@ date: 2027-01-01T17:21:13+09:00
 
 ## 작업 결과
 
+![후드 달리기 보정 비교](../assets/2027-01-01-silhouette-stroke-review-result-1.gif)
+
+[후드 달리기 보정 비교 영상](../assets/2027-01-01-silhouette-stroke-review-result-2.mp4)
+
+### 작업 과정
+
 ![17곳 검수 결과와 자동 보정 대조](../assets/2027-01-01-silhouette-stroke-review.png)
 
 원본과 직전 보정본을 확대해 앞뒤 동작과 비교했습니다. 모자 가장자리와 소매, 다리 등에서 밝은 선과 떨어져 보인 12곳을 잔점으로 분류했습니다. 밑창이 이어지는 4곳과 발끝 일부만 보이는 1곳은 보존 대상으로 판단했습니다. 발끝은 형태가 불분명해 지우지 않는 쪽을 택했습니다.
@@ -29,6 +35,8 @@ date: 2027-01-01T17:21:13+09:00
 
 ## 첨부
 
+- [후드 달리기 보정 비교](../assets/2027-01-01-silhouette-stroke-review-result-1.gif)
+- [후드 달리기 보정 비교 영상](../assets/2027-01-01-silhouette-stroke-review-result-2.mp4)
 - [17곳 검수와 자동 보정 결과 도표](../assets/2027-01-01-silhouette-stroke-review.png)
 
 #루네크라모션스튜디오 #도트정리 #후처리
