@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-01-34b-cloak-motion-check.md",
+    "title": "검방병 34B의 새 망토로 대기와 피격을 생성해 움직임 확인",
+    "date": "2027-01-01T18:23:33+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-01-34b-cloak-drape.md",
     "title": "검방병 34B의 정지 자세에서 망토가 아래로 떨어지도록 조정",
     "date": "2027-01-01T18:18:15+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2027-01-01-motion-palette-stability.md",
     "title": "검방병 3연격과 후드 점프로 검증한 공통 팔레트 색 안정화",
     "date": "2027-01-01T15:18:08+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-01-knight-frame-color-instability.md",
-    "title": "검방병과 보라색 후드의 동작 중 색상 불안정 조사",
-    "date": "2027-01-01T15:08:03+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
