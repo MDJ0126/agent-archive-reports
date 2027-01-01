@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-01-library-drop-menu.md",
+    "title": "라이브러리에 여러 파일을 끌어 놓아 개별 등록하기",
+    "date": "2027-01-01T23:01:37+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-01-knight-video-originals.md",
     "title": "영상 생성에 사용한 고해상도 기사 원화 네 장 등록",
     "date": "2027-01-01T22:58:24+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2027-01-01-gatekeeper-motions.md",
     "title": "성문지기 공격과 피격 등 12개 동작 검수",
     "date": "2027-01-01T19:05:50+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-01-gate-idle-native-size.md",
-    "title": "성문지기 대기 동작을 기존 대표 도트 크기로 조정",
-    "date": "2027-01-01T18:45:55+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
