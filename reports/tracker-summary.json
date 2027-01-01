@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-02-pixellab-equipment-variants.md",
+    "title": "픽셀랩 의상 교체와 캐릭터 바리에이션 기능 조사",
+    "date": "2027-01-02T00:35:14+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-02-hero-fitted-long-cuirass.md",
     "title": "체형 보정 34B의 흉갑을 허리띠까지 늘리고 앞면 곡률 조정",
     "date": "2027-01-02T00:29:44+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/runekra-motion-studio/posts/2027-01-01-knight-input-comparison.md",
     "title": "하급·상급 기사 네 명의 공통 8색 도트와 영상용 원화 대조",
     "date": "2027-01-01T22:56:36+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-01-library-context-menu.md",
-    "title": "라이브러리 우클릭과 파일 메뉴로 이미지 추가하기",
-    "date": "2027-01-01T22:54:34+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
