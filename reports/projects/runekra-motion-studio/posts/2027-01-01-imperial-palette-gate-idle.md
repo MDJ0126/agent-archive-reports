@@ -11,6 +11,16 @@ date: 2027-01-01T18:42:05+09:00
 
 ## 작업 결과
 
+![기사단 네 명의 8색 변환 전후](../assets/2027-01-01-imperial-palette-gate-idle-result-1.png)
+
+![검방병과 기사단](../assets/2027-01-01-imperial-palette-gate-idle-result-2.png)
+
+![성문지기 대기](../assets/2027-01-01-imperial-palette-gate-idle-result-3.gif)
+
+[성문지기 대기 영상](../assets/2027-01-01-imperial-palette-gate-idle-result-4.mp4)
+
+### 작업 과정
+
 ![기사별 색상과 대기 동작의 변위 검증](../assets/2027-01-01-imperial-palette-gate-idle.png)
 
 기사 네 명을 다시 그려 같은 팔레트로 정리하고 창날과 투구, 외곽선의 픽셀을 조정했다. 기존 캔버스 크기를 유지한 투명 PNG와 편집 파일, 주인공과의 비교표를 로컬에 보관했다.
@@ -21,10 +31,14 @@ date: 2027-01-01T18:42:05+09:00
 
 - 네 명 모두 투명 영역을 제외한 색상값 8개가 기준 파일과 일치했다. 각 편집 파일을 다시 열어 원본과 기준 이미지, 렌더 결과를 PNG와 대조했다. 비교표 두 장의 확대 픽셀과 압축 파일의 10개 항목도 확인했다.
 - 스튜디오가 생성한 원본은 512×512 크기의 107프레임이다. 편집 파일과 투명 GIF의 72프레임, 3회 반복 MP4의 216프레임과 시간 간격을 확인했다. 각 부위의 세로 위치는 해당 가로 구간에서 불투명 영역 끝의 좌표로 측정했다.
-- 원화와 영상은 공개 자료에서 제외했다. 게임 실행 환경에서 동작을 확인하지 않았다.
+- 입력 파일은 따로 보관하고 완성한 도트와 대기 동작을 첨부했다. 게임 실행 환경에서 동작을 확인하지 않았다.
 
 ## 첨부
 
+- [기사단 네 명의 8색 변환 전후](../assets/2027-01-01-imperial-palette-gate-idle-result-1.png)
+- [검방병과 기사단](../assets/2027-01-01-imperial-palette-gate-idle-result-2.png)
+- [성문지기 대기](../assets/2027-01-01-imperial-palette-gate-idle-result-3.gif)
+- [성문지기 대기 영상](../assets/2027-01-01-imperial-palette-gate-idle-result-4.mp4)
 - [팔레트와 대기 동작 검증 도표](../assets/2027-01-01-imperial-palette-gate-idle.png)
 
 #기사단 #팔레트 #대표도트 #대기동작
