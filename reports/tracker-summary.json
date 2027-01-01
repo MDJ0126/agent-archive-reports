@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-02-hero-plate-harness.md",
+    "title": "34B 클로즈 헬름에 맞춘 전신 판금 갑옷 시안",
+    "date": "2027-01-02T00:00:11+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-01-library-rename.md",
     "title": "라이브러리에서 F2로 파일과 생성 기록 이름 변경",
     "date": "2027-01-01T23:57:54+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/runekra-motion-studio/posts/2027-01-01-rig-rotation.md",
     "title": "리깅에서 가슴과 골반을 따로 돌리는 3D 회전",
     "date": "2027-01-01T21:43:26+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-01-knight-attack-artwork-batch.md",
-    "title": "기사단 검과 창 공격 모션의 자동 생성 및 화면 크기 비교",
-    "date": "2027-01-01T21:35:29+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
