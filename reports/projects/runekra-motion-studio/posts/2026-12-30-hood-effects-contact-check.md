@@ -11,6 +11,12 @@ date: 2026-12-30T23:35:45+09:00
 
 ## 작업 결과
 
+![등불과 폭발 위치 보정 첫 3.2초](../assets/2026-12-30-hood-effects-contact-check-result-1.gif)
+
+[등불과 폭발 위치 보정 전체 영상](../assets/2026-12-30-hood-effects-contact-check-result-2.mp4)
+
+### 작업 과정
+
 ![회전 타격에서 등불과 대상의 거리](../assets/2026-12-30-hood-effects-contact-check.svg)
 
 회전 중 등불을 이미 거둔 뒤에 적이 맞는 세 장면을 찾았습니다. 타격 시점은 유지하고 등불이 적에게 닿는 자세를 그 시점에 맞춰 배치했습니다. 방어 원의 중심을 등불에 맞추고 공중 검기가 화면 위에서 잘리지 않도록 높이를 조정했습니다.
@@ -27,6 +33,8 @@ date: 2026-12-30T23:35:45+09:00
 
 ## 첨부
 
+- [등불과 폭발 위치 보정 첫 3.2초](../assets/2026-12-30-hood-effects-contact-check-result-1.gif)
+- [등불과 폭발 위치 보정 전체 영상](../assets/2026-12-30-hood-effects-contact-check-result-2.mp4)
 - [접촉 거리 검증](../assets/2026-12-30-hood-effects-contact-check.svg)
 
 #루네크라모션스튜디오 #보라후드 #타격 #이펙트 #검증
