@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-02-pose-auto-contours.md",
+    "title": "포즈 한 장 생성 시 외곽선 자동 정리",
+    "date": "2027-01-02T02:21:01+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-02-studio-tour.md",
     "title": "일곱 작업 탭을 담은 53초 스튜디오 소개 영상",
     "date": "2027-01-02T02:20:27+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2027-01-02-hero-armor-restore.md",
     "title": "겹판 투구를 유지하고 이전 갑옷 복원",
     "date": "2027-01-02T00:13:57+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-02-hero-surcoat-visor.md",
-    "title": "남색 전투복의 겹판 투구에 34B 혼합안의 세로 면갑 적용",
-    "date": "2027-01-02T00:11:44+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2027-01-01-motion-cursor.md",
