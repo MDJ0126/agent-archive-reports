@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-01-artwork-motion-default.md",
+    "title": "H3 원화 모션 생성과 배경 정리 후 도트화를 기본으로 통합",
+    "date": "2027-01-01T21:16:02+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-01-motion-usage-bar.md",
     "title": "하단 상태 표시줄에 애니메이션 누적 사용량과 달러 환산액 표시",
     "date": "2027-01-01T21:08:48+09:00"
