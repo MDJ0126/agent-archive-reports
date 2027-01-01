@@ -11,6 +11,14 @@ date: 2027-01-01T17:54:14+09:00
 
 ## 작업 결과
 
+![34B-3연격](../assets/2027-01-01-sprite-input-scale-impact-result-1.gif)
+
+![34B-피격](../assets/2027-01-01-sprite-input-scale-impact-result-2.gif)
+
+![후드-피격](../assets/2027-01-01-sprite-input-scale-impact-result-3.gif)
+
+### 작업 과정
+
 ![검방병 3연격의 배율별 첫 자세와 자세 유지 구간 대조](../assets/2027-01-01-sprite-input-scale-impact.png)
 
 로컬에서 같은 시드로 7건을 생성했다. 기존 검방병 3연격과 동일한 지시로 2배 입력을 추가했고, 검방병과 후드의 피격은 원래 크기, 2배, 2배에 각자 장비를 명시한 버전으로 비교했다. 원본 자료와 영상은 로컬에 보관했다.
@@ -30,6 +38,9 @@ date: 2027-01-01T17:54:14+09:00
 
 ## 첨부
 
+- [34B-3연격](../assets/2027-01-01-sprite-input-scale-impact-result-1.gif)
+- [34B-피격](../assets/2027-01-01-sprite-input-scale-impact-result-2.gif)
+- [후드-피격](../assets/2027-01-01-sprite-input-scale-impact-result-3.gif)
 - [검방병 입력 배율별 검증 도표](../assets/2027-01-01-sprite-input-scale-impact.png)
 
 #도트애니메이션 #검방병 #후드 #형태유지 #입력배율
