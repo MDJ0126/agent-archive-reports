@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-01-knight-palette-diagnosis.md",
+    "title": "기사단 모션에서 무기가 끊기는 단계와 팔레트 영향 확인",
+    "date": "2027-01-01T13:28:03+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-01-imperial-knights-motion.md",
     "title": "제국 기사단 네 명의 동작 44개 영상 비교",
     "date": "2027-01-01T12:09:47+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-31-h3-rig-shared-queue.md",
     "title": "H3 리깅과 라이브러리 아래 공용 생성 대기열",
     "date": "2026-12-31T18:08:17+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-31-h3-pose-check.md",
-    "title": "H3에서 캐릭터의 관절 동작을 제어할 수 있는지 확인",
-    "date": "2026-12-31T17:45:28+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
