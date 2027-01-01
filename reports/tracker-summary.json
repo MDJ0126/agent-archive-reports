@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-02-hero-video-orbit.md",
+    "title": "H3 Video로 만든 주인공 회전 영상과 8방향 시트",
+    "date": "2027-01-02T03:39:44+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-02-pixel-studio-rename.md",
     "title": "루네크라 픽셀 스튜디오로 이름 복원",
     "date": "2027-01-02T03:39:26+09:00"
@@ -108,11 +113,6 @@
     "path": "projects/runekra-motion-studio/posts/2027-01-02-brush-style.md",
     "title": "붓칠 인페인팅과 장비 외곽선 자동 감지",
     "date": "2027-01-02T01:56:55+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-02-campfire-pose.md",
-    "title": "양반다리로 화톳불을 바라보는 검방병",
-    "date": "2027-01-02T01:53:06+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2027-01-01-motion-cursor.md",
