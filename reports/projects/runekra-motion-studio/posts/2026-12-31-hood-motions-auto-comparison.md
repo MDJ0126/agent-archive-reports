@@ -11,6 +11,12 @@ date: 2026-12-31T12:16:05+09:00
 
 ## 작업 결과
 
+![대기 동작](../assets/2026-12-31-hood-motions-auto-comparison-result-1.gif)
+
+[13개 모션 전후 비교](../assets/2026-12-31-hood-motions-auto-comparison-result-2.mp4)
+
+### 작업 과정
+
 ![생성본과 편집본에서 자동 보정으로 바뀐 프레임과 프레임당 변경 픽셀 수](../assets/2026-12-31-hood-motions-auto-comparison.png)
 
 같은 기준 원화를 사용한 대기·달리기·제자리 공격·방어·회피 9개와 공중 추격·양방향 회전·방어와 반격·그림자 난무 편집본 4개를 처리했습니다. 같은 입력과 팔레트, 프레임 순서 및 시간을 유지하고 이전 처리와 새 처리 사이에서 윤곽에 붙은 색 점 자동 보정만 다르게 했습니다.
@@ -29,6 +35,8 @@ date: 2026-12-31T12:16:05+09:00
 
 ## 첨부
 
+- [대기 동작](../assets/2026-12-31-hood-motions-auto-comparison-result-1.gif)
+- [13개 모션 전후 비교](../assets/2026-12-31-hood-motions-auto-comparison-result-2.mp4)
 - [모션별 자동 보정 측정 도표](../assets/2026-12-31-hood-motions-auto-comparison.png)
 
 #루네크라모션스튜디오 #자동후처리 #모션비교
