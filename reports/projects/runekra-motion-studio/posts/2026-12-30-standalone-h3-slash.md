@@ -11,6 +11,16 @@ date: 2026-12-30T02:08:51+09:00
 
 ## 작업 결과
 
+![초승달 검광](../assets/2026-12-30-standalone-h3-slash-result-1.gif)
+
+![검광 시트 39장](../assets/2026-12-30-standalone-h3-slash-result-2.png)
+
+![검광 합성 결과](../assets/2026-12-30-standalone-h3-slash-result-3.gif)
+
+[검광 합성 영상](../assets/2026-12-30-standalone-h3-slash-result-4.mp4)
+
+### 작업 과정
+
 ![검광 시트의 프레임별 유효 픽셀 수와 전투 장면에서의 사용 구간](../assets/2026-12-30-standalone-h3-slash.png)
 
 이전 H3 영상의 한 장면에서 초승달 모양 검광을 분리했습니다. 캐릭터가 없는 검은 배경에서 H3가 검광과 잔광을 만들도록 하고 밝기를 투명도로 변환했습니다. 생성한 39장을 칸당 256×256픽셀인 8열 5행 투명 시트에 정리했습니다. 마지막 칸은 비어 있습니다.
@@ -25,6 +35,10 @@ date: 2026-12-30T02:08:51+09:00
 
 ## 첨부
 
+- [초승달 검광](../assets/2026-12-30-standalone-h3-slash-result-1.gif)
+- [검광 시트 39장](../assets/2026-12-30-standalone-h3-slash-result-2.png)
+- [검광 합성 결과](../assets/2026-12-30-standalone-h3-slash-result-3.gif)
+- [검광 합성 영상](../assets/2026-12-30-standalone-h3-slash-result-4.mp4)
 - [시트와 연격 적용 구간 검증 도표](../assets/2026-12-30-standalone-h3-slash.png)
 
 #루네크라-모션-스튜디오 #검광 #이펙트 #H3 #스프라이트
