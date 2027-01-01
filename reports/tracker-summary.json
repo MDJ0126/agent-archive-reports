@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-01-knight-shield-combo-palette.md",
+    "title": "검방병 34B 기존 도트와 8색 도트의 방패 3연격 비교",
+    "date": "2027-01-01T14:53:55+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-01-knight-34b-flat-sprite.md",
     "title": "검방병 34B 대표 도트 명암 단순화",
     "date": "2027-01-01T14:44:56+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-31-rig-image-video.md",
     "title": "리깅에서 현재 자세 한 장 생성과 영상 생성 분리",
     "date": "2026-12-31T18:57:00+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-31-pc-migration-check.md",
-    "title": "Git 크기와 새 PC의 영상 생성 준비 사항",
-    "date": "2026-12-31T18:56:09+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
