@@ -11,6 +11,16 @@ date: 2026-12-31T11:49:14+09:00
 
 ## 작업 결과
 
+![후드 장식과 외곽선 확대 비교](../assets/2026-12-31-hood-ornament-result-1.gif)
+
+[후드 장식과 외곽선 전체 비교](../assets/2026-12-31-hood-ornament-result-2.mp4)
+
+![투명 배경 동작](../assets/2026-12-31-hood-ornament-result-3.gif)
+
+![잔점 수정 전후](../assets/2026-12-31-hood-ornament-result-4.gif)
+
+### 작업 과정
+
 ![후드와 얼굴을 따라가며 측정한 잔점과 한 프레임 색 변화](../assets/2026-12-31-hood-ornament.png)
 
 후드 장식의 고리 세 개와 늘어진 장식을 다시 그렸습니다. 이마를 감싸는 두 줄이 합쳐지지 않도록 간격을 맞추고 보라색 천의 경계에 튀어나온 점과 명암을 정리했습니다. 팔이 앞을 가리는 동안은 노출된 띠만 그렸고 동작이 급격하게 늘어지는 36번째 프레임에는 고리를 덧그리지 않았습니다.
@@ -35,6 +45,10 @@ date: 2026-12-31T11:49:14+09:00
 
 ## 첨부
 
+- [후드 장식과 외곽선 확대 비교](../assets/2026-12-31-hood-ornament-result-1.gif)
+- [후드 장식과 외곽선 전체 비교](../assets/2026-12-31-hood-ornament-result-2.mp4)
+- [투명 배경 동작](../assets/2026-12-31-hood-ornament-result-3.gif)
+- [잔점 수정 전후](../assets/2026-12-31-hood-ornament-result-4.gif)
 - [후드 보정 측정 도표](../assets/2026-12-31-hood-ornament.png)
 
 #루네크라모션스튜디오 #도트정리 #윤곽선
