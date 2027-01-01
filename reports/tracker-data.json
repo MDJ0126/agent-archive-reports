@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-01-motion-storage.md",
+    "title": "이틀간의 모션 생성 기록과 출력 파일 용량 확인",
+    "date": "2027-01-01T14:30:07+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-01-stroke-shading-cleanup.md",
     "title": "초록 배경의 가는 선 보존과 32색 모션의 명암·윤곽 안정화",
     "date": "2027-01-01T14:13:41+09:00"
