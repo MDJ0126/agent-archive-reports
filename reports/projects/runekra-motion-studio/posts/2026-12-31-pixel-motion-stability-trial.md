@@ -11,6 +11,12 @@ date: 2026-12-31T12:21:23+09:00
 
 ## 작업 결과
 
+![명암과 움직임 추적 비교](../assets/2026-12-31-pixel-motion-stability-trial-result-1.gif)
+
+[명암과 움직임 추적 비교 영상](../assets/2026-12-31-pixel-motion-stability-trial-result-2.mp4)
+
+### 작업 과정
+
 ![세 모션의 한 프레임 색 복귀 횟수 비교](../assets/2026-12-31-pixel-motion-stability-trial.png)
 
 현재 32색 자동 보정본에서 대기, 달리기, 제자리 공격을 뽑아 각 90프레임으로 비교했습니다. 프레임 사이에서 작은 영역의 이동을 정수 픽셀 단위로 찾고, 앞뒤 추적 결과가 맞는 위치에서 주변 프레임에 자주 나온 색을 우선했습니다. 빠르게 움직이거나 새로 나타나는 부분은 원래 색을 우선하고 밝은 효과는 보호했습니다. 논문에서 다룬 시간적 일관성 원리를 참고해 만든 별도 실험입니다.
@@ -29,6 +35,8 @@ date: 2026-12-31T12:21:23+09:00
 
 ## 첨부
 
+- [명암과 움직임 추적 비교](../assets/2026-12-31-pixel-motion-stability-trial-result-1.gif)
+- [명암과 움직임 추적 비교 영상](../assets/2026-12-31-pixel-motion-stability-trial-result-2.mp4)
 - [한 프레임 색 복귀 횟수 비교](../assets/2026-12-31-pixel-motion-stability-trial.png)
 
 #루네크라모션스튜디오 #픽셀애니메이션 #시간적일관성
