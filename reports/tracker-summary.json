@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-01-knight-baseline-check.md",
+    "title": "주인공 기본형 재선정과 상급 기사 두 명의 원본 확인",
+    "date": "2027-01-01T18:33:06+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-01-34b-cloak-motion-check.md",
     "title": "검방병 34B의 새 망토로 대기와 피격을 생성해 움직임 확인",
     "date": "2027-01-01T18:23:33+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2027-01-01-restore-hood-frame-cleanup.md",
     "title": "후드 작업 당시의 공통 영상 후처리 복원",
     "date": "2027-01-01T15:22:37+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-01-motion-palette-stability.md",
-    "title": "검방병 3연격과 후드 점프로 검증한 공통 팔레트 색 안정화",
-    "date": "2027-01-01T15:18:08+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
