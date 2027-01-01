@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-01-hero-34b-redraw-review.md",
+    "title": "다시 그린 검방병 34B와 3연격 입력 대조",
+    "date": "2027-01-01T17:44:20+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-01-other-character-comparison.md",
     "title": "중갑 망치병과 여우가면 검사, 레온, 하르덴의 공통 후처리 비교",
     "date": "2027-01-01T17:37:37+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2027-01-01-motion-storage.md",
     "title": "이틀간의 모션 생성 기록과 출력 파일 용량 확인",
     "date": "2027-01-01T14:30:07+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-01-stroke-shading-cleanup.md",
-    "title": "초록 배경의 가는 선 보존과 32색 모션의 명암·윤곽 안정화",
-    "date": "2027-01-01T14:13:41+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
