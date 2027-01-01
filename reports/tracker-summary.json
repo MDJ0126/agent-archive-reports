@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-01-rig-rotation.md",
+    "title": "리깅에서 가슴과 골반을 따로 돌리는 3D 회전",
+    "date": "2027-01-01T21:43:26+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-01-knight-attack-artwork-batch.md",
     "title": "기사단 검과 창 공격 모션의 자동 생성 및 화면 크기 비교",
     "date": "2027-01-01T21:35:29+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2027-01-01-sprite-input-scale-impact.md",
     "title": "검방병과 후드의 입력 배율에 따른 형태 유지 비교",
     "date": "2027-01-01T17:54:14+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-01-hero-34b-redraw-review.md",
-    "title": "다시 그린 검방병 34B와 3연격 입력 대조",
-    "date": "2027-01-01T17:44:20+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
