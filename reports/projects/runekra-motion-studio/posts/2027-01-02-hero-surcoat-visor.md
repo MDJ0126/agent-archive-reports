@@ -11,6 +11,14 @@ date: 2027-01-02T00:11:44+09:00
 
 ## 작업 결과
 
+![투구 세 가지 비교](../assets/2027-01-02-hero-surcoat-visor-result-1.png)
+
+![남색 전투복과 투구 변경 전후](../assets/2027-01-02-hero-surcoat-visor-result-2.png)
+
+![겹판 투구 정렬](../assets/2027-01-02-hero-surcoat-visor-result-3.png)
+
+### 작업 과정
+
 ![면갑 변경 범위와 정렬 이미지 비교](../assets/2027-01-02-hero-surcoat-visor.png)
 
 시선을 바로잡은 남색 전투복을 바탕으로 이마에서 뒤통수로 이어지는 겹판을 유지했다. 면갑에 긴 세로 통풍구 다섯 개와 원형 경첩을 넣었다. 투구 세 종류의 확대 비교와 전신 전후 비교, 기사 다섯 명 정렬 이미지를 별도로 저장했다.
@@ -23,6 +31,9 @@ date: 2027-01-02T00:11:44+09:00
 
 ## 첨부
 
+- [투구 세 가지 비교](../assets/2027-01-02-hero-surcoat-visor-result-1.png)
+- [남색 전투복과 투구 변경 전후](../assets/2027-01-02-hero-surcoat-visor-result-2.png)
+- [겹판 투구 정렬](../assets/2027-01-02-hero-surcoat-visor-result-3.png)
 - [면갑 교체 검증 도표](../assets/2027-01-02-hero-surcoat-visor.png)
 
 #루네크라-모션-스튜디오 #34B #면갑 #투구
