@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2027-01-02-pixellab-world.md",
+    "title": "아이소메트릭 마을 79종과 전투 지역 8곳의 환경 원화 교체",
+    "date": "2027-01-02T03:54:11+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-02-hero-video-orbit.md",
     "title": "H3 Video로 만든 주인공 회전 영상과 8방향 시트",
     "date": "2027-01-02T03:39:44+09:00"
@@ -333,11 +338,6 @@
     "path": "projects/lumern/posts/2026-12-30-boards.md",
     "title": "파티 선두와 함께 달리는 주사위판과 이벤트 게임 8종",
     "date": "2026-12-30T00:24:52+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-30-play-data-safety-saved.md",
-    "title": "Google Play 데이터 보안 선언 저장과 주의 항목 해소",
-    "date": "2026-12-30T00:21:00+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-29-runtime-api-dependencies.md",
