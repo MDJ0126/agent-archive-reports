@@ -1,5 +1,11 @@
 [
   {
+    "path": "2026-12-31-runekra-motion-studio.md",
+    "title": "도트 모션의 색과 타격을 검수하고 8방향 이미지·리깅 생성으로 확장했다",
+    "date": "2026-12-31T23:59:00+09:00",
+    "project": "runekra-motion-studio"
+  },
+  {
     "path": "2026-12-30-runekra-motion-studio.md",
     "title": "영상·사운드·원화 도트화 작업을 통합하고 H3 연격 프레임과 색상 편차를 검증했다",
     "date": "2026-12-30T23:59:00+09:00",
