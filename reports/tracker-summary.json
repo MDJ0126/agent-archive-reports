@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2027-01-02-bomi-directions.md",
+    "title": "봄이 8방향 원화와 정면 걷기 시험",
+    "date": "2027-01-02T02:35:15+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-02-pose-dot-256.md",
     "title": "포즈 한 장의 256 × 256 도트 자동 변환",
     "date": "2027-01-02T02:32:57+09:00"
@@ -333,11 +338,6 @@
     "path": "projects/lumern/posts/2026-12-30-play-audience-saved.md",
     "title": "Google Play 타겟층을 만 13세 이상으로 저장",
     "date": "2026-12-30T00:07:09+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-30-dice.md",
-    "title": "보드 위로 던지는 3D 주사위와 착지 효과음",
-    "date": "2026-12-30T00:05:09+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-29-runtime-api-dependencies.md",
