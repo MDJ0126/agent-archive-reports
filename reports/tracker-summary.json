@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-01-library-rename.md",
+    "title": "라이브러리에서 F2로 파일과 생성 기록 이름 변경",
+    "date": "2027-01-01T23:57:54+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-01-hero-angular-helm.md",
     "title": "34B의 투구를 좁은 눈틈과 각진 면갑의 클로즈 헬름으로 교체",
     "date": "2027-01-01T23:56:37+09:00"
@@ -98,11 +103,6 @@
     "path": "projects/runekra-motion-studio/posts/2027-01-01-knight-attack-artwork-batch.md",
     "title": "기사단 검과 창 공격 모션의 자동 생성 및 화면 크기 비교",
     "date": "2027-01-01T21:35:29+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-01-rig-silhouette.md",
-    "title": "생성 전 리깅 실루엣과 몸통 회전 표현 검토",
-    "date": "2027-01-01T21:31:32+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
