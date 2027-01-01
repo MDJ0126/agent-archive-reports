@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-01-sprite-video-defaults.md",
+    "title": "작은 도트 2배 생성과 공격 여백을 영상 기본값으로 적용",
+    "date": "2027-01-01T18:06:51+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-01-sprite-input-scale-impact.md",
     "title": "검방병과 후드의 입력 배율에 따른 형태 유지 비교",
     "date": "2027-01-01T17:54:14+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2027-01-01-knight-34b-flat-sprite.md",
     "title": "검방병 34B 대표 도트 명암 단순화",
     "date": "2027-01-01T14:44:56+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-01-motion-output-cleanup.md",
-    "title": "모션 작업물 정리와 보존 파일 검증",
-    "date": "2027-01-01T14:37:20+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
