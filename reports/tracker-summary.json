@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-01-restored-neighbor-check.md",
+    "title": "원화 복원 뒤 주변 8칸을 검사해 달리기의 색 튐 줄이기",
+    "date": "2027-01-01T16:33:27+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-01-sprite-reference-restoration.md",
     "title": "원화 기반 형태·명암 복원과 기준 자세에서 다른 프레임으로 보정 전파",
     "date": "2027-01-01T16:19:52+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2027-01-01-enemy-sets-final.md",
     "title": "적 72종 무기 방향과 동작 792개의 검증 결과",
     "date": "2027-01-01T08:55:40+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-01-rig-processing.md",
-    "title": "리깅 한 장과 영상에 원화 32색 공통 후처리 적용",
-    "date": "2027-01-01T00:06:04+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
