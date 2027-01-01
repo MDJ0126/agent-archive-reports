@@ -11,6 +11,14 @@ date: 2026-12-31T12:32:07+09:00
 
 ## 작업 결과
 
+![기준 자세 적용 확대 비교](../assets/2026-12-31-hood-keypose-transfer-result-1.gif)
+
+[기준 자세 적용 전체 동작](../assets/2026-12-31-hood-keypose-transfer-result-2.mp4)
+
+![세부 비교](../assets/2026-12-31-hood-keypose-transfer-result-3.png)
+
+### 작업 과정
+
 ![후드를 따라가며 계산한 한 프레임 색 변화](../assets/2026-12-31-hood-keypose-transfer.png)
 
 직전 대기·달리기·제자리 공격 실험의 각 90프레임을 사용했습니다. 대기 1·10·21번째, 달리기 5·21번째, 제자리 공격 22·38·76번째에 맞춰 후드 실루엣, 명암 경계, 장식 고리, 이마 띠와 눈의 형태를 그렸습니다. 기준점은 장식과 얼굴의 상대 위치로 잡고, 장식이 보이지 않는 공격 자세는 드러난 띠와 접힌 천을 기준으로 삼았습니다.
@@ -29,6 +37,9 @@ date: 2026-12-31T12:32:07+09:00
 
 ## 첨부
 
+- [기준 자세 적용 확대 비교](../assets/2026-12-31-hood-keypose-transfer-result-1.gif)
+- [기준 자세 적용 전체 동작](../assets/2026-12-31-hood-keypose-transfer-result-2.mp4)
+- [세부 비교](../assets/2026-12-31-hood-keypose-transfer-result-3.png)
 - [후드 영역의 한 프레임 색 변화 측정 도표](../assets/2026-12-31-hood-keypose-transfer.png)
 
 #루네크라모션스튜디오 #픽셀애니메이션 #기준자세 #외곽선
