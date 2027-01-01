@@ -11,6 +11,42 @@ date: 2027-01-02T02:20:27+09:00
 
 ## 작업 결과
 
+### 주인공으로 시연한 후속 영상 · 46.54초
+
+![주인공으로 시연한 사용법](../assets/2027-01-02-studio-tour-result-1.gif)
+
+[무음 사용법 영상 · 46.54초](../assets/2027-01-02-studio-tour-result-2.mp4)
+
+![01 원화 도트화](../assets/2027-01-02-studio-tour-result-3.gif)
+
+![02 영상](../assets/2027-01-02-studio-tour-result-4.gif)
+
+![03 노드](../assets/2027-01-02-studio-tour-result-5.gif)
+
+![04 프레임](../assets/2027-01-02-studio-tour-result-6.gif)
+
+![05 8방향](../assets/2027-01-02-studio-tour-result-7.gif)
+
+![06 리깅](../assets/2027-01-02-studio-tour-result-8.gif)
+
+![07 포즈](../assets/2027-01-02-studio-tour-result-9.gif)
+
+![08 인페인팅](../assets/2027-01-02-studio-tour-result-10.gif)
+
+![09 장비](../assets/2027-01-02-studio-tour-result-11.gif)
+
+![10 영역 추적](../assets/2027-01-02-studio-tour-result-12.gif)
+
+![11 사운드](../assets/2027-01-02-studio-tour-result-13.gif)
+
+![12 게임 에셋](../assets/2027-01-02-studio-tour-result-14.gif)
+
+![13 내보내기](../assets/2027-01-02-studio-tour-result-15.gif)
+
+이후에 제작한 무음 사용법 영상이다. 기사로 원화 도트화, 모션, 장비 편집과 게임 에셋 생성까지 시연한다. 아래 기록에 나온 53초 초판과 109초 상세판의 파일은 이번에 찾지 못했다.
+
+### 초판의 자막과 화면 구성
+
 ![홈과 원화 스타일 설정을 오가는 공개용 자막 예시](../assets/2027-01-02-studio-tour.gif)
 
 홈의 원화 도트화, 영상, 사운드, 8방향, 리깅, 커스터마이징, 포즈 한 장 탭을 12개 주제로 나눴다. 원화 크기와 팔레트 조절부터 프리셋, 대기열, 생성 모니터, 노드 연결, 타격 시점 조절을 거쳐 내보낸 시트와 GIF까지 보여 준다. 장비 교체 과정에는 붓칠, 지우기, 생성 중간 이미지, 원본 비교와 마스크 추적을 포함했다.
@@ -29,10 +65,25 @@ date: 2027-01-02T02:20:27+09:00
 - H.264 영상 두 편은 1200×960이다. 53.2초 요약본과 109.1초 상세본의 전 프레임을 디코딩해 시간 순서를 확인했다.
 - 기능별 GIF는 960×768로 12편 모두 마지막 프레임까지 읽었다. 배포용 압축 파일은 18개 항목의 무결성 검사를 통과했다.
 - 관련 미디어 21개를 정리하고 재검사했다. 영상 2개를 정리했고 19개는 이미 깨끗했다.
-- 캐릭터가 포함된 게시용 파일은 로컬에만 보관했다. 공개 검증 예시는 홈과 테스트용 방패만 사용했다. 링크드인 게시 및 실제 피드에서의 재생은 확인하지 않았다.
+- 초판의 공개 검증 예시는 홈과 테스트용 방패만 사용했다. 링크드인 게시 및 실제 피드에서의 재생은 확인하지 않았다.
 
 ## 첨부
 
+- [주인공으로 시연한 사용법](../assets/2027-01-02-studio-tour-result-1.gif)
+- [무음 사용법 영상 · 46.54초](../assets/2027-01-02-studio-tour-result-2.mp4)
+- [01 원화 도트화](../assets/2027-01-02-studio-tour-result-3.gif)
+- [02 영상](../assets/2027-01-02-studio-tour-result-4.gif)
+- [03 노드](../assets/2027-01-02-studio-tour-result-5.gif)
+- [04 프레임](../assets/2027-01-02-studio-tour-result-6.gif)
+- [05 8방향](../assets/2027-01-02-studio-tour-result-7.gif)
+- [06 리깅](../assets/2027-01-02-studio-tour-result-8.gif)
+- [07 포즈](../assets/2027-01-02-studio-tour-result-9.gif)
+- [08 인페인팅](../assets/2027-01-02-studio-tour-result-10.gif)
+- [09 장비](../assets/2027-01-02-studio-tour-result-11.gif)
+- [10 영역 추적](../assets/2027-01-02-studio-tour-result-12.gif)
+- [11 사운드](../assets/2027-01-02-studio-tour-result-13.gif)
+- [12 게임 에셋](../assets/2027-01-02-studio-tour-result-14.gif)
+- [13 내보내기](../assets/2027-01-02-studio-tour-result-15.gif)
 - [기능 설명이 포함된 화면](../assets/2027-01-02-studio-tour.png)
 - [공개용 화면 전환 예시](../assets/2027-01-02-studio-tour.gif)
 
