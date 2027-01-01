@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-02-character-wardrobe.md",
+    "title": "캐릭터 커스터마이징 6개 탭과 애니메이션 장비 교체",
+    "date": "2027-01-02T00:59:03+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-02-hero-silver-midtones.md",
     "title": "주인공 갑옷의 은빛을 살린 밝기 재조정",
     "date": "2027-01-02T00:56:15+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2027-01-01-hero-helm-pair.md",
     "title": "주인공 투구의 눈틈과 면갑을 바꾼 두 시안",
     "date": "2027-01-01T23:18:07+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-01-knight-pair-match.md",
-    "title": "검방 기사 기준으로 창기사 두 명의 갑옷과 붉은 천 색 보정",
-    "date": "2027-01-01T23:11:22+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2027-01-01-motion-cursor.md",
