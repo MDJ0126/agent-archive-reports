@@ -11,6 +11,14 @@ date: 2027-01-01T20:35:44+09:00
 
 ## 작업 결과
 
+![찌르기와 피격](../assets/2027-01-01-gatekeeper-automatic-vs-selected-result-1.gif)
+
+[자동 처리와 완성본](../assets/2027-01-01-gatekeeper-automatic-vs-selected-result-2.mp4)
+
+[같은 자세의 세 단계](../assets/2027-01-01-gatekeeper-automatic-vs-selected-result-3.mp4)
+
+### 작업 과정
+
 ![별도 자동 처리 후 완성본에서 달라진 자세 분류](../assets/2027-01-01-gatekeeper-automatic-vs-selected.png)
 
 기존 작업 12건을 저장된 설정으로 다시 렌더링했다. 첫 영상에서는 스튜디오가 처리한 전체 프레임과 완성본을 각각의 속도로 재생한다. 두 번째 영상에서는 완성본에 사용한 원본 자세를 기준으로 스튜디오 자동 처리, 별도 배경 제거와 축소, 수동 편집 결과를 함께 재생한다. 외부 공개 자료에는 원화와 캐릭터 영상 대신 집계 수치만 실었다.
@@ -25,6 +33,9 @@ date: 2027-01-01T20:35:44+09:00
 
 ## 첨부
 
+- [찌르기와 피격](../assets/2027-01-01-gatekeeper-automatic-vs-selected-result-1.gif)
+- [자동 처리와 완성본](../assets/2027-01-01-gatekeeper-automatic-vs-selected-result-2.mp4)
+- [같은 자세의 세 단계](../assets/2027-01-01-gatekeeper-automatic-vs-selected-result-3.mp4)
 - [동작별 차이 집계](../assets/2027-01-01-gatekeeper-automatic-vs-selected.png)
 
 #성문지기 #자동후처리 #프레임선별 #모션검수
