@@ -11,6 +11,12 @@ date: 2026-12-31T00:03:56+09:00
 
 ## 작업 결과
 
+![30색 팔레트 적용 첫 3.2초](../assets/2026-12-31-hood-reference-palette-result-1.gif)
+
+[30색 팔레트 적용 전체 영상](../assets/2026-12-31-hood-reference-palette-result-2.mp4)
+
+### 작업 과정
+
 ![후드의 가장 어두운 부분을 비교한 세 표본](../assets/2026-12-31-hood-reference-palette.svg)
 
 네 장면에서 캐릭터가 잘 드러나는 18프레임을 골랐습니다. 후드와 옷의 명암, 밝은 테두리, 등불을 구분하고 각 밝기 구간의 중앙값에 가까운 픽셀을 뽑아 30색 팔레트를 구성했습니다. 원래 제작자가 사용한 팔레트의 정확한 수와 색은 압축된 영상만으로 확인할 수 없습니다.
@@ -27,6 +33,8 @@ date: 2026-12-31T00:03:56+09:00
 
 ## 첨부
 
+- [30색 팔레트 적용 첫 3.2초](../assets/2026-12-31-hood-reference-palette-result-1.gif)
+- [30색 팔레트 적용 전체 영상](../assets/2026-12-31-hood-reference-palette-result-2.mp4)
 - [적용 전후 색상 측정값](../assets/2026-12-31-hood-reference-palette.svg)
 
 #루네크라모션스튜디오 #보라후드 #색상추출 #팔레트 #영상비교
