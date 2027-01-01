@@ -11,9 +11,16 @@ date: 2027-01-01T18:15:06+09:00
 
 ## 작업 결과
 
-![정지 자세의 검보라 망토와 붉은 깃](../assets/2027-01-01-34b-resting-cloak-result-1.png)
+![정지 자세와 망토 비교](../assets/2027-01-01-34b-resting-cloak-preview-1.png)
 
-![128픽셀 도트](../assets/2027-01-01-34b-resting-cloak-result-2.png)
+![검보라 망토와 붉은 깃 128픽셀](../assets/2027-01-01-34b-resting-cloak-preview-2.png)
+
+### 후속 시안
+
+![후속 작업에서 중력에 맞춰 줄인 망토](../assets/2027-01-01-34b-resting-cloak-result-1.png)
+
+![후속 작업의 128픽셀 도트](../assets/2027-01-01-34b-resting-cloak-result-2.png)
+
 
 ### 작업 과정
 
@@ -32,8 +39,10 @@ date: 2027-01-01T18:15:06+09:00
 
 ## 첨부
 
-- [정지 자세의 검보라 망토와 붉은 깃](../assets/2027-01-01-34b-resting-cloak-result-1.png)
-- [128픽셀 도트](../assets/2027-01-01-34b-resting-cloak-result-2.png)
+- [정지 자세와 망토 비교](../assets/2027-01-01-34b-resting-cloak-preview-1.png)
+- [검보라 망토와 붉은 깃 128픽셀](../assets/2027-01-01-34b-resting-cloak-preview-2.png)
+- [후속 작업에서 중력에 맞춰 줄인 망토](../assets/2027-01-01-34b-resting-cloak-result-1.png)
+- [후속 작업의 128픽셀 도트](../assets/2027-01-01-34b-resting-cloak-result-2.png)
 - [대표 도트 보존 검사 결과](../assets/2027-01-01-34b-resting-cloak.png)
 
 #검방병 #대표도트 #망토 #팔레트 #루네크라모션스튜디오
