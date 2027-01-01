@@ -11,6 +11,14 @@ date: 2027-01-02T03:00:19+09:00
 
 ## 작업 결과
 
+![주인공 여덟 방향](../assets/2027-01-02-direction-contours-result-1.png)
+
+![방향별 회전 미리보기](../assets/2027-01-02-direction-contours-result-2.gif)
+
+![윤곽선 처리 전후](../assets/2027-01-02-direction-contours-result-3.png)
+
+### 작업 과정
+
 ![8방향별 자홍색 외곽 픽셀 측정 결과](../assets/2027-01-02-direction-contours.png)
 
 투구와 검날 주변에 자홍색 배경이 섞인 채 이미지가 축소되고 있었습니다. 8방향 이미지 생성과 회전 영상에서 고른 방향에 영상용 가장자리 색 복원을 적용했습니다. 축소 전에 주변의 깨끗한 색을 이용해 번짐을 줄이고, 주변에 참고할 픽셀이 없는 가는 검 끝은 해당 픽셀에서 배경색 성분을 줄입니다. 축소한 뒤에는 방향마다 독립적으로 윤곽과 잔점을 정리합니다.
@@ -27,6 +35,9 @@ date: 2027-01-02T03:00:19+09:00
 
 ## 첨부
 
+- [주인공 여덟 방향](../assets/2027-01-02-direction-contours-result-1.png)
+- [방향별 회전 미리보기](../assets/2027-01-02-direction-contours-result-2.gif)
+- [윤곽선 처리 전후](../assets/2027-01-02-direction-contours-result-3.png)
 - [방향별 외곽 픽셀 비교 도표](../assets/2027-01-02-direction-contours.png)
 
 #루네크라모션스튜디오 #8방향 #윤곽정리 #배경색제거
