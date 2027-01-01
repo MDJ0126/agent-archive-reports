@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-01-sprite-pose-tracking.md",
+    "title": "영상 공통 후처리에 기준 자세 자동 선정과 부위별 추적 추가",
+    "date": "2027-01-01T15:44:14+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-01-hood-keypose-vs-common.md",
     "title": "후드 점프에서 색이 다시 떨리는 이유와 기준 자세 보정의 차이",
     "date": "2027-01-01T15:29:29+09:00"
@@ -93,11 +98,6 @@
     "path": "projects/runekra-motion-studio/posts/2026-12-31-commit-audit.md",
     "title": "작업 브랜치 9개의 main 반영과 누적 커밋 100개 확인",
     "date": "2026-12-31T21:27:45+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2026-12-31-hood-8-test.md",
-    "title": "보라색 두건 원화로 H3 Image 8방향 첫 결과 확인",
-    "date": "2026-12-31T20:57:56+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-34b-head-scale.md",
