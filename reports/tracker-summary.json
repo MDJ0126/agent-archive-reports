@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-02-pixellab-48.md",
+    "title": "봄이의 픽셀랩 시트에 맞춘 48픽셀 출력 규격",
+    "date": "2027-01-02T14:12:00+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-02-workshop-h3-workflows.md",
     "title": "제작 도구 25개에 독립된 H3 Image 워크플로 적용",
     "date": "2027-01-02T13:57:32+09:00"
@@ -138,11 +143,6 @@
     "path": "projects/lumern/posts/2027-01-02-bomi-studio.md",
     "title": "봄이 8방향과 정면 걷기 비교",
     "date": "2027-01-02T03:16:03+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-02-game-asset-cleanup.md",
-    "title": "게임 에셋 시트의 테두리 번짐과 잔점 정리",
-    "date": "2027-01-02T03:12:23+09:00"
   },
   {
     "path": "projects/lumern/posts/2027-01-02-bomi-clockwise.md",
