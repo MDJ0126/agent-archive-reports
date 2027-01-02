@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2027-01-02-monster-hp-only.md",
+    "title": "몬스터 머리 위 레벨을 숨기고 체력바만 표시",
+    "date": "2027-01-02T12:34:07+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-02-tilemap-visual-review.md",
     "title": "숲 타일맵에서 잔디와 도로가 반복돼 보이는 이유",
     "date": "2027-01-02T12:32:00+09:00"
