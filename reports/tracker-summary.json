@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2027-01-02-cathedral.md",
+    "title": "새벽의 대성당에서 비교하는 8단계 3D 렌더링",
+    "date": "2027-01-02T19:56:37+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-02-dot-lock.md",
     "title": "움직이는 도트의 격자와 색 흔들림 보정",
     "date": "2027-01-02T19:33:50+09:00"
@@ -408,11 +413,6 @@
     "path": "projects/runekra-engine/posts/2026-12-29-engine-autopush.md",
     "title": "누적 변경 436개 파일 반영과 작업 완료 시 자동 커밋·푸시",
     "date": "2026-12-29T14:24:14+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-29-material-shaders.md",
-    "title": "3D 재질 상속과 투명 렌더링, 기본 셰이더 70종과 스프라이트 표현 22종",
-    "date": "2026-12-29T13:14:35+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-26-archive-empty-boards-deployment.md",
