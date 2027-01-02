@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-03-variations-new-characters.md",
+    "title": "원화의 화풍으로 여러 캐릭터를 만드는 베리에이션",
+    "date": "2027-01-03T02:01:41+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2027-01-03-native-map-resolution.md",
     "title": "마을과 전투 맵의 도트를 지키는 기본 해상도 540×1200",
     "date": "2027-01-03T01:58:35+09:00"
@@ -198,11 +203,6 @@
     "path": "projects/runekra-engine/posts/2027-01-02-cathedral-pbr.md",
     "title": "새벽의 대성당에 적용한 고밀도 모델링과 석재·목재·금속 PBR 재질",
     "date": "2027-01-02T20:20:14+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-02-motion-fast.md",
-    "title": "H3 빠른 동작의 색 튐과 자동 배경 검수 · 두 캐릭터의 10개 동작",
-    "date": "2027-01-02T20:07:35+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2027-01-02-cathedral.md",
