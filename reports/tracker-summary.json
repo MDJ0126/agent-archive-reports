@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2027-01-02-cathedral-pbr.md",
+    "title": "새벽의 대성당에 적용한 고밀도 모델링과 석재·목재·금속 PBR 재질",
+    "date": "2027-01-02T20:20:14+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-02-motion-fast.md",
     "title": "H3 빠른 동작의 색 튐과 자동 배경 검수 · 두 캐릭터의 10개 동작",
     "date": "2027-01-02T20:07:35+09:00"
@@ -408,11 +413,6 @@
     "path": "projects/runekra-engine/posts/2026-12-29-editor-preview-fonts.md",
     "title": "게임 미리보기에서 글꼴을 추가해도 에디터는 프리텐다드 유지",
     "date": "2026-12-29T14:24:22+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-29-engine-autopush.md",
-    "title": "누적 변경 436개 파일 반영과 작업 완료 시 자동 커밋·푸시",
-    "date": "2026-12-29T14:24:14+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-26-archive-empty-boards-deployment.md",
