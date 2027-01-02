@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-02-unified-game-assets.md",
+    "title": "게임 에셋 메뉴 통합과 편집기별 생성 모델 설정 통일",
+    "date": "2027-01-02T17:32:07+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-02-studio-cursor-glow.md",
     "title": "가상 포인터에 맞춰 움직이는 스튜디오 창의 그라데이션",
     "date": "2027-01-02T17:12:26+09:00"
@@ -133,11 +138,6 @@
     "path": "projects/lumern/posts/2027-01-02-pixellab-ramparts-monsters.md",
     "title": "마을 성곽과 다리, 마물 48종의 다섯 가지 동작 교체",
     "date": "2027-01-02T11:21:14+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-02-pixel-studio-category.md",
-    "title": "보고서와 일지 카테고리를 루네크라 픽셀 스튜디오로 통합",
-    "date": "2027-01-02T11:21:06+09:00"
   },
   {
     "path": "projects/lumern/posts/2027-01-02-pixellab-world.md",
