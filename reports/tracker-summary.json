@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2027-01-03-village-size-check.md",
+    "title": "마을 일반 시설 39종과 대형 명소 8종의 교체 전후 크기",
+    "date": "2027-01-03T01:47:43+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2027-01-03-battlefield-size-check.md",
     "title": "전투 맵 8곳의 건물 교체 전후 크기 비교",
     "date": "2027-01-03T01:39:19+09:00"
@@ -263,11 +268,6 @@
     "path": "projects/lumern/posts/2027-01-02-bomi-studio.md",
     "title": "봄이 8방향과 정면 걷기 비교",
     "date": "2027-01-02T03:16:03+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2027-01-02-bomi-clockwise.md",
-    "title": "봄이 회전 미리보기와 시트의 시계 방향 순서 수정",
-    "date": "2027-01-02T02:51:34+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2027-01-01-motion-cursor.md",
