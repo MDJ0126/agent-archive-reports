@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2027-01-02-photoreal-rendering.md",
+    "title": "실사풍 3D 렌더링에 필요한 조명과 반사, 화면 품질 개선 순서",
+    "date": "2027-01-02T19:25:30+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-02-grid-jump-audit.md",
     "title": "H3 점프의 도트 복원 수정과 기능별 후처리 점검",
     "date": "2027-01-02T19:04:57+09:00"

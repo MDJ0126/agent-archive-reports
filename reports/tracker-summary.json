@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2027-01-02-photoreal-rendering.md",
+    "title": "실사풍 3D 렌더링에 필요한 조명과 반사, 화면 품질 개선 순서",
+    "date": "2027-01-02T19:25:30+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-02-grid-jump-audit.md",
     "title": "H3 점프의 도트 복원 수정과 기능별 후처리 점검",
     "date": "2027-01-02T19:04:57+09:00"
@@ -408,11 +413,6 @@
     "path": "projects/runekra-engine/posts/2026-12-29-material-shaders.md",
     "title": "3D 재질 상속과 투명 렌더링, 기본 셰이더 70종과 스프라이트 표현 22종",
     "date": "2026-12-29T13:14:35+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-29-hub-no-agent-file.md",
-    "title": "새 게임에 AGENTS.md를 생성하지 않고 MCP에서 제작 매뉴얼 안내",
-    "date": "2026-12-29T12:56:22+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-26-archive-empty-boards-deployment.md",
