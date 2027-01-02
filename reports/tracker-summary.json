@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-02-pixel-studio-category.md",
+    "title": "보고서와 일지 카테고리를 루네크라 픽셀 스튜디오로 통합",
+    "date": "2027-01-02T11:21:06+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-02-h3-audio-check.md",
     "title": "H3 애니메이션의 기본 오디오 출력 확인",
     "date": "2027-01-02T11:15:06+09:00"
@@ -113,11 +118,6 @@
     "path": "projects/runekra-motion-studio/posts/2027-01-02-studio-tour.md",
     "title": "일곱 작업 탭을 담은 53초 스튜디오 소개 영상",
     "date": "2027-01-02T02:20:27+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-02-campfire-outlines.md",
-    "title": "화톳불 포즈의 무테와 테두리 비교",
-    "date": "2027-01-02T02:02:46+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2027-01-01-motion-cursor.md",
