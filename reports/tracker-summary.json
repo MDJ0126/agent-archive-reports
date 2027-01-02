@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2027-01-03-native-map-resolution.md",
+    "title": "마을과 전투 맵의 도트를 지키는 기본 해상도 540×1200",
+    "date": "2027-01-03T01:58:35+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-03-wardrobe-variants-comparison.md",
     "title": "베리에이션의 편집 범위와 PixelLab의 차이",
     "date": "2027-01-03T01:51:15+09:00"
@@ -263,11 +268,6 @@
     "path": "projects/lumern/posts/2027-01-02-pixellab-world.md",
     "title": "아이소메트릭 마을 79종과 전투 지역 8곳의 환경 원화 교체",
     "date": "2027-01-02T03:54:11+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2027-01-02-bomi-studio.md",
-    "title": "봄이 8방향과 정면 걷기 비교",
-    "date": "2027-01-02T03:16:03+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2027-01-01-motion-cursor.md",
