@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2027-01-03-monster-lineup.md",
+    "title": "루멜른 몬스터 48종과 지역별 보스 7종",
+    "date": "2027-01-03T01:17:06+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2027-01-03-pixellab-combat.md",
     "title": "PixelLab으로 다시 만든 기본 공격과 궁극기 12종",
     "date": "2027-01-03T01:08:33+09:00"
@@ -333,11 +338,6 @@
     "path": "projects/lumern/posts/2026-12-30-archer-arrow.md",
     "title": "궁수 평타 화살 모양과 발사 위치 수정",
     "date": "2026-12-30T18:07:04+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-30-original-heroes.md",
-    "title": "전투 중 동료 원본 도트 복구",
-    "date": "2026-12-30T17:58:09+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-30-iron-dirge-commander-icon.md",
