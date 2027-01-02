@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-03-typed-work-files.md",
+    "title": "기능별 편집 파일 35종과 PNG 결과 출력",
+    "date": "2027-01-03T01:07:45+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2027-01-03-cathedral-relief.md",
     "title": "새벽의 대성당 석재 변위와 고밀도 석조 장식, 3회 확산 반사",
     "date": "2027-01-03T00:43:46+09:00"
@@ -163,11 +168,6 @@
     "path": "projects/runekra-motion-studio/posts/2027-01-02-sound-ogg.md",
     "title": "사운드 선택 구간의 OGG Vorbis 내보내기",
     "date": "2027-01-02T18:01:23+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-02-generation-components.md",
-    "title": "생성 모델 카드와 제작 편집기 공통 컴포넌트 정리",
-    "date": "2027-01-02T17:50:08+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2027-01-02-mcp-refresh.md",
