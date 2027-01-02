@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2027-01-02-iron-dirge-files.md",
+    "title": "작업 폴더에 남은 파일과 Git 삭제 상태 확인",
+    "date": "2027-01-02T21:11:03+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2027-01-02-cathedral-light.md",
     "title": "새벽의 대성당에 적용한 색유리 투과광과 실시간 간접광, 부드러운 그림자",
     "date": "2027-01-02T21:09:24+09:00"
@@ -338,11 +343,6 @@
     "path": "projects/lumern/posts/2026-12-30-cadence-play.md",
     "title": "평타 중심으로 바뀐 4인 원정 플레이 영상",
     "date": "2026-12-30T17:00:36+09:00"
-  },
-  {
-    "path": "projects/camp-guardian/posts/2026-12-30-narrow-spearheads.md",
-    "title": "제국 창기사 두 명의 창날을 좁힌 4차 시안",
-    "date": "2026-12-30T16:56:23+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-30-hierarchy-scene-file.md",
