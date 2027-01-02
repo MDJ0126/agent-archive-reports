@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2027-01-02-iron-dirge-branches.md",
+    "title": "rust-port 생성 이력과 추가 워크트리 유무 확인",
+    "date": "2027-01-02T21:19:45+09:00"
+  },
+  {
     "path": "projects/camp-guardian/posts/2027-01-02-iron-dirge-push.md",
     "title": "기존 게임 파일 삭제와 남은 두 파일을 rust-port에 반영",
     "date": "2027-01-02T21:16:40+09:00"
