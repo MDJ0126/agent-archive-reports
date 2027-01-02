@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-03-wardrobe-variants-comparison.md",
+    "title": "베리에이션의 편집 범위와 PixelLab의 차이",
+    "date": "2027-01-03T01:51:15+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-03-portable-inspector.md",
     "title": "편집 파일 35종의 인스펙터 출력 설정 저장과 아이콘 통일",
     "date": "2027-01-03T01:47:55+09:00"
@@ -198,11 +203,6 @@
     "path": "projects/runekra-engine/posts/2027-01-02-cathedral.md",
     "title": "새벽의 대성당에서 비교하는 8단계 3D 렌더링",
     "date": "2027-01-02T19:56:37+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-02-dot-lock.md",
-    "title": "움직이는 도트의 격자와 색 흔들림 보정",
-    "date": "2027-01-02T19:33:50+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2027-01-02-photoreal-rendering.md",
