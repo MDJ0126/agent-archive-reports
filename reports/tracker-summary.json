@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-02-pixel-studio-tools.md",
+    "title": "홈에서 여는 8가지 제작 도구와 공통 편집 기능",
+    "date": "2027-01-02T11:36:43+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2027-01-02-bomi-volume.md",
     "title": "봄이 회전 영상에서 옆모습의 두께 비교",
     "date": "2027-01-02T11:33:09+09:00"
@@ -123,11 +128,6 @@
     "path": "projects/runekra-motion-studio/posts/2027-01-02-pose-dot-256.md",
     "title": "포즈 한 장의 256 × 256 도트 자동 변환",
     "date": "2027-01-02T02:32:57+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-02-game-assets.md",
-    "title": "게임 에셋 탭에서 UI·프랍·배경을 PNG로 생성",
-    "date": "2027-01-02T02:32:04+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2027-01-01-motion-cursor.md",
