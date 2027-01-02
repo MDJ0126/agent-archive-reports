@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2027-01-02-pixellab-vfx.md",
+    "title": "루멜른 영웅 스킬과 전투·소환·강화 이펙트 44종 교체",
+    "date": "2027-01-02T13:04:34+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-02-isometric-map-combat-effects.md",
     "title": "시점을 조절하는 타일맵과 전투 이펙트 6종 개편",
     "date": "2027-01-02T12:52:50+09:00"
@@ -308,11 +313,6 @@
     "path": "projects/lumern/posts/2026-12-30-android-guest-cycle.md",
     "title": "Android 게스트의 첫 원정과 앱 재실행 후 편성 복원",
     "date": "2026-12-30T14:38:11+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-30-support-design.md",
-    "title": "루멜른 고객지원 페이지 개편",
-    "date": "2026-12-30T10:58:04+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-30-hierarchy-scene-file.md",
