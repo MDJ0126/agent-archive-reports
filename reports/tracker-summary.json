@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2027-01-02-native-battlefield.md",
+    "title": "전투 전용 소품 75종과 보스 7종, 네 방향 성문과 마을의 움직임",
+    "date": "2027-01-02T11:58:45+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-02-pixellab-feature-gaps.md",
     "title": "PixelLab과 비교한 제작 도구와 편집 기능의 차이",
     "date": "2027-01-02T11:43:04+09:00"
@@ -333,11 +338,6 @@
     "path": "projects/runekra-engine/posts/2026-12-30-native-module-selection.md",
     "title": "씬·액터·에셋·RunePrint·UI 분리와 게임별 API 선택",
     "date": "2026-12-30T00:41:12+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-30-festival-stage.md",
-    "title": "이벤트 배경과 캐릭터 동작, 활쏘기와 보물 상자",
-    "date": "2026-12-30T00:40:57+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-29-runtime-api-dependencies.md",
