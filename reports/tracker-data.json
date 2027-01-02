@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/camp-guardian/posts/2027-01-02-iron-dirge-push.md",
+    "title": "기존 게임 파일 삭제와 남은 두 파일을 rust-port에 반영",
+    "date": "2027-01-02T21:16:40+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2027-01-02-companion-attacks.md",
     "title": "동료 6명의 기본 공격과 스킬 24종",
     "date": "2027-01-02T21:12:08+09:00"
