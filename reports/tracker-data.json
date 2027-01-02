@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2027-01-02-mcp-refresh.md",
+    "title": "엔진 MCP 연결과 가상 화면 점검, Rig2D 포즈 조회 추가",
+    "date": "2027-01-02T17:43:32+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2027-01-02-control-glow.md",
     "title": "가상 커서와 함께 움직이는 네 가지 색의 테두리",
     "date": "2027-01-02T17:37:17+09:00"
