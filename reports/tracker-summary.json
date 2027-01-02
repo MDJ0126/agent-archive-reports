@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-02-workshop-mode-tabs.md",
+    "title": "제작 도구 하위 탭을 커스터마이징과 같은 모양으로 통일",
+    "date": "2027-01-02T17:08:29+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-02-usage-chart.md",
     "title": "PixelLab 오늘·이번 달 사용량과 기간별 누적 환산액 그래프",
     "date": "2027-01-02T16:51:15+09:00"
@@ -138,11 +143,6 @@
     "path": "projects/lumern/posts/2027-01-02-pixellab-world.md",
     "title": "아이소메트릭 마을 79종과 전투 지역 8곳의 환경 원화 교체",
     "date": "2027-01-02T03:54:11+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-02-hero-video-orbit.md",
-    "title": "H3 Video로 만든 주인공 회전 영상과 8방향 시트",
-    "date": "2027-01-02T03:39:44+09:00"
   },
   {
     "path": "projects/lumern/posts/2027-01-02-bomi-studio.md",
