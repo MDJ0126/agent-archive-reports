@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-02-art-center-128.md",
+    "title": "512×512 영상 중앙에 128px 원화 캐릭터 배치",
+    "date": "2027-01-02T22:38:40+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-02-knights-255.md",
     "title": "기사단 32색과 255색 비교 및 성문지기 대기 영상의 크기",
     "date": "2027-01-02T22:28:54+09:00"
@@ -163,11 +168,6 @@
     "path": "projects/runekra-motion-studio/posts/2027-01-02-pixel-studio-three-clips.md",
     "title": "기사 원화 한 장으로 보는 8방향 생성과 방패 인페인팅, 패럴랙스 배경",
     "date": "2027-01-02T16:24:47+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-02-usage-coverage.md",
-    "title": "PixelLab 환산에 포함되는 신규 기능과 외형 변경 집계 오류 확인",
-    "date": "2027-01-02T16:20:54+09:00"
   },
   {
     "path": "projects/lumern/posts/2027-01-02-battlefield-destruction.md",
