@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-02-generation-components.md",
+    "title": "생성 모델 카드와 제작 편집기 공통 컴포넌트 정리",
+    "date": "2027-01-02T17:50:08+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2027-01-02-mcp-refresh.md",
     "title": "엔진 MCP 연결과 가상 화면 점검, Rig2D 포즈 조회 추가",
     "date": "2027-01-02T17:43:32+09:00"
