@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-02-pixellab-usage.md",
+    "title": "PixelLab 기능별 환산과 기존 생성 1,428건 재계산",
+    "date": "2027-01-02T16:38:02+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-02-pixel-studio-three-clips.md",
     "title": "기사 원화 한 장으로 보는 8방향 생성과 방패 인페인팅, 패럴랙스 배경",
     "date": "2027-01-02T16:24:47+09:00"
@@ -138,11 +143,6 @@
     "path": "projects/runekra-motion-studio/posts/2027-01-02-pixel-studio-rename.md",
     "title": "루네크라 픽셀 스튜디오로 이름 복원",
     "date": "2027-01-02T03:39:26+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-02-direction-cleanup.md",
-    "title": "8방향 회전 영상에서 후처리 결과 미리보기",
-    "date": "2027-01-02T03:38:29+09:00"
   },
   {
     "path": "projects/lumern/posts/2027-01-02-bomi-studio.md",
