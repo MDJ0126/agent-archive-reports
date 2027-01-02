@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-02-dot-lock.md",
+    "title": "움직이는 도트의 격자와 색 흔들림 보정",
+    "date": "2027-01-02T19:33:50+09:00"
+  },
+  {
     "path": "projects/runekra-engine/posts/2027-01-02-photoreal-rendering.md",
     "title": "실사풍 3D 렌더링에 필요한 조명과 반사, 화면 품질 개선 순서",
     "date": "2027-01-02T19:25:30+09:00"
@@ -138,11 +143,6 @@
     "path": "projects/lumern/posts/2027-01-02-native-battlefield.md",
     "title": "전투 전용 소품 75종과 보스 7종, 네 방향 성문과 마을의 움직임",
     "date": "2027-01-02T11:58:45+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-02-pixellab-feature-gaps.md",
-    "title": "PixelLab과 비교한 제작 도구와 편집 기능의 차이",
-    "date": "2027-01-02T11:43:04+09:00"
   },
   {
     "path": "projects/lumern/posts/2027-01-02-bomi-volume.md",
