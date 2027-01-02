@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-02-production-workshop.md",
+    "title": "연출부터 맵과 캐릭터 편집까지 한 화면에서 쓰는 제작 도구 25개",
+    "date": "2027-01-02T12:11:46+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2027-01-02-native-battlefield.md",
     "title": "전투 전용 소품 75종과 보스 7종, 네 방향 성문과 마을의 움직임",
     "date": "2027-01-02T11:58:45+09:00"
@@ -123,11 +128,6 @@
     "path": "projects/lumern/posts/2027-01-02-bomi-clockwise.md",
     "title": "봄이 회전 미리보기와 시트의 시계 방향 순서 수정",
     "date": "2027-01-02T02:51:34+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-02-hero-eight-views.md",
-    "title": "이전 캐릭터 생성 기록 정리와 새 주인공 8방향 검수",
-    "date": "2027-01-02T02:49:04+09:00"
   },
   {
     "path": "projects/lumern/posts/2027-01-02-bomi-directions.md",
