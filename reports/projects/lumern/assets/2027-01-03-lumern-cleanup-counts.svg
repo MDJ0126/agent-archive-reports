@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="196" viewBox="0 0 760 196" role="img" aria-label="루멜른 시안 정리 결과">
+<rect width="760" height="196" fill="#172034" rx="14"/>
+<g fill="#b2c9df" font-family="Malgun Gothic,sans-serif" font-size="18" text-anchor="middle">
+<text x="127" y="57">스튜디오 작업</text><text x="380" y="57">삭제한 로컬 파일</text><text x="633" y="57">남은 대상 파일</text>
+<path d="M253 37V156M506 37V156" stroke="#45526c"/>
+<g fill="#ffffff" font-weight="700" font-size="56"><text x="127" y="136">30</text><text x="380" y="136">227</text><text x="633" y="136" fill="#7ee4c2">0</text></g></g></svg>
