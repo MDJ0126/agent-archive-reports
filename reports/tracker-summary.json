@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-02-tilemap-visual-review.md",
+    "title": "숲 타일맵에서 잔디와 도로가 반복돼 보이는 이유",
+    "date": "2027-01-02T12:32:00+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-02-production-workshop.md",
     "title": "연출부터 맵과 캐릭터 편집까지 한 화면에서 쓰는 제작 도구 25개",
     "date": "2027-01-02T12:11:46+09:00"
@@ -118,11 +123,6 @@
     "path": "projects/runekra-motion-studio/posts/2027-01-02-game-asset-sheets.md",
     "title": "게임 에셋 여러 개 생성과 선택한 칸의 PNG 시트 저장",
     "date": "2027-01-02T02:59:29+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-02-wardrobe-icons.md",
-    "title": "커스터마이징 탭과 마스크 도구에 아이콘 추가",
-    "date": "2027-01-02T02:52:23+09:00"
   },
   {
     "path": "projects/lumern/posts/2027-01-02-bomi-clockwise.md",
