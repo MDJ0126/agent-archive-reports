@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2027-01-03-monster-detail.md",
+    "title": "일반 몬스터의 눈과 윤곽이 깨진 원인",
+    "date": "2027-01-03T01:24:39+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-03-inspector-inventory.md",
     "title": "라이브러리에서 선택한 파일별 인스펙터 항목 35종",
     "date": "2027-01-03T01:18:46+09:00"
@@ -333,11 +338,6 @@
     "path": "projects/camp-guardian/posts/2026-12-30-guard-horizontal-visors.md",
     "title": "프로젝트 아이콘의 가로 눈구멍을 적용한 황실 근위기사 투구",
     "date": "2026-12-30T18:07:31+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-30-archer-arrow.md",
-    "title": "궁수 평타 화살 모양과 발사 위치 수정",
-    "date": "2026-12-30T18:07:04+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-30-iron-dirge-commander-icon.md",
