@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-02-usage-coverage.md",
+    "title": "PixelLab 환산에 포함되는 신규 기능과 외형 변경 집계 오류 확인",
+    "date": "2027-01-02T16:20:54+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-02-direction-output-sizes.md",
     "title": "8방향 캐릭터의 출력 크기와 시트 배치 선택",
     "date": "2027-01-02T15:17:41+09:00"
