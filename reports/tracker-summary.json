@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2027-01-03-ultimate-redesign.md",
+    "title": "여섯 동료의 기본 공격 비교와 궁극기 개편",
+    "date": "2027-01-03T00:43:14+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-03-history-format.md",
     "title": "애니메이션 기록 선택으로 출력 포맷 편집",
     "date": "2027-01-03T00:32:01+09:00"
@@ -333,11 +338,6 @@
     "path": "projects/codex-config/posts/2026-12-30-iron-dirge-commander-icon.md",
     "title": "아이언 더지 보고서와 일지에 기존 기사 지휘관 아이콘 적용",
     "date": "2026-12-30T17:28:02+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-30-expedition-dodge.md",
-    "title": "몬스터의 분산 공격과 4인 원정 회피",
-    "date": "2026-12-30T17:25:42+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-30-iron-dirge-board.md",
