@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-03-inspector-outputs.md",
+    "title": "라이브러리에서 결과 크기와 시트를 수정하고 바로 내보내기",
+    "date": "2027-01-03T01:35:31+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2027-01-03-combat-vfx-pro.md",
     "title": "여섯 동료의 평타와 궁극기를 PixelLab VFX Pro로 교체",
     "date": "2027-01-03T01:28:57+09:00"
@@ -188,11 +193,6 @@
     "path": "projects/runekra-motion-studio/posts/2027-01-02-grid-jump-audit.md",
     "title": "H3 점프의 도트 복원 수정과 기능별 후처리 점검",
     "date": "2027-01-02T19:04:57+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-02-auto-background-jump.md",
-    "title": "캐릭터 색상에 따른 배경 자동 선택과 H3 점프 검수",
-    "date": "2027-01-02T18:45:50+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2027-01-02-mcp-refresh.md",
