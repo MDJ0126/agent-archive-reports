@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2027-01-03-pixellab-combat.md",
+    "title": "PixelLab으로 다시 만든 기본 공격과 궁극기 12종",
+    "date": "2027-01-03T01:08:33+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-03-typed-work-files.md",
     "title": "기능별 편집 파일 35종과 PNG 결과 출력",
     "date": "2027-01-03T01:07:45+09:00"
@@ -333,11 +338,6 @@
     "path": "projects/lumern/posts/2026-12-30-original-heroes.md",
     "title": "전투 중 동료 원본 도트 복구",
     "date": "2026-12-30T17:58:09+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-30-plain-attacks.md",
-    "title": "무기별 평타와 스킬 연계 분리",
-    "date": "2026-12-30T17:52:26+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-30-iron-dirge-commander-icon.md",
