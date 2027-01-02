@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2027-01-02-battlefield-destruction.md",
+    "title": "전투 프랍 504개에 누적 피해와 PixelLab 파괴 애니메이션 적용",
+    "date": "2027-01-02T14:26:02+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-02-pixel-studio-four-demos.md",
     "title": "루네크라 픽셀 스튜디오의 37개 시연 장면을 담은 GIF 네 편",
     "date": "2027-01-02T14:19:24+09:00"
@@ -308,11 +313,6 @@
     "path": "projects/camp-guardian/posts/2026-12-30-narrow-spearheads.md",
     "title": "제국 창기사 두 명의 창날을 좁힌 4차 시안",
     "date": "2026-12-30T16:56:23+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-30-basic-attack-cadence.md",
-    "title": "평타 중심으로 바꾼 4인 자동 전투",
-    "date": "2026-12-30T16:35:58+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-30-hierarchy-scene-file.md",
