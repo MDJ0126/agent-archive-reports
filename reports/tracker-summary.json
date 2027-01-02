@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-02-grid-jump-audit.md",
+    "title": "H3 점프의 도트 복원 수정과 기능별 후처리 점검",
+    "date": "2027-01-02T19:04:57+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-02-auto-background-jump.md",
     "title": "캐릭터 색상에 따른 배경 자동 선택과 H3 점프 검수",
     "date": "2027-01-02T18:45:50+09:00"
@@ -133,11 +138,6 @@
     "path": "projects/runekra-motion-studio/posts/2027-01-02-pixellab-feature-gaps.md",
     "title": "PixelLab과 비교한 제작 도구와 편집 기능의 차이",
     "date": "2027-01-02T11:43:04+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-02-pixel-studio-tools.md",
-    "title": "홈에서 여는 8가지 제작 도구와 공통 편집 기능",
-    "date": "2027-01-02T11:36:43+09:00"
   },
   {
     "path": "projects/lumern/posts/2027-01-02-bomi-volume.md",
