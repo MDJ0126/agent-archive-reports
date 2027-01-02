@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-02-auto-background-jump.md",
+    "title": "캐릭터 색상에 따른 배경 자동 선택과 H3 점프 검수",
+    "date": "2027-01-02T18:45:50+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-02-sound-ogg.md",
     "title": "사운드 선택 구간의 OGG Vorbis 내보내기",
     "date": "2027-01-02T18:01:23+09:00"
@@ -138,11 +143,6 @@
     "path": "projects/lumern/posts/2027-01-02-bomi-volume.md",
     "title": "봄이 회전 영상에서 옆모습의 두께 비교",
     "date": "2027-01-02T11:33:09+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-02-hero-walk-128.md",
-    "title": "주인공 8방향 걷기를 128픽셀로 축소하고 윤곽 정리",
-    "date": "2027-01-02T11:29:56+09:00"
   },
   {
     "path": "projects/lumern/posts/2027-01-02-pixellab-ramparts-monsters.md",
