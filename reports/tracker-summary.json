@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2027-01-03-pixellab-connection.md",
+    "title": "루멜른에서 PixelLab API 인증 정보 재사용",
+    "date": "2027-01-03T01:36:18+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-03-inspector-outputs.md",
     "title": "라이브러리에서 결과 크기와 시트를 수정하고 바로 내보내기",
     "date": "2027-01-03T01:35:31+09:00"
@@ -298,11 +303,6 @@
     "path": "projects/camp-guardian/posts/2026-12-30-hero-34b-helm-proportions.md",
     "title": "검방병 34-B의 둥근 투구와 전신 비율 재설계",
     "date": "2026-12-30T19:37:13+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-30-basic-augments.md",
-    "title": "영웅 증강 7종과 공격 적중에 따른 궁극기 충전",
-    "date": "2026-12-30T19:30:46+09:00"
   },
   {
     "path": "projects/camp-guardian/posts/2026-12-30-hero-34b-weathered.md",
