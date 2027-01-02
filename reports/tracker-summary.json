@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-03-inspector-inventory.md",
+    "title": "라이브러리에서 선택한 파일별 인스펙터 항목 35종",
+    "date": "2027-01-03T01:18:46+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2027-01-03-monster-lineup.md",
     "title": "루멜른 몬스터 48종과 지역별 보스 7종",
     "date": "2027-01-03T01:17:06+09:00"
@@ -173,11 +178,6 @@
     "path": "projects/runekra-motion-studio/posts/2027-01-02-auto-background-jump.md",
     "title": "캐릭터 색상에 따른 배경 자동 선택과 H3 점프 검수",
     "date": "2027-01-02T18:45:50+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-02-sound-ogg.md",
-    "title": "사운드 선택 구간의 OGG Vorbis 내보내기",
-    "date": "2027-01-02T18:01:23+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2027-01-02-mcp-refresh.md",
