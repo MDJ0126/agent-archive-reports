@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2027-01-02-bomi-volume.md",
+    "title": "봄이 회전 영상에서 옆모습의 두께 비교",
+    "date": "2027-01-02T11:33:09+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-02-hero-walk-128.md",
     "title": "주인공 8방향 걷기를 128픽셀로 축소하고 윤곽 정리",
     "date": "2027-01-02T11:29:56+09:00"
@@ -333,11 +338,6 @@
     "path": "projects/lumern/posts/2026-12-30-festival-stage.md",
     "title": "이벤트 배경과 캐릭터 동작, 활쏘기와 보물 상자",
     "date": "2026-12-30T00:40:57+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-30-closed-alpha-ready.md",
-    "title": "루멜른 비공개 테스트 심사 전 점검",
-    "date": "2026-12-30T00:33:29+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-29-runtime-api-dependencies.md",
