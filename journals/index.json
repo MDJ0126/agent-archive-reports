@@ -1,5 +1,17 @@
 [
   {
+    "path": "2027-01-01-runekra-engine.md",
+    "title": "가상 화면에 스튜디오의 포인터와 클릭 표시를 연결했다",
+    "date": "2027-01-01T23:59:00+09:00",
+    "project": "runekra-engine"
+  },
+  {
+    "path": "2027-01-01-runekra-motion-studio.md",
+    "title": "원화 기반 모션 생성과 도트화를 통합하고 기사단·리깅·라이브러리를 검수했다",
+    "date": "2027-01-01T23:59:00+09:00",
+    "project": "runekra-motion-studio"
+  },
+  {
     "path": "2026-12-31-runekra-motion-studio.md",
     "title": "도트 모션의 색과 타격을 검수하고 8방향 이미지·리깅 생성으로 확장했다",
     "date": "2026-12-31T23:59:00+09:00",
