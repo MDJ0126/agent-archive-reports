@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2027-01-02-bomi-grid-check.md",
+    "title": "봄이 정면 도트의 선명도가 달라진 이유",
+    "date": "2027-01-02T12:42:38+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2027-01-02-monster-hp-only.md",
     "title": "몬스터 머리 위 레벨을 숨기고 체력바만 표시",
     "date": "2027-01-02T12:34:07+09:00"
@@ -323,11 +328,6 @@
     "path": "projects/codex-config/posts/2026-12-30-report-sync-recovery.md",
     "title": "기존 자료를 보존하고 보고서 저장소의 로컬 동기화 복구",
     "date": "2026-12-30T01:53:58+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-30-festival-no-sparkles.md",
-    "title": "이벤트 8종과 보상 화면에서 반짝임과 섬광 제거",
-    "date": "2026-12-30T01:21:44+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-30-studio-auto-dependencies.md",
