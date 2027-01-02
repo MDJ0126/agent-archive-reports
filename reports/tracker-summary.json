@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2027-01-02-combat-readability.md",
+    "title": "타격 이펙트를 앞으로 옮기고 궁극기와 공격 예고 영역 개선",
+    "date": "2027-01-02T13:28:21+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2027-01-02-pixellab-vfx.md",
     "title": "루멜른 영웅 스킬과 전투·소환·강화 이펙트 44종 교체",
     "date": "2027-01-02T13:04:34+09:00"
@@ -308,11 +313,6 @@
     "path": "projects/lumern/posts/2026-12-30-basic-attack-cadence.md",
     "title": "평타 중심으로 바꾼 4인 자동 전투",
     "date": "2026-12-30T16:35:58+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2026-12-30-android-guest-cycle.md",
-    "title": "Android 게스트의 첫 원정과 앱 재실행 후 편성 복원",
-    "date": "2026-12-30T14:38:11+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2026-12-30-hierarchy-scene-file.md",
