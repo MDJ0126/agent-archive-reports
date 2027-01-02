@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/lumern/posts/2027-01-03-studio-dot-sampling.md",
+    "title": "모로 시안의 외곽선이 흐려진 원인",
+    "date": "2027-01-03T02:02:27+09:00"
+  },
+  {
     "path": "projects/runekra-motion-studio/posts/2027-01-03-variations-new-characters.md",
     "title": "원화의 화풍으로 여러 캐릭터를 만드는 베리에이션",
     "date": "2027-01-03T02:01:41+09:00"
@@ -263,11 +268,6 @@
     "path": "projects/lumern/posts/2027-01-02-pixellab-ramparts-monsters.md",
     "title": "마을 성곽과 다리, 마물 48종의 다섯 가지 동작 교체",
     "date": "2027-01-02T11:21:14+09:00"
-  },
-  {
-    "path": "projects/lumern/posts/2027-01-02-pixellab-world.md",
-    "title": "아이소메트릭 마을 79종과 전투 지역 8곳의 환경 원화 교체",
-    "date": "2027-01-02T03:54:11+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2027-01-01-motion-cursor.md",
