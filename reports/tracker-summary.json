@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-motion-studio/posts/2027-01-03-portable-inspector.md",
+    "title": "편집 파일 35종의 인스펙터 출력 설정 저장과 아이콘 통일",
+    "date": "2027-01-03T01:47:55+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2027-01-03-village-size-check.md",
     "title": "마을 일반 시설 39종과 대형 명소 8종의 교체 전후 크기",
     "date": "2027-01-03T01:47:43+09:00"
@@ -203,11 +208,6 @@
     "path": "projects/runekra-engine/posts/2027-01-02-photoreal-rendering.md",
     "title": "실사풍 3D 렌더링에 필요한 조명과 반사, 화면 품질 개선 순서",
     "date": "2027-01-02T19:25:30+09:00"
-  },
-  {
-    "path": "projects/runekra-motion-studio/posts/2027-01-02-grid-jump-audit.md",
-    "title": "H3 점프의 도트 복원 수정과 기능별 후처리 점검",
-    "date": "2027-01-02T19:04:57+09:00"
   },
   {
     "path": "projects/runekra-engine/posts/2027-01-02-mcp-refresh.md",
