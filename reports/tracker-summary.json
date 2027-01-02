@@ -1,5 +1,10 @@
 [
   {
+    "path": "projects/runekra-engine/posts/2027-01-03-cathedral-relief.md",
+    "title": "새벽의 대성당 석재 변위와 고밀도 석조 장식, 3회 확산 반사",
+    "date": "2027-01-03T00:43:46+09:00"
+  },
+  {
     "path": "projects/lumern/posts/2027-01-03-ultimate-redesign.md",
     "title": "여섯 동료의 기본 공격 비교와 궁극기 개편",
     "date": "2027-01-03T00:43:14+09:00"
@@ -408,11 +413,6 @@
     "path": "projects/runekra-engine/posts/2026-12-29-editor-font-scope-analysis.md",
     "title": "게임 글꼴이 에디터 메뉴까지 바꾼 원인과 우선순위 재현",
     "date": "2026-12-29T14:30:38+09:00"
-  },
-  {
-    "path": "projects/runekra-engine/posts/2026-12-29-module-rebuild-diagnosis.md",
-    "title": "프로젝트 모듈 재빌드 원인과 Windows 캐시 판정 검증",
-    "date": "2026-12-29T14:28:52+09:00"
   },
   {
     "path": "projects/codex-config/posts/2026-12-26-archive-empty-boards-deployment.md",
